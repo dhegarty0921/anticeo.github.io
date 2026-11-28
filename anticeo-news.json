@@ -1,13 +1,20 @@
 {
-  "generated_at": "2026-11-28T12:04:53.724323Z",
+  "generated_at": "2026-11-28T12:22:04.176411Z",
   "headline": {
-    "title": "India fumble chances as New Zealand finish day two on top in Christchurch",
-    "url": "https://www.aljazeera.com/sports/2026/11/28/india-fumble-chances-as-new-zealand-finish-day-two-on-top-in-christchurch?traffic_source=rss"
+    "title": "Argentina's bid to stop Falkland Islands oil drilling rejected",
+    "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Argentina's bid to stop Falkland Islands oil drilling rejected",
+          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sat, 28 Nov 2026 12:15:45 GMT",
+          "section": ""
+        },
         {
           "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
           "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
@@ -83,13 +90,6 @@
           "url": "https://www.npr.org/2026/11/27/nx-s1-6048749/with-abbott-out-what-does-the-future-look-like-for-data-centers-in-texas",
           "source": "NPR Topics: Politics",
           "ts": "Fri, 27 Nov 2026 17:20:33 -0500",
-          "section": ""
-        },
-        {
-          "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
-          "url": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Fri, 27 Nov 2026 22:03:22 GMT",
           "section": ""
         },
         {
@@ -247,6 +247,13 @@
           "section": ""
         },
         {
+          "title": "Composers around the globe strike a chord through UCLA Library’s Resonate competition",
+          "url": "https://newsroom.ucla.edu/releases/ucla-library-resonate-music-competition-winners-2026",
+          "source": "UCLA",
+          "ts": "Wed, 25 Nov 2026 19:31:00 GMT",
+          "section": ""
+        },
+        {
           "title": "FDA to Expand Prescription Drug Testing After ProPublica Revealed Safety Concerns",
           "url": "https://www.propublica.org/article/fda-prescription-generic-medication-testing",
           "source": "ProPublica",
@@ -348,6 +355,48 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "The picture-perfect California beach where visitors keep dying",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 28 Nov 2026 12:00:40 GMT",
+          "section": ""
+        },
+        {
+          "title": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 28 Nov 2026 12:00:39 GMT",
+          "section": ""
+        },
+        {
+          "title": "US oligarchs enriched by ‘transactional’ Trump face fierce scrutiny in new Congress",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 28 Nov 2026 12:00:39 GMT",
+          "section": ""
+        },
+        {
+          "title": "The Civil-Rights Law That Activists Say Prohibits Civil-Rights Programs",
+          "url": "https://www.theatlantic.com/ideas/2026/11/civil-rights-discrimination-law/689565/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-11-28T07:00:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "Is K-pop sensation Katseye over before it began?",
+          "url": "https://www.vox.com/podcasts/511780/katseye-k-pop-girl-group-health-problems",
+          "source": "Vox",
+          "ts": "2026-11-28T07:00:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "The Houthis Are the Future of Warfare",
+          "url": "https://www.theatlantic.com/ideas/2026/11/houthis-future-warfare-technology/689559/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-11-28T07:00:00-05:00",
+          "section": ""
+        },
+        {
           "title": "Why online gamblers are obsessed with table tennis",
           "url": "https://www.vox.com/technology/510152/online-gambling-table-tennis-sports-parlays",
           "source": "Vox",
@@ -362,31 +411,10 @@
           "section": ""
         },
         {
-          "title": "Purse found of woman, 24, swept from California beach three weeks ago",
-          "url": "https://www.theguardian.com/us-news/2026/nov/27/purse-found-woman-california-beach-wave",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 27 Nov 2026 23:43:00 GMT",
-          "section": ""
-        },
-        {
-          "title": "Thousands still without power after storms that snarled Thanksgiving travel",
-          "url": "https://www.theguardian.com/us-news/2026/nov/27/heavy-rain-wind-flooding-us-thanksgiving",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 27 Nov 2026 22:14:56 GMT",
-          "section": ""
-        },
-        {
           "title": "Inside the head-to-head race for Inglewood mayor",
           "url": "https://thelalocal.org/neighborhoods/inglewood/inglewood-election-2026-mayors-race-james-butts-gloria-gray-runoff/",
           "source": "LA Local",
           "ts": "Fri, 27 Nov 2026 20:38:17 +0000",
-          "section": ""
-        },
-        {
-          "title": "Sales for Biden memoir fall far short of books by Obama and Clinton",
-          "url": "https://www.theguardian.com/us-news/2026/nov/27/biden-promise-me-america-memoir-sales-fall-short",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 27 Nov 2026 20:13:58 GMT",
           "section": ""
         },
         {
@@ -425,38 +453,10 @@
           "section": ""
         },
         {
-          "title": "The Good Old Days of American Spy Movies and TV",
-          "url": "https://www.theatlantic.com/newsletters/2026/11/old-new-spy-movies-tv/689594/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-11-27T10:30:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "What We Got Wrong About Comas",
-          "url": "https://www.theatlantic.com/science/2026/11/coma-consciousness/689574/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-11-27T08:00:00-05:00",
-          "section": ""
-        },
-        {
           "title": "Will we ever see another game like GTA VI?",
           "url": "https://www.vox.com/podcasts/511783/grand-theft-auto-vi-video-game-industry-ai",
           "source": "Vox",
           "ts": "2026-11-27T07:00:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "The last refuges for endangered animals are becoming disaster zones",
-          "url": "https://www.vox.com/climate/509065/rota-cconservationmariana-crow-super-typhoon-bavi",
-          "source": "Vox",
-          "ts": "2026-11-27T06:22:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Ben & Jerry's sweet talk on abortion has a bitter aftertaste - Christian Post",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS0pyWFRRUm5nZTUwaWJ3SUpCQVlkY01qWlgxVUZHSWlUUWZiQzhHNTYxTTlSWUdaZUJQNEl2aDdFRElkMFBlVndFUWxhZW5zZmRhMEdpN3ZZVFY5NS1faXhEdkd2ZVdMaUo5U1hhX0NlOWpRdWV6LXBtNnUxaG84Z0RIOFh0b1Vvc204aDVzNkpzUl9kaHpWdm5BcnRHbnc4?oc=5",
-          "source": "Ben Cohen (Ben & Jerry's)",
-          "ts": "Fri, 27 Nov 2026 08:21:10 GMT",
           "section": ""
         },
         {
@@ -493,6 +493,20 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "AI data centers in space: Millions of satellites and so many unknowns",
+          "url": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-11-28T12:09:00Z",
+          "section": ""
+        },
+        {
+          "title": "Manchester United vs Brentford LIVE: Premier League",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/11/28/manchester-united-vs-brentford-live-premier-league?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 28 Nov 2026 12:06:46 +0000",
+          "section": ""
+        },
+        {
           "title": "India fumble chances as New Zealand finish day two on top in Christchurch",
           "url": "https://www.aljazeera.com/sports/2026/11/28/india-fumble-chances-as-new-zealand-finish-day-two-on-top-in-christchurch?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -507,13 +521,6 @@
           "section": ""
         },
         {
-          "title": "Israel unity government talks stall: What happens now?",
-          "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 28 Nov 2026 11:29:21 +0000",
-          "section": ""
-        },
-        {
           "title": "As Spain votes, what could change for Europe?",
           "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -525,13 +532,6 @@
           "url": "https://www.dw.com/en/germany-news-job-market-unlikely-to-recover-before-summer/live-80084280?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-11-28T11:22:00Z",
-          "section": ""
-        },
-        {
-          "title": "Afghanistan: Several killed in blast near middle school",
-          "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-11-28T10:21:00Z",
           "section": ""
         },
         {
