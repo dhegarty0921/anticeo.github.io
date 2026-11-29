@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T12:22:36.717447Z",
+  "generated_at": "2026-11-29T12:34:06.431089Z",
   "headline": {
-    "title": "Education secretary says curriculum changes will widen routes to success",
-    "url": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss"
+    "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+    "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss"
   },
   "sections": [
     {
@@ -86,7 +86,7 @@
           "section": ""
         },
         {
-          "title": "'We lost a lot': Thousands of dollars of wine shatters on shop floor in LA earthquake",
+          "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
           "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Sun, 29 Nov 2026 02:00:28 GMT",
@@ -273,13 +273,6 @@
           "source": "ProPublica",
           "ts": "Wed, 25 Nov 2026 15:00:00 +0000",
           "section": ""
-        },
-        {
-          "title": "Mexico Calling: Discover Your Next Dream Holiday",
-          "url": "https://www.thecanary.co/discovery/travel/2026/11/25/mexico-calling-discover-your-next-dream-holiday/",
-          "source": "Canary",
-          "ts": "Wed, 25 Nov 2026 12:31:17 +0000",
-          "section": ""
         }
       ]
     },
@@ -313,9 +306,16 @@
           "section": ""
         },
         {
-          "title": "How Bogotá became a paradise for bicyclists",
-          "url": "https://www.vox.com/future-perfect/512185/urban-cycling-commuting-infrastructure-bogota",
-          "source": "Vox",
+          "title": "The Tragedy of Prediction Markets",
+          "url": "https://www.theatlantic.com/ideas/2026/11/prediction-markets-economics-gambling/689543/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-11-29T07:00:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "Donald Trump, Foreign-Policy Intellectual",
+          "url": "https://www.theatlantic.com/ideas/2026/11/maga-foreign-policy-isolationism/689432/?utm_source=feed",
+          "source": "The Atlantic",
           "ts": "2026-11-29T07:00:00-05:00",
           "section": ""
         },
@@ -390,24 +390,17 @@
           "section": ""
         },
         {
-          "title": "This Winter’s Forecast Could Get Very Weird",
-          "url": "https://www.theatlantic.com/science/2026/11/christmas-weather-el-nino-polar-vortex/689554/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-11-28T09:00:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "The Familiar Strangeness of Home",
-          "url": "https://www.theatlantic.com/newsletters/2026/11/familiar-strangeness-family-home-nostalgia/689592/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-11-28T08:00:00-05:00",
-          "section": ""
-        },
-        {
           "title": "Is K-pop sensation Katseye over before it began?",
           "url": "https://www.vox.com/podcasts/511780/katseye-k-pop-girl-group-health-problems",
           "source": "Vox",
           "ts": "2026-11-28T07:00:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "Why online gamblers are obsessed with table tennis",
+          "url": "https://www.vox.com/technology/510152/online-gambling-table-tennis-sports-parlays",
+          "source": "Vox",
+          "ts": "2026-11-28T06:17:00-05:00",
           "section": ""
         },
         {
@@ -423,24 +416,24 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Fireworks hit crowd in Myanmar balloon festival malfunction",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/fireworks-hit-crowd-in-myanmar-balloon-festival-malfunction?traffic_source=rss",
+          "title": "Two killed in Bangladesh violence amid tensions over Hasina’s return plan",
+          "url": "https://www.aljazeera.com/news/2026/11/29/two-killed-in-bangladesh-violence-amid-tensions-over-hasinas-return-plan?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 29 Nov 2026 11:44:09 +0000",
+          "ts": "Sun, 29 Nov 2026 12:16:59 +0000",
           "section": ""
         },
         {
-          "title": "Iranian tennis player Yazdani withdraws from match against Israeli opponent",
-          "url": "https://www.aljazeera.com/sports/2026/11/29/iranian-tennis-player-yazdani-withdraws-from-match-against-israeli-opponent?traffic_source=rss",
+          "title": "Spanish Prime Minister Pedro Sanchez votes in snap election",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-prime-minister-pedro-sanchez-votes-in-snap-election?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 29 Nov 2026 11:37:11 +0000",
+          "ts": "Sun, 29 Nov 2026 12:15:03 +0000",
           "section": ""
         },
         {
-          "title": "Reconstruction: How America rewrote the end of slavery",
-          "url": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
+          "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
+          "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 29 Nov 2026 11:26:00 +0000",
+          "ts": "Sun, 29 Nov 2026 12:05:31 +0000",
           "section": ""
         },
         {
@@ -780,6 +773,13 @@
           "url": "https://mondoweiss.net/2026/11/why-the-uk-jewish-network-for-palestine-is-applying-for-the-de-proscription-of-hamas/",
           "source": "Mondoweiss",
           "ts": "Sat, 28 Nov 2026 14:00:00 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Sonoma County: Chuck Schumer Retirement Celebration! - CODEPINK - Women for Peace",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1STTVmNW5KYzVRQ2JUOWxvUDl6cDJ3SHRqZGNrOUwtaTF2UENDT0NMN3NVMmw2TUNXNWdFSGs3cGx0Nk5zX1E?oc=5",
+          "source": "CODEPINK",
+          "ts": "Sat, 28 Nov 2026 10:36:10 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
