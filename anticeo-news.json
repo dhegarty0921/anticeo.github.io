@@ -1,13 +1,20 @@
 {
-  "generated_at": "2026-11-29T00:09:47.508998Z",
+  "generated_at": "2026-11-29T00:41:33.393088Z",
   "headline": {
-    "title": "Neo-Nazi organisation marches through Sweden’s capital",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss"
+    "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Topanga arson suspect caught hiding in attic of L.A. County home",
+          "url": "https://www.latimes.com/california/story/2026-11-28/topanga-arson-suspect-caught-hiding-in-attic-of-la-county-home",
+          "source": "California",
+          "ts": "Sun, 29 Nov 2026 00:11:37 GMT",
+          "section": ""
+        },
         {
           "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
           "url": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
@@ -76,13 +83,6 @@
           "url": "https://www.motherjones.com/politics/2026/11/trump-potomac-golf-course-storm-noreaster-blackouts-trash-island/",
           "source": "Mother Jones",
           "ts": "Sat, 28 Nov 2026 18:58:29 +0000",
-          "section": ""
-        },
-        {
-          "title": "A magnitude 5 earthquake rattles Southern California, followed by 4.5 aftershock",
-          "url": "https://www.latimes.com/california/story/2026-11-28/la-me-quake-so-cal",
-          "source": "California",
-          "ts": "Sat, 28 Nov 2026 17:45:56 GMT",
           "section": ""
         },
         {
@@ -306,6 +306,13 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
+          "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+          "source": "US news | The Guardian",
+          "ts": "Sun, 29 Nov 2026 00:12:00 GMT",
+          "section": ""
+        },
+        {
           "title": "A Live Conversation with Kristin Du Mez at the Festival of Faiths",
           "url": "https://religionnews.com/2026/11/28/a-live-conversation-with-kristin-du-mez-at-the-festival-of-faiths/",
           "source": "RNS",
@@ -317,13 +324,6 @@
           "url": "https://www.theguardian.com/us-news/2026/nov/28/minnesota-somali-uber-driver-death-cair",
           "source": "US news | The Guardian",
           "ts": "Sat, 28 Nov 2026 21:47:15 GMT",
-          "section": ""
-        },
-        {
-          "title": "Magnitude 5 earthquake hits Los Angeles area",
-          "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-          "source": "US news | The Guardian",
-          "ts": "Sat, 28 Nov 2026 18:29:42 GMT",
           "section": ""
         },
         {
@@ -411,13 +411,6 @@
           "section": ""
         },
         {
-          "title": "Ben & Jerry's sweet talk on abortion has a bitter aftertaste - Christian Post",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS0pyWFRRUm5nZTUwaWJ3SUpCQVlkY01qWlgxVUZHSWlUUWZiQzhHNTYxTTlSWUdaZUJQNEl2aDdFRElkMFBlVndFUWxhZW5zZmRhMEdpN3ZZVFY5NS1faXhEdkd2ZVdMaUo5U1hhX0NlOWpRdWV6LXBtNnUxaG84Z0RIOFh0b1Vvc204aDVzNkpzUl9kaHpWdm5BcnRHbnc4?oc=5",
-          "source": "Ben Cohen (Ben & Jerry's)",
-          "ts": "Fri, 27 Nov 2026 08:21:10 GMT",
-          "section": ""
-        },
-        {
           "title": "Review: ‘The Chosen’ Season 6",
           "url": "https://www.christianitytoday.com/2026/11/review-the-chosen-season-6/",
           "source": "Christianity Today",
@@ -444,17 +437,24 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Neo-Nazi organisation marches through Sweden’s capital",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
+          "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 28 Nov 2026 23:37:11 +0000",
+          "ts": "Sun, 29 Nov 2026 00:25:48 +0000",
           "section": ""
         },
         {
-          "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-          "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+          "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 28 Nov 2026 22:52:21 +0000",
+          "ts": "Sun, 29 Nov 2026 00:00:47 +0000",
+          "section": ""
+        },
+        {
+          "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+          "url": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 28 Nov 2026 23:57:47 +0000",
           "section": ""
         },
         {
@@ -469,13 +469,6 @@
           "url": "https://truthout.org/articles/the-us-israel-relationship-is-changing-but-its-not-all-for-the-better/",
           "source": "Truthout",
           "ts": "Sat, 28 Nov 2026 22:12:41 +0000",
-          "section": ""
-        },
-        {
-          "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 28 Nov 2026 22:01:23 +0000",
           "section": ""
         },
         {
