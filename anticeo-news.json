@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:20:52.905548Z",
+  "generated_at": "2026-11-29T08:32:49.709509Z",
   "headline": {
     "title": "Join us at the table: A conversation across religious and political divisions",
     "url": "https://religionnews.com/2026/11/29/join-us-at-the-table-a-conversation-across-religious-and-political-divisions/"
@@ -20,6 +20,13 @@
           "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
           "source": "NPR Topics: News",
           "ts": "Sun, 29 Nov 2026 01:29:30 -0500",
+          "section": ""
+        },
+        {
+          "title": "Taking Bereavement Leave, by Caitlin Johnstone",
+          "url": "https://www.unz.com/cjohnstone/taking-bereavement-leave/",
+          "source": "The Unz Review:",
+          "ts": "Sun, 29 Nov 2026 05:00:26 +0000",
           "section": ""
         },
         {
@@ -79,13 +86,6 @@
           "section": ""
         },
         {
-          "title": "Spain to hold election that could remove Trump foe",
-          "url": "https://www.washingtontimes.com/news/2026/nov/28/spain-hold-election-could-remove-trump-foe/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sat, 28 Nov 2026 15:45:39 -0500",
-          "section": ""
-        },
-        {
           "title": "Hepatitis B Vaccination Rates Are Plummeting in Kids",
           "url": "https://www.motherjones.com/politics/2026/11/hepatitis-b-vaccination-rates-fall-cdc-rfk-hhs-vax/",
           "source": "Mother Jones",
@@ -100,20 +100,6 @@
           "section": ""
         },
         {
-          "title": "Trump: Flooding of East Potomac Park an 'Act of God' to clear way for golf course rebuild",
-          "url": "https://www.washingtontimes.com/news/2026/nov/28/trump-flooding-east-potomac-park-act-god-clear-way-golf-course/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sat, 28 Nov 2026 12:06:52 -0500",
-          "section": ""
-        },
-        {
-          "title": "Diagnosis pending: Psychiatrist says Democrats' midterm wave will make TDS worse, not better",
-          "url": "https://www.washingtontimes.com/news/2026/nov/28/psychiatrist-expects-trump-derangement-syndrome-spike-democrats-won/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sat, 28 Nov 2026 11:37:55 -0500",
-          "section": ""
-        },
-        {
           "title": "A ‘Free-Speech Refugee’ From Britain",
           "url": "https://www.realclearpolitics.com/free-speech/links/a-free-speech-refugee-from-britain-2026-11-28",
           "source": "RealClearPolitics - Homepage",
@@ -125,13 +111,6 @@
           "url": "https://www.realclearpolitics.com/executive/links/for-critics-trump-enters-new-walls-closing-in-stage-2026-11-28",
           "source": "RealClearPolitics - Homepage",
           "ts": "Sat, 28 Nov 2026 08:04:44 -0600",
-          "section": ""
-        },
-        {
-          "title": "Where to find unique gifts and shop small in Long Beach",
-          "url": "https://thelalocal.org/neighborhoods/long-beach/long-beach-unique-gifts-and-shops/",
-          "source": "LA Local",
-          "ts": "Sat, 28 Nov 2026 14:02:00 +0000",
           "section": ""
         },
         {
@@ -174,6 +153,20 @@
           "url": "https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sat, 28 Nov 2026 05:19:37 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Sound of Silence in the Strait of Hormuz, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/the-sound-of-silence-in-the-strait-of-hormuz/",
+          "source": "The Unz Review:",
+          "ts": "Sat, 28 Nov 2026 05:10:45 +0000",
+          "section": ""
+        },
+        {
+          "title": "Banning Nvidia – Something Both Beijing and Washington’s China Hawks Agree on, by Hua Bin",
+          "url": "https://www.unz.com/bhua/banning-nvidia-something-both-beijing-and-washingtons-china-hawks-agree-on/",
+          "source": "The Unz Review:",
+          "ts": "Sat, 28 Nov 2026 05:10:09 +0000",
           "section": ""
         },
         {
@@ -254,24 +247,10 @@
           "section": ""
         },
         {
-          "title": "ICC: Promote, Protect International Justice",
-          "url": "https://www.hrw.org/news/2026/11/26/icc-promote-protect-international-justice",
-          "source": "Human Rights Watch News",
-          "ts": "Thu, 26 Nov 2026 03:00:00 -0500",
-          "section": ""
-        },
-        {
           "title": "How to have more meaningful conversations this Thanksgiving — and more UCLA media",
           "url": "https://newsroom.ucla.edu/in-the-news/how-to-have-more-meaningful-conversations-this-thanksgiving-and-more-ucla-media",
           "source": "UCLA",
           "ts": "Wed, 25 Nov 2026 23:16:00 GMT",
-          "section": ""
-        },
-        {
-          "title": "Composers around the globe strike a chord through UCLA Library’s Resonate competition",
-          "url": "https://newsroom.ucla.edu/releases/ucla-library-resonate-music-competition-winners-2026",
-          "source": "UCLA",
-          "ts": "Wed, 25 Nov 2026 19:31:00 GMT",
           "section": ""
         },
         {
@@ -465,15 +444,8 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Spain votes in snap election dominated by housing and immigration issues",
-          "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 29 Nov 2026 08:01:46 +0000",
-          "section": ""
-        },
-        {
-          "title": "Spanish voters head to the polls in snap election that could see surging far right help oust Prime Minister Pedro Sanchez. Follow live",
-          "url": "https://www.dw.com/en/spanish-voters-head-to-the-polls-in-snap-election-that-could-see-surging-far-right-help-oust-prime-minister-pedro-sanchez-follow-live/live-80088854?maca=en-rss-en-all-1573-rdf",
+          "title": "Spain goes to the polls as right-wing bloc eyes victory",
+          "url": "https://www.dw.com/en/spain-goes-to-the-polls-as-right-wing-bloc-eyes-victory/live-80088854?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-11-29T07:59:00Z",
           "section": ""
@@ -493,6 +465,13 @@
           "section": ""
         },
         {
+          "title": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
+          "url": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 29 Nov 2026 07:13:27 +0000",
+          "section": ""
+        },
+        {
           "title": "India, Denmark adopt five-year action plan to boost ties",
           "url": "https://www.dw.com/en/india-denmark-adopt-five-year-action-plan-to-boost-ties/live-80083375?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -505,6 +484,27 @@
           "source": "Deutsche Welle",
           "ts": "2026-11-29T06:06:00Z",
           "section": ""
+        },
+        {
+          "title": "The Decline of French Power",
+          "url": "https://www.globalresearch.ca/decline-french-power/5829742",
+          "source": "Global Research",
+          "ts": "Sun, 29 Nov 2026 03:54:56 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
+        },
+        {
+          "title": "Britain, France, Germany: Western Militarization Directed against Russia",
+          "url": "https://michelchossudovsky.substack.com/p/britain-calls-up-100000-veterans-europe-builds-reservist-strength",
+          "source": "Global Research",
+          "ts": "Sun, 29 Nov 2026 03:50:32 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
+        },
+        {
+          "title": "Yes, the Ukraine War Is a Hoax, Too",
+          "url": "https://michelchossudovsky.substack.com/p/yes-ukraine-war-hoax-too",
+          "source": "Global Research",
+          "ts": "Sun, 29 Nov 2026 03:49:28 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "The US-Israel Relationship Is Changing, But It’s Not All for the Better",
@@ -729,6 +729,13 @@
           "section": ""
         },
         {
+          "title": "DEA Whistleblowers Who Exposed Fentanyl-Walking Scandal Face Retaliation",
+          "url": "https://headlineusa.com/dea-whistleblowers-who-exposed-fentanyl-walking-scandal-face-retaliation/",
+          "source": "Ken Silva, Author at Headline USA",
+          "ts": "Wed, 25 Nov 2026 18:45:31 +0000",
+          "section": "PARA POLITICAL INTRIGUE"
+        },
+        {
           "title": "🎩 Tech Monopolies Make Outages Worse | EFFector 38.21",
           "url": "https://www.eff.org/deeplinks/2026/11/tech-monopolies-make-outages-worse-effector-3820",
           "source": "Deeplinks",
@@ -762,7 +769,7 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Opinion | History will one day find Netanyahu guilty: Not for graft, but for Gaza - Haaretz",
+          "title": "Opinion | Between graft and genocide: What Netanyahu is really guilty of - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZmhZaFJGRnhJallGRVBqX3lZdUc0R0dldTZIUTE5enFHUEdaTF8xQklkaUMxQV9rb2ZIUnotRUhKVzh6aFN6VXVnRmkxWlVzZkRheXctOFg4QzBMYlRpMjE4UnluWjZjMjk2cUhmZ1VzV0pDNlZYTXlNMW51RzBSRFdDUVlxdENsaVdDWG0zb0FZeF9aVzE3WURuR0xaMjQ1TGxjU0wyQnZIcXpDejI3VGhjaV9DU2xoYnVmM0JkM3J2aTdLTGQ3dzdkNmRjbEJJRW0xXzdlWk1pY0hJV29YejhYNEtQZ2ozU3E0SHVSRVE4RFpWRHNIdDF3cTFjaUxaMzF3MC0tWDM?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Sun, 29 Nov 2026 02:21:00 GMT",
@@ -829,20 +836,6 @@
           "url": "https://mondoweiss.net/2026/11/congenital-birth-defects-are-on-the-rise-in-gaza-doctors-say-israels-genocide-is-to-blame/",
           "source": "Mondoweiss",
           "ts": "Thu, 26 Nov 2026 16:06:54 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Geert Wilders takes gifts from war criminals",
-          "url": "https://electronicintifada.net/blogs/david-cronin/geert-wilders-takes-gifts-war-criminals",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 26 Nov 2026 08:06:04 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Video: Gaza’s children have no hope for the future",
-          "url": "https://electronicintifada.net/content/video-gazas-children-have-no-hope-future/51720",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 25 Nov 2026 19:18:00 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
