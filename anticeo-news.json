@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-11-29T11:03:54.448985Z",
+  "generated_at": "2026-11-29T11:17:46.220912Z",
   "headline": {
-    "title": "The Age of Informative News Is Over",
-    "url": "https://www.nationalreview.com/article/the-age-of-informative-news-is-over"
+    "title": "From an Incarcerated Writer: Botched Executions Show Journalists Need More Access to Prisons",
+    "url": "https://theintercept.com/2026/11/29/botched-executions-prison-secrecy-journalists/"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Venice Beach housing project was left for dead. Will Raman and Roy help revive it?",
+          "url": "https://www.latimes.com/california/story/2026-11-29/controversial-venice-dell-homeless-housing-project-may-return-from-the-dead",
+          "source": "California",
+          "ts": "Sun, 29 Nov 2026 11:00:00 GMT",
+          "section": ""
+        },
+        {
+          "title": "Ballot measure spending tops $1 billion in California November election",
+          "url": "https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-in-california-november-election",
+          "source": "California",
+          "ts": "Sun, 29 Nov 2026 11:00:00 GMT",
+          "section": ""
+        },
         {
           "title": "G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout",
           "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
@@ -51,6 +65,13 @@
           "section": ""
         },
         {
+          "title": "The Coalition of the Insolvent, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/the-coalition-of-the-insolvent/",
+          "source": "The Unz Review:",
+          "ts": "Sun, 29 Nov 2026 05:00:42 +0000",
+          "section": ""
+        },
+        {
           "title": "Taking Bereavement Leave, by Caitlin Johnstone",
           "url": "https://www.unz.com/cjohnstone/taking-bereavement-leave/",
           "source": "The Unz Review:",
@@ -62,20 +83,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Sun, 29 Nov 2026 02:00:28 GMT",
-          "section": ""
-        },
-        {
-          "title": "LAPD officers open fire on teen robbery suspect; officer suffers minor injury",
-          "url": "https://www.latimes.com/california/story/2026-11-28/lapd-officers-open-fire-on-teen-robbery-suspect-officer-suffers-minor-injury",
-          "source": "California",
-          "ts": "Sun, 29 Nov 2026 01:40:15 GMT",
-          "section": ""
-        },
-        {
-          "title": "Swaying piers, clinking glasses and spooked fish: How the South Bay rode out Saturday’s quake",
-          "url": "https://www.latimes.com/california/story/2026-11-28/los-angeles-earthquake-south-bay-shaken-by-strongest-temblor-in-years",
-          "source": "California",
-          "ts": "Sun, 29 Nov 2026 00:50:39 GMT",
           "section": ""
         },
         {
@@ -160,13 +167,6 @@
           "url": "https://www.unz.com/article/the-sound-of-silence-in-the-strait-of-hormuz/",
           "source": "The Unz Review:",
           "ts": "Sat, 28 Nov 2026 05:10:45 +0000",
-          "section": ""
-        },
-        {
-          "title": "Banning Nvidia – Something Both Beijing and Washington’s China Hawks Agree on, by Hua Bin",
-          "url": "https://www.unz.com/bhua/banning-nvidia-something-both-beijing-and-washingtons-china-hawks-agree-on/",
-          "source": "The Unz Review:",
-          "ts": "Sat, 28 Nov 2026 05:10:09 +0000",
           "section": ""
         },
         {
@@ -299,6 +299,20 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Why are so many young guys taking Viagra?",
+          "url": "https://www.vox.com/life/508626/men-under-40-taking-viagra-cialis-side-effects-hims-performance-anxiety",
+          "source": "Vox",
+          "ts": "2026-11-29T06:14:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "Trump’s Nvidia intervention shows disdain for voters’ corruption concerns",
+          "url": "https://www.theguardian.com/us-news/2026/nov/29/trump-nvidia-corruption-concerns-jensen-huang",
+          "source": "US news | The Guardian",
+          "ts": "Sun, 29 Nov 2026 11:00:06 GMT",
+          "section": ""
+        },
+        {
           "title": "The Age of Informative News Is Over",
           "url": "https://www.nationalreview.com/article/the-age-of-informative-news-is-over",
           "source": "National Review",
@@ -355,13 +369,6 @@
           "section": ""
         },
         {
-          "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
-          "url": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
-          "source": "US news | The Guardian",
-          "ts": "Sat, 28 Nov 2026 16:42:51 GMT",
-          "section": ""
-        },
-        {
           "title": "How Trump Is Shifting America’s Alliances",
           "url": "https://www.theatlantic.com/national/2026/11/trump-allies-washington-week/689600/?utm_source=feed",
           "source": "The Atlantic",
@@ -394,13 +401,6 @@
           "url": "https://www.vox.com/technology/510152/online-gambling-table-tennis-sports-parlays",
           "source": "Vox",
           "ts": "2026-11-28T06:17:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Will we ever see another game like GTA VI?",
-          "url": "https://www.vox.com/podcasts/511783/grand-theft-auto-vi-video-game-industry-ai",
-          "source": "Vox",
-          "ts": "2026-11-27T07:00:00-05:00",
           "section": ""
         },
         {
@@ -617,6 +617,13 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "From an Incarcerated Writer: Botched Executions Show Journalists Need More Access to Prisons",
+          "url": "https://theintercept.com/2026/11/29/botched-executions-prison-secrecy-journalists/",
+          "source": "The Intercept",
+          "ts": "Sun, 29 Nov 2026 11:15:00 +0000",
+          "section": ""
+        },
+        {
           "title": "This Week In Techdirt History: November 22nd – 28th",
           "url": "https://www.techdirt.com/2026/11/28/this-week-in-techdirt-history-november-22nd-28th/",
           "source": "Techdirt",
@@ -635,13 +642,6 @@
           "url": "https://theintercept.com/2026/11/27/mel-duncan-west-bank-arrest-israel/",
           "source": "The Intercept",
           "ts": "Sat, 28 Nov 2026 00:29:27 +0000",
-          "section": ""
-        },
-        {
-          "title": "How the Gaza Encampments Unleashed the Blue Tsunami and Helped Spark a Worldwide Movement",
-          "url": "https://theintercept.com/2026/11/27/midterms-columbia-palestine-student-protests/",
-          "source": "The Intercept",
-          "ts": "Fri, 27 Nov 2026 13:00:00 +0000",
           "section": ""
         },
         {
@@ -766,13 +766,6 @@
           "url": "https://mondoweiss.net/2026/11/why-the-uk-jewish-network-for-palestine-is-applying-for-the-de-proscription-of-hamas/",
           "source": "Mondoweiss",
           "ts": "Sat, 28 Nov 2026 14:00:00 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Sonoma County: Chuck Schumer Retirement Celebration! - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1STTVmNW5KYzVRQ2JUOWxvUDl6cDJ3SHRqZGNrOUwtaTF2UENDT0NMN3NVMmw2TUNXNWdFSGs3cGx0Nk5zX1E?oc=5",
-          "source": "CODEPINK",
-          "ts": "Sat, 28 Nov 2026 10:36:10 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
