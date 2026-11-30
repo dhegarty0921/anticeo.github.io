@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T07:35:54.385268Z",
+  "generated_at": "2026-11-30T07:47:40.451268Z",
   "headline": {
-    "title": "Jordan: Death toll from terrorist attack on Karak church rises to 10",
-    "url": "https://www.middleeastmonitor.com/20261130-jordan-death-toll-from-terrorist-attack-on-karak-church-rises-to-10/"
+    "title": "Hamas official attacks Mansour Abbas, calling him ‘Palestinian who sold himself to the devil’",
+    "url": "https://www.middleeastmonitor.com/20261130-hamas-official-attacks-mansour-abbas-calling-him-palestinian-who-sold-himself-to-the-devil/"
   },
   "sections": [
     {
@@ -65,31 +65,10 @@
           "section": ""
         },
         {
-          "title": "America's love affair with AR-15s to face Supreme Court scrutiny",
-          "url": "https://www.washingtontimes.com/news/2026/nov/29/americas-love-affair-ar-15s-face-supreme-court-scrutiny/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sun, 29 Nov 2026 15:27:28 -0500",
-          "section": ""
-        },
-        {
           "title": "Rumors of foul play swirled after 30 Santa Barbara marathon runners fell ill. Officials found a culprit",
           "url": "https://www.latimes.com/california/story/2026-11-29/report-warm-weather-not-poisoning-made-30-santa-barbara-runners-ill",
           "source": "California",
           "ts": "Sun, 29 Nov 2026 19:57:23 GMT",
-          "section": ""
-        },
-        {
-          "title": "Poll shows GOP midterm voters ranked war concerns behind inflation, immigration, health care",
-          "url": "https://www.washingtontimes.com/news/2026/nov/29/poll-shows-gop-midterm-voters-ranked-war-concerns-behind-inflation/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sun, 29 Nov 2026 13:24:43 -0500",
-          "section": ""
-        },
-        {
-          "title": "Incoming House Intelligence chair: Trump reinstated Huang to boost his own stock value",
-          "url": "https://www.washingtontimes.com/news/2026/nov/29/incoming-house-intelligence-chair-trump-reinstated-huang-boost-stock/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sun, 29 Nov 2026 12:50:32 -0500",
           "section": ""
         },
         {
@@ -146,6 +125,20 @@
           "url": "https://www.nytimes.com/2026/11/29/us/politics/affordable-housing-historical-preservation-juneau-alaska.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sun, 29 Nov 2026 10:01:04 +0000",
+          "section": ""
+        },
+        {
+          "title": "Error 404: Gulf Paradise Not Found, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/error-404-gulf-paradise-not-found/",
+          "source": "The Unz Review:",
+          "ts": "Sun, 29 Nov 2026 05:01:17 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Coalition of the Insolvent, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/the-coalition-of-the-insolvent/",
+          "source": "The Unz Review:",
+          "ts": "Sun, 29 Nov 2026 05:00:42 +0000",
           "section": ""
         },
         {
@@ -394,6 +387,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Targeting HIV's protective shell has transformed prevention. Researchers in Berlin are tackling another challenge: life without daily treatment.",
+          "url": "https://www.dw.com/en/targeting-hiv-s-protective-shell-has-transformed-prevention-researchers-in-berlin-are-tackling-another-challenge-life-without-daily-treatment/a-79745569?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-11-30T07:36:00Z",
+          "section": ""
+        },
+        {
           "title": "Musetti guides Italy past Alcaraz’s Spain to fourth straight Davis Cup win",
           "url": "https://www.aljazeera.com/sports/2026/11/30/musetti-guides-italy-past-alcarazs-spain-to-fourth-straight-davis-cup-win?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -447,13 +447,6 @@
           "url": "https://www.currentaffairs.org/news/jamaal-bowman-on-standing-up-to-the-israel-lobby",
           "source": "blog",
           "ts": "Sun, 29 Nov 2026 23:31:34 GMT",
-          "section": ""
-        },
-        {
-          "title": "Spain's conservatives and far-right win general election",
-          "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-11-29T23:16:00Z",
           "section": ""
         },
         {
@@ -513,6 +506,13 @@
           "section": ""
         },
         {
+          "title": "Meta, TikTok and the EU Are Funding AI Tools to Detect Anti-Israel Speech, by Nate Bear",
+          "url": "https://www.unz.com/article/meta-tiktok-and-the-eu-are-funding-ai-tools-to-detect-anti-israel-speech/",
+          "source": "The Unz Review:",
+          "ts": "Sun, 29 Nov 2026 05:00:55 +0000",
+          "section": ""
+        },
+        {
           "title": "The US-Israel Relationship Is Changing, But It’s Not All for the Better",
           "url": "https://truthout.org/articles/the-us-israel-relationship-is-changing-but-its-not-all-for-the-better/",
           "source": "Truthout",
@@ -545,6 +545,13 @@
           "url": "https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east",
           "source": "TWZ",
           "ts": "Fri, 27 Nov 2026 15:28:44 -0500",
+          "section": ""
+        },
+        {
+          "title": "New UN Report Investigates Attacks on Aid Workers During Sri Lanka’s Civil War",
+          "url": "https://www.hrw.org/news/2026/11/26/new-un-report-investigates-attacks-on-aid-workers-during-sri-lankas-civil-war",
+          "source": "Human Rights Watch News",
+          "ts": "Thu, 26 Nov 2026 05:30:00 -0500",
           "section": ""
         },
         {
@@ -621,6 +628,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Hamas official attacks Mansour Abbas, calling him ‘Palestinian who sold himself to the devil’",
+          "url": "https://www.middleeastmonitor.com/20261130-hamas-official-attacks-mansour-abbas-calling-him-palestinian-who-sold-himself-to-the-devil/",
+          "source": "Middle East Monitor",
+          "ts": "Mon, 30 Nov 2026 07:43:48 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Jordan: Death toll from terrorist attack on Karak church rises to 10",
           "url": "https://www.middleeastmonitor.com/20261130-jordan-death-toll-from-terrorist-attack-on-karak-church-rises-to-10/",
           "source": "Middle East Monitor",
@@ -632,13 +646,6 @@
           "url": "https://www.middleeastmonitor.com/20261130-thousands-of-palestinians-in-gaza-protest-against-efforts-to-dismantle-unrwa/",
           "source": "Middle East Monitor",
           "ts": "Mon, 30 Nov 2026 07:23:12 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Saudi Arabia says Yemen war could end ‘tomorrow’ if Houthis agree to negotiations",
-          "url": "https://www.middleeastmonitor.com/20261130-saudi-arabia-says-yemen-war-could-end-tomorrow-if-houthis-agree-to-negotiations/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 30 Nov 2026 07:10:05 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -681,13 +688,6 @@
           "url": "https://mondoweiss.net/2026/11/in-this-west-bank-village-the-road-to-school-runs-through-israeli-tear-gas/",
           "source": "Mondoweiss",
           "ts": "Fri, 27 Nov 2026 14:28:05 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Geert Wilders takes gifts from war criminals",
-          "url": "https://electronicintifada.net/blogs/david-cronin/geert-wilders-takes-gifts-war-criminals",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 26 Nov 2026 08:06:04 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         }
       ]
