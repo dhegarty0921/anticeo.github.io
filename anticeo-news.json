@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T12:05:51.435748Z",
+  "generated_at": "2026-11-30T12:24:45.813060Z",
   "headline": {
-    "title": "The False Romance of Living Alone",
-    "url": "https://www.theatlantic.com/family/2026/11/living-alone-romanticizing/689582/?utm_source=feed"
+    "title": "Gender-affirming lower surgeries for trans men cancelled as hospital ends NHS contract",
+    "url": "https://www.thepinknews.com/2026/11/30/trans-men-gender-affirming-lower-surgery-nhs-london/"
   },
   "sections": [
     {
@@ -20,13 +20,6 @@
           "url": "https://www.thepinknews.com/2026/11/30/jk-rowling-lesbian-homophobic/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Mon, 30 Nov 2026 11:31:25 +0000",
-          "section": ""
-        },
-        {
-          "title": "Texas bill could make officiating same-sex weddings a felony under ‘void marriage’ rule",
-          "url": "https://www.thepinknews.com/2026/11/30/texas-same-sex-weddings-felony/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Mon, 30 Nov 2026 11:23:10 +0000",
           "section": ""
         },
         {
@@ -270,6 +263,41 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Gender-affirming lower surgeries for trans men cancelled as hospital ends NHS contract",
+          "url": "https://www.thepinknews.com/2026/11/30/trans-men-gender-affirming-lower-surgery-nhs-london/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Mon, 30 Nov 2026 12:19:49 +0000",
+          "section": ""
+        },
+        {
+          "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 30 Nov 2026 12:19:06 GMT",
+          "section": ""
+        },
+        {
+          "title": "The new Christian left could be good for conservatives, too",
+          "url": "https://www.vox.com/politics/512096/religious-right-christian-left-midterm-evangelical-democracy-pluralism-conservative-maga",
+          "source": "Vox",
+          "ts": "2026-11-30T07:15:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "Death, blood and jello: my life as an EMT, keeping people alive – whether they want it or not",
+          "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/emt-life-experience",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 30 Nov 2026 12:00:56 GMT",
+          "section": ""
+        },
+        {
+          "title": "After the blue tsunami, will Democrats pick ‘old guard’ Chuck Schumer to lead?",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/chuck-schumer-democrats-chris-van-hollen",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 30 Nov 2026 12:00:56 GMT",
+          "section": ""
+        },
+        {
           "title": "The False Romance of Living Alone",
           "url": "https://www.theatlantic.com/family/2026/11/living-alone-romanticizing/689582/?utm_source=feed",
           "source": "The Atlantic",
@@ -291,31 +319,10 @@
           "section": ""
         },
         {
-          "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 30 Nov 2026 11:43:18 GMT",
-          "section": ""
-        },
-        {
           "title": "Anti-trans parents tell the Supreme Court to give them a right that no one else has",
           "url": "https://www.vox.com/politics/511510/supreme-court-trans-homelessness-international-partners-ferguson",
           "source": "Vox",
           "ts": "2026-11-30T06:30:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Democrats prepare to question Nvidia CEO over China chip affair | First Thing",
-          "url": "https://www.theguardian.com/us-news/2026/nov/30/first-thing-democrats-prepare-to-question-nvidia-ceo-over-china-chip-affair",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 30 Nov 2026 11:29:21 GMT",
-          "section": ""
-        },
-        {
-          "title": "CIA accused of decades-long cover-up over JFK assassination in new House report",
-          "url": "https://www.theguardian.com/us-news/2026/nov/30/jfk-cia-lee-harvey-oswald-cover-up-report",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 30 Nov 2026 11:01:00 GMT",
           "section": ""
         },
         {
@@ -340,13 +347,6 @@
           "section": ""
         },
         {
-          "title": "Americans love trains. Imagine if we had good ones.",
-          "url": "https://www.vox.com/future-perfect/511810/amtrak-intercity-high-speed-rail-improvement",
-          "source": "Vox",
-          "ts": "2026-11-30T06:00:00-05:00",
-          "section": ""
-        },
-        {
           "title": "Xi Jinping’s Succession Conundrum",
           "url": "https://www.nationalreview.com/article/xi-jinping-s-succession-conundrum",
           "source": "National Review",
@@ -354,17 +354,17 @@
           "section": ""
         },
         {
+          "title": "Americans love trains. Imagine if we had good ones.",
+          "url": "https://www.vox.com/future-perfect/511810/amtrak-intercity-high-speed-rail-improvement",
+          "source": "Vox",
+          "ts": "2026-11-30T06:00:00-05:00",
+          "section": ""
+        },
+        {
           "title": "Not so left: The return of the mainline Protestant centrist",
           "url": "https://religionnews.com/2026/11/30/the-return-of-the-mainline-protestant-center/",
           "source": "RNS",
           "ts": "Mon, 30 Nov 2026 08:05:47 +0000",
-          "section": ""
-        },
-        {
-          "title": "I don’t have much money. Is it okay if I don’t give to charity?",
-          "url": "https://www.vox.com/future-perfect/385158/charity-solidarity-donating-mutual-aid-money-dysmorphia",
-          "source": "Vox",
-          "ts": "2026-11-29T08:00:00-05:00",
           "section": ""
         },
         {
@@ -394,6 +394,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "How Israel’s rotating PM plan might work, as Netanyahu courts Eisenkot",
+          "url": "https://www.aljazeera.com/news/2026/11/30/how-israels-rotating-pm-plan-might-work-as-netanyahu-courts-eisenkot?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 30 Nov 2026 12:00:36 +0000",
+          "section": ""
+        },
+        {
           "title": "Army misused emergency contracts for billions in purchases, IG finds",
           "url": "https://www.armytimes.com/news/your-army/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds/",
           "source": "News - Army Times",
@@ -419,13 +426,6 @@
           "url": "https://www.dw.com/en/spain-s-far-right-vox-sees-path-into-government-with-the-conservative-people-s-party/a-80096730?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-11-30T11:38:00Z",
-          "section": ""
-        },
-        {
-          "title": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
-          "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 30 Nov 2026 11:07:01 +0000",
           "section": ""
         },
         {
@@ -642,6 +642,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Targeted by pro-Israel lobby, Badar Khan Suri loses US deportation case",
+          "url": "https://www.middleeastmonitor.com/20261130-targeted-by-pro-israel-lobby-badar-khan-suri-loses-us-deportation-case/",
+          "source": "Middle East Monitor",
+          "ts": "Mon, 30 Nov 2026 12:15:56 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Pro-Palestine rallies held across US cities on UN solidarity day",
           "url": "https://www.middleeastmonitor.com/20261130-pro-palestine-rallies-held-across-us-cities-on-un-solidarity-day/",
           "source": "Middle East Monitor",
@@ -653,13 +660,6 @@
           "url": "https://www.middleeastmonitor.com/20261130-iran-threatens-to-target-us-data-centers-in-middle-east-if-war-resumes/",
           "source": "Middle East Monitor",
           "ts": "Mon, 30 Nov 2026 10:28:56 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "2 German journalists injured in Israeli occupier attack in West Bank: Reports",
-          "url": "https://www.middleeastmonitor.com/20261130-2-german-journalists-injured-in-israeli-occupier-attack-in-west-bank-reports/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 30 Nov 2026 10:18:59 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -688,6 +688,13 @@
           "url": "https://mondoweiss.net/2026/11/why-the-uk-jewish-network-for-palestine-is-applying-for-the-de-proscription-of-hamas/",
           "source": "Mondoweiss",
           "ts": "Sat, 28 Nov 2026 14:00:00 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Settlers cracked his skull. The attack was filmed. No one was arrested - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQSW4xTVZzdmZYNlQtdkdaOWYtQjhDVThLaEVtZUR2T1hQM05mT09JZ0NUbnphYXBqbDdHUEVIdEN6eFlobEdUaHdhQkpuWDhSVUZYeS0xSVlHaUJmZS1wZERhaThDRWozTVE1VWw2aFoweElPNUZ6bFNZM2YwTlFJaXRqaVh0dWlyNDRMZXBVdWlHbXM4S3pMNWJOMEhHY09uSFpmS3hrNC1hQUUxQ1J5TldZUmFocjNkQXRuTU8tS0pQLVdST081SHZNcjk1WWVvZEdfMF91amtqanE4RUIyYnRMTURQTjFiOGJVelNiUEtJTWlRWDk4a3NvYW9hQkVVbUo5eHZCRHMzcXZRd05WNl9SMF91VEVmM3o3c3BRN0lkUGc?oc=5",
+          "source": "Gideon Levy (Haaretz)",
+          "ts": "Sat, 28 Nov 2026 05:22:00 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
