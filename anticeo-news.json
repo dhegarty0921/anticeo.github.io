@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T13:20:39.332430Z",
+  "generated_at": "2026-11-30T13:33:02.668387Z",
   "headline": {
-    "title": "Foreign journalists in West Bank caught between Israeli restrictions, occupier attacks",
-    "url": "https://www.middleeastmonitor.com/20261130-foreign-journalists-in-west-bank-caught-between-israeli-restrictions-occupier-attacks/"
+    "title": "(untitled)",
+    "url": "https://www.justsecurity.org/166170/166170/?utm_source=rss&utm_medium=rss&utm_campaign=166170"
   },
   "sections": [
     {
@@ -128,27 +128,6 @@
           "section": ""
         },
         {
-          "title": "America's love affair with AR-15s to face Supreme Court scrutiny",
-          "url": "https://www.washingtontimes.com/news/2026/nov/29/americas-love-affair-ar-15s-face-supreme-court-scrutiny/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sun, 29 Nov 2026 15:27:28 -0500",
-          "section": ""
-        },
-        {
-          "title": "Poll shows GOP midterm voters ranked war concerns behind inflation, immigration, healthcare",
-          "url": "https://www.washingtontimes.com/news/2026/nov/29/poll-shows-gop-midterm-voters-ranked-war-concerns-behind-inflation/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sun, 29 Nov 2026 13:24:43 -0500",
-          "section": ""
-        },
-        {
-          "title": "Incoming House Intelligence chair: Trump reinstated Huang to boost his own stock value",
-          "url": "https://www.washingtontimes.com/news/2026/nov/29/incoming-house-intelligence-chair-trump-reinstated-huang-boost-stock/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sun, 29 Nov 2026 12:50:32 -0500",
-          "section": ""
-        },
-        {
           "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
           "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
           "source": "NYT > U.S. > Politics",
@@ -270,17 +249,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 30 Nov 2026 13:04:52 GMT",
+          "section": ""
+        },
+        {
+          "title": "Los Angeles’s divisive plan to return a historic landmark to an urban jewel",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/macarthur-park-los-angeles-fence",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 30 Nov 2026 13:00:54 GMT",
+          "section": ""
+        },
+        {
           "title": "What the Race Realists Get Wrong",
           "url": "https://www.theatlantic.com/ideas/2026/11/race-realism-genetics-iq/689597/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-11-30T08:00:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Congress returns ahead of Nvidia hearings and Democrats’ vote for Senate leader – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 30 Nov 2026 12:43:50 GMT",
           "section": ""
         },
         {
@@ -295,13 +281,6 @@
           "url": "https://www.vox.com/politics/512096/religious-right-christian-left-midterm-evangelical-democracy-pluralism-conservative-maga",
           "source": "Vox",
           "ts": "2026-11-30T07:15:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Death, blood and jello: my life as an EMT, keeping people alive – whether they want it or not",
-          "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/emt-life-experience",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 30 Nov 2026 12:00:56 GMT",
           "section": ""
         },
         {
@@ -401,6 +380,27 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Ex-Philippine President Duterte pleads not guilty in ICC trial",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ex-philippine-president-duterte-pleads-not-guilty-in-icc-trial?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 30 Nov 2026 13:10:52 +0000",
+          "section": ""
+        },
+        {
+          "title": "Pedro Sanchez quits as Spain’s Socialist Party leader",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 30 Nov 2026 13:10:03 +0000",
+          "section": ""
+        },
+        {
+          "title": "Spain’s PM Sanchez resigns as Socialist leader following election defeat",
+          "url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 30 Nov 2026 13:00:09 +0000",
+          "section": ""
+        },
+        {
           "title": "The Army turns to an old standby to take down drones",
           "url": "https://www.armytimes.com/news/your-army/2026/11/30/the-army-turns-to-an-old-standby-to-take-down-drones/",
           "source": "News - Army Times",
@@ -415,24 +415,10 @@
           "section": ""
         },
         {
-          "title": "EU sanctions cut off Russian amber. Can Poland's jewelry industry adapt?",
-          "url": "https://www.dw.com/en/eu-sanctions-cut-off-russian-amber-can-poland-s-jewelry-industry-adapt/a-80001352?maca=en-rss-en-all-1573-rdf",
+          "title": "The amber squeeze: Poland, Kaliningrad and the search for new supplies",
+          "url": "https://www.dw.com/en/the-amber-squeeze-poland-kaliningrad-and-the-search-for-new-supplies/a-80001352?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-11-30T12:35:00Z",
-          "section": ""
-        },
-        {
-          "title": "New trend in climate policy: Every country for itself?",
-          "url": "https://www.aljazeera.com/video/the-bottom-line/2026/11/30/new-trend-in-climate-policy-every-country-for-itself?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 30 Nov 2026 12:08:41 +0000",
-          "section": ""
-        },
-        {
-          "title": "How Israel’s rotating PM plan might work, as Netanyahu courts Eisenkot",
-          "url": "https://www.aljazeera.com/news/2026/11/30/how-israels-rotating-pm-plan-might-work-as-netanyahu-courts-eisenkot?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 30 Nov 2026 12:00:36 +0000",
           "section": ""
         },
         {
@@ -440,13 +426,6 @@
           "url": "https://www.armytimes.com/news/your-army/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds/",
           "source": "News - Army Times",
           "ts": "Mon, 30 Nov 2026 12:00:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "Pakistan’s first astronaut in orbit returns to Earth",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistans-first-astronaut-in-orbit-returns-to-earth?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 30 Nov 2026 11:44:33 +0000",
           "section": ""
         },
         {
@@ -482,6 +461,20 @@
           "url": "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/",
           "source": "War on the Rocks",
           "ts": "Mon, 30 Nov 2026 08:00:53 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Ever-Widening War, by Paul Craig Roberts",
+          "url": "https://www.unz.com/proberts/the-ever-widening-war-24/",
+          "source": "The Unz Review:",
+          "ts": "Mon, 30 Nov 2026 05:10:41 +0000",
+          "section": ""
+        },
+        {
+          "title": "UK Government Begins Callup of 100,000 Military Reservists to Prepare Them for War with Russia, by Paul Craig Roberts",
+          "url": "https://www.unz.com/proberts/uk-government-begins-callup-of-100000-military-reservists-to-prepare-them-for-war-with-russia/",
+          "source": "The Unz Review:",
+          "ts": "Mon, 30 Nov 2026 05:00:50 +0000",
           "section": ""
         },
         {
@@ -602,6 +595,13 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "(untitled)",
+          "url": "https://www.justsecurity.org/166170/166170/?utm_source=rss&utm_medium=rss&utm_campaign=166170",
+          "source": "Just Security",
+          "ts": "Mon, 30 Nov 2026 13:30:09 +0000",
+          "section": ""
+        },
+        {
           "title": "Trump Pick for EEOC Was a National Leader of Controversial Far-Right Youth Group",
           "url": "https://theintercept.com/2026/11/30/trump-eeoc-zandi-young-americans-freedom/",
           "source": "The Intercept",
@@ -677,13 +677,6 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Why does protection for Gaza students have an expiry date?",
-          "url": "https://electronicintifada.net/content/why-does-protection-gaza-students-have-expiry-date/51783",
-          "source": "The Electronic Intifada",
-          "ts": "Mon, 30 Nov 2026 09:17:39 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "What the baseless smears of Philadelphia’s ‘boycott bike ride’ tell us about the state of Zionism",
           "url": "https://mondoweiss.net/2026/11/what-the-baseless-smears-of-philadelphias-boycott-bike-ride-tell-us-about-the-state-of-zionism/",
           "source": "Mondoweiss",
@@ -712,6 +705,13 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "Sonoma County: Chuck Schumer Retirement Celebration! - CODEPINK - Women for Peace",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1STTVmNW5KYzVRQ2JUOWxvUDl6cDJ3SHRqZGNrOUwtaTF2UENDT0NMN3NVMmw2TUNXNWdFSGs3cGx0Nk5zX1E?oc=5",
+          "source": "CODEPINK",
+          "ts": "Sat, 28 Nov 2026 10:36:10 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Settlers cracked his skull. The attack was filmed. No one was arrested - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQSW4xTVZzdmZYNlQtdkdaOWYtQjhDVThLaEVtZUR2T1hQM05mT09JZ0NUbnphYXBqbDdHUEVIdEN6eFlobEdUaHdhQkpuWDhSVUZYeS0xSVlHaUJmZS1wZERhaThDRWozTVE1VWw2aFoweElPNUZ6bFNZM2YwTlFJaXRqaVh0dWlyNDRMZXBVdWlHbXM4S3pMNWJOMEhHY09uSFpmS3hrNC1hQUUxQ1J5TldZUmFocjNkQXRuTU8tS0pQLVdST081SHZNcjk1WWVvZEdfMF91amtqanE4RUIyYnRMTURQTjFiOGJVelNiUEtJTWlRWDk4a3NvYW9hQkVVbUo5eHZCRHMzcXZRd05WNl9SMF91VEVmM3o3c3BRN0lkUGc?oc=5",
           "source": "Gideon Levy (Haaretz)",
@@ -736,6 +736,13 @@
           "source": "Documented",
           "ts": "Mon, 30 Nov 2026 12:00:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "Spanish Voters Just Encouraged Israel to Keep Staging Migrant Invasions and Train Wrecks, by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/spanish-voters-just-encouraged-israel-to-keep-staging-migrant-invasions-and-train-wrecks/",
+          "source": "The Unz Review:",
+          "ts": "Mon, 30 Nov 2026 05:00:06 +0000",
+          "section": ""
         },
         {
           "title": "Servicios notariales en Nueva York: precios y ubicaciones",
