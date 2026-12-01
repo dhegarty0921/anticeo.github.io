@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T09:26:52.592357Z",
+  "generated_at": "2026-12-01T09:41:35.582454Z",
   "headline": {
-    "title": "Why Russia and China’s Eyes Are Not on Palestine",
-    "url": "https://www.middleeastmonitor.com/20261201-why-russia-and-chinas-eyes-are-not-on-palestine/"
+    "title": "Social media post about Egyptian university professor sleeping on street sparks controversy",
+    "url": "https://www.middleeastmonitor.com/20261201-social-media-post-about-egyptian-university-professor-sleeping-on-street-sparks-controversy/"
   },
   "sections": [
     {
@@ -100,6 +100,13 @@
           "section": ""
         },
         {
+          "title": "Vance, El-Sayed had a 'polite' conversation at the Capitol after trading attacks in the midterms",
+          "url": "https://www.washingtontimes.com/news/2026/nov/30/vance-el-sayed-polite-conversation-capitol-trading-attacks-midterms/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 30 Nov 2026 19:58:32 -0500",
+          "section": ""
+        },
+        {
           "title": "Thomas Noguchi, LA coroner who probed deaths of Marilyn Monroe, RFK and other stars, dies at 99",
           "url": "https://thelalocal.org/los-angeles-county/thomas-noguchi-coroner-to-stars-dies/",
           "source": "LA Local",
@@ -121,10 +128,10 @@
           "section": ""
         },
         {
-          "title": "Violence intervention nonprofit 2nd Call files police report over damage to office window and gas tank on van",
-          "url": "https://thelalocal.org/neighborhoods/south-la/skipp-townsend-2nd-call-property-damage-lapd/",
-          "source": "LA Local",
-          "ts": "Mon, 30 Nov 2026 23:56:48 +0000",
+          "title": "Mississippi governor announces mid-decade state redistricting",
+          "url": "https://www.washingtontimes.com/news/2026/nov/30/mississippi-governor-announces-mid-decade-state-redistricting/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 30 Nov 2026 18:29:16 -0500",
           "section": ""
         },
         {
@@ -146,6 +153,13 @@
           "url": "https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Mon, 30 Nov 2026 23:19:23 +0000",
+          "section": ""
+        },
+        {
+          "title": "Video shows ICE agent dragging man from a California grocery store as others cling to his legs",
+          "url": "https://www.washingtontimes.com/news/2026/nov/30/footage-shows-ice-agent-dragging-man-california-grocery-store-others/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 30 Nov 2026 18:19:09 -0500",
           "section": ""
         },
         {
@@ -174,13 +188,6 @@
           "url": "https://www.currentaffairs.org/news/zombie-simpsons-and-the-cultural-undead",
           "source": "blog",
           "ts": "Mon, 30 Nov 2026 20:38:04 GMT",
-          "section": ""
-        },
-        {
-          "title": "Why the Fate of the U.S.A(Or U.S.S.A) Won't Be Anything Like the Fall of the U.S.S.R... But the West Will Be Undone By Its Faulty Confidence-of-Violence, by Jung-Freud",
-          "url": "https://www.unz.com/jfreud/why-the-fate-of-the-u-s-aor-u-s-s-a-wont-be-anything-like-the-fall-of-the-u-s-s-r-but-the-west-will-be-undone-by-its-faulty-confidence-of-violence/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 30 Nov 2026 20:27:18 +0000",
           "section": ""
         },
         {
@@ -265,13 +272,6 @@
           "url": "https://www.propublica.org/article/how-to-research-nonprofit-charity-990",
           "source": "ProPublica",
           "ts": "Mon, 30 Nov 2026 10:00:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "American Pravda: The Uniparty vs. Jensen Huang, the Steve Jobs of Nvidia, by Ron Unz",
-          "url": "https://www.unz.com/runz/american-pravda-the-uniparty-vs-jensen-huang-the-steve-jobs-of-nvidia/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 30 Nov 2026 05:25:51 +0000",
           "section": ""
         },
         {
@@ -436,17 +436,31 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
+          "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 01 Dec 2026 09:31:36 +0000",
+          "section": ""
+        },
+        {
+          "title": "Rheinmetall Unveils Semi-Autonomous ‘MEC 80’ Arsenal Ship With 32 VLS Cells",
+          "url": "https://www.navalnews.com/naval-news/2026/12/rheinmetall-unveils-mec-80-arsenal-ship/",
+          "source": "Naval News",
+          "ts": "Tue, 01 Dec 2026 09:29:14 +0000",
+          "section": ""
+        },
+        {
+          "title": "UN investigation says Israel committed war crimes in Lebanon",
+          "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 01 Dec 2026 09:17:30 +0000",
+          "section": ""
+        },
+        {
           "title": "Angry India coach Gambhir attacks ex-cricketers criticising Siraj exclusion",
           "url": "https://www.aljazeera.com/sports/2026/12/1/angry-india-coach-gambhir-attacks-ex-cricketers-criticising-siraj-exclusion?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Tue, 01 Dec 2026 09:01:08 +0000",
-          "section": ""
-        },
-        {
-          "title": "What does Spain’s shift to the right mean for the pro-Palestine movement?",
-          "url": "https://www.aljazeera.com/opinions/2026/12/1/what-does-spains-shift-to-the-right-mean-for-the-pro-palestine-movement?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 01 Dec 2026 08:58:38 +0000",
           "section": ""
         },
         {
@@ -482,13 +496,6 @@
           "url": "https://www.dw.com/en/france-s-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-01T08:06:00Z",
-          "section": ""
-        },
-        {
-          "title": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 01 Dec 2026 07:53:19 +0000",
           "section": ""
         },
         {
@@ -548,13 +555,6 @@
           "section": ""
         },
         {
-          "title": "Supreme Court at a crossroads over gun rights and assault weapons — and more UCLA media",
-          "url": "https://newsroom.ucla.edu/in-the-news/supreme-court-at-a-crossroads-over-gun-rights-and-assault-weapons-and-more-ucla-media",
-          "source": "UCLA",
-          "ts": "Tue, 01 Dec 2026 00:06:00 GMT",
-          "section": ""
-        },
-        {
           "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
           "url": "https://www.armytimes.com/news/your-army/2026/11/30/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan/",
           "source": "News - Army Times",
@@ -573,13 +573,6 @@
           "url": "https://www.armytimes.com/news/your-army/2026/11/30/majority-of-listings-in-tricare-provider-directories-are-inaccurate-watchdog-finds/",
           "source": "News - Army Times",
           "ts": "Mon, 30 Nov 2026 22:04:25 +0000",
-          "section": ""
-        },
-        {
-          "title": "Philippine Coast Guard Commissions Two Ex-US Patrol Boats and Research Vessel",
-          "url": "https://www.navalnews.com/naval-news/2026/11/philippine-coast-guard-commissions-two-ex-us-patrol-boats-and-research-vessel/",
-          "source": "Naval News",
-          "ts": "Mon, 30 Nov 2026 21:54:14 +0000",
           "section": ""
         },
         {
@@ -604,13 +597,6 @@
           "section": ""
         },
         {
-          "title": "Lebanon: Israeli Military’s School Visit Endangered Children’s Right to Education",
-          "url": "https://www.hrw.org/news/2026/11/30/lebanon-israeli-militarys-school-visit-endangered-childrens-right-to-education",
-          "source": "Human Rights Watch News",
-          "ts": "Mon, 30 Nov 2026 12:30:00 -0500",
-          "section": ""
-        },
-        {
           "title": "Harmless Planes Flew By – Then U.S. Bragged About ‘Drone Defense’",
           "url": "https://www.moonofalabama.org/2026/11/harmless-planes-flew-by-then-u-s-bragged-about-drone-defense.html",
           "source": "Moon of Alabama",
@@ -629,13 +615,6 @@
           "url": "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/",
           "source": "War on the Rocks",
           "ts": "Mon, 30 Nov 2026 08:00:53 +0000",
-          "section": ""
-        },
-        {
-          "title": "The Ever-Widening War, by Paul Craig Roberts",
-          "url": "https://www.unz.com/proberts/the-ever-widening-war-24/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 30 Nov 2026 05:10:41 +0000",
           "section": ""
         },
         {
@@ -789,10 +768,31 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Social media post about Egyptian university professor sleeping on street sparks controversy",
+          "url": "https://www.middleeastmonitor.com/20261201-social-media-post-about-egyptian-university-professor-sleeping-on-street-sparks-controversy/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 01 Dec 2026 09:40:56 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "No Merger, No NDAA, No War & Genocide! Congressional Days of Actions - CODEPINK - Women for Peace",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9NWGFwNWVaYVFxZWJ4N2ladzF5VmIxNVE5WFc0QnBqalZGSklFUmVTNVl2ZFoxcE5Mbk4ybU94SExjMUVoSWc?oc=5",
+          "source": "CODEPINK",
+          "ts": "Tue, 01 Dec 2026 09:29:06 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Why Russia and China’s Eyes Are Not on Palestine",
           "url": "https://www.middleeastmonitor.com/20261201-why-russia-and-chinas-eyes-are-not-on-palestine/",
           "source": "Middle East Monitor",
           "ts": "Tue, 01 Dec 2026 09:19:25 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Anthropic seeks advice from Israeli settler pushing Gaza genocide",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/anthropic-seeks-advice-israeli-settler-pushing-gaza-genocide",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 30 Nov 2026 23:53:59 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -810,13 +810,6 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Over 1,000 attend 21st Palestine Festival in London in solidarity with Gaza and celebration of Palestinian resilience",
-          "url": "https://www.middleeastmonitor.com/20261130-over-1000-attend-21st-palestine-festival-in-london-in-solidarity-with-gaza-and-celebration-of-palestinian-resilience/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 30 Nov 2026 21:55:23 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Stealing back our olives: a photo essay from the occupied West Bank",
           "url": "https://mondoweiss.net/2026/11/stealing-back-our-olives-a-photo-essay-from-the-occupied-west-bank/",
           "source": "Mondoweiss",
@@ -828,6 +821,13 @@
           "url": "https://mondoweiss.net/2026/11/activists-demand-turkey-cut-oil-shipments-to-israel-during-cop31/",
           "source": "Mondoweiss",
           "ts": "Mon, 30 Nov 2026 17:36:13 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Why does protection for Gaza students have an expiry date?",
+          "url": "https://electronicintifada.net/content/why-does-protection-gaza-students-have-expiry-date/51783",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 30 Nov 2026 09:17:39 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -875,13 +875,6 @@
           "url": "https://documentedny.com/2026/11/30/estafas-sentimentales-pig-butchering/",
           "source": "Documented",
           "ts": "Mon, 30 Nov 2026 12:00:00 +0000",
-          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "Become a Champion or Visionary Donor - National Immigration Project",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOVkN4b3ctSE0wN2hVSnZ2UDFpRW5WQktXQ0VQZEktS1E2WjIxTmFkZnBEZDlIbzRrQW5hSTBmSTlkWTYtNWo0RzRvd0NLQUwwVXpHODZlY1QtLXlHd0pDVnMyYw?oc=5",
-          "source": "National Immigration Project",
-          "ts": "Sun, 29 Nov 2026 01:55:05 GMT",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         },
         {
