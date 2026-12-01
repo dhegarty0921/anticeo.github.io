@@ -1,17 +1,24 @@
 {
-  "generated_at": "2026-12-01T11:36:34.551303Z",
+  "generated_at": "2026-12-01T11:48:46.066887Z",
   "headline": {
-    "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
-    "url": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth"
+    "title": "Chris Hughes breaks silence on JoJo Siwa split as she shares hopeful post",
+    "url": "https://www.thepinknews.com/2026/12/01/chris-hughes-jojo-siwa-split/"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
+          "title": "Chris Hughes breaks silence on JoJo Siwa split as she shares hopeful post",
+          "url": "https://www.thepinknews.com/2026/12/01/chris-hughes-jojo-siwa-split/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Tue, 01 Dec 2026 11:37:22 +0000",
+          "section": ""
+        },
+        {
           "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
           "url": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
-          "source": "NPR Topics: News",
+          "source": "NPR Topics: Politics",
           "ts": "Tue, 01 Dec 2026 06:30:00 -0500",
           "section": ""
         },
@@ -41,13 +48,6 @@
           "url": "https://www.themarshallproject.org/2026/12/01/prison-music-art-culture-concert",
           "source": "The Marshall Project",
           "ts": "Tue, 01 Dec 2026 06:00:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "Lesbian couples say NHS fertility rules impose a £10,000+ ‘gay tax’ before IVF funding",
-          "url": "https://www.thepinknews.com/2026/12/01/nhs-ivf-gay-tax-lesbian-couples/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Tue, 01 Dec 2026 10:55:55 +0000",
           "section": ""
         },
         {
@@ -114,8 +114,8 @@
           "section": ""
         },
         {
-          "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
-          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+          "title": "How the Trump administration is using a post-9/11 counterterrorism tool at home",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool",
           "source": "NPR Topics: Politics",
           "ts": "Tue, 01 Dec 2026 05:00:00 -0500",
           "section": ""
@@ -348,15 +348,15 @@
           "section": ""
         },
         {
-          "title": "California’s consumer czar Rohit Chopra is coming for the chatbots",
-          "url": "https://www.theguardian.com/us-news/2026/dec/01/rohit-chopra-consumers-chatbots-ai",
+          "title": "Democrats to pick Senate leader as Chris Van Hollen challenges Chuck Schumer",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
           "source": "US news | The Guardian",
           "ts": "Tue, 01 Dec 2026 11:00:51 GMT",
           "section": ""
         },
         {
-          "title": "Democrats to pick Senate leader as Chris Van Hollen challenges Chuck Schumer",
-          "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer",
+          "title": "Powerful storm threatens ‘significant flooding’ across southern California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california",
           "source": "US news | The Guardian",
           "ts": "Tue, 01 Dec 2026 11:00:51 GMT",
           "section": ""
@@ -465,10 +465,31 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Who is Bassam al-Hassan, the Syrian general arrested in Lebanon?",
+          "url": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 01 Dec 2026 11:28:32 +0000",
+          "section": ""
+        },
+        {
           "title": "North Korea's Kim Jong Un arrives in China",
           "url": "https://www.dw.com/en/north-korea-s-kim-jong-un-arrives-in-china/a-80103010?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-01T11:22:00Z",
+          "section": ""
+        },
+        {
+          "title": "Why is North Korea’s Kim Jong Un visiting China now?",
+          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 01 Dec 2026 11:17:08 +0000",
+          "section": ""
+        },
+        {
+          "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
+          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 01 Dec 2026 11:15:45 +0000",
           "section": ""
         },
         {
@@ -479,31 +500,10 @@
           "section": ""
         },
         {
-          "title": "Palestine weekly: Israel kills Gaza officials; settlers run amok",
-          "url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 01 Dec 2026 10:55:08 +0000",
-          "section": ""
-        },
-        {
           "title": "US green energy booms, defying Trump rollbacks",
           "url": "https://www.dw.com/en/us-green-energy-booms-defying-trump-rollbacks/a-79998622?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-01T10:41:00Z",
-          "section": ""
-        },
-        {
-          "title": "Uzbekistan’s Sindarov leads Gukesh 4-2 in World Chess Championship",
-          "url": "https://www.aljazeera.com/sports/2026/12/1/uzbekistans-sindarov-leads-gukesh-4-2-in-world-chess-championship?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 01 Dec 2026 10:22:49 +0000",
-          "section": ""
-        },
-        {
-          "title": "HIV infections rise in several countries as prevention funding falls",
-          "url": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 01 Dec 2026 10:17:13 +0000",
           "section": ""
         },
         {
@@ -623,6 +623,13 @@
           "url": "https://warontherocks.com/bold-abroad-guarded-at-home-understanding-the-two-zelenskys/",
           "source": "War on the Rocks",
           "ts": "Mon, 30 Nov 2026 19:15:37 +0000",
+          "section": ""
+        },
+        {
+          "title": "Lebanon: Israeli Military’s School Visit Endangered Children’s Right to Education",
+          "url": "https://www.hrw.org/news/2026/11/30/lebanon-israeli-militarys-school-visit-endangered-childrens-right-to-education",
+          "source": "Human Rights Watch News",
+          "ts": "Mon, 30 Nov 2026 12:30:00 -0500",
           "section": ""
         },
         {
@@ -918,13 +925,6 @@
           "url": "https://documentedny.com/2026/11/30/estafas-sentimentales-pig-butchering/",
           "source": "Documented",
           "ts": "Mon, 30 Nov 2026 12:00:00 +0000",
-          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "Become a Champion or Visionary Donor - National Immigration Project",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOVkN4b3ctSE0wN2hVSnZ2UDFpRW5WQktXQ0VQZEktS1E2WjIxTmFkZnBEZDlIbzRrQW5hSTBmSTlkWTYtNWo0RzRvd0NLQUwwVXpHODZlY1QtLXlHd0pDVnMyYw?oc=5",
-          "source": "National Immigration Project",
-          "ts": "Sun, 29 Nov 2026 01:55:05 GMT",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         },
         {
