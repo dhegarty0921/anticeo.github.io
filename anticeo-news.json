@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-12-01T02:19:32.796772Z",
+  "generated_at": "2026-12-01T02:42:01.817421Z",
   "headline": {
-    "title": "U.S. Military Kills 6 in Latest Caribbean Boat Strike",
-    "url": "https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html"
+    "title": "Mayor Bass offers advice ahead of storm: Stay home, and stay off the road",
+    "url": "https://www.latimes.com/california/story/2026-11-30/la-bass-storm-prep"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Mayor Bass offers advice ahead of storm: Stay home, and stay off the road",
+          "url": "https://www.latimes.com/california/story/2026-11-30/la-bass-storm-prep",
+          "source": "California",
+          "ts": "Tue, 01 Dec 2026 02:32:51 GMT",
+          "section": ""
+        },
+        {
+          "title": "Another Domino Topples in Changing Europe",
+          "url": "https://www.realclearpolitics.com/europe/links/another-domino-topples-in-changing-europe-2026-11-30",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Mon, 30 Nov 2026 20:26:01 -0600",
+          "section": ""
+        },
         {
           "title": "U.S. Military Kills 6 in Latest Caribbean Boat Strike",
           "url": "https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html",
@@ -51,6 +65,13 @@
           "section": ""
         },
         {
+          "title": "Tongva history percolates throughout a hidden native springs steps away from UCLA",
+          "url": "https://newsroom.ucla.edu/stories/tongva-history-percolates-throughout-a-hidden-native-springs",
+          "source": "UCLA",
+          "ts": "Tue, 01 Dec 2026 00:39:00 GMT",
+          "section": ""
+        },
+        {
           "title": "Melania Trump’s Christmas Decorations: Flowers, Ribbons and a Hologram",
           "url": "https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html",
           "source": "NYT > U.S. > Politics",
@@ -62,13 +83,6 @@
           "url": "https://www.latimes.com/california/story/2026-11-30/socal-superstorm-evacuations-safety-warnings",
           "source": "California",
           "ts": "Tue, 01 Dec 2026 00:29:50 GMT",
-          "section": ""
-        },
-        {
-          "title": "Multiple fatalities in three-car crash in Canoga Park",
-          "url": "https://www.latimes.com/california/story/2026-11-30/multiple-fatalities-in-three-car-crash-in-canoga-park",
-          "source": "California",
-          "ts": "Tue, 01 Dec 2026 00:25:13 GMT",
           "section": ""
         },
         {
@@ -128,13 +142,6 @@
           "section": ""
         },
         {
-          "title": "Blueprint on the blue wave: Jim Newton gathers LA politicos for post–midterm election roundtable",
-          "url": "https://newsroom.ucla.edu/stories/midterm-elections-jim-newton-wendy-greuel-mike-bonin-ucla-blueprint",
-          "source": "UCLA",
-          "ts": "Mon, 30 Nov 2026 21:57:00 GMT",
-          "section": ""
-        },
-        {
           "title": "Zombie Simpsons and the Cultural Undead",
           "url": "https://www.currentaffairs.org/news/zombie-simpsons-and-the-cultural-undead",
           "source": "blog",
@@ -153,13 +160,6 @@
           "url": "https://www.realclearpolitics.com/technology/links/how-im-using-ai-to-save-the-churches-of-europe-2026-11-30",
           "source": "RealClearPolitics - Homepage",
           "ts": "Mon, 30 Nov 2026 14:05:19 -0600",
-          "section": ""
-        },
-        {
-          "title": "Another Domino Topples in Changing Europe",
-          "url": "https://www.realclearpolitics.com/europe/links/another-domino-topples-in-changing-europe-2026-11-30",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Mon, 30 Nov 2026 13:53:09 -0600",
           "section": ""
         },
         {
@@ -284,24 +284,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "US driver pleads guilty to killing NHL star Johnny Gaudreau and brother",
-          "url": "https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty",
+          "title": "US military kills six people in latest strike on boat in Caribbean",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike",
           "source": "US news | The Guardian",
-          "ts": "Tue, 01 Dec 2026 01:56:47 GMT",
+          "ts": "Tue, 01 Dec 2026 02:30:40 GMT",
           "section": ""
         },
         {
           "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader – live",
           "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Tue, 01 Dec 2026 01:34:51 GMT",
+          "ts": "Tue, 01 Dec 2026 02:25:03 GMT",
           "section": ""
         },
         {
-          "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
-          "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+          "title": "US driver pleads guilty to killing NHL star Johnny Gaudreau and brother",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty",
           "source": "US news | The Guardian",
-          "ts": "Mon, 30 Nov 2026 23:34:17 GMT",
+          "ts": "Tue, 01 Dec 2026 01:56:47 GMT",
           "section": ""
         },
         {
@@ -368,7 +368,7 @@
           "section": ""
         },
         {
-          "title": "John Legend Helps Revive a Classic Play",
+          "title": "John Legend Helps Revive a Classic Story",
           "url": "https://www.theatlantic.com/podcasts/2026/11/ra-john-legend/689529/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-11-30T11:33:16-05:00",
@@ -407,6 +407,27 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "New MH-60R/CG U.S. Coast Guard Helicopter Unveiled",
+          "url": "https://www.twz.com/sea/new-mh-60r-cg-u-s-coast-guard-helicopter-unveiled",
+          "source": "TWZ",
+          "ts": "Mon, 30 Nov 2026 21:28:54 -0500",
+          "section": ""
+        },
+        {
+          "title": "Estonia shuts its border with Russia",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 01 Dec 2026 02:23:35 +0000",
+          "section": ""
+        },
+        {
+          "title": "First Palestinian to face death penalty under new law",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 01 Dec 2026 02:09:22 +0000",
+          "section": ""
+        },
         {
           "title": "French athletes face charges for trespassing on Chilean geoglyph site",
           "url": "https://www.aljazeera.com/news/2026/12/1/french-athletes-face-charges-over-trespassing-on-chilean-geoglyph-site?traffic_source=rss",
@@ -450,20 +471,6 @@
           "section": ""
         },
         {
-          "title": "Lawmakers in Chile vote down impeachment bid against justice minister",
-          "url": "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 01 Dec 2026 00:48:30 +0000",
-          "section": ""
-        },
-        {
-          "title": "How remote surgery could transform access to healthcare in Nigeria",
-          "url": "https://www.aljazeera.com/news/2026/12/1/how-remote-surgery-could-transform-access-to-healthcare-in-nigeria?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 01 Dec 2026 00:43:23 +0000",
-          "section": ""
-        },
-        {
           "title": "Supreme Court at a crossroads over gun rights and assault weapons — and more UCLA media",
           "url": "https://newsroom.ucla.edu/in-the-news/supreme-court-at-a-crossroads-over-gun-rights-and-assault-weapons-and-more-ucla-media",
           "source": "UCLA",
@@ -482,13 +489,6 @@
           "url": "https://www.twz.com/news-features/new-exotic-chinese-trimaran-naval-ship-caught-on-satellite-imagery",
           "source": "TWZ",
           "ts": "Mon, 30 Nov 2026 17:40:37 -0500",
-          "section": ""
-        },
-        {
-          "title": "Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building",
-          "url": "https://www.twz.com/air/pentagon-needs-billions-for-munitions-storage-bunkers-for-all-the-new-weapons-its-building",
-          "source": "TWZ",
-          "ts": "Mon, 30 Nov 2026 17:12:58 -0500",
           "section": ""
         },
         {
@@ -546,20 +546,6 @@
           "source": "Global Research",
           "ts": "Mon, 30 Nov 2026 17:56:58 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "Lebanon: Israeli Military’s School Visit Endangered Children’s Right to Education",
-          "url": "https://www.hrw.org/news/2026/11/30/lebanon-israeli-militarys-school-visit-endangered-childrens-right-to-education",
-          "source": "Human Rights Watch News",
-          "ts": "Mon, 30 Nov 2026 12:30:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "Russia: Bill Would Tighten War Censorship",
-          "url": "https://www.hrw.org/news/2026/11/30/russia-bill-would-tighten-war-censorship",
-          "source": "Human Rights Watch News",
-          "ts": "Mon, 30 Nov 2026 11:54:11 -0500",
-          "section": ""
         },
         {
           "title": "Selected Articles: Unraveling the Nvidia Fraud",
