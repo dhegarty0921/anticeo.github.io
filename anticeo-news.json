@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T14:06:06.946767Z",
+  "generated_at": "2026-12-02T14:26:14.307978Z",
   "headline": {
-    "title": "When AI Agents Act, Who Answers?",
-    "url": "https://www.justsecurity.org/166075/when-ai-agents-act-who-answers/?utm_source=rss&utm_medium=rss&utm_campaign=when-ai-agents-act-who-answers"
+    "title": "Royal Navy Launches and Recovers Kraken K3 USV from HMS Stirling Castle",
+    "url": "https://www.navalnews.com/naval-news/2026/12/royal-navy-kraken-k3-usv-hms-stirling-castle/"
   },
   "sections": [
     {
@@ -10,9 +10,23 @@
       "items": [
         {
           "title": "Here’s the latest.",
-          "url": "https://www.nytimes.com/live/2026/12/02/us/faa-ground-stop-sean-duffy/heres-the-latest",
+          "url": "https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15/heres-the-latest",
           "source": "NYT > U.S. > Politics",
-          "ts": "Wed, 02 Dec 2026 14:02:16 +0000",
+          "ts": "Wed, 02 Dec 2026 14:18:13 +0000",
+          "section": ""
+        },
+        {
+          "title": "Here’s what the justices have said about bans on AR-15s.",
+          "url": "https://www.nytimes.com/live/2026/12/02/us/supreme-court-guns-ar-15/heres-what-the-justices-have-said-about-bans-on-ar-15s",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Wed, 02 Dec 2026 14:16:04 +0000",
+          "section": ""
+        },
+        {
+          "title": "Here’s What Happened to the Semiautomatic Weapons Ban",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/federal-ban-semiautomatic-weapons.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Wed, 02 Dec 2026 14:09:29 +0000",
           "section": ""
         },
         {
@@ -30,24 +44,10 @@
           "section": ""
         },
         {
-          "title": "Jack Smith to Write Book About His Investigations of Trump as Special Counsel",
-          "url": "https://www.nytimes.com/2026/12/02/us/politics/jack-smith-book-trump-investigation.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Wed, 02 Dec 2026 14:00:06 +0000",
-          "section": ""
-        },
-        {
           "title": "Victims' groups and PM welcome Channel 4 dropping Huw Edwards documentary after backlash",
           "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Wed, 02 Dec 2026 13:41:56 GMT",
-          "section": ""
-        },
-        {
-          "title": "Emails Describe Closing of Corruption Investigation Into Tom Homan, Trump’s Border Czar",
-          "url": "https://www.nytimes.com/2026/12/02/us/politics/tom-homan-investigation-corruption-trump.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Wed, 02 Dec 2026 13:34:19 +0000",
           "section": ""
         },
         {
@@ -310,13 +310,6 @@
           "section": ""
         },
         {
-          "title": "Europe’s Protests: When Economic Discontent Takes to the Streets, by Kevin Barrett",
-          "url": "https://www.unz.com/kbarrett/europes-protests-when-economic-discontent-takes-to-the-streets/",
-          "source": "The Unz Review:",
-          "ts": "Tue, 01 Dec 2026 05:00:47 +0000",
-          "section": ""
-        },
-        {
           "title": "A Union Town’s Data Center Dilemma",
           "url": "https://inthesetimes.com/article/joliet-data-center-power-act-union-town-environmental-policy-water-energy",
           "source": "In These Times",
@@ -404,24 +397,31 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Trump, who has mocked threat of rising seas, now wants a sea wall – for a golf course",
-          "url": "https://www.theguardian.com/us-news/2026/dec/02/trump-east-potomac-golf-course-sea-wall",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 02 Dec 2026 13:46:39 GMT",
-          "section": ""
-        },
-        {
           "title": "Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
           "source": "US news | The Guardian",
-          "ts": "Wed, 02 Dec 2026 13:44:08 GMT",
+          "ts": "Wed, 02 Dec 2026 14:04:27 GMT",
           "section": ""
         },
         {
-          "title": "Florida carries out 21st execution in record-setting year for state",
-          "url": "https://www.theguardian.com/us-news/2026/dec/02/florida-execution-ricardo-gonzalez",
+          "title": "Nearly half of US states failing at child labor protections, report finds",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/us-child-labor-protections-report",
           "source": "US news | The Guardian",
-          "ts": "Wed, 02 Dec 2026 13:32:29 GMT",
+          "ts": "Wed, 02 Dec 2026 14:00:34 GMT",
+          "section": ""
+        },
+        {
+          "title": "LA28 Olympics organizers face blowback over fossil fuel sponsorship",
+          "url": "https://www.theguardian.com/us-news/2026/dec/02/la28-olympics-fossil-fuel-sponsorship",
+          "source": "US news | The Guardian",
+          "ts": "Wed, 02 Dec 2026 14:00:33 GMT",
+          "section": ""
+        },
+        {
+          "title": "Why Behind-the-Scenes Footage Is Taking Over Your Social Feeds",
+          "url": "https://www.theatlantic.com/technology/2026/12/behind-the-scenes-ai-proof/689602/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-02T09:00:00-05:00",
           "section": ""
         },
         {
@@ -436,13 +436,6 @@
           "url": "https://www.theatlantic.com/books/2026/12/self-portrait-objects-of-desire-celia-paul-memoirs-solitude/689611/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-02T08:00:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "The Lapsed New Atheist",
-          "url": "https://www.theatlantic.com/culture/2026/12/alex-oconnor-youtube/689613/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-02T07:30:00-05:00",
           "section": ""
         },
         {
@@ -535,6 +528,34 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Royal Navy Launches and Recovers Kraken K3 USV from HMS Stirling Castle",
+          "url": "https://www.navalnews.com/naval-news/2026/12/royal-navy-kraken-k3-usv-hms-stirling-castle/",
+          "source": "Naval News",
+          "ts": "Wed, 02 Dec 2026 14:24:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "Germany: AfD politician's past with Russian military-patriotic groups",
+          "url": "https://www.dw.com/en/germany-afd-politician-s-past-with-russian-military-patriotic-groups/a-80115855?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-02T14:14:00Z",
+          "section": ""
+        },
+        {
+          "title": "Albania uses Israeli drones to curb protests",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 02 Dec 2026 14:11:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "‘Impossible to terminate’: Investigation finds Pentagon reluctant to cancel private housing contracts",
+          "url": "https://www.armytimes.com/pentagon/2026/12/02/impossible-to-terminate-investigation-finds-pentagon-reluctant-to-cancel-private-housing-contracts/",
+          "source": "News - Army Times",
+          "ts": "Wed, 02 Dec 2026 14:10:13 +0000",
+          "section": ""
+        },
+        {
           "title": "As Spain’s far right eyes power, millions of migrants fear for their future",
           "url": "https://www.aljazeera.com/news/2026/12/2/as-spains-far-right-eyes-power-millions-of-migrants-fear-for-their-future?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -556,24 +577,10 @@
           "section": ""
         },
         {
-          "title": "UNESCO recognises Jerusalem bagel as Palestinian cultural heritage",
-          "url": "https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 02 Dec 2026 13:04:46 +0000",
-          "section": ""
-        },
-        {
           "title": "Looksmaxxing: The online trend pushing young men to extremes",
           "url": "https://www.dw.com/en/looksmaxxing-the-online-trend-pushing-young-men-to-extremes/a-80059034?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-02T12:59:00Z",
-          "section": ""
-        },
-        {
-          "title": "Germany's plans for Rwanda deportations face criticism",
-          "url": "https://www.dw.com/en/germany-s-plans-for-rwanda-deportations-face-criticism/a-80117312?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-02T12:49:00Z",
           "section": ""
         },
         {
@@ -605,7 +612,7 @@
           "section": ""
         },
         {
-          "title": "Mapping the Nvidia Scandal",
+          "title": "Jensen Huang Just Testified on the Hill: Here’s the Map of the Nvidia Scandal",
           "url": "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
           "source": "War on the Rocks",
           "ts": "Wed, 02 Dec 2026 08:30:21 +0000",
@@ -654,13 +661,6 @@
           "section": ""
         },
         {
-          "title": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
-          "url": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
-          "source": "Naval News",
-          "ts": "Tue, 01 Dec 2026 20:53:47 +0000",
-          "section": ""
-        },
-        {
           "title": "Post-post-quantum encryption? Research suggests AI might break some 'unbreakable' algorithms",
           "url": "https://www.defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/",
           "source": "Defense One - All Content",
@@ -703,13 +703,6 @@
           "section": ""
         },
         {
-          "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
-          "url": "https://www.armytimes.com/news/your-army/2026/11/30/us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan/",
-          "source": "News - Army Times",
-          "ts": "Mon, 30 Nov 2026 23:08:20 +0000",
-          "section": ""
-        },
-        {
           "title": "Harmless Planes Flew By – Then U.S. Bragged About ‘Drone Defense’",
           "url": "https://www.moonofalabama.org/2026/11/harmless-planes-flew-by-then-u-s-bragged-about-drone-defense.html",
           "source": "Moon of Alabama",
@@ -743,6 +736,13 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "Follow the Fraud: How States and Congress Can Expose Trump Administration Corruption by Focusing First on the Fraud It Has Enabled",
+          "url": "https://www.justsecurity.org/166256/fraud-states-and-congress-expose-corruption/?utm_source=rss&utm_medium=rss&utm_campaign=fraud-states-and-congress-expose-corruption",
+          "source": "Just Security",
+          "ts": "Wed, 02 Dec 2026 14:14:11 +0000",
+          "section": ""
+        },
+        {
           "title": "When AI Agents Act, Who Answers?",
           "url": "https://www.justsecurity.org/166075/when-ai-agents-act-who-answers/?utm_source=rss&utm_medium=rss&utm_campaign=when-ai-agents-act-who-answers",
           "source": "Just Security",
@@ -768,13 +768,6 @@
           "url": "https://theintercept.com/2026/12/02/us-ecuador-military-operations-air-base/",
           "source": "The Intercept",
           "ts": "Wed, 02 Dec 2026 13:29:38 +0000",
-          "section": ""
-        },
-        {
-          "title": "Early Edition: December 2, 2026",
-          "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-2-2026",
-          "source": "Just Security",
-          "ts": "Wed, 02 Dec 2026 13:13:37 +0000",
           "section": ""
         },
         {
@@ -954,6 +947,13 @@
           "source": "Documented",
           "ts": "Wed, 02 Dec 2026 10:30:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "November Homicides: 33 Black-On-White, Zero White-On-Black, and Six Alien Immigrant Reports Found, by Kenn Gividen",
+          "url": "https://www.unz.com/article/november-homicides-33-black-on-white-zero-white-on-black-and-six-alien-immigrant-reports-found/",
+          "source": "The Unz Review:",
+          "ts": "Wed, 02 Dec 2026 05:00:33 +0000",
+          "section": ""
         },
         {
           "title": "Immigration Judge Rules Trump Can Deport Scholar Badar Khan Suri",
