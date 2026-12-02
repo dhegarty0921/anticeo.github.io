@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T08:30:22.011098Z",
+  "generated_at": "2026-12-02T08:47:24.297229Z",
   "headline": {
-    "title": "Azerbaijan between Ukraine and Russia: a risky balancing act?",
-    "url": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-all-1573-rdf"
+    "title": "Jerusalem bishop fears ‘religious war’ after church attacks",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss"
   },
   "sections": [
     {
@@ -30,20 +30,6 @@
           "section": ""
         },
         {
-          "title": "Is Auschwitz Actually a Joke?, by Hans Vogel",
-          "url": "https://www.unz.com/article/is-auschwitz-actually-a-joke/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 02 Dec 2026 05:00:17 +0000",
-          "section": ""
-        },
-        {
-          "title": "Lavrov’s Invitation: Come to Moscow, Bring Your Confession, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/lavrovs-invitation-come-to-moscow-bring-your-confession/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 02 Dec 2026 05:00:07 +0000",
-          "section": ""
-        },
-        {
           "title": "DR Congo: Islamist Armed Group’s Wave of Killings",
           "url": "https://www.hrw.org/news/2026/12/02/dr-congo-islamist-armed-groups-wave-of-killings",
           "source": "Human Rights Watch News",
@@ -58,13 +44,6 @@
           "section": ""
         },
         {
-          "title": "Protecting Girls Means Ensuring They Can Choose Their Futures",
-          "url": "https://www.hrw.org/news/2026/12/02/protecting-girls-means-ensuring-they-can-choose-their-futures",
-          "source": "Human Rights Watch News",
-          "ts": "Wed, 02 Dec 2026 00:00:00 -0500",
-          "section": ""
-        },
-        {
           "title": "Watch: How Warren Buffett became a billionaire through investing",
           "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -72,10 +51,24 @@
           "section": ""
         },
         {
+          "title": "White House: Howard Lutnick will testify before Congress on Nvidia after GOP chair threats",
+          "url": "https://www.washingtontimes.com/news/2026/dec/1/white-house-howard-lutnick-testify-congress-nvidia-gop-chair-threats/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Tue, 01 Dec 2026 21:50:03 -0500",
+          "section": ""
+        },
+        {
           "title": "Leaks, slow business, open schools: How Boyle Heights is weathering the storm",
           "url": "https://thelalocal.org/neighborhoods/boyle-heights/rain-storm-eastside/",
           "source": "LA Local",
           "ts": "Wed, 02 Dec 2026 02:11:26 +0000",
+          "section": ""
+        },
+        {
+          "title": "GOP Senate chair floats subpoena after Lutnick backs out of appearance on Nvidia, China chip exports",
+          "url": "https://www.washingtontimes.com/news/2026/dec/1/tim-scott-floats-subpoena-howard-lutnick-backs-appearance-nvidia/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Tue, 01 Dec 2026 20:50:51 -0500",
           "section": ""
         },
         {
@@ -146,6 +139,13 @@
           "url": "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Tue, 01 Dec 2026 23:52:49 +0000",
+          "section": ""
+        },
+        {
+          "title": "House clears bipartisan permitting overhaul, sending bill to Trump to sign into law",
+          "url": "https://www.washingtontimes.com/news/2026/dec/1/house-clears-bipartisan-permitting-overhaul-sending-bill-trump-sign/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Tue, 01 Dec 2026 18:33:57 -0500",
           "section": ""
         },
         {
@@ -300,13 +300,6 @@
           "url": "https://www.propublica.org/article/kratom-lobbying-autopsy-state-laws",
           "source": "ProPublica",
           "ts": "Tue, 01 Dec 2026 10:30:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "Europe’s Protests: When Economic Discontent Takes to the Streets, by Kevin Barrett",
-          "url": "https://www.unz.com/kbarrett/europes-protests-when-economic-discontent-takes-to-the-streets/",
-          "source": "The Unz Review:",
-          "ts": "Tue, 01 Dec 2026 05:00:47 +0000",
           "section": ""
         },
         {
@@ -528,6 +521,34 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Jerusalem bishop fears ‘religious war’ after church attacks",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 02 Dec 2026 08:33:54 +0000",
+          "section": ""
+        },
+        {
+          "title": "Germany news: Interior Minister Dobrindt hesitant on fireworks ban",
+          "url": "https://www.dw.com/en/germany-news-interior-minister-dobrindt-hesitant-on-fireworks-ban/live-80113372?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-02T08:33:00Z",
+          "section": ""
+        },
+        {
+          "title": "Mapping the Nvidia Scandal",
+          "url": "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
+          "source": "War on the Rocks",
+          "ts": "Wed, 02 Dec 2026 08:30:21 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Cyber Conflict We See and the One We Miss",
+          "url": "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss/",
+          "source": "War on the Rocks",
+          "ts": "Wed, 02 Dec 2026 08:30:17 +0000",
+          "section": ""
+        },
+        {
           "title": "Azerbaijan between Ukraine and Russia: a risky balancing act?",
           "url": "https://www.dw.com/en/azerbaijan-between-ukraine-and-russia-a-risky-balancing-act/a-80106056?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -549,24 +570,10 @@
           "section": ""
         },
         {
-          "title": "NATO: Russian provocations, Ukraine funding and US troop levels on agenda as ministers gather for summit",
-          "url": "https://www.dw.com/en/nato-russian-provocations-ukraine-funding-and-us-troop-levels-on-agenda-as-ministers-gather-for-summit/live-80113178?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-02T07:47:00Z",
-          "section": ""
-        },
-        {
           "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Wed, 02 Dec 2026 07:42:12 +0000",
-          "section": ""
-        },
-        {
-          "title": "Thailand court acquits Thaksin Shinawatra of royal defamation charge",
-          "url": "https://www.aljazeera.com/news/2026/12/2/thailand-court-acquits-thaksin-shinawatra-of-royal-defamation-charge?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 02 Dec 2026 07:38:19 +0000",
           "section": ""
         },
         {
@@ -700,20 +707,6 @@
           "url": "https://www.moonofalabama.org/2026/11/harmless-planes-flew-by-then-u-s-bragged-about-drone-defense.html",
           "source": "Moon of Alabama",
           "ts": "Mon, 30 Nov 2026 10:42:20 +0000",
-          "section": ""
-        },
-        {
-          "title": "The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security",
-          "url": "https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/",
-          "source": "War on the Rocks",
-          "ts": "Mon, 30 Nov 2026 08:30:13 +0000",
-          "section": ""
-        },
-        {
-          "title": "Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring",
-          "url": "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/",
-          "source": "War on the Rocks",
-          "ts": "Mon, 30 Nov 2026 08:00:53 +0000",
           "section": ""
         },
         {
@@ -909,10 +902,24 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "Anthropic seeks advice from Israeli settler pushing Gaza genocide",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/anthropic-seeks-advice-israeli-settler-pushing-gaza-genocide",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 30 Nov 2026 23:53:59 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "British intel uses influencers to spread ‘unattributable’ propaganda, leaks reveal",
           "url": "https://thegrayzone.com/2026/11/30/british-influencers-propaganda-leaks/",
           "source": "The Grayzone",
           "ts": "Mon, 30 Nov 2026 22:29:36 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Why does protection for Gaza students have an expiry date?",
+          "url": "https://electronicintifada.net/content/why-does-protection-gaza-students-have-expiry-date/51783",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 30 Nov 2026 09:17:39 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -988,6 +995,13 @@
           "url": "https://documentedny.com/2026/11/30/estafas-sentimentales-pig-butchering/",
           "source": "Documented",
           "ts": "Mon, 30 Nov 2026 12:00:00 +0000",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "Become a Champion or Visionary Donor - National Immigration Project",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOVkN4b3ctSE0wN2hVSnZ2UDFpRW5WQktXQ0VQZEktS1E2WjIxTmFkZnBEZDlIbzRrQW5hSTBmSTlkWTYtNWo0RzRvd0NLQUwwVXpHODZlY1QtLXlHd0pDVnMyYw?oc=5",
+          "source": "National Immigration Project",
+          "ts": "Sun, 29 Nov 2026 01:55:05 GMT",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         }
       ]
