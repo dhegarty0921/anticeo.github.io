@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T03:55:04.971630Z",
+  "generated_at": "2026-12-02T04:06:05.911691Z",
   "headline": {
-    "title": "Katie Razzall: U-turn by Channel 4 leaves fate of Huw Edwards documentary in doubt",
-    "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss"
+    "title": "Most schools plan to open Wednesday after storm forced many campus closures",
+    "url": "https://www.latimes.com/california/story/2026-12-01/most-southern-california-schools-plan-to-reopen-after-rainstorm"
   },
   "sections": [
     {
@@ -97,13 +97,6 @@
           "url": "https://www.propublica.org/article/education-department-campus-sexual-assaults-senate-letter",
           "source": "ProPublica",
           "ts": "Wed, 02 Dec 2026 00:20:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "More failures found in L.A.’s response to 2025 fires, per state auditors",
-          "url": "https://www.latimes.com/california/story/2026-12-01/more-failures-found-in-l-a-s-response-to-2025-fires-per-state-auditors",
-          "source": "California",
-          "ts": "Wed, 02 Dec 2026 00:19:48 GMT",
           "section": ""
         },
         {
@@ -389,6 +382,13 @@
     {
       "title": "CULTURE WAR",
       "items": [
+        {
+          "title": "Most schools plan to open Wednesday after storm forced many campus closures",
+          "url": "https://www.latimes.com/california/story/2026-12-01/most-southern-california-schools-plan-to-reopen-after-rainstorm",
+          "source": "California",
+          "ts": "Wed, 02 Dec 2026 03:51:11 GMT",
+          "section": ""
+        },
         {
           "title": "Republican House speaker hails passage of landmark permitting bill; Trump expected to sign it into law – as it happened",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates",
@@ -995,6 +995,13 @@
           "url": "https://documentedny.com/2026/11/30/estafas-sentimentales-pig-butchering/",
           "source": "Documented",
           "ts": "Mon, 30 Nov 2026 12:00:00 +0000",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "Become a Champion or Visionary Donor - National Immigration Project",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBOVkN4b3ctSE0wN2hVSnZ2UDFpRW5WQktXQ0VQZEktS1E2WjIxTmFkZnBEZDlIbzRrQW5hSTBmSTlkWTYtNWo0RzRvd0NLQUwwVXpHODZlY1QtLXlHd0pDVnMyYw?oc=5",
+          "source": "National Immigration Project",
+          "ts": "Sun, 29 Nov 2026 01:55:05 GMT",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         }
       ]
