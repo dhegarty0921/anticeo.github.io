@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T07:03:46.121716Z",
+  "generated_at": "2026-12-02T07:30:37.381619Z",
   "headline": {
-    "title": "India news: Rajya Sabha debates parliament expansion after Lok Sabha nod",
-    "url": "https://www.dw.com/en/india-news-rajya-sabha-debates-parliament-expansion-after-lok-sabha-nod/live-80112968?maca=en-rss-en-all-1573-rdf"
+    "title": "NATO: Russian provocations, Ukraine funding and US troop levels on agenda as ministers gather for summit",
+    "url": "https://www.dw.com/en/nato-russian-provocations-ukraine-funding-and-us-troop-levels-on-agenda-as-ministers-gather-for-summit/live-80113178?maca=en-rss-en-all-1573-rdf"
   },
   "sections": [
     {
@@ -30,6 +30,20 @@
           "section": ""
         },
         {
+          "title": "Is Auschwitz Actually a Joke?, by Hans Vogel",
+          "url": "https://www.unz.com/article/is-auschwitz-actually-a-joke/",
+          "source": "The Unz Review:",
+          "ts": "Wed, 02 Dec 2026 05:00:17 +0000",
+          "section": ""
+        },
+        {
+          "title": "Lavrov’s Invitation: Come to Moscow, Bring Your Confession, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/lavrovs-invitation-come-to-moscow-bring-your-confession/",
+          "source": "The Unz Review:",
+          "ts": "Wed, 02 Dec 2026 05:00:07 +0000",
+          "section": ""
+        },
+        {
           "title": "DR Congo: Islamist Armed Group’s Wave of Killings",
           "url": "https://www.hrw.org/news/2026/12/02/dr-congo-islamist-armed-groups-wave-of-killings",
           "source": "Human Rights Watch News",
@@ -44,6 +58,13 @@
           "section": ""
         },
         {
+          "title": "Protecting Girls Means Ensuring They Can Choose Their Futures",
+          "url": "https://www.hrw.org/news/2026/12/02/protecting-girls-means-ensuring-they-can-choose-their-futures",
+          "source": "Human Rights Watch News",
+          "ts": "Wed, 02 Dec 2026 00:00:00 -0500",
+          "section": ""
+        },
+        {
           "title": "Watch: How Warren Buffett became a billionaire through investing",
           "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -51,24 +72,10 @@
           "section": ""
         },
         {
-          "title": "White House: Howard Lutnick will testify before Congress on Nvidia after GOP chair threats",
-          "url": "https://www.washingtontimes.com/news/2026/dec/1/white-house-howard-lutnick-testify-congress-nvidia-gop-chair-threats/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 01 Dec 2026 21:50:03 -0500",
-          "section": ""
-        },
-        {
           "title": "Leaks, slow business, open schools: How Boyle Heights is weathering the storm",
           "url": "https://thelalocal.org/neighborhoods/boyle-heights/rain-storm-eastside/",
           "source": "LA Local",
           "ts": "Wed, 02 Dec 2026 02:11:26 +0000",
-          "section": ""
-        },
-        {
-          "title": "GOP Senate chair floats subpoena after Lutnick backs out of appearance on Nvidia, China chip exports",
-          "url": "https://www.washingtontimes.com/news/2026/dec/1/tim-scott-floats-subpoena-howard-lutnick-backs-appearance-nvidia/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 01 Dec 2026 20:50:51 -0500",
           "section": ""
         },
         {
@@ -142,17 +149,17 @@
           "section": ""
         },
         {
-          "title": "House clears bipartisan permitting overhaul, sending bill to Trump to sign into law",
-          "url": "https://www.washingtontimes.com/news/2026/dec/1/house-clears-bipartisan-permitting-overhaul-sending-bill-trump-sign/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 01 Dec 2026 18:33:57 -0500",
-          "section": ""
-        },
-        {
           "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
           "url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
           "source": "NPR Topics: Politics",
           "ts": "Tue, 01 Dec 2026 18:33:52 -0500",
+          "section": ""
+        },
+        {
+          "title": "UCLA’s Parking Structure 18 reopens, restoring 700 spaces",
+          "url": "https://newsroom.ucla.edu/stories/ucla-parking-structure-18-reopens-restoring-700-spaces",
+          "source": "UCLA",
+          "ts": "Tue, 01 Dec 2026 23:12:00 GMT",
           "section": ""
         },
         {
@@ -174,6 +181,13 @@
           "url": "https://www.currentaffairs.org/news/a-day-at-the-human-horse-races",
           "source": "blog",
           "ts": "Tue, 01 Dec 2026 20:45:42 GMT",
+          "section": ""
+        },
+        {
+          "title": "What you should do if you end up driving in a flooded area",
+          "url": "https://thelalocal.org/los-angeles-county/driving-in-flooded-areas/",
+          "source": "LA Local",
+          "ts": "Tue, 01 Dec 2026 19:46:37 +0000",
           "section": ""
         },
         {
@@ -289,17 +303,17 @@
           "section": ""
         },
         {
-          "title": "The CEO running Ben & Jerry’s while its cofounder campaigns against the owner - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRElYdTZHaGR0MEVCZGZZNWx4V3F6QkNEY2ZFV3NDMnJsbGt2NWpWRVM2M3BLdFlrMm9GTEZUYzhSTkR0X0VDOEF1MEcxRzJEN0c1bDF5QzBYbWJUVVI5X1pYbDdwSkJOOG5vZWJUOXcxS2FmZkxIZEhMcG1oNzBjMllOMGtEMGxxeE5XNnJOMmNRV3lzVFRUWVhOLXF5LUE?oc=5",
-          "source": "Ben Cohen (Ben & Jerry's)",
-          "ts": "Tue, 01 Dec 2026 10:40:00 GMT",
-          "section": ""
-        },
-        {
           "title": "Coroners Find Kratom to Be the Cause of Death. Lobbyists Say They’re Wrong.",
           "url": "https://www.propublica.org/article/kratom-lobbying-autopsy-state-laws",
           "source": "ProPublica",
           "ts": "Tue, 01 Dec 2026 10:30:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "Europe’s Protests: When Economic Discontent Takes to the Streets, by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/europes-protests-when-economic-discontent-takes-to-the-streets/",
+          "source": "The Unz Review:",
+          "ts": "Tue, 01 Dec 2026 05:00:47 +0000",
           "section": ""
         },
         {
@@ -342,13 +356,6 @@
           "url": "https://inthesetimes.com/article/texas-camp-east-montana-immigration-deportations-torture-japanese-internment-migrant-children",
           "source": "In These Times",
           "ts": "Mon, 30 Nov 2026 09:30:00 -0600",
-          "section": ""
-        },
-        {
-          "title": "Israeli Settlers Beat Two German Journalists near Jericho, Steal Camera - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM3ZYeUg2ai1BWXM2T0luaFdkSUdwXzc5UG9Ud2lwV1ZKYk1qMUJCRFk3VXpWQTd0R2VBVUhLaWpZTTFZU3Y4QmFMRTZ5Q2MzbFpPVVNUQkxnWnB6dTBDd3hleXhHNzUyQ3RRWXpCcDJZNVliaHdIRnlnbjBSZDVHV2tXYkdkeXllUTlkY19QTnpFMDF5WGdCZ1VYczluRHVQUDJpMVVyOW5DZw?oc=5",
-          "source": "via Google News",
-          "ts": "Mon, 30 Nov 2026 09:43:08 GMT",
           "section": ""
         }
       ]
@@ -521,6 +528,27 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "NATO: Russian provocations, Ukraine funding and US troop levels on agenda as ministers gather for summit",
+          "url": "https://www.dw.com/en/nato-russian-provocations-ukraine-funding-and-us-troop-levels-on-agenda-as-ministers-gather-for-summit/live-80113178?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-02T07:17:00Z",
+          "section": ""
+        },
+        {
+          "title": "Everyone can break the Middle East, but who can rebuild it?",
+          "url": "https://www.aljazeera.com/opinions/2026/12/2/everyone-can-break-the-middle-east-but-who-can-rebuild-it?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 02 Dec 2026 07:07:44 +0000",
+          "section": ""
+        },
+        {
+          "title": "Baghdad, Erbil reach agreement on three of four longstanding issues",
+          "url": "https://www.aljazeera.com/news/2026/12/2/baghdad-erbil-reach-agreement-on-three-of-four-longstanding-issues?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 02 Dec 2026 06:51:07 +0000",
+          "section": ""
+        },
+        {
           "title": "India news: Rajya Sabha debates parliament expansion after Lok Sabha nod",
           "url": "https://www.dw.com/en/india-news-rajya-sabha-debates-parliament-expansion-after-lok-sabha-nod/live-80112968?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -535,31 +563,10 @@
           "section": ""
         },
         {
-          "title": "India’s delimitation bill is a blueprint for permanent BJP rule",
-          "url": "https://www.aljazeera.com/opinions/2026/12/2/indias-delimitation-bill-is-a-blueprint-for-permanent-bjp-rule?traffic_source=rss",
+          "title": "Israeli forces launch operation targeting six illegal West Bank settlements",
+          "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 02 Dec 2026 06:27:30 +0000",
-          "section": ""
-        },
-        {
-          "title": "N Korea’s Kim pledges ‘most special’ ties with China in talks with Xi",
-          "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 02 Dec 2026 06:22:45 +0000",
-          "section": ""
-        },
-        {
-          "title": "Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
-          "url": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 02 Dec 2026 06:02:06 +0000",
-          "section": ""
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang grilled by US lawmakers over China links",
-          "url": "https://www.dw.com/en/nvidia-ceo-jensen-huang-grilled-by-us-lawmakers-over-china-links/a-80112862?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-02T04:14:00Z",
+          "ts": "Wed, 02 Dec 2026 06:28:31 +0000",
           "section": ""
         },
         {
@@ -682,13 +689,6 @@
           "section": ""
         },
         {
-          "title": "Morocco, Kosovo and Albania Pledge Gaza Troops as Israeli Attacks Continue - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU1JXU3BrQkNFV2oxV3ZsQ09jQ2EyVkdpcWxac3hQWDR5OHJrczdoZklHZEhTbWMxNEVMMU5RaVRmbHltMzY4MWpqbEozMFN4WUFuakNld3ltUUV1em9DQXpMYS1DS2FzY1A1RzJob09xbUtCUzJmejY2NGdmUzIwR1E4QWpUNmxPNXhVU2xKWU5WdW9BNFBabDByWXRvcUxkMTEzRnFTc2I5RVpHeVE?oc=5",
-          "source": "via Google News",
-          "ts": "Mon, 30 Nov 2026 19:10:12 GMT",
-          "section": ""
-        },
-        {
           "title": "Harmless Planes Flew By – Then U.S. Bragged About ‘Drone Defense’",
           "url": "https://www.moonofalabama.org/2026/11/harmless-planes-flew-by-then-u-s-bragged-about-drone-defense.html",
           "source": "Moon of Alabama",
@@ -714,13 +714,6 @@
           "url": "https://www.currentaffairs.org/news/jamaal-bowman-on-standing-up-to-the-israel-lobby",
           "source": "blog",
           "ts": "Sun, 29 Nov 2026 23:31:34 GMT",
-          "section": ""
-        },
-        {
-          "title": "Yemen Announces Five Strikes inside Saudi Arabia, Sets Out Ceasefire Terms - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLUZyWXd5bFVuUm95ZWdTZnNSQkdUYnNpQ1ZSTVp1UmtiMlpSOHp2cnpjZ2M1bjZVdjEyb1VtUkpkdG55TFFwTGc1ajFiQWUzQUVxemg4bU1ESldGbm9mQk9fTXUyVlNSdWJ5bnlLSmxxNlNtZ0JkX0JkTXNMWmVWVXl5Wmd6S3RwYTdmQ0FhR1lPZ0d5cmdwVlZqTmg5MU9TeDlscmhWSVZ1YjVKR3c?oc=5",
-          "source": "via Google News",
-          "ts": "Sun, 29 Nov 2026 23:08:12 GMT",
           "section": ""
         },
         {
@@ -902,24 +895,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Anthropic seeks advice from Israeli settler pushing Gaza genocide",
-          "url": "https://electronicintifada.net/blogs/michael-f-brown/anthropic-seeks-advice-israeli-settler-pushing-gaza-genocide",
-          "source": "The Electronic Intifada",
-          "ts": "Mon, 30 Nov 2026 23:53:59 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "British intel uses influencers to spread ‘unattributable’ propaganda, leaks reveal",
           "url": "https://thegrayzone.com/2026/11/30/british-influencers-propaganda-leaks/",
           "source": "The Grayzone",
           "ts": "Mon, 30 Nov 2026 22:29:36 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Why does protection for Gaza students have an expiry date?",
-          "url": "https://electronicintifada.net/content/why-does-protection-gaza-students-have-expiry-date/51783",
-          "source": "The Electronic Intifada",
-          "ts": "Mon, 30 Nov 2026 09:17:39 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -941,6 +920,13 @@
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOZmhZaFJGRnhJallGRVBqX3lZdUc0R0dldTZIUTE5enFHUEdaTF8xQklkaUMxQV9rb2ZIUnotRUhKVzh6aFN6VXVnRmkxWlVzZkRheXctOFg4QzBMYlRpMjE4UnluWjZjMjk2cUhmZ1VzV0pDNlZYTXlNMW51RzBSRFdDUVlxdENsaVdDWG0zb0FZeF9aVzE3WURuR0xaMjQ1TGxjU0wyQnZIcXpDejI3VGhjaV9DU2xoYnVmM0JkM3J2aTdLTGQ3dzdkNmRjbEJJRW0xXzdlWk1pY0hJV29YejhYNEtQZ2ozU3E0SHVSRVE4RFpWRHNIdDF3cTFjaUxaMzF3MC0tWDM?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Sun, 29 Nov 2026 02:21:00 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Sonoma County: Chuck Schumer Retirement Celebration! - CODEPINK - Women for Peace",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1STTVmNW5KYzVRQ2JUOWxvUDl6cDJ3SHRqZGNrOUwtaTF2UENDT0NMN3NVMmw2TUNXNWdFSGs3cGx0Nk5zX1E?oc=5",
+          "source": "CODEPINK",
+          "ts": "Sat, 28 Nov 2026 10:36:10 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         }
       ]
