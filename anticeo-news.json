@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T10:24:54.322192Z",
+  "generated_at": "2026-12-03T10:39:56.960213Z",
   "headline": {
-    "title": "Could a Supreme Court Case Revive Gun Control as a Political Issue?",
-    "url": "https://www.nytimes.com/2026/12/03/us/politics/ar15-assault-rifle-ban-supreme-court.html"
+    "title": "US Army, European allies weaving ‘nation-to-nation kill web’ on NATO’s eastern flank",
+    "url": "https://www.armytimes.com/news/your-army/2026/12/03/us-army-european-allies-weaving-nation-to-nation-kill-web-on-natos-eastern-flank/"
   },
   "sections": [
     {
@@ -30,8 +30,8 @@
           "section": ""
         },
         {
-          "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
-          "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+          "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
           "source": "NPR Topics: Politics",
           "ts": "Thu, 03 Dec 2026 05:00:00 -0500",
           "section": ""
@@ -44,9 +44,9 @@
           "section": ""
         },
         {
-          "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
-          "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-          "source": "NPR Topics: News",
+          "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+          "source": "NPR Topics: Politics",
           "ts": "Thu, 03 Dec 2026 05:00:00 -0500",
           "section": ""
         },
@@ -55,6 +55,13 @@
           "url": "https://www.thepinknews.com/2026/12/03/the-body-season-2-netflix/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Thu, 03 Dec 2026 09:57:45 +0000",
+          "section": ""
+        },
+        {
+          "title": "'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares",
+          "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Thu, 03 Dec 2026 09:49:12 GMT",
           "section": ""
         },
         {
@@ -72,17 +79,17 @@
           "section": ""
         },
         {
-          "title": "Tech companies issue urgent call for advanced security over AI threat",
-          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Thu, 03 Dec 2026 09:38:03 GMT",
+          "title": "China: Prominent Ethnic Kazakh Writer Imprisoned in Xinjiang",
+          "url": "https://www.hrw.org/news/2026/12/03/china-prominent-ethnic-kazakh-writer-imprisoned-in-xinjiang",
+          "source": "Human Rights Watch News",
+          "ts": "Thu, 03 Dec 2026 04:26:23 -0500",
           "section": ""
         },
         {
-          "title": "Europe, the Fredo of the Free World, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/europe-the-fredo-of-the-free-world/",
-          "source": "The Unz Review:",
-          "ts": "Thu, 03 Dec 2026 05:00:11 +0000",
+          "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+          "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+          "source": "NPR Topics: News",
+          "ts": "Thu, 03 Dec 2026 01:55:46 -0500",
           "section": ""
         },
         {
@@ -93,10 +100,17 @@
           "section": ""
         },
         {
-          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-          "source": "NPR Topics: Politics",
-          "ts": "Wed, 02 Dec 2026 23:32:36 -0500",
+          "title": "Trump pardons boxing great Joe Louis four decades after his death",
+          "url": "https://www.washingtontimes.com/news/2026/dec/2/trump-pardons-joe-louis-four-decades-boxing-greats-death/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 02 Dec 2026 23:31:40 -0500",
+          "section": ""
+        },
+        {
+          "title": "ICE rushed poorly trained officers into field to meet Trump deportation demands: Report",
+          "url": "https://www.washingtontimes.com/news/2026/dec/2/ice-rushed-poorly-trained-officers-field-meet-trump-deportation/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 02 Dec 2026 23:22:51 -0500",
           "section": ""
         },
         {
@@ -111,6 +125,13 @@
           "url": "https://www.latimes.com/california/story/2026-12-02/two-found-dead-after-reported-shooting-at-laguna-woods-community-center",
           "source": "California",
           "ts": "Thu, 03 Dec 2026 02:14:34 GMT",
+          "section": ""
+        },
+        {
+          "title": "Thousands of California seniors are about to lose help paying for assisted living",
+          "url": "https://www.latimes.com/california/newsletter/2026-12-02/thousands-of-california-seniors-are-about-to-lose-help-paying-for-assisted-living",
+          "source": "California",
+          "ts": "Thu, 03 Dec 2026 01:50:18 GMT",
           "section": ""
         },
         {
@@ -135,10 +156,10 @@
           "section": ""
         },
         {
-          "title": "Uzbekistan Is Not Enforcing Domestic Violence Laws",
-          "url": "https://www.hrw.org/news/2026/12/02/uzbekistan-is-not-enforcing-domestic-violence-laws",
-          "source": "Human Rights Watch News",
-          "ts": "Wed, 02 Dec 2026 19:00:00 -0500",
+          "title": "Watchdog finds ICE 'weakened officer readiness' by sharply cutting training for hiring spree",
+          "url": "https://www.washingtontimes.com/news/2026/dec/2/watchdog-finds-ice-weakened-officer-readiness-sharply-cutting/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 02 Dec 2026 18:57:58 -0500",
           "section": ""
         },
         {
@@ -177,10 +198,24 @@
           "section": ""
         },
         {
+          "title": "Van Hollen Says Democrats Must Pursue Filibuster Reform to Raise Minimum Wage",
+          "url": "https://truthout.org/articles/van-hollen-says-democrats-must-pursue-filibuster-reform-to-raise-minimum-wage/",
+          "source": "Truthout",
+          "ts": "Wed, 02 Dec 2026 21:14:15 +0000",
+          "section": ""
+        },
+        {
           "title": "A Woman Froze to Death on Its Roof. Now an Illinois Hospital Is Shutting Down.",
           "url": "https://www.motherjones.com/politics/2026/12/ahs-hospital-for-profit-vista-medical-center-waukegan-illinois-closed/",
           "source": "Mother Jones",
           "ts": "Wed, 02 Dec 2026 21:08:46 +0000",
+          "section": ""
+        },
+        {
+          "title": "Stubborn flooding keeps 710 Freeway closed even after record-breaking storm subsides",
+          "url": "https://thelalocal.org/neighborhoods/long-beach/710-freeway-closed-in-long-beach-after-storm/",
+          "source": "LA Local",
+          "ts": "Wed, 02 Dec 2026 19:57:15 +0000",
           "section": ""
         },
         {
@@ -202,6 +237,13 @@
           "url": "https://www.realclearpolitics.com/supreme-court/links/how-scotus-can-defend-free-press-2026-12-02",
           "source": "RealClearPolitics - Homepage",
           "ts": "Wed, 02 Dec 2026 11:59:41 -0600",
+          "section": ""
+        },
+        {
+          "title": "The Hobbies That Sustain Incarcerated People",
+          "url": "https://www.themarshallproject.org/2026/12/02/prison-hobbies-art-music-skills-games",
+          "source": "The Marshall Project",
+          "ts": "Wed, 02 Dec 2026 12:40:00 -0500",
           "section": ""
         },
         {
@@ -282,6 +324,13 @@
           "section": ""
         },
         {
+          "title": "How colleges are preparing students for an ethical future in AI — and more UCLA media",
+          "url": "https://newsroom.ucla.edu/in-the-news/how-colleges-are-preparing-students-for-an-ethical-future-in-ai-and-more-ucla-media",
+          "source": "UCLA",
+          "ts": "Wed, 02 Dec 2026 00:46:00 GMT",
+          "section": ""
+        },
+        {
           "title": "A Day at the Human Horse Races",
           "url": "https://www.currentaffairs.org/news/a-day-at-the-human-horse-races",
           "source": "blog",
@@ -324,13 +373,6 @@
           "section": ""
         },
         {
-          "title": "The CEO running Ben & Jerry’s while its cofounder campaigns against the owner - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRElYdTZHaGR0MEVCZGZZNWx4V3F6QkNEY2ZFV3NDMnJsbGt2NWpWRVM2M3BLdFlrMm9GTEZUYzhSTkR0X0VDOEF1MEcxRzJEN0c1bDF5QzBYbWJUVVI5X1pYbDdwSkJOOG5vZWJUOXcxS2FmZkxIZEhMcG1oNzBjMllOMGtEMGxxeE5XNnJOMmNRV3lzVFRUWVhOLXF5LUE?oc=5",
-          "source": "Ben Cohen (Ben & Jerry's)",
-          "ts": "Tue, 01 Dec 2026 10:40:00 GMT",
-          "section": ""
-        },
-        {
           "title": "Zombie Simpsons and the Cultural Undead",
           "url": "https://www.currentaffairs.org/news/zombie-simpsons-and-the-cultural-undead",
           "source": "blog",
@@ -357,19 +399,19 @@
           "source": "Quincy Institute for Responsible Statecraft",
           "ts": "Mon, 30 Nov 2026 17:08:00 +0000",
           "section": ""
-        },
-        {
-          "title": "Israeli Settlers Beat Two German Journalists near Jericho, Steal Camera - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM3ZYeUg2ai1BWXM2T0luaFdkSUdwXzc5UG9Ud2lwV1ZKYk1qMUJCRFk3VXpWQTd0R2VBVUhLaWpZTTFZU3Y4QmFMRTZ5Q2MzbFpPVVNUQkxnWnB6dTBDd3hleXhHNzUyQ3RRWXpCcDJZNVliaHdIRnlnbjBSZDVHV2tXYkdkeXllUTlkY19QTnpFMDF5WGdCZ1VYczluRHVQUDJpMVVyOW5DZw?oc=5",
-          "source": "via Google News",
-          "ts": "Mon, 30 Nov 2026 09:43:08 GMT",
-          "section": ""
         }
       ]
     },
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
+        {
+          "title": "Contentious Infrastructure Bill’s ‘Deal With the Devil’",
+          "url": "https://www.truthdig.com/articles/baajas-deal-with-the-devil/?utm_source=rss&utm_medium=rss&utm_campaign=baajas-deal-with-the-devil",
+          "source": "Truthdig",
+          "ts": "Wed, 02 Dec 2026 16:19:58 +0000",
+          "section": ""
+        },
         {
           "title": "Howard Lutnick, Cantor Fitzgerald and tariff trades: 2 Dec 2026",
           "url": "https://publictrusttracker.org/case/inv-007-howard-lutnick-cantor-fitzgerald-and-tariff-trades/",
@@ -385,10 +427,10 @@
           "section": "YOU LIVE IN A SHITHOLE COUNTRY"
         },
         {
-          "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
-          "source": "CDC Overdose Data",
-          "ts": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "title": "Broadview Six: judge orders U.S. Attorney Boutros to testify about the protesters' prosecution: 2 Dec 2026",
+          "url": "https://publictrusttracker.org/case/pwr-020-broadview-six-judge-orders-u-s-attorney-boutros-to-testify/",
+          "source": "Public Trust Tracker",
+          "ts": "2026-12-02T00:00:00Z",
           "section": "YOU LIVE IN A SHITHOLE COUNTRY"
         }
       ]
@@ -528,6 +570,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "US Army, European allies weaving ‘nation-to-nation kill web’ on NATO’s eastern flank",
+          "url": "https://www.armytimes.com/news/your-army/2026/12/03/us-army-european-allies-weaving-nation-to-nation-kill-web-on-natos-eastern-flank/",
+          "source": "News - Army Times",
+          "ts": "Thu, 03 Dec 2026 10:33:01 +0000",
+          "section": ""
+        },
+        {
           "title": "Defense Business Brief: Recycling critical minerals FTW?; GAO zooms in on fraud, and more",
           "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-recycling-critical-minerals-ftw-gao-zooms-fraud-and-more/417531/",
           "source": "Defense One - All Content",
@@ -647,13 +696,6 @@
           "section": ""
         },
         {
-          "title": "US Army to test robots for hauling supplies in the Arctic",
-          "url": "https://www.armytimes.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic/",
-          "source": "News - Army Times",
-          "ts": "Thu, 03 Dec 2026 00:07:45 +0000",
-          "section": ""
-        },
-        {
           "title": "Gaza Devastated by Heavy Rains as Israel Continues Attacks",
           "url": "https://news.antiwar.com/2026/12/02/gaza-devastated-by-heavy-rains-as-israel-continues-attacks/?utm_source=rss&utm_medium=rss&utm_campaign=gaza-devastated-by-heavy-rains-as-israel-continues-attacks",
           "source": "News From Antiwar.com",
@@ -710,13 +752,6 @@
           "section": ""
         },
         {
-          "title": "Anthropic’s Claude AI Confesses It’s Been Trained to Protect Israel, by Jonathan Cook",
-          "url": "https://www.unz.com/jcook/anthropics-claude-ai-confesses-its-been-trained-to-protect-israel/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 02 Dec 2026 05:02:35 +0000",
-          "section": ""
-        },
-        {
           "title": "U.S. Continues To Pay For And Wage War Against Russia in Ukraine",
           "url": "https://www.moonofalabama.org/2026/12/u-s-continues-to-pay-for-and-wage-war-against-russia-in-ukraine.html",
           "source": "Moon of Alabama",
@@ -728,13 +763,6 @@
           "url": "https://www.moonofalabama.org/2026/11/harmless-planes-flew-by-then-u-s-bragged-about-drone-defense.html",
           "source": "Moon of Alabama",
           "ts": "Mon, 30 Nov 2026 10:42:20 +0000",
-          "section": ""
-        },
-        {
-          "title": "Yemen Announces Five Strikes inside Saudi Arabia, Sets Out Ceasefire Terms - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLUZyWXd5bFVuUm95ZWdTZnNSQkdUYnNpQ1ZSTVp1UmtiMlpSOHp2cnpjZ2M1bjZVdjEyb1VtUkpkdG55TFFwTGc1ajFiQWUzQUVxemg4bU1ESldGbm9mQk9fTXUyVlNSdWJ5bnlLSmxxNlNtZ0JkX0JkTXNMWmVWVXl5Wmd6S3RwYTdmQ0FhR1lPZ0d5cmdwVlZqTmg5MU9TeDlscmhWSVZ1YjVKR3c?oc=5",
-          "source": "via Google News",
-          "ts": "Sun, 29 Nov 2026 23:08:12 GMT",
           "section": ""
         },
         {
@@ -881,10 +909,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Opinion | Israel needs a revolution. It's getting a reshuffle - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVnFmS2pkS25tQi1YaFI2VmdpN3pOUHBib1hKQlFHR184dkxSdVpubnJUeG1MWUFvMExmVmk4VzFGUk1ickRRZk1jTm5abnEtQ1ZIYmowS2RMbEkzUzJLYnhVbFpHV2tiVUFpdlZZZEptMVVVTWtVb19Dam44UGRrRDN6c2IyQlZZR0ItWGtxLTMzNGRRcTBDaFlpWXZUOUVXY0VXalNIUC1yLW1Qc19lbndlcFd0YmhEanVvcXlVZDB2dW5lM3VSUlpoSW1GRlVpZVNzWGt5ZW5XZ0I1WmhzZVZsTHlIWnpVSGFuTFZjY0RhZUJOSzhiaXV0OTNtalRUSGlObmJwOG5FUERvSFoxZTdB?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Thu, 03 Dec 2026 04:03:00 GMT",
+          "title": "Imtithal’s story: “I pray that God stands by me”",
+          "url": "https://electronicintifada.net/content/imtithals-story-i-pray-god-stands-me/51787",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 02 Dec 2026 15:04:23 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -895,17 +923,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "(Update) Israeli Forces on High Alert as Bibi Prepares to Bomb Iran \"Back to the Stone Age\", by Mike Whitney",
-          "url": "https://www.unz.com/mwhitney/update-israeli-forces-on-high-alert-as-bibi-prepares-to-bomb-iran-back-to-the-stone-age/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 02 Dec 2026 05:00:35 +0000",
-          "section": ""
-        },
-        {
-          "title": "CODEPINK Philly and Friday@Fettermans to Hold No War on Iran Rally - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rWk9LUC1hSzZJNHNaMEVsMUFPTDlpRFVzTURydmZ6XzN2UEVmSFFUdDlxbW9KR1dDVTdvS2pFc1ZBZUNYZURwN3h1X0hXT1RxWVNRWEhxOA?oc=5",
-          "source": "CODEPINK",
-          "ts": "Wed, 02 Dec 2026 04:17:39 GMT",
+          "title": "How Israel lobby reached out to EU's Kaja Kallas despite \"blood libel\" accusation",
+          "url": "https://electronicintifada.net/blogs/david-cronin/how-israel-lobby-reached-out-eus-kaja-kallas-despite-blood-libel-accusation",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 02 Dec 2026 07:55:08 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -920,6 +941,13 @@
           "url": "https://mondoweiss.net/2026/12/uk-policy-toward-israel-shows-no-signs-of-meaningful-change-under-new-labour-government/",
           "source": "Mondoweiss",
           "ts": "Tue, 01 Dec 2026 14:30:00 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Anthropic seeks advice from Israeli settler pushing Gaza genocide",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/anthropic-seeks-advice-israeli-settler-pushing-gaza-genocide",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 30 Nov 2026 23:53:59 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
