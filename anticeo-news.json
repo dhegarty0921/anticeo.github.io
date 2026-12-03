@@ -1,13 +1,20 @@
 {
-  "generated_at": "2026-12-03T22:36:04.890860Z",
+  "generated_at": "2026-12-03T22:48:21.244737Z",
   "headline": {
-    "title": "America is bad at building. Congress just made a risky bet to fix it.",
-    "url": "https://www.vox.com/future-perfect/513180/permitting-reform-bill-red-tape-clean-energy"
+    "title": "ICE arrests and sightings across LA County, Nov. 25–Dec. 3",
+    "url": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Kushner Sues Author and Publisher of New Book, Calling It a ‘Work of Fiction’",
+          "url": "https://www.nytimes.com/2026/12/03/us/jared-kushner-defamation-lawsuit.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Thu, 03 Dec 2026 22:36:22 +0000",
+          "section": ""
+        },
         {
           "title": "Jensen Huang’s New Jackets",
           "url": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
@@ -27,13 +34,6 @@
           "url": "https://truthout.org/articles/un-official-warns-fossil-fuel-supercharged-el-nino-literally-off-the-charts/",
           "source": "Truthout",
           "ts": "Thu, 03 Dec 2026 22:16:11 +0000",
-          "section": ""
-        },
-        {
-          "title": "Kushner Sues Author and Publisher of New Book, Calling It a ‘Work of Fiction’",
-          "url": "https://www.nytimes.com/2026/12/03/us/jared-kushner-defamation-lawsuit.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 03 Dec 2026 22:13:16 +0000",
           "section": ""
         },
         {
@@ -90,13 +90,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Thu, 03 Dec 2026 21:35:35 GMT",
-          "section": ""
-        },
-        {
-          "title": "Newsom nominates Darrell Steinberg to California Supreme Court",
-          "url": "https://www.latimes.com/california/story/2026-12-03/newsom-nominates-darrell-steinberg-to-california-supreme-court",
-          "source": "California",
-          "ts": "Thu, 03 Dec 2026 21:18:31 GMT",
           "section": ""
         },
         {
@@ -219,13 +212,6 @@
           "section": ""
         },
         {
-          "title": "Inside the Bayer ‘Bee Care’ Campaign That Helped Kill US Environmental Laws",
-          "url": "https://www.truthdig.com/articles/inside-the-bayer-bee-care-campaign-that-helped-kill-u-s-environmental-laws/?utm_source=rss&utm_medium=rss&utm_campaign=inside-the-bayer-bee-care-campaign-that-helped-kill-u-s-environmental-laws",
-          "source": "Truthdig",
-          "ts": "Thu, 03 Dec 2026 15:55:34 +0000",
-          "section": ""
-        },
-        {
           "title": "Do AI Androids Dream of Electric Layoffs?",
           "url": "https://inthesetimes.com/article/ai-artificial-intelligence-jobs-labor-unions-layoffs",
           "source": "In These Times",
@@ -338,13 +324,6 @@
           "section": ""
         },
         {
-          "title": "A major storm hits Los Angeles. Here’s what to know about rainfall totals, evacuations, flooding",
-          "url": "https://lapublicpress.org/2026/12/los-angeles-storm-what-to-know-rainfall-totals-evacuations-flooding/",
-          "source": "LA Public Press",
-          "ts": "Tue, 01 Dec 2026 18:19:34 +0000",
-          "section": ""
-        },
-        {
           "title": "Democrats Double Down on Chuck Schumer",
           "url": "https://www.rollingstone.com/politics/politics-news/chuck-schumer-elected-senate-majority-leader-1235663675/",
           "source": "Politics News",
@@ -404,12 +383,40 @@
           "source": "Public Trust Tracker",
           "ts": "2026-12-02T00:00:00Z",
           "section": "YOU LIVE IN A SHITHOLE COUNTRY"
+        },
+        {
+          "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
+          "source": "CDC Overdose Data",
+          "ts": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "section": "YOU LIVE IN A SHITHOLE COUNTRY"
         }
       ]
     },
     {
       "title": "CULTURE WAR",
       "items": [
+        {
+          "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 03 Dec 2026 22:38:44 GMT",
+          "section": ""
+        },
+        {
+          "title": "It’s Okay! Jensen Huang Says He Learned a Lot",
+          "url": "https://www.theatlantic.com/newsletters/2026/12/jensen-huang-testimony-lessons-learmed/689664/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-03T17:37:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "Rafter whose ill-fated LA storm trip prompted huge rescue detained by ICE",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 03 Dec 2026 22:27:45 GMT",
+          "section": ""
+        },
         {
           "title": "America is bad at building. Congress just made a risky bet to fix it.",
           "url": "https://www.vox.com/future-perfect/513180/permitting-reform-bill-red-tape-clean-energy",
@@ -422,20 +429,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-pardons-commutations",
           "source": "US news | The Guardian",
           "ts": "Thu, 03 Dec 2026 22:15:05 GMT",
-          "section": ""
-        },
-        {
-          "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 03 Dec 2026 22:07:15 GMT",
-          "section": ""
-        },
-        {
-          "title": "Nasa contractor admits to listing stolen $40,000 lunar rover wheel on Facebook",
-          "url": "https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 03 Dec 2026 21:55:57 GMT",
           "section": ""
         },
         {
@@ -495,13 +488,6 @@
           "section": ""
         },
         {
-          "title": "America’s Other Christmas Tradition",
-          "url": "https://www.theatlantic.com/culture/2026/12/american-jews-chinese-food-christmas/689645/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-03T13:39:59-05:00",
-          "section": ""
-        },
-        {
           "title": "John Bolton Should Not Be Imprisoned",
           "url": "https://www.nationalreview.com/article/john-bolton-should-not-be-imprisoned",
           "source": "National Review",
@@ -549,6 +535,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "John Bolton sentencing: Could Trump’s former adviser go to prison?",
+          "url": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 03 Dec 2026 22:19:21 +0000",
+          "section": ""
+        },
+        {
           "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -581,13 +574,6 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_50-vehicle-pile-up-in-northern-italy-injures-twelve-031226?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 03 Dec 2026 21:22:22 +0000",
-          "section": ""
-        },
-        {
-          "title": "Gaza hospitals face fuel crisis as patients’ lives hang in the balance",
-          "url": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 03 Dec 2026 21:12:27 +0000",
           "section": ""
         },
         {
@@ -958,13 +944,6 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Philly Day of Action: Not Another Dollar for the Iran War - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBPODJ6TnhPMl8tQ01WbnhRMzh0Q3c5TjRFWTJ4TTgweXk3Ry05a3d6M3NGb1o1cFZkcXhGUXpHQnpOcG9J?oc=5",
-          "source": "CODEPINK",
-          "ts": "Wed, 02 Dec 2026 00:05:17 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Pro-Israel establishment retains control of the Democratic Party, as Schumer Defeats Van Hollen",
           "url": "https://mondoweiss.net/2026/12/pro-israel-establishment-retains-control-of-the-democratic-party-as-schumer-defeats-van-hollen/",
           "source": "Mondoweiss",
@@ -983,6 +962,13 @@
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
+        {
+          "title": "ICE arrests and sightings across LA County, Nov. 25–Dec. 3",
+          "url": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
+          "source": "LA Public Press",
+          "ts": "Thu, 03 Dec 2026 22:41:45 +0000",
+          "section": ""
+        },
         {
           "title": "East LA’s ICE-free zone can’t be enforced without signs, sheriff’s official says. So why aren’t they up yet?",
           "url": "https://thelalocal.org/neighborhoods/boyle-heights/east-la-sheriff-station-ice-free-zone-signs/",
