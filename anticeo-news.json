@@ -1,25 +1,39 @@
 {
-  "generated_at": "2026-12-03T04:26:29.733540Z",
+  "generated_at": "2026-12-03T04:41:32.744846Z",
   "headline": {
-    "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
-    "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+    "title": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter",
+    "url": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
+          "title": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Thu, 03 Dec 2026 04:38:35 +0000",
+          "section": ""
+        },
+        {
+          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+          "source": "NPR Topics: Politics",
+          "ts": "Wed, 02 Dec 2026 23:32:36 -0500",
+          "section": ""
+        },
+        {
+          "title": "Dems' Court-Packing Threat Is a Warning of What’s To Come",
+          "url": "https://www.realclearpolitics.com/supreme-court/links/dems-court-packing-threat-is-a-warning-of-whats-to-come-2026-12-02",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Wed, 02 Dec 2026 22:22:27 -0600",
+          "section": ""
+        },
+        {
           "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
           "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Thu, 03 Dec 2026 04:17:37 GMT",
-          "section": ""
-        },
-        {
-          "title": "Court Overturns Decision to Delay Execution of Nidal Hasan, Fort Hood Shooter",
-          "url": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 03 Dec 2026 04:03:57 +0000",
           "section": ""
         },
         {
@@ -46,13 +60,6 @@
         {
           "title": "Trump Accounts Will ‘Raise a Generation of Owners’",
           "url": "https://www.realclearpolitics.com/presidential/links/trump-accounts-will-raise-a-generation-of-owners-2026-12-02",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Wed, 02 Dec 2026 21:21:09 -0600",
-          "section": ""
-        },
-        {
-          "title": "The AI Boom Is Not a Bubble",
-          "url": "https://www.realclearpolitics.com/markets/links/the-ai-boom-is-not-a-bubble-2026-12-02",
           "source": "RealClearPolitics - Homepage",
           "ts": "Wed, 02 Dec 2026 21:21:09 -0600",
           "section": ""
@@ -128,13 +135,6 @@
           "section": ""
         },
         {
-          "title": "'No parent should have to fight this hard' says Nolan Wells' mother",
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation",
-          "source": "NPR Topics: News",
-          "ts": "Wed, 02 Dec 2026 17:32:14 -0500",
-          "section": ""
-        },
-        {
           "title": "Joe Biden Belongs Among History’s Greatest Monsters",
           "url": "https://www.currentaffairs.org/news/joe-biden-belongs-among-historys-greatest-monsters",
           "source": "blog",
@@ -177,6 +177,13 @@
           "section": ""
         },
         {
+          "title": "Stubborn flooding keeps 710 Freeway closed even after record-breaking storm subsides",
+          "url": "https://thelalocal.org/neighborhoods/long-beach/710-freeway-closed-in-long-beach-after-storm/",
+          "source": "LA Local",
+          "ts": "Wed, 02 Dec 2026 19:57:15 +0000",
+          "section": ""
+        },
+        {
           "title": "California quail genetics are diverging on either side of the 101 and 405 freeways",
           "url": "https://newsroom.ucla.edu/releases/california-quail-genome-inbreeding-freeways",
           "source": "UCLA",
@@ -188,6 +195,13 @@
           "url": "https://www.motherjones.com/politics/2026/12/usaid-files-hoax-elon-musk-donald-trump-maga-mike-benz/",
           "source": "Mother Jones",
           "ts": "Wed, 02 Dec 2026 18:13:29 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Hobbies That Sustain Incarcerated People",
+          "url": "https://www.themarshallproject.org/2026/12/02/prison-hobbies-art-music-skills-games",
+          "source": "The Marshall Project",
+          "ts": "Wed, 02 Dec 2026 12:40:00 -0500",
           "section": ""
         },
         {
@@ -272,6 +286,13 @@
           "url": "https://www.hrw.org/news/2026/12/02/dr-congo-islamist-armed-groups-wave-of-killings",
           "source": "Human Rights Watch News",
           "ts": "Wed, 02 Dec 2026 00:00:01 -0500",
+          "section": ""
+        },
+        {
+          "title": "How colleges are preparing students for an ethical future in AI — and more UCLA media",
+          "url": "https://newsroom.ucla.edu/in-the-news/how-colleges-are-preparing-students-for-an-ethical-future-in-ai-and-more-ucla-media",
+          "source": "UCLA",
+          "ts": "Wed, 02 Dec 2026 00:46:00 GMT",
           "section": ""
         },
         {
@@ -528,7 +549,7 @@
           "section": ""
         },
         {
-          "title": "Italy’s Salvini calls ‘Islamic hatred’ the country’s ‘number one problem’",
+          "title": "Italy’s Salvini calls Islam the country’s ‘number one problem’",
           "url": "https://www.aljazeera.com/news/2026/12/3/italys-salvini-calls-islamic-hatred-the-countrys-number-one-problem?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 03 Dec 2026 03:05:08 +0000",
@@ -867,13 +888,6 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Trump’s Board of Peace claims Gaza plan is advancing. The reality on the ground shows otherwise.",
-          "url": "https://mondoweiss.net/2026/12/trumps-board-of-peace-claims-gaza-plan-is-advancing-the-reality-on-the-ground-shows-otherwise/",
-          "source": "Mondoweiss",
-          "ts": "Wed, 02 Dec 2026 14:40:27 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "(Update) Israeli Forces on High Alert as Bibi Prepares to Bomb Iran \"Back to the Stone Age\", by Mike Whitney",
           "url": "https://www.unz.com/mwhitney/update-israeli-forces-on-high-alert-as-bibi-prepares-to-bomb-iran-back-to-the-stone-age/",
           "source": "The Unz Review:",
@@ -885,20 +899,6 @@
           "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBPODJ6TnhPMl8tQ01WbnhRMzh0Q3c5TjRFWTJ4TTgweXk3Ry05a3d6M3NGb1o1cFZkcXhGUXpHQnpOcG9J?oc=5",
           "source": "CODEPINK",
           "ts": "Wed, 02 Dec 2026 00:05:17 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Pro-Israel establishment retains control of the Democratic Party, as Schumer Defeats Van Hollen",
-          "url": "https://mondoweiss.net/2026/12/pro-israel-establishment-retains-control-of-the-democratic-party-as-schumer-defeats-van-hollen/",
-          "source": "Mondoweiss",
-          "ts": "Tue, 01 Dec 2026 19:12:35 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "UK policy toward Israel shows no signs of meaningful change under new Labour government",
-          "url": "https://mondoweiss.net/2026/12/uk-policy-toward-israel-shows-no-signs-of-meaningful-change-under-new-labour-government/",
-          "source": "Mondoweiss",
-          "ts": "Tue, 01 Dec 2026 14:30:00 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
