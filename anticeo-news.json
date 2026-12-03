@@ -1,13 +1,20 @@
 {
-  "generated_at": "2026-12-03T22:22:49.658398Z",
+  "generated_at": "2026-12-03T22:36:04.890860Z",
   "headline": {
-    "title": "East LA’s ICE-free zone can’t be enforced without signs, sheriff’s official says. So why aren’t they up yet?",
-    "url": "https://thelalocal.org/neighborhoods/boyle-heights/east-la-sheriff-station-ice-free-zone-signs/"
+    "title": "America is bad at building. Congress just made a risky bet to fix it.",
+    "url": "https://www.vox.com/future-perfect/513180/permitting-reform-bill-red-tape-clean-energy"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Jensen Huang’s New Jackets",
+          "url": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Thu, 03 Dec 2026 22:21:43 +0000",
+          "section": ""
+        },
         {
           "title": "Mississippi Republicans Approve Redrawn State Supreme Court Map",
           "url": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
@@ -86,6 +93,13 @@
           "section": ""
         },
         {
+          "title": "Newsom nominates Darrell Steinberg to California Supreme Court",
+          "url": "https://www.latimes.com/california/story/2026-12-03/newsom-nominates-darrell-steinberg-to-california-supreme-court",
+          "source": "California",
+          "ts": "Thu, 03 Dec 2026 21:18:31 GMT",
+          "section": ""
+        },
+        {
           "title": "What 'Let the Record Show' Reveals About How the ACLU Came to Be",
           "url": "https://www.aclu.org/news/free-speech/what-let-the-record-show-reveals-about-how-the-aclu-came-to-be",
           "source": "Posts | American Civil Liberties Union",
@@ -97,13 +111,6 @@
           "url": "https://lapublicpress.org/2026/12/los-angeles-holiday-gift-guide-where-to-shop-local-and-support-small-businesses/",
           "source": "LA Public Press",
           "ts": "Thu, 03 Dec 2026 20:50:21 +0000",
-          "section": ""
-        },
-        {
-          "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits",
-          "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 03 Dec 2026 20:48:15 +0000",
           "section": ""
         },
         {
@@ -209,6 +216,13 @@
           "url": "https://www.thepinknews.com/2026/12/03/bbc-the-one-show-protect-the-dolls-sophie-willan-iplayer/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Thu, 03 Dec 2026 15:57:38 +0000",
+          "section": ""
+        },
+        {
+          "title": "Inside the Bayer ‘Bee Care’ Campaign That Helped Kill US Environmental Laws",
+          "url": "https://www.truthdig.com/articles/inside-the-bayer-bee-care-campaign-that-helped-kill-u-s-environmental-laws/?utm_source=rss&utm_medium=rss&utm_campaign=inside-the-bayer-bee-care-campaign-that-helped-kill-u-s-environmental-laws",
+          "source": "Truthdig",
+          "ts": "Thu, 03 Dec 2026 15:55:34 +0000",
           "section": ""
         },
         {
@@ -390,13 +404,6 @@
           "source": "Public Trust Tracker",
           "ts": "2026-12-02T00:00:00Z",
           "section": "YOU LIVE IN A SHITHOLE COUNTRY"
-        },
-        {
-          "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
-          "source": "CDC Overdose Data",
-          "ts": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "section": "YOU LIVE IN A SHITHOLE COUNTRY"
         }
       ]
     },
@@ -404,7 +411,21 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Jensen Huang Senate grilling ‘just the start’, says Schumer, after Nvidia CEO accused of compromising US national security - live",
+          "title": "America is bad at building. Congress just made a risky bet to fix it.",
+          "url": "https://www.vox.com/future-perfect/513180/permitting-reform-bill-red-tape-clean-energy",
+          "source": "Vox",
+          "ts": "2026-12-03T17:25:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "Trump grants pardons and commutations to more than 60 people",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-pardons-commutations",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 03 Dec 2026 22:15:05 GMT",
+          "section": ""
+        },
+        {
+          "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
           "source": "US news | The Guardian",
           "ts": "Thu, 03 Dec 2026 22:07:15 GMT",
@@ -422,13 +443,6 @@
           "url": "https://www.theatlantic.com/ideas/2026/12/kushner-witkoff-ukraine-negotiations/689662/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-03T16:54:03-05:00",
-          "section": ""
-        },
-        {
-          "title": "Trump grants pardons and commutations to more than 60 people",
-          "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-pardons-commutations",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 03 Dec 2026 21:34:24 GMT",
           "section": ""
         },
         {
@@ -509,13 +523,6 @@
           "section": ""
         },
         {
-          "title": "The tech that can make family life better",
-          "url": "https://www.vox.com/life/512830/best-tech-gifts-families-kids-no-screen",
-          "source": "Vox",
-          "ts": "2026-12-03T07:00:00-05:00",
-          "section": ""
-        },
-        {
           "title": "Permission to Be Human",
           "url": "https://www.nationalreview.com/article/permission-to-be-human",
           "source": "National Review",
@@ -541,6 +548,13 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 03 Dec 2026 22:12:15 +0000",
+          "section": ""
+        },
         {
           "title": "US General Claims International Force Will Deploy to Gaza in 60 Days; Israel Continues Attacks",
           "url": "https://news.antiwar.com/2026/12/03/us-general-claims-international-force-will-deploy-to-gaza-in-60-days-israel-continues-attacks/?utm_source=rss&utm_medium=rss&utm_campaign=us-general-claims-international-force-will-deploy-to-gaza-in-60-days-israel-continues-attacks",
@@ -574,13 +588,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 03 Dec 2026 21:12:27 +0000",
-          "section": ""
-        },
-        {
-          "title": "Report finds illicit groups expanding their reach across Brazilian Amazon",
-          "url": "https://www.aljazeera.com/news/2026/12/3/report-finds-illicit-groups-expanding-their-reach-across-brazilian-amazon?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 03 Dec 2026 21:09:36 +0000",
           "section": ""
         },
         {
