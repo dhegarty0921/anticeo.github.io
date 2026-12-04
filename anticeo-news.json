@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T12:48:00.927449Z",
+  "generated_at": "2026-12-04T13:04:21.450885Z",
   "headline": {
-    "title": "Europe’s Right-Wing Wave Finally Washes Over Spain",
-    "url": "https://www.realclearpolitics.com/europe/links/europes-right-wing-wave-finally-washes-over-spain-2026-12-04"
+    "title": "EFF's Reflections from MozFest 2026",
+    "url": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026"
   },
   "sections": [
     {
@@ -357,13 +357,6 @@
           "source": "Middle East Research and Information Project",
           "ts": "Tue, 01 Dec 2026 13:00:00 GMT",
           "section": ""
-        },
-        {
-          "title": "The CEO running Ben & Jerry’s while its cofounder campaigns against the owner - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRElYdTZHaGR0MEVCZGZZNWx4V3F6QkNEY2ZFV3NDMnJsbGt2NWpWRVM2M3BLdFlrMm9GTEZUYzhSTkR0X0VDOEF1MEcxRzJEN0c1bDF5QzBYbWJUVVI5X1pYbDdwSkJOOG5vZWJUOXcxS2FmZkxIZEhMcG1oNzBjMllOMGtEMGxxeE5XNnJOMmNRV3lzVFRUWVhOLXF5LUE?oc=5",
-          "source": "Ben Cohen (Ben & Jerry's)",
-          "ts": "Tue, 01 Dec 2026 10:40:00 GMT",
-          "section": ""
         }
       ]
     },
@@ -404,10 +397,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "The Unstoppable Rise of Eating Alone",
+          "url": "https://www.theatlantic.com/family/2026/12/americans-eating-alone/689666/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-04T08:00:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "How to reconnect with a loved one after an estrangement",
+          "url": "https://www.vox.com/advice/512873/reconnect-loved-one-after-estrangement",
+          "source": "Vox",
+          "ts": "2026-12-04T08:00:00-05:00",
+          "section": ""
+        },
+        {
           "title": "Nvidia’s Huang warned ‘further investigation is warranted’ at Senate grilling – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Fri, 04 Dec 2026 12:32:23 GMT",
+          "ts": "Fri, 04 Dec 2026 12:50:07 GMT",
           "section": ""
         },
         {
@@ -460,13 +467,6 @@
           "section": ""
         },
         {
-          "title": "A better, cheaper power grid is yours for the taking",
-          "url": "https://www.vox.com/future-perfect/511719/community-solar-cheaper-electricity-neighbors",
-          "source": "Vox",
-          "ts": "2026-12-04T06:00:00-05:00",
-          "section": ""
-        },
-        {
           "title": "Ethiopian Christians Grapple with Persistent Attacks and Displacement",
           "url": "https://www.christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement/",
           "source": "Christianity Today",
@@ -481,17 +481,17 @@
           "section": ""
         },
         {
+          "title": "A better, cheaper power grid is yours for the taking",
+          "url": "https://www.vox.com/future-perfect/511719/community-solar-cheaper-electricity-neighbors",
+          "source": "Vox",
+          "ts": "2026-12-04T06:00:00-05:00",
+          "section": ""
+        },
+        {
           "title": "10 Questions to Deepen Your Quiet Time",
           "url": "https://www.christianitytoday.com/2026/12/10-questions-to-deepen-your-quiet-time/",
           "source": "Christianity Today",
           "ts": "Fri, 04 Dec 2026 11:00:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "I Was in Counterintelligence. The Nvidia Scandal Is a Nightmare.",
-          "url": "https://www.theatlantic.com/ideas/2026/12/we-wont-know-for-years-how-much-harm-jensen-huang-did/689650/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-04T06:00:00-05:00",
           "section": ""
         },
         {
@@ -528,19 +528,54 @@
           "source": "Vox",
           "ts": "2026-12-03T17:50:00-05:00",
           "section": ""
-        },
-        {
-          "title": "America is bad at building. Congress just made a risky bet to fix it.",
-          "url": "https://www.vox.com/future-perfect/513180/permitting-reform-bill-red-tape-clean-energy",
-          "source": "Vox",
-          "ts": "2026-12-03T17:25:00-05:00",
-          "section": ""
         }
       ]
     },
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Frozen dreams: Walt Disney myths and the science of cryonics",
+          "url": "https://www.dw.com/en/frozen-dreams-walt-disney-myths-and-the-science-of-cryonics/a-80121374?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-04T13:00:00Z",
+          "section": ""
+        },
+        {
+          "title": "UK and Norway Advance 13-Ship Type 26 ASW Fleet and AW101 Plans",
+          "url": "https://www.navalnews.com/naval-news/2026/12/uk-norway-type-26-asw-fleet-aw101-plans/",
+          "source": "Naval News",
+          "ts": "Fri, 04 Dec 2026 12:55:37 +0000",
+          "section": ""
+        },
+        {
+          "title": "Is Germany gearing up for a space war?",
+          "url": "https://www.dw.com/en/is-germany-gearing-up-for-a-space-war/a-80140290?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-04T12:51:00Z",
+          "section": ""
+        },
+        {
+          "title": "Germany's energy transition boosted by first electricity highway",
+          "url": "https://www.dw.com/en/germany-s-energy-transition-boosted-by-first-electricity-highway/a-80138835?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-04T12:43:00Z",
+          "section": ""
+        },
+        {
+          "title": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
+          "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 04 Dec 2026 12:38:40 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Cult We Never Signed Up For",
+          "url": "https://www.globalresearch.ca/cult-we-never-signed-up-for/5947523",
+          "source": "Global Research",
+          "ts": "Fri, 04 Dec 2026 12:34:25 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
+        },
         {
           "title": "Bodies of Syrian officers killed in Saudi Arabia return to Damascus",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss",
@@ -549,38 +584,17 @@
           "section": ""
         },
         {
-          "title": "Ukraine: Paris conference to raise pressure on Russia's 'shadow fleet'",
-          "url": "https://www.dw.com/en/ukraine-paris-conference-to-raise-pressure-on-russia-s-shadow-fleet/live-80140321?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-04T12:21:00Z",
-          "section": ""
-        },
-        {
-          "title": "Explosion at Russian nuclear research center kills 5 employees",
-          "url": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-04T12:17:00Z",
-          "section": ""
+          "title": "The Oldest Psyop: How the Ruling Class Engineered Faith to Govern Humanity",
+          "url": "https://www.globalresearch.ca/oldest-psyop-how-ruling-class-engineered-faith-govern-humanity/5947496",
+          "source": "Global Research",
+          "ts": "Fri, 04 Dec 2026 12:25:49 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "Maresca calls for VAR audio after Pro Ref admits Arsenal review error",
           "url": "https://www.aljazeera.com/sports/2026/12/4/maresca-calls-for-var-audio-after-pro-ref-admits-arsenal-review-error?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Fri, 04 Dec 2026 12:16:58 +0000",
-          "section": ""
-        },
-        {
-          "title": "Dutch FA condemns 3 players for racist remarks on old social media posts",
-          "url": "https://www.aljazeera.com/sports/2026/12/4/dutch-fa-condemns-three-players-for-racist-comments-on-old-social-media-pos?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 04 Dec 2026 12:15:52 +0000",
-          "section": ""
-        },
-        {
-          "title": "Indonesia: Over 60 killed in Papua region riots",
-          "url": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-04T11:11:00Z",
           "section": ""
         },
         {
@@ -610,27 +624,6 @@
           "source": "Global Research",
           "ts": "Fri, 04 Dec 2026 08:09:32 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "Bô Yin Râ: “Self-Realization”",
-          "url": "https://montanarcc.substack.com/p/self-realization-by-bo-yin-ra?utm_source=post-email-title&publication_id=1395434&post_id=227687886&utm_campaign=email-post-title&isFreemail=false&r=emrlc&triedRedirect=true&utm_medium=email",
-          "source": "Global Research",
-          "ts": "Fri, 04 Dec 2026 07:14:44 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "Bombshell Video: The “COVID Pandemic” Was the Result of Extensive Media Propaganda: “Nobody Is Safe, Be Afraid!”",
-          "url": "https://michelchossudovsky.substack.com/p/bombshell-video-covid-pandemic-result-extensive-media-propaganda",
-          "source": "Global Research",
-          "ts": "Fri, 04 Dec 2026 06:19:45 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "Desan to Build Royal Malaysian Navy Multi-Purpose Command Platform",
-          "url": "https://www.navalnews.com/naval-news/2026/12/desan-build-royal-malaysian-navy-multi-purpose-command-platform/",
-          "source": "Naval News",
-          "ts": "Fri, 04 Dec 2026 06:00:00 +0000",
-          "section": ""
         },
         {
           "title": "US Army Working To Establish Data-Sharing ‘Kill Web’ Across NATO’s Eastern Flank for Potential War With Russia",
@@ -778,6 +771,13 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "EFF's Reflections from MozFest 2026",
+          "url": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026",
+          "source": "Deeplinks",
+          "ts": "Fri, 04 Dec 2026 13:00:31 +0000",
+          "section": ""
+        },
+        {
           "title": "Socialist Down: Spanish Elections and the Global Far Right",
           "url": "https://theintercept.com/2026/12/04/spain-election-eu-right-immigration/",
           "source": "The Intercept",
@@ -874,13 +874,6 @@
           "source": "Just Security",
           "ts": "Thu, 03 Dec 2026 14:14:43 +0000",
           "section": ""
-        },
-        {
-          "title": "A New Tactic for Copyright Trolls Emerges",
-          "url": "https://www.eff.org/deeplinks/2026/12/new-tactic-copyright-trolls-emerges",
-          "source": "Deeplinks",
-          "ts": "Tue, 01 Dec 2026 20:39:48 +0000",
-          "section": ""
         }
       ]
     },
@@ -941,13 +934,6 @@
           "url": "https://mondoweiss.net/2026/12/trumps-board-of-peace-claims-gaza-plan-is-advancing-the-reality-on-the-ground-shows-otherwise/",
           "source": "Mondoweiss",
           "ts": "Wed, 02 Dec 2026 14:40:27 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Philly Day of Action: Not Another Dollar for the Iran War - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBPODJ6TnhPMl8tQ01WbnhRMzh0Q3c5TjRFWTJ4TTgweXk3Ry05a3d6M3NGb1o1cFZkcXhGUXpHQnpOcG9J?oc=5",
-          "source": "CODEPINK",
-          "ts": "Wed, 02 Dec 2026 00:05:17 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
