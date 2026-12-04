@@ -1,25 +1,39 @@
 {
-  "generated_at": "2026-12-04T01:04:11.180921Z",
+  "generated_at": "2026-12-04T01:37:33.848735Z",
   "headline": {
-    "title": "Decoding the NSA’s Cryptic Cryptography Press Release",
-    "url": "https://theintercept.com/2026/12/03/nsa-ai-cybersecurity-encryption/"
+    "title": "White House says Trump has issued 63 pardons and commutations",
+    "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
+          "title": "After U.S. Arrests Russian Journalist, Moscow Warns of Payback",
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Fri, 04 Dec 2026 01:04:24 +0000",
+          "section": ""
+        },
+        {
+          "title": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Fri, 04 Dec 2026 01:03:32 +0000",
+          "section": ""
+        },
+        {
+          "title": "Rare sea snake swims into Orange County waters thanks to El Niño conditions",
+          "url": "https://www.latimes.com/california/story/2026-12-03/rare-sea-snake-swims-into-orange-county-waters-thanks-to-el-nino-conditions",
+          "source": "California",
+          "ts": "Fri, 04 Dec 2026 01:03:06 GMT",
+          "section": ""
+        },
+        {
           "title": "A quake with a 4.0 magnitude struck near Manhattan Beach days after larger earthquake",
           "url": "https://thelalocal.org/news/4-0-quake-near-manhattan-beach/",
           "source": "LA Local",
           "ts": "Fri, 04 Dec 2026 00:13:26 +0000",
-          "section": ""
-        },
-        {
-          "title": "After U.S. Arrests Russian Journalist, Moscow Warns of Payback",
-          "url": "https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Fri, 04 Dec 2026 00:05:15 +0000",
           "section": ""
         },
         {
@@ -30,13 +44,6 @@
           "section": ""
         },
         {
-          "title": "Democrats’ 2028 Presidential Primary Has a Wild-Card State",
-          "url": "https://www.nytimes.com/2026/12/03/us/politics/new-hampshire-democratic-2028-primary-election.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 03 Dec 2026 23:56:06 +0000",
-          "section": ""
-        },
-        {
           "title": "There Is a Viable Path to Medicare For All",
           "url": "https://www.currentaffairs.org/news/there-is-a-viable-path-to-medicare-for-all",
           "source": "blog",
@@ -44,31 +51,10 @@
           "section": ""
         },
         {
-          "title": "Negotiations to avert shutdown hinge on pausing war against Iran",
-          "url": "https://www.washingtontimes.com/news/2026/dec/3/negotiations-avert-shutdown-hinge-pausing-war-iran/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Thu, 03 Dec 2026 18:15:37 -0500",
-          "section": ""
-        },
-        {
-          "title": "Illinois lawmakers pass bill that could lead to a new Chicago Bears stadium in the state",
-          "url": "https://www.washingtontimes.com/news/2026/dec/3/illinois-lawmakers-pass-bill-could-lead-new-chicago-bears-stadium/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Thu, 03 Dec 2026 18:08:39 -0500",
-          "section": ""
-        },
-        {
           "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
           "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Thu, 03 Dec 2026 23:02:31 GMT",
-          "section": ""
-        },
-        {
-          "title": "Supreme Court rejects religious challenge to school vaccine mandate",
-          "url": "https://www.washingtontimes.com/news/2026/dec/3/supreme-court-rejects-religious-challenge-school-vaccine-mandate/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Thu, 03 Dec 2026 18:01:24 -0500",
           "section": ""
         },
         {
@@ -118,6 +104,13 @@
           "url": "https://truthout.org/articles/doj-refuses-to-release-memo-justifying-trumps-400-million-jet-gifted-by-qatar/",
           "source": "Truthout",
           "ts": "Thu, 03 Dec 2026 21:43:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "Huang Claims He Wasn’t Aware Trump Had Tens of Millions Invested in Nvidia",
+          "url": "https://truthout.org/articles/huang-claims-he-wasnt-aware-trump-had-tens-of-millions-invested-in-nvidia/",
+          "source": "Truthout",
+          "ts": "Thu, 03 Dec 2026 21:30:39 +0000",
           "section": ""
         },
         {
@@ -240,6 +233,13 @@
           "section": ""
         },
         {
+          "title": "Inside the Bayer ‘Bee Care’ Campaign That Helped Kill US Environmental Laws",
+          "url": "https://www.truthdig.com/articles/inside-the-bayer-bee-care-campaign-that-helped-kill-u-s-environmental-laws/?utm_source=rss&utm_medium=rss&utm_campaign=inside-the-bayer-bee-care-campaign-that-helped-kill-u-s-environmental-laws",
+          "source": "Truthdig",
+          "ts": "Thu, 03 Dec 2026 15:55:34 +0000",
+          "section": ""
+        },
+        {
           "title": "Do AI Androids Dream of Electric Layoffs?",
           "url": "https://inthesetimes.com/article/ai-artificial-intelligence-jobs-labor-unions-layoffs",
           "source": "In These Times",
@@ -265,6 +265,20 @@
           "url": "https://www.propublica.org/article/sports-betting-draftkings-fanduel-addiction-profile",
           "source": "ProPublica",
           "ts": "Thu, 03 Dec 2026 10:00:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "I Said Putin and the Russian Elite Were Delusional.  Here Is the Proof., by Paul Craig Roberts",
+          "url": "https://www.unz.com/proberts/i-said-putin-and-the-russian-elite-were-delusional-here-is-the-proof/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 03 Dec 2026 05:20:18 +0000",
+          "section": ""
+        },
+        {
+          "title": "Ends, Not Means, by Kevin DeAnna",
+          "url": "https://www.unz.com/ghood/ends-not-means/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 03 Dec 2026 05:00:51 +0000",
           "section": ""
         },
         {
@@ -390,17 +404,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Fri, 04 Dec 2026 01:01:08 GMT",
+          "section": ""
+        },
+        {
+          "title": "More than 260 animals die at ranch in southern California amid flood waters",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
+          "source": "US news | The Guardian",
+          "ts": "Fri, 04 Dec 2026 00:52:57 GMT",
+          "section": ""
+        },
+        {
           "title": "What the AIDS Crisis Left Behind",
           "url": "https://www.theatlantic.com/newsletters/2026/12/what-the-aids-crisis-left-behind/689665/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-03T19:48:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Elizabeth Warren says Jensen Huang ‘lied to Congress’ and ‘that is a felony’ after senators grill Nvidia CEO – live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 04 Dec 2026 00:14:58 GMT",
           "section": ""
         },
         {
@@ -443,13 +464,6 @@
           "url": "https://www.theatlantic.com/newsletters/2026/12/jensen-huang-testimony-lessons-learmed/689664/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-03T17:37:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Rafter whose ill-fated LA storm trip prompted huge rescue detained by ICE",
-          "url": "https://www.theguardian.com/us-news/2026/dec/03/los-angeles-river-storm-influencer",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 03 Dec 2026 22:27:45 GMT",
           "section": ""
         },
         {
@@ -528,6 +542,20 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "White House says Trump has issued 63 pardons and commutations",
+          "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 04 Dec 2026 01:22:39 +0000",
+          "section": ""
+        },
+        {
+          "title": "Norway: Nobel Peace Prize chair set to be replaced",
+          "url": "https://www.dw.com/en/norway-nobel-peace-prize-chair-set-to-be-replaced/a-80137106?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-04T01:18:00Z",
+          "section": ""
+        },
+        {
           "title": "USS George Washington Heading Home After Combat Deployment To The Middle East",
           "url": "https://www.twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east",
           "source": "TWZ",
@@ -553,13 +581,6 @@
           "url": "https://www.twz.com/air/half-price-jassm-cruise-missile-that-can-be-ground-launched-unveiled",
           "source": "TWZ",
           "ts": "Thu, 03 Dec 2026 19:30:20 -0500",
-          "section": ""
-        },
-        {
-          "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 04 Dec 2026 00:00:00 +0000",
           "section": ""
         },
         {
@@ -619,13 +640,6 @@
           "section": ""
         },
         {
-          "title": "John Mearsheimer Receives Seventh Annual Quincy Award for Responsible Statecraft",
-          "url": "https://quincyinst.org/2026/12/03/john-mearsheimer-receives-seventh-annual-quincy-award-for-responsible-statecraft/",
-          "source": "Quincy Institute for Responsible Statecraft",
-          "ts": "Thu, 03 Dec 2026 20:58:15 +0000",
-          "section": ""
-        },
-        {
           "title": "Brazil Conducts First MANSUP-ER Anti-Ship Missile Launch",
           "url": "https://www.navalnews.com/naval-news/2026/12/brazil-conducts-first-mansup-er-anti-ship-missile-launch/",
           "source": "Naval News",
@@ -665,13 +679,6 @@
           "url": "https://www.dw.com/en/ai-to-create-and-destroy-millions-of-jobs-by-2032-says-wef/a-80133077?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-03T17:16:00Z",
-          "section": ""
-        },
-        {
-          "title": "Gaza's embattled population struck by rains, winds",
-          "url": "https://www.dw.com/en/gaza-s-embattled-population-struck-by-rains-winds/a-80134616?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-03T17:06:00Z",
           "section": ""
         },
         {
@@ -717,17 +724,17 @@
           "section": ""
         },
         {
+          "title": "The Inability to Confront Reality Means Nuclear War, by Paul Craig Roberts",
+          "url": "https://www.unz.com/proberts/the-inability-to-confront-reality-means-nuclear-war/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 03 Dec 2026 05:00:52 +0000",
+          "section": ""
+        },
+        {
           "title": "China’s recent space test adds to orbital weapon drumbeat",
           "url": "https://www.defenseone.com/threats/2026/12/chinas-recent-space-test-adds-orbital-weapon-drumbeat/417530/",
           "source": "Defense One - All Content",
           "ts": "Wed, 02 Dec 2026 20:44:46 -0500",
-          "section": ""
-        },
-        {
-          "title": "Stephen Kinzer’s Boiling Point Illuminates the Historical Pathway to Putin’s Invasion of Ukraine",
-          "url": "https://www.thenation.com/article/world/ukraine-war-origins-us-foreign-policy/",
-          "source": "Quincy Institute for Responsible Statecraft",
-          "ts": "Wed, 02 Dec 2026 21:24:00 +0000",
           "section": ""
         },
         {
@@ -742,13 +749,6 @@
           "url": "https://warontherocks.com/what-are-the-real-risks-of-a-dirty-bomb-attack/",
           "source": "War on the Rocks",
           "ts": "Wed, 02 Dec 2026 18:30:22 +0000",
-          "section": ""
-        },
-        {
-          "title": "Trump’s Iran Gamble Is About to Backfire Spectacularly",
-          "url": "https://quincyinst.org/2026/12/01/trumps-iran-gamble-is-about-to-backfire-spectacularly/",
-          "source": "Quincy Institute for Responsible Statecraft",
-          "ts": "Tue, 01 Dec 2026 17:43:00 +0000",
           "section": ""
         }
       ]
@@ -902,13 +902,6 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Solidarity and survival through date harvest in Gaza",
-          "url": "https://electronicintifada.net/content/solidarity-and-survival-through-date-harvest-gaza/51792",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 03 Dec 2026 16:01:05 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Twenty years of BDS: the challenge of turning solidarity into political action",
           "url": "https://mondoweiss.net/2026/12/twenty-years-of-bds-the-challenge-of-turning-solidarity-into-political-action/",
           "source": "Mondoweiss",
@@ -923,24 +916,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Imtithal’s story: “I pray that God stands by me”",
-          "url": "https://electronicintifada.net/content/imtithals-story-i-pray-god-stands-me/51787",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 02 Dec 2026 15:04:23 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Trump’s Board of Peace claims Gaza plan is advancing. The reality on the ground shows otherwise.",
           "url": "https://mondoweiss.net/2026/12/trumps-board-of-peace-claims-gaza-plan-is-advancing-the-reality-on-the-ground-shows-otherwise/",
           "source": "Mondoweiss",
           "ts": "Wed, 02 Dec 2026 14:40:27 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "How Israel lobby reached out to EU's Kaja Kallas despite \"blood libel\" accusation",
-          "url": "https://electronicintifada.net/blogs/david-cronin/how-israel-lobby-reached-out-eus-kaja-kallas-despite-blood-libel-accusation",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 02 Dec 2026 07:55:08 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
