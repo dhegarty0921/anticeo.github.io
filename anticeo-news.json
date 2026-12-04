@@ -1,13 +1,20 @@
 {
-  "generated_at": "2026-12-04T22:18:12.189246Z",
+  "generated_at": "2026-12-04T22:32:42.429087Z",
   "headline": {
-    "title": "Nobel laureates join Pope Leo’s call to make AI a tool for peace",
-    "url": "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/"
+    "title": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+    "url": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+          "url": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
+          "source": "ProPublica",
+          "ts": "Fri, 04 Dec 2026 22:25:00 +0000",
+          "section": ""
+        },
         {
           "title": "Trump’s Golf Course Backers Tell DC Residents to Find Another Park",
           "url": "https://www.motherjones.com/politics/2026/12/trump-east-potomac-golf-course-washington-dc-park-pga-renovation/",
@@ -177,6 +184,13 @@
           "section": ""
         },
         {
+          "title": "Man suspected of threatening Jewish organization had dozens of firearms in home, police say",
+          "url": "https://www.latimes.com/california/story/2026-12-04/man-suspected-of-threatening-jewish-organization-had-dozens-of-firearms-in-home-police-say",
+          "source": "California",
+          "ts": "Fri, 04 Dec 2026 17:13:55 GMT",
+          "section": ""
+        },
+        {
           "title": "Tiffany Haddish named grand marshal of Los Angeles Official Martin Luther King Day Parade",
           "url": "https://thelalocal.org/art-and-culture/tiffany-haddish-mlk-day-parade-grand-marshal/",
           "source": "LA Local",
@@ -209,6 +223,13 @@
           "url": "https://www.thepinknews.com/2026/12/04/robert-pattinson-custom-couches/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Fri, 04 Dec 2026 14:58:41 +0000",
+          "section": ""
+        },
+        {
+          "title": "Shop small this season: A guide to Eastside holiday markets",
+          "url": "https://thelalocal.org/art-and-culture/guide-to-eastside-holiday-markets/",
+          "source": "LA Local",
+          "ts": "Fri, 04 Dec 2026 13:30:00 +0000",
           "section": ""
         },
         {
@@ -324,13 +345,6 @@
           "section": ""
         },
         {
-          "title": "He Lost Everything Betting on Sports — Except for VIP Perks at DraftKings",
-          "url": "https://www.propublica.org/article/sports-betting-draftkings-fanduel-addiction-profile",
-          "source": "ProPublica",
-          "ts": "Thu, 03 Dec 2026 10:00:00 +0000",
-          "section": ""
-        },
-        {
           "title": "Can This Settlement Fix Alabama’s Prisons? Some Legal Experts Doubt It.",
           "url": "https://www.themarshallproject.org/2026/12/02/alabama-prison-court-settlement-justice",
           "source": "The Marshall Project",
@@ -363,13 +377,6 @@
           "url": "https://inthesetimes.com/article/police-cops-labor-union-hamilton-nolan-jacob-morrison-las-vegas",
           "source": "In These Times",
           "ts": "Wed, 02 Dec 2026 10:30:00 -0600",
-          "section": ""
-        },
-        {
-          "title": "Shackled and Filmed: Palestinian Prisoner Sent to Death Row Before Sentencing - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSXhRd1JHdTItRkxKVXNDMHVVWV9hRzZsdkxWZGwwYWhDUmp0NFRzaVFCMVFlOVNfOHpJLWlDcjRSQ1pObVU2amVJaTVZV2Vma1Atckx5NkNQaElUSHhBbi1wcXI0SU9SeDQtYk1lVlhQOFJkdEZ6eGgwR3NIYkdFV09Vd3lYSGhldlNvQnJMUjhWTmhPRkJDWlJDd1kyZndlXzJWanZnTE5QLU94ZG5vNmFB?oc=5",
-          "source": "via Google News",
-          "ts": "Wed, 02 Dec 2026 10:01:15 GMT",
           "section": ""
         },
         {
@@ -432,6 +439,27 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Ro Khanna’s Clumsy Campaigning",
+          "url": "https://www.theatlantic.com/newsletters/2026/12/ro-khanna-campaigning-democratic-voters/689687/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-04T17:21:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Fri, 04 Dec 2026 22:18:47 GMT",
+          "section": ""
+        },
+        {
+          "title": "Jensen Huang’s Security-Clearance Answers Don’t Make Sense",
+          "url": "https://www.theatlantic.com/national-security/2026/12/jensen-huang-security-clearance-nvidia/689684/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-04T17:18:46-05:00",
+          "section": ""
+        },
+        {
           "title": "Nobel laureates join Pope Leo’s call to make AI a tool for peace",
           "url": "https://religionnews.com/2026/12/04/nobel-laureates-join-pope-leo-call-ai-a-tool-for-peace/",
           "source": "RNS",
@@ -443,13 +471,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
           "source": "US news | The Guardian",
           "ts": "Fri, 04 Dec 2026 22:02:42 GMT",
-          "section": ""
-        },
-        {
-          "title": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 04 Dec 2026 21:54:28 GMT",
           "section": ""
         },
         {
@@ -474,24 +495,10 @@
           "section": ""
         },
         {
-          "title": "The Humiliation of Jensen Huang",
-          "url": "https://www.theatlantic.com/podcasts/2026/12/the-humiliation-of-jensen-huang/689670/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-04T16:06:00-05:00",
-          "section": ""
-        },
-        {
           "title": "Anti-mosque incidents more than doubled this year, Muslim rights group says",
           "url": "https://religionnews.com/2026/12/04/anti-mosque-incidents-more-than-doubled-this-year-muslim-rights-group-says/",
           "source": "RNS",
           "ts": "Fri, 04 Dec 2026 20:49:49 +0000",
-          "section": ""
-        },
-        {
-          "title": "Democrats and Republicans Can Agree on One Thing",
-          "url": "https://www.theatlantic.com/ideas/2026/12/jensen-huang-nvidia-hearing/689678/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-04T14:41:52-05:00",
           "section": ""
         },
         {
@@ -785,13 +792,6 @@
           "source": "Defense One - All Content",
           "ts": "Thu, 03 Dec 2026 05:03:38 -0500",
           "section": ""
-        },
-        {
-          "title": "Ansarallah Reports Israeli Drone Downing amid Intensifying Saudi Attacks - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOU1vV1Q5NG1falR6dU1vYkJfR295Y0lqbTRQRzlpTHd1RmRZbnF3TWJwZnZaUnFldGQzblB0Z0hkdWlhNjkzc1JuQm51VGctQ1MyZnUtdzVKYV9PZjUwWlM2UE02MUFiNHJJemtrcERWbVhZT2hCY1NSakJmRWVzVzVuQlVOajV0eVZ4dl9NWnBGbGFpVnI1akRmdFN3RGVKNjhBUmhSdXBfRWtK?oc=5",
-          "source": "via Google News",
-          "ts": "Wed, 02 Dec 2026 11:09:56 GMT",
-          "section": ""
         }
       ]
     },
@@ -977,20 +977,6 @@
           "source": "via Google News",
           "ts": "Wed, 02 Dec 2026 08:54:03 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Israel's High Court Strikes Down Netanyahu Government Boycott of Haaretz - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbzhaejlUM1JqeGNtZi1RcERSUWtoSmxXSl9sYkIxYndIcnZOa0R2MHNmbVNnY1B1Y1liSVdfR1RhQzN1N1ZrNXJsenJ3dzVPbkYzajN2VEFmQzZDQlF6U1pBWkZUcEFjblhGeXFycWc4Q2w3S2lHUFdTRF9RUHFvQkc0WnJ6WDJ1alR6RG9kVnRCVWNHT3BhLUVrWDZyQzJjRGh3eDV0a3BXSUZHd09oN2NDOVVOMzZCVTB0OGZyekRxQXVkMjZ4OXAyeHFYT0FybTEyaWlWNUE2YVNPLThRU2pwV0dZVUh1ZnFOME51T1Z0WE5mc2FZajZvbw?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Tue, 01 Dec 2026 13:41:00 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "British intel uses influencers to spread ‘unattributable’ propaganda, leaks reveal",
-          "url": "https://thegrayzone.com/2026/11/30/british-influencers-propaganda-leaks/",
-          "source": "The Grayzone",
-          "ts": "Mon, 30 Nov 2026 22:29:36 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         }
       ]
     },
@@ -1017,6 +1003,13 @@
           "source": "Documented",
           "ts": "Fri, 04 Dec 2026 11:00:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "ICE arrests and sightings across LA County, Nov. 25–Dec. 3",
+          "url": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
+          "source": "LA Public Press",
+          "ts": "Thu, 03 Dec 2026 22:41:45 +0000",
+          "section": ""
         },
         {
           "title": "How Five Newsrooms Investigated ICE’s Operation Metro Surge in Minnesota",
