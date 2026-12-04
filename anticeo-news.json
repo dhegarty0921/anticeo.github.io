@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-12-04T14:32:44.572215Z",
+  "generated_at": "2026-12-04T14:47:38.142494Z",
   "headline": {
-    "title": "I'm leaving California for Oklahoma, but I'll always love this golden state",
-    "url": "https://www.latimes.com/california/newsletter/2026-12-04/im-leaving-california-for-oklahoma-but-ill-always-love-this-golden-state"
+    "title": "America’s trust in its military at 8-year low, survey shows",
+    "url": "https://www.armytimes.com/news/your-army/2026/12/04/americas-trust-in-its-military-at-8-year-low-survey-shows/"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Fri, 04 Dec 2026 14:37:50 +0000",
+          "section": ""
+        },
+        {
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Fri, 04 Dec 2026 14:36:12 GMT",
+          "section": ""
+        },
         {
           "title": "I'm leaving California for Oklahoma, but I'll always love this golden state",
           "url": "https://www.latimes.com/california/newsletter/2026-12-04/im-leaving-california-for-oklahoma-but-ill-always-love-this-golden-state",
@@ -34,13 +48,6 @@
           "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Fri, 04 Dec 2026 14:14:39 +0000",
-          "section": ""
-        },
-        {
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Fri, 04 Dec 2026 14:12:33 GMT",
           "section": ""
         },
         {
@@ -139,13 +146,6 @@
           "url": "https://www.moonofalabama.org/2026/12/why-is-the-nyt-ignoring-successful-houthi-strikes.html",
           "source": "Moon of Alabama",
           "ts": "Fri, 04 Dec 2026 10:24:04 +0000",
-          "section": ""
-        },
-        {
-          "title": "Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms",
-          "url": "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Fri, 04 Dec 2026 10:04:00 +0000",
           "section": ""
         },
         {
@@ -411,10 +411,17 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "When City Planning Goes Too Far",
+          "url": "https://www.theatlantic.com/ideas/2026/12/urban-planning-cities-brasilia/689663/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-04T09:35:13-05:00",
+          "section": ""
+        },
+        {
           "title": "Nvidia’s Huang warned ‘further investigation is warranted’ at Senate grilling – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Fri, 04 Dec 2026 14:16:28 GMT",
+          "ts": "Fri, 04 Dec 2026 14:31:00 GMT",
           "section": ""
         },
         {
@@ -443,13 +450,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/04/jackie-kennedy-pink-suit-chanel-letters-auction",
           "source": "US news | The Guardian",
           "ts": "Fri, 04 Dec 2026 13:33:01 GMT",
-          "section": ""
-        },
-        {
-          "title": "The Smallest Coup in the World",
-          "url": "https://www.theatlantic.com/magazine/2027/01/patrick-braxton-newbern-alabama-mayor/689403/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-04T08:30:00-05:00",
           "section": ""
         },
         {
@@ -542,6 +542,20 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "America’s trust in its military at 8-year low, survey shows",
+          "url": "https://www.armytimes.com/news/your-army/2026/12/04/americas-trust-in-its-military-at-8-year-low-survey-shows/",
+          "source": "News - Army Times",
+          "ts": "Fri, 04 Dec 2026 14:44:18 +0000",
+          "section": ""
+        },
+        {
+          "title": "Sweden forms new government under Prime Minister Ulf Kristersson",
+          "url": "https://www.dw.com/en/sweden-forms-new-government-under-prime-minister-ulf-kristersson/a-80142310?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-04T14:43:00Z",
+          "section": ""
+        },
+        {
           "title": "Atheists sue Pentagon over religious affiliation changes",
           "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/04/atheists-sue-pentagon-over-religious-affiliation-changes/",
           "source": "News - Army Times",
@@ -588,13 +602,6 @@
           "url": "https://www.dw.com/en/chess-reinvents-itself-but-at-what-cost/a-80141613?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-04T13:10:00Z",
-          "section": ""
-        },
-        {
-          "title": "Looking at Afghanistan's failed 'Bonn Agreement' 25 years later",
-          "url": "https://www.dw.com/en/looking-at-afghanistan-s-failed-bonn-agreement-25-years-later/a-80141222?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-04T13:01:00Z",
           "section": ""
         },
         {
@@ -700,13 +707,6 @@
           "url": "https://quincyinst.org/2026/12/03/john-mearsheimer-receives-seventh-annual-quincy-award-for-responsible-statecraft/",
           "source": "Quincy Institute for Responsible Statecraft",
           "ts": "Thu, 03 Dec 2026 20:58:15 +0000",
-          "section": ""
-        },
-        {
-          "title": "US Army looks to transform commercial bulldozers for combat",
-          "url": "https://www.armytimes.com/news/your-army/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/",
-          "source": "News - Army Times",
-          "ts": "Thu, 03 Dec 2026 20:40:48 +0000",
           "section": ""
         },
         {
@@ -948,13 +948,6 @@
           "url": "https://mondoweiss.net/2026/12/trumps-board-of-peace-claims-gaza-plan-is-advancing-the-reality-on-the-ground-shows-otherwise/",
           "source": "Mondoweiss",
           "ts": "Wed, 02 Dec 2026 14:40:27 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Philly Day of Action: Not Another Dollar for the Iran War - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBPODJ6TnhPMl8tQ01WbnhRMzh0Q3c5TjRFWTJ4TTgweXk3Ry05a3d6M3NGb1o1cFZkcXhGUXpHQnpOcG9J?oc=5",
-          "source": "CODEPINK",
-          "ts": "Wed, 02 Dec 2026 00:05:17 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
