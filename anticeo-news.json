@@ -1,18 +1,32 @@
 {
-  "generated_at": "2026-12-04T19:32:46.030877Z",
+  "generated_at": "2026-12-04T19:48:23.827347Z",
   "headline": {
-    "title": "What do the political changes in the U.S. and Israel mean for Palestine and Iran?",
-    "url": "https://mondoweiss.net/2026/12/what-do-the-political-changes-in-the-u-s-and-israel-mean-for-palestine-and-iran/"
+    "title": "The Bipartisan Roasting of Jensen Huang",
+    "url": "https://www.theatlantic.com/ideas/2026/12/jensen-huang-nvidia-hearing/689678/?utm_source=feed"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
-          "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
-          "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+          "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Fri, 04 Dec 2026 19:27:01 +0000",
+          "ts": "Fri, 04 Dec 2026 19:40:41 +0000",
+          "section": ""
+        },
+        {
+          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Fri, 04 Dec 2026 19:36:32 GMT",
+          "section": ""
+        },
+        {
+          "title": "Democrats Keep Schumer and Jeffries, Showing the Clout of the Center",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Fri, 04 Dec 2026 19:30:52 +0000",
           "section": ""
         },
         {
@@ -47,7 +61,7 @@
           "title": "Naïve or Clueless? Jensen Huang’s Testimony Revealed Blind Spot on China",
           "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Fri, 04 Dec 2026 19:05:49 +0000",
+          "ts": "Fri, 04 Dec 2026 19:05:50 +0000",
           "section": ""
         },
         {
@@ -79,13 +93,6 @@
           "section": ""
         },
         {
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Fri, 04 Dec 2026 18:24:10 GMT",
-          "section": ""
-        },
-        {
           "title": "Small fires, major risk: Routine agricultural burns now threaten the world’s second-largest tropical rainforest",
           "url": "https://newsroom.ucla.edu/releases/congo-basin-rainforest-agricultural-fires",
           "source": "UCLA",
@@ -111,13 +118,6 @@
           "url": "https://newsroom.ucla.edu/releases/teresa-costantinidis-named-ucla-senior-vice-chancellor-finance-administration",
           "source": "UCLA",
           "ts": "Fri, 04 Dec 2026 18:00:00 GMT",
-          "section": ""
-        },
-        {
-          "title": "The Key Moment of Jensen Huang’s Hearing",
-          "url": "https://www.nytimes.com/video/us/politics/100000011323372/the-key-moment-of-jensen-huangs-hearing.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Fri, 04 Dec 2026 17:35:51 +0000",
           "section": ""
         },
         {
@@ -393,7 +393,7 @@
       "items": [
         {
           "title": "'Operation Dirty Pond' another black eye for L.A.'s 'corridor of corruption'",
-          "url": "https://www.latimes.com/california/story/2026-12-04/operation-dirty-pool-what-we-know",
+          "url": "https://www.latimes.com/california/story/2026-12-04/operation-dirty-pond-what-we-know",
           "source": "California",
           "ts": "Fri, 04 Dec 2026 18:02:10 GMT",
           "section": ""
@@ -425,6 +425,20 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "The Bipartisan Roasting of Jensen Huang",
+          "url": "https://www.theatlantic.com/ideas/2026/12/jensen-huang-nvidia-hearing/689678/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-04T14:41:52-05:00",
+          "section": ""
+        },
+        {
+          "title": "Federal judge issues order allowing Kennedy Center to close for two-year renovation project – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Fri, 04 Dec 2026 19:28:59 GMT",
+          "section": ""
+        },
+        {
           "title": "John Bolton sentenced to six months in prison for mishandling classified information",
           "url": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence",
           "source": "US news | The Guardian",
@@ -436,13 +450,6 @@
           "url": "https://www.theatlantic.com/newsletters/2026/12/books-briefing-reading-dating-singles/689679/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-04T14:15:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Federal judge issues order allowing Kennedy Center to close for two-year renovation project – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 04 Dec 2026 19:14:22 GMT",
           "section": ""
         },
         {
@@ -523,13 +530,6 @@
           "section": ""
         },
         {
-          "title": "A Nebula Close-Up",
-          "url": "https://www.theatlantic.com/photography/2026/12/day-4-2026-space-telescope-advent-calendar-nebula-close/689627/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-04T10:43:31-05:00",
-          "section": ""
-        },
-        {
           "title": "US Education Department scraps guidance documents for trans and intersex students",
           "url": "https://www.thepinknews.com/2026/12/04/education-department-trans-guidance-2026/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -563,24 +563,24 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Pakistani female squash star: ‘Turn your deafness into a strength’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 04 Dec 2026 19:34:49 +0000",
+          "section": ""
+        },
+        {
+          "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+          "url": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 04 Dec 2026 19:28:06 +0000",
+          "section": ""
+        },
+        {
           "title": "US judge says Kennedy Center can close in bump for Trump",
           "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Fri, 04 Dec 2026 18:53:21 +0000",
-          "section": ""
-        },
-        {
-          "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
-          "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 04 Dec 2026 18:47:22 +0000",
-          "section": ""
-        },
-        {
-          "title": "Democrats secure 260 seats in US House – the most in more than 30 years",
-          "url": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 04 Dec 2026 18:46:21 +0000",
           "section": ""
         },
         {
