@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T20:47:34.758842Z",
+  "generated_at": "2026-12-04T21:04:11.082006Z",
   "headline": {
-    "title": "Five Lebanese Soldiers Wounded, 13 Protesters Arrested on Hezbollah ‘Day of Rage’",
-    "url": "https://news.antiwar.com/2026/12/04/five-lebanese-soldiers-wounded-13-protesters-arrested-on-hezbollah-day-of-rage/?utm_source=rss&utm_medium=rss&utm_campaign=five-lebanese-soldiers-wounded-13-protesters-arrested-on-hezbollah-day-of-rage"
+    "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+    "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
   },
   "sections": [
     {
@@ -12,7 +12,21 @@
           "title": "US Supreme Court will not stop Fort Hood attacker's execution",
           "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "ts": "Fri, 04 Dec 2026 20:23:59 GMT",
+          "ts": "Fri, 04 Dec 2026 21:00:52 GMT",
+          "section": ""
+        },
+        {
+          "title": "‘Total Sleazebag’: Trump Gloats as Former Adviser Sentenced to Prison",
+          "url": "https://www.rollingstone.com/politics/politics-news/john-bolton-sentenced-six-months-prison-trump-gloats-1235670293/",
+          "source": "Politics News",
+          "ts": "Fri, 04 Dec 2026 20:53:39 +0000",
+          "section": ""
+        },
+        {
+          "title": "81 Percent of New Jersey Voters Support Giving Judges Final Say on Prosecuting Children as Adults",
+          "url": "https://www.hrw.org/news/2026/12/04/81-percent-of-new-jersey-voters-support-giving-judges-final-say-on-prosecuting",
+          "source": "Human Rights Watch News",
+          "ts": "Fri, 04 Dec 2026 15:39:02 -0500",
           "section": ""
         },
         {
@@ -149,13 +163,6 @@
           "section": ""
         },
         {
-          "title": "Man suspected of threatening Jewish organization had dozens of firearms in home, police say",
-          "url": "https://www.latimes.com/california/story/2026-12-04/man-suspected-of-threatening-jewish-organization-had-dozens-of-firearms-in-home-police-say",
-          "source": "California",
-          "ts": "Fri, 04 Dec 2026 17:13:55 GMT",
-          "section": ""
-        },
-        {
           "title": "Tiffany Haddish named grand marshal of Los Angeles Official Martin Luther King Day Parade",
           "url": "https://thelalocal.org/art-and-culture/tiffany-haddish-mlk-day-parade-grand-marshal/",
           "source": "LA Local",
@@ -195,13 +202,6 @@
           "url": "https://www.thepinknews.com/2026/12/04/robert-pattinson-custom-couches/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Fri, 04 Dec 2026 14:58:41 +0000",
-          "section": ""
-        },
-        {
-          "title": "Shop small this season: A guide to Eastside holiday markets",
-          "url": "https://thelalocal.org/art-and-culture/guide-to-eastside-holiday-markets/",
-          "source": "LA Local",
-          "ts": "Fri, 04 Dec 2026 13:30:00 +0000",
           "section": ""
         },
         {
@@ -272,13 +272,6 @@
           "url": "https://www.unz.com/kbarrett/salim-mansur-sadat-the-quran-and-jews-in-the-holy-land/",
           "source": "The Unz Review:",
           "ts": "Fri, 04 Dec 2026 05:00:34 +0000",
-          "section": ""
-        },
-        {
-          "title": "Cuba: New Crackdown on Journalists",
-          "url": "https://www.hrw.org/news/2026/12/04/cuba-new-crackdown-on-journalists",
-          "source": "Human Rights Watch News",
-          "ts": "Fri, 04 Dec 2026 00:00:00 -0500",
           "section": ""
         },
         {
@@ -380,13 +373,6 @@
           "section": ""
         },
         {
-          "title": "Democrats Double Down on Chuck Schumer",
-          "url": "https://www.rollingstone.com/politics/politics-news/chuck-schumer-elected-senate-majority-leader-1235663675/",
-          "source": "Politics News",
-          "ts": "Tue, 01 Dec 2026 15:50:17 +0000",
-          "section": ""
-        },
-        {
           "title": "Blinken Joins Teneo Days After It Registers to Represent the UAE",
           "url": "https://readsludge.com/2026/12/01/blinken-joins-teneo-days-after-it-registers-to-represent-the-uae/",
           "source": "Sludge",
@@ -446,10 +432,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "The Humiliation of Jensen Huang",
+          "url": "https://www.theatlantic.com/podcasts/2026/12/the-humiliation-of-jensen-huang/689670/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-04T16:00:00-05:00",
+          "section": ""
+        },
+        {
           "title": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Fri, 04 Dec 2026 20:25:55 GMT",
+          "ts": "Fri, 04 Dec 2026 20:54:36 GMT",
+          "section": ""
+        },
+        {
+          "title": "Anti-mosque incidents more than doubled this year, Muslim rights group says",
+          "url": "https://religionnews.com/2026/12/04/anti-mosque-incidents-more-than-doubled-this-year-muslim-rights-group-says/",
+          "source": "RNS",
+          "ts": "Fri, 04 Dec 2026 20:49:49 +0000",
           "section": ""
         },
         {
@@ -499,20 +499,6 @@
           "url": "https://religionnews.com/2026/12/04/signed-sealed-imprisoned-moroccan-activist-subject-of-motown-icons-new-song/",
           "source": "RNS",
           "ts": "Fri, 04 Dec 2026 17:52:32 +0000",
-          "section": ""
-        },
-        {
-          "title": "Congress Is Suddenly Remembering How to Do Its Job",
-          "url": "https://www.theatlantic.com/ideas/2026/12/nvidia-jensen-huang-congress/689675/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-04T12:45:48-05:00",
-          "section": ""
-        },
-        {
-          "title": "The Montgomery Bus Boycott started during Advent. Here’s why it matters.",
-          "url": "https://religionnews.com/2026/12/04/the-montgomery-bus-boycott-started-during-advent-heres-why-it-matters/",
-          "source": "RNS",
-          "ts": "Fri, 04 Dec 2026 17:33:04 +0000",
           "section": ""
         },
         {
@@ -591,6 +577,20 @@
           "section": ""
         },
         {
+          "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+          "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 04 Dec 2026 20:33:25 +0000",
+          "section": ""
+        },
+        {
+          "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+          "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 04 Dec 2026 20:29:29 +0000",
+          "section": ""
+        },
+        {
           "title": "North Korea’s First Nuclear Submarine In Final Stage Of Construction: South Korean Intel",
           "url": "https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
           "source": "TWZ",
@@ -598,10 +598,10 @@
           "section": ""
         },
         {
-          "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-          "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+          "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 04 Dec 2026 20:05:19 +0000",
+          "ts": "Fri, 04 Dec 2026 20:21:51 +0000",
           "section": ""
         },
         {
@@ -630,20 +630,6 @@
           "url": "https://www.dw.com/en/us-supreme-court-refuses-to-halt-nidal-hasan-s-firing-squad-execution/a-80125184?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-04T19:54:00Z",
-          "section": ""
-        },
-        {
-          "title": "Pakistani female squash star: ‘Turn your deafness into a strength’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 04 Dec 2026 19:34:49 +0000",
-          "section": ""
-        },
-        {
-          "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
-          "url": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 04 Dec 2026 19:28:06 +0000",
           "section": ""
         },
         {
@@ -812,6 +798,27 @@
     {
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
+        {
+          "title": "Ctrl-Alt-Speech: He Said, She Said, USAID",
+          "url": "https://www.techdirt.com/2026/12/04/ctrl-alt-speech-he-said-she-said-usaid/",
+          "source": "Techdirt",
+          "ts": "Fri, 04 Dec 2026 20:53:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "Encryption Is Having Its Y2K Moment. Except The Deadline Keeps Moving Up.",
+          "url": "https://www.techdirt.com/2026/12/04/encryption-is-having-its-y2k-moment-except-the-deadline-keeps-moving-up/",
+          "source": "Techdirt",
+          "ts": "Fri, 04 Dec 2026 18:53:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "Techdirt Podcast Episode 455: Post-Quantum DMs, Thanks To Open Protocols",
+          "url": "https://www.techdirt.com/2026/12/04/techdirt-podcast-episode-455-post-quantum-dms-thanks-to-open-protocols/",
+          "source": "Techdirt",
+          "ts": "Fri, 04 Dec 2026 17:25:00 +0000",
+          "section": ""
+        },
         {
           "title": "Palestinian man dies in Israeli prison; Democrats win 260th House seat; Pro-Hezbollah protests grow following weapons probe",
           "url": "https://www.dropsitenews.com/p/palestinian-death-israeli-prison-democrats-house-hezbollah-lebanon",
@@ -1010,13 +1017,6 @@
           "source": "Documented",
           "ts": "Fri, 04 Dec 2026 11:00:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "ICE arrests and sightings across LA County, Nov. 25–Dec. 3",
-          "url": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
-          "source": "LA Public Press",
-          "ts": "Thu, 03 Dec 2026 22:41:45 +0000",
-          "section": ""
         },
         {
           "title": "How Five Newsrooms Investigated ICE’s Operation Metro Surge in Minnesota",
