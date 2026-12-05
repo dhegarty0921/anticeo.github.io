@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:17:44.850075Z",
+  "generated_at": "2026-12-05T20:32:44.087675Z",
   "headline": {
     "title": "U.S. Army Executes Man By Firing Squad For the First Time in 80 Years",
     "url": "https://www.motherjones.com/politics/2026/12/nidal-hasan-execution-fort-hood/"
@@ -55,13 +55,6 @@
           "url": "https://www.latimes.com/california/story/2026-12-05/more-aftershocks-rattle-off-coast-of-manhattan-beach",
           "source": "California",
           "ts": "Sat, 05 Dec 2026 17:41:15 GMT",
-          "section": ""
-        },
-        {
-          "title": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
-          "url": "https://www.latimes.com/california/story/2026-12-05/la-me-john-wayne-airport-trump",
-          "source": "California",
-          "ts": "Sat, 05 Dec 2026 17:30:44 GMT",
           "section": ""
         },
         {
@@ -191,6 +184,13 @@
           "section": ""
         },
         {
+          "title": "81 Percent of New Jersey Voters Support Giving Judges Final Say on Prosecuting Children as Adults",
+          "url": "https://www.hrw.org/news/2026/12/04/81-percent-of-new-jersey-voters-support-giving-judges-final-say-on-prosecuting",
+          "source": "Human Rights Watch News",
+          "ts": "Fri, 04 Dec 2026 15:39:02 -0500",
+          "section": ""
+        },
+        {
           "title": "Can LA’s Dodger Stadium gondola be stopped?",
           "url": "https://lapublicpress.org/2026/12/la-dodger-stadium-gondola-vote-state-parks/",
           "source": "LA Public Press",
@@ -254,13 +254,6 @@
           "section": ""
         },
         {
-          "title": "The Rise and Fall of the Union Steward",
-          "url": "https://www.truthdig.com/articles/the-rise-and-fall-of-the-union-steward/?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-and-fall-of-the-union-steward",
-          "source": "Truthdig",
-          "ts": "Fri, 04 Dec 2026 16:12:34 +0000",
-          "section": ""
-        },
-        {
           "title": "Sex Lives of College Girls’ Gavin Leatherwood joins queer Netflix series Enigma Variations",
           "url": "https://www.thepinknews.com/2026/12/04/sex-lives-of-college-girls-gavin-leatherwood-joins-queer-netflix-series-enigma-variations/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -282,10 +275,24 @@
           "section": ""
         },
         {
+          "title": "Georgia: Financial Measures Misused to Silence Civil Society",
+          "url": "https://www.hrw.org/news/2026/12/04/georgia-financial-measures-misused-to-silence-civil-society",
+          "source": "Human Rights Watch News",
+          "ts": "Fri, 04 Dec 2026 05:26:53 -0500",
+          "section": ""
+        },
+        {
           "title": "Why Is The NYT Ignoring Successful Houthi Strikes?",
           "url": "https://www.moonofalabama.org/2026/12/why-is-the-nyt-ignoring-successful-houthi-strikes.html",
           "source": "Moon of Alabama",
           "ts": "Fri, 04 Dec 2026 10:24:04 +0000",
+          "section": ""
+        },
+        {
+          "title": "Lebanon: UN Peacekeeper Withdrawal Endangers Civilians",
+          "url": "https://www.hrw.org/news/2026/12/04/lebanon-un-peacekeeper-withdrawal-endangers-civilians",
+          "source": "Human Rights Watch News",
+          "ts": "Fri, 04 Dec 2026 01:00:00 -0500",
           "section": ""
         },
         {
@@ -556,6 +563,13 @@
           "section": ""
         },
         {
+          "title": "Is Iran’s influence weakening in Iraq?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 05 Dec 2026 20:06:41 +0000",
+          "section": ""
+        },
+        {
           "title": "Pakistan: Three foreign nationals killed in mine attack",
           "url": "https://www.dw.com/en/pakistan-three-foreign-nationals-killed-in-mine-attack/a-80147501?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -574,13 +588,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 05 Dec 2026 19:42:57 +0000",
-          "section": ""
-        },
-        {
-          "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 05 Dec 2026 19:40:40 +0000",
           "section": ""
         },
         {
@@ -1017,13 +1024,6 @@
           "source": "Documented",
           "ts": "Sat, 05 Dec 2026 00:01:43 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "ICE arrests and sightings across LA County, Nov. 25–Dec. 3",
-          "url": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
-          "source": "LA Public Press",
-          "ts": "Thu, 03 Dec 2026 22:41:45 +0000",
-          "section": ""
         }
       ]
     }
