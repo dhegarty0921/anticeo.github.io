@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T23:17:11.798802Z",
+  "generated_at": "2026-12-05T23:32:53.625046Z",
   "headline": {
-    "title": "China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship",
-    "url": "https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons"
+    "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
+    "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html"
   },
   "sections": [
     {
@@ -12,7 +12,7 @@
           "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
           "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Sat, 05 Dec 2026 23:05:57 +0000",
+          "ts": "Sat, 05 Dec 2026 23:22:33 +0000",
           "section": ""
         },
         {
@@ -27,13 +27,6 @@
           "url": "https://www.nytimes.com/2026/12/05/us/politics/military-investigating-friendly-fire-hormuz.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sat, 05 Dec 2026 21:45:44 +0000",
-          "section": ""
-        },
-        {
-          "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-          "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Sat, 05 Dec 2026 20:56:26 GMT",
           "section": ""
         },
         {
@@ -76,20 +69,6 @@
           "url": "https://truthout.org/articles/trump-linked-startup-just-got-35m-in-funding-despite-failing-basic-requirements/",
           "source": "Truthout",
           "ts": "Sat, 05 Dec 2026 18:02:20 +0000",
-          "section": ""
-        },
-        {
-          "title": "Trump Administration Revives Possibility of New Tax Cut for Wealthy Investors",
-          "url": "https://truthout.org/articles/trump-administration-revives-possibility-of-new-tax-cut-for-wealthy-investors/",
-          "source": "Truthout",
-          "ts": "Sat, 05 Dec 2026 17:57:17 +0000",
-          "section": ""
-        },
-        {
-          "title": "More aftershocks rattle off the coast of Manhattan Beach",
-          "url": "https://www.latimes.com/california/story/2026-12-05/more-aftershocks-rattle-off-coast-of-manhattan-beach",
-          "source": "California",
-          "ts": "Sat, 05 Dec 2026 17:41:15 GMT",
           "section": ""
         },
         {
@@ -167,6 +146,13 @@
           "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Sat, 05 Dec 2026 08:54:40 GMT",
+          "section": ""
+        },
+        {
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sat, 05 Dec 2026 03:44:06 GMT",
           "section": ""
         },
         {
@@ -272,13 +258,6 @@
           "url": "https://www.truthdig.com/articles/democrats-and-the-filibuster-kill-or-be-killed/?utm_source=rss&utm_medium=rss&utm_campaign=democrats-and-the-filibuster-kill-or-be-killed",
           "source": "Truthdig",
           "ts": "Fri, 04 Dec 2026 16:27:20 +0000",
-          "section": ""
-        },
-        {
-          "title": "The Rise and Fall of the Union Steward",
-          "url": "https://www.truthdig.com/articles/the-rise-and-fall-of-the-union-steward/?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-and-fall-of-the-union-steward",
-          "source": "Truthdig",
-          "ts": "Fri, 04 Dec 2026 16:12:34 +0000",
           "section": ""
         },
         {
@@ -668,6 +647,13 @@
           "section": ""
         },
         {
+          "title": "Dinheiro destinado à Ucrânia “desaparece” na Bélgica",
+          "url": "https://www.globalresearch.ca/dinheiro-destinado-a-ucrania-desaparece-na-belgica/5947645",
+          "source": "Global Research",
+          "ts": "Sat, 05 Dec 2026 17:46:23 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
+        },
+        {
           "title": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)",
           "url": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
           "source": "TWZ",
@@ -680,6 +666,20 @@
           "source": "Naval News",
           "ts": "Sat, 05 Dec 2026 09:37:16 +0000",
           "section": ""
+        },
+        {
+          "title": "Meloni estaria furiosa com Zelensky",
+          "url": "https://www.globalresearch.ca/meloni-estaria-furiosa-com-zelensky/5947638",
+          "source": "Global Research",
+          "ts": "Fri, 04 Dec 2026 23:37:09 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
+        },
+        {
+          "title": "Cidades industriais ucranianas estão se esvaziando",
+          "url": "https://www.globalresearch.ca/cidades-industriais-ucranianas-estao-se-esvaziando/5947636",
+          "source": "Global Research",
+          "ts": "Fri, 04 Dec 2026 23:32:40 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "DIU picks three companies for ‘Project Hydra,’ to connect Space Force ground systems",
@@ -799,6 +799,13 @@
           "section": ""
         },
         {
+          "title": "Timeline of Boat Strikes and Related Actions",
+          "url": "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions",
+          "source": "Just Security",
+          "ts": "Sat, 05 Dec 2026 12:00:50 +0000",
+          "section": ""
+        },
+        {
           "title": "Kushner’s Lawsuit Is Such B.S. That This Trumpy Judge Might Be His Only Hope",
           "url": "https://theintercept.com/2026/12/05/kushner-lawsuit-matthew-cole-trump-judge/",
           "source": "The Intercept",
@@ -852,13 +859,6 @@
           "url": "https://www.justsecurity.org/166829/russia-war-on-ukraine-already-failed/?utm_source=rss&utm_medium=rss&utm_campaign=russia-war-on-ukraine-already-failed",
           "source": "Just Security",
           "ts": "Fri, 04 Dec 2026 14:48:06 +0000",
-          "section": ""
-        },
-        {
-          "title": "Genocide by Preventing Births: A Legal First in the ICJ’s Myanmar Judgment",
-          "url": "https://www.justsecurity.org/166855/genocide-preventing-births-icj-myanmar/?utm_source=rss&utm_medium=rss&utm_campaign=genocide-preventing-births-icj-myanmar",
-          "source": "Just Security",
-          "ts": "Fri, 04 Dec 2026 14:16:24 +0000",
           "section": ""
         },
         {
@@ -1031,13 +1031,6 @@
           "source": "Documented",
           "ts": "Sat, 05 Dec 2026 00:01:43 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "ICE arrests and sightings across LA County, Nov. 25–Dec. 3",
-          "url": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
-          "source": "LA Public Press",
-          "ts": "Thu, 03 Dec 2026 22:41:45 +0000",
-          "section": ""
         }
       ]
     }
