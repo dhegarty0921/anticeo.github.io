@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T02:22:22.049544Z",
+  "generated_at": "2026-12-05T02:33:26.742963Z",
   "headline": {
-    "title": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
-    "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss"
+    "title": "Trump says US ambassador to UN, Mike Waltz, will take on new role – US politics live",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
   },
   "sections": [
     {
@@ -48,13 +48,6 @@
           "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sat, 05 Dec 2026 01:37:26 +0000",
-          "section": ""
-        },
-        {
-          "title": "Malibu shoreline closed after millions of gallons of sewage discharged",
-          "url": "https://www.latimes.com/california/story/2026-12-04/malibu-shoreline-beaches-closed-after-millions-of-gallons-of-sewage-discharged",
-          "source": "California",
-          "ts": "Sat, 05 Dec 2026 01:25:05 GMT",
           "section": ""
         },
         {
@@ -107,31 +100,10 @@
           "section": ""
         },
         {
-          "title": "Trump breaks ground on Arizona chip plant while pushing AI boom",
-          "url": "https://www.washingtontimes.com/news/2026/dec/4/trump-breaks-ground-arizona-chip-plant-pushing-ai-boom/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 04 Dec 2026 15:44:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "Jeffries wants constitutional amendment to reverse Supreme Court's Citizens United decision",
-          "url": "https://www.washingtontimes.com/news/2026/dec/4/hakeem-jeffries-wants-constitutional-amendment-reverse-supreme-courts/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 04 Dec 2026 15:40:04 -0500",
-          "section": ""
-        },
-        {
           "title": "81 Percent of New Jersey Voters Support Giving Judges Final Say on Prosecuting Children as Adults",
           "url": "https://www.hrw.org/news/2026/12/04/81-percent-of-new-jersey-voters-support-giving-judges-final-say-on-prosecuting",
           "source": "Human Rights Watch News",
           "ts": "Fri, 04 Dec 2026 15:39:02 -0500",
-          "section": ""
-        },
-        {
-          "title": "110 House members and 19 senators will not return to their seats in Congress next term",
-          "url": "https://www.washingtontimes.com/news/2026/dec/4/110-house-members-19-senators-wont-return-seats-congress-next-term/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 04 Dec 2026 15:18:25 -0500",
           "section": ""
         },
         {
@@ -212,13 +184,6 @@
           "section": ""
         },
         {
-          "title": "Vaccine Hesitancy Drops, But Remains High Due to GOP Anti-Vaxxers",
-          "url": "https://truthout.org/articles/vaccine-hesitancy-drops-but-remains-high-due-to-gop-anti-vaxxers/",
-          "source": "Truthout",
-          "ts": "Fri, 04 Dec 2026 18:30:52 +0000",
-          "section": ""
-        },
-        {
           "title": "New York City’s Sanctuary Laws Are Full of Loopholes. New Bills Aim to Close Them.",
           "url": "https://theappeal.org/new-york-citys-sanctuary-laws-are-full-of-loopholes-new-bills-aim-to-close-them/",
           "source": "The Appeal",
@@ -251,13 +216,6 @@
           "url": "https://www.truthdig.com/articles/democrats-and-the-filibuster-kill-or-be-killed/?utm_source=rss&utm_medium=rss&utm_campaign=democrats-and-the-filibuster-kill-or-be-killed",
           "source": "Truthdig",
           "ts": "Fri, 04 Dec 2026 16:27:20 +0000",
-          "section": ""
-        },
-        {
-          "title": "The Rise and Fall of the Union Steward",
-          "url": "https://www.truthdig.com/articles/the-rise-and-fall-of-the-union-steward/?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-and-fall-of-the-union-steward",
-          "source": "Truthdig",
-          "ts": "Fri, 04 Dec 2026 16:12:34 +0000",
           "section": ""
         },
         {
@@ -321,6 +279,27 @@
           "url": "https://www.hrw.org/news/2026/12/04/lebanon-un-peacekeeper-withdrawal-endangers-civilians",
           "source": "Human Rights Watch News",
           "ts": "Fri, 04 Dec 2026 01:00:00 -0500",
+          "section": ""
+        },
+        {
+          "title": "A Powerful Assault on the Covid Narrative, by Paul Craig Roberts",
+          "url": "https://www.unz.com/proberts/a-powerful-assault-on-the-covid-narrative/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 04 Dec 2026 05:00:50 +0000",
+          "section": ""
+        },
+        {
+          "title": "Dr. Witkoff and Mr. Rubio: The Jekyll and Hyde of Trump’s Russia Policy, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/dr-witkoff-and-mr-rubio-the-jekyll-and-hyde-of-trumps-russia-policy/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 04 Dec 2026 05:00:39 +0000",
+          "section": ""
+        },
+        {
+          "title": "Taxi, by Ted Rall",
+          "url": "https://www.unz.com/article/taxi/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 04 Dec 2026 05:00:38 +0000",
           "section": ""
         },
         {
@@ -463,7 +442,7 @@
           "title": "Trump says US ambassador to UN, Mike Waltz, will take on new role – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Sat, 05 Dec 2026 02:08:19 GMT",
+          "ts": "Sat, 05 Dec 2026 02:20:22 GMT",
           "section": ""
         },
         {
@@ -598,13 +577,6 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 05 Dec 2026 02:14:48 +0000",
-          "section": ""
-        },
-        {
           "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
           "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -631,6 +603,27 @@
           "source": "Deutsche Welle",
           "ts": "2026-12-04T23:59:00Z",
           "section": ""
+        },
+        {
+          "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+          "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 04 Dec 2026 23:47:16 +0000",
+          "section": ""
+        },
+        {
+          "title": "Meloni estaria furiosa com Zelensky",
+          "url": "https://www.globalresearch.ca/meloni-estaria-furiosa-com-zelensky/5947638",
+          "source": "Global Research",
+          "ts": "Fri, 04 Dec 2026 23:37:09 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
+        },
+        {
+          "title": "Cidades industriais ucranianas estão se esvaziando",
+          "url": "https://www.globalresearch.ca/cidades-industriais-ucranianas-estao-se-esvaziando/5947636",
+          "source": "Global Research",
+          "ts": "Fri, 04 Dec 2026 23:32:40 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "Meta bans 1.8M accounts tied to West Africa sextortion",
@@ -701,6 +694,13 @@
           "source": "News - Army Times",
           "ts": "Fri, 04 Dec 2026 17:25:27 +0000",
           "section": ""
+        },
+        {
+          "title": "Lab Tests Find Hidden Chemicals in Nearly All Personal-Care and Household Products Tested",
+          "url": "https://www.globalresearch.ca/lab-tests-find-hidden-chemicals-nearly-all-personal-care-household-products-tested/5947529",
+          "source": "Global Research",
+          "ts": "Fri, 04 Dec 2026 17:24:01 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet",
@@ -979,31 +979,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Israel bombs Gaza as winter rains flood families’ tents",
-          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/israel-bombs-gaza-winter-rains-flood-families-tents",
-          "source": "The Electronic Intifada",
-          "ts": "Fri, 04 Dec 2026 16:05:29 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "As winter storms batter Gaza, displaced families desperately improvise ways to survive the deadly rains",
           "url": "https://mondoweiss.net/2026/12/as-winter-storms-batter-gaza-displaced-families-desperately-improvise-ways-to-survive-the-deadly-rains/",
           "source": "Mondoweiss",
           "ts": "Fri, 04 Dec 2026 13:35:20 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Opinion | Israel killed two of my colleagues in Gaza. Where was the Board of Peace? - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOUDhKaTJUVXYtRzlucnEydVE5U2tRM0d0bHVtQUl6X2gxR2dLd18xTjExMk5sNTVUdUdUUWNMQ3R2bGR4RWg0S1kwZFNFZHhWMUZyQ3d3OThtOFNTU0RFRENRNXJ2cWtqOXBrM2pubnY1THd2amk5OEpjZ1c2WUQtaXhKOV85QmZPYTVIVmxBeW9rY2RBSWJoQjYxRnMwQWVQT0U4RTZMUGxIRmo1V3Z6dFpETVVSMVV0Q0RGYjBTcGlOakdldmtXZk5zLWNpZGJrVnVxYUo4d2tkdlg2UVBvNzZhVXk5ZUx2b3FPdVVtRE1HNGY2MXREMjdVUGRQcWpnZm5CdTVzcUNyd0E?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Thu, 03 Dec 2026 16:09:00 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Solidarity and survival through date harvest in Gaza",
-          "url": "https://electronicintifada.net/content/solidarity-and-survival-through-date-harvest-gaza/51792",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 03 Dec 2026 16:01:05 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -1014,10 +993,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Imtithal’s story: “I pray that God stands by me”",
-          "url": "https://electronicintifada.net/content/imtithals-story-i-pray-god-stands-me/51787",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 02 Dec 2026 15:04:23 +0000",
+          "title": "How Israel lobby reached out to EU’s Kaja Kallas despite “blood libel” accusation - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjJTOE1neWlhQ0VXXzUwd1hHSGFoSUJjNl8wSk1RbkVydklINmRwekkyMDRrb1laSHVpeU1BdHhWRllQdzBxTnpsQTRhVkZDVC1QY1BGRVJUa2wyWnVJTUhGMTg1MExIQ1V4Xy1JY2dwS3NZeVNhZlhnLV9mTVZtZ3dKelJMWFM0ak5Rbk9URDdzbEVvOXN5NWUzX2ZBTnZhcW54dGQxZXNpOHp6UHNHVTJCV20yMHRWMldhdXFxTUtHdnM?oc=5",
+          "source": "via Google News",
+          "ts": "Wed, 02 Dec 2026 08:54:03 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         }
       ]
