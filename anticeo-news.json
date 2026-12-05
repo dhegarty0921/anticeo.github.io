@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T00:55:25.552086Z",
+  "generated_at": "2026-12-05T01:04:16.865303Z",
   "headline": {
-    "title": "Protests outside Ronald Reagan presidential library as Trump arrives for speech in California – US politics live",
-    "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
+    "title": "纽约遭青少年围殴华裔厨师去世  社区怒吼寻求正义及安全",
+    "url": "https://documentedny.com/2026/12/04/%e7%ba%bd%e7%ba%a6%e9%81%ad%e9%9d%92%e5%b0%91%e5%b9%b4%e5%9b%b4%e6%ae%b4%e5%8d%8e%e8%a3%94%e5%8e%a8%e5%b8%88%e5%8e%bb%e4%b8%96-%e7%a4%be%e5%8c%ba%e6%80%92%e5%90%bc%e5%af%bb%e6%b1%82%e6%ad%a3/"
   },
   "sections": [
     {
@@ -86,10 +86,31 @@
           "section": ""
         },
         {
+          "title": "Trump breaks ground on Arizona chip plant while pushing AI boom",
+          "url": "https://www.washingtontimes.com/news/2026/dec/4/trump-breaks-ground-arizona-chip-plant-pushing-ai-boom/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 04 Dec 2026 15:44:00 -0500",
+          "section": ""
+        },
+        {
+          "title": "Jeffries wants constitutional amendment to reverse Supreme Court's Citizens United decision",
+          "url": "https://www.washingtontimes.com/news/2026/dec/4/hakeem-jeffries-wants-constitutional-amendment-reverse-supreme-courts/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 04 Dec 2026 15:40:04 -0500",
+          "section": ""
+        },
+        {
           "title": "81 Percent of New Jersey Voters Support Giving Judges Final Say on Prosecuting Children as Adults",
           "url": "https://www.hrw.org/news/2026/12/04/81-percent-of-new-jersey-voters-support-giving-judges-final-say-on-prosecuting",
           "source": "Human Rights Watch News",
           "ts": "Fri, 04 Dec 2026 15:39:02 -0500",
+          "section": ""
+        },
+        {
+          "title": "110 House members and 19 senators will not return to their seats in Congress next term",
+          "url": "https://www.washingtontimes.com/news/2026/dec/4/110-house-members-19-senators-wont-return-seats-congress-next-term/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 04 Dec 2026 15:18:25 -0500",
           "section": ""
         },
         {
@@ -177,6 +198,13 @@
           "section": ""
         },
         {
+          "title": "Vaccine Hesitancy Drops, But Remains High Due to GOP Anti-Vaxxers",
+          "url": "https://truthout.org/articles/vaccine-hesitancy-drops-but-remains-high-due-to-gop-anti-vaxxers/",
+          "source": "Truthout",
+          "ts": "Fri, 04 Dec 2026 18:30:52 +0000",
+          "section": ""
+        },
+        {
           "title": "Small fires, major risk: Routine agricultural burns now threaten the world’s second-largest tropical rainforest",
           "url": "https://newsroom.ucla.edu/releases/congo-basin-rainforest-agricultural-fires",
           "source": "UCLA",
@@ -216,6 +244,13 @@
           "url": "https://www.truthdig.com/articles/democrats-and-the-filibuster-kill-or-be-killed/?utm_source=rss&utm_medium=rss&utm_campaign=democrats-and-the-filibuster-kill-or-be-killed",
           "source": "Truthdig",
           "ts": "Fri, 04 Dec 2026 16:27:20 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Rise and Fall of the Union Steward",
+          "url": "https://www.truthdig.com/articles/the-rise-and-fall-of-the-union-steward/?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-and-fall-of-the-union-steward",
+          "source": "Truthdig",
+          "ts": "Fri, 04 Dec 2026 16:12:34 +0000",
           "section": ""
         },
         {
@@ -279,27 +314,6 @@
           "url": "https://www.hrw.org/news/2026/12/04/lebanon-un-peacekeeper-withdrawal-endangers-civilians",
           "source": "Human Rights Watch News",
           "ts": "Fri, 04 Dec 2026 01:00:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "A Powerful Assault on the Covid Narrative, by Paul Craig Roberts",
-          "url": "https://www.unz.com/proberts/a-powerful-assault-on-the-covid-narrative/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 04 Dec 2026 05:00:50 +0000",
-          "section": ""
-        },
-        {
-          "title": "Dr. Witkoff and Mr. Rubio: The Jekyll and Hyde of Trump’s Russia Policy, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/dr-witkoff-and-mr-rubio-the-jekyll-and-hyde-of-trumps-russia-policy/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 04 Dec 2026 05:00:39 +0000",
-          "section": ""
-        },
-        {
-          "title": "Salim Mansur: \"Sadat, the Quran, and Jews in the Holy Land\", by Kevin Barrett",
-          "url": "https://www.unz.com/kbarrett/salim-mansur-sadat-the-quran-and-jews-in-the-holy-land/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 04 Dec 2026 05:00:34 +0000",
           "section": ""
         },
         {
@@ -387,6 +401,13 @@
           "section": ""
         },
         {
+          "title": "Blinken Joins Teneo Days After It Registers to Represent the UAE",
+          "url": "https://readsludge.com/2026/12/01/blinken-joins-teneo-days-after-it-registers-to-represent-the-uae/",
+          "source": "Sludge",
+          "ts": "Tue, 01 Dec 2026 15:45:29 GMT",
+          "section": ""
+        },
+        {
           "title": "Support MERIP on Giving Tuesday",
           "url": "https://www.merip.org/2026/12/two-ways-to-support-merip-on-giving-tuesday/",
           "source": "Middle East Research and Information Project",
@@ -439,10 +460,10 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Protests outside Ronald Reagan presidential library as Trump arrives for speech in California – US politics live",
+          "title": "Trump says US ambassador to UN, Mike Waltz, will take on new role – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Sat, 05 Dec 2026 00:34:12 GMT",
+          "ts": "Sat, 05 Dec 2026 00:41:41 GMT",
           "section": ""
         },
         {
@@ -584,7 +605,7 @@
           "section": ""
         },
         {
-          "title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
+          "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 05 Dec 2026 00:00:00 +0000",
@@ -610,20 +631,6 @@
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Fri, 04 Dec 2026 23:45:38 +0000",
           "section": ""
-        },
-        {
-          "title": "Meloni estaria furiosa com Zelensky",
-          "url": "https://www.globalresearch.ca/meloni-estaria-furiosa-com-zelensky/5947638",
-          "source": "Global Research",
-          "ts": "Fri, 04 Dec 2026 23:37:09 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "Cidades industriais ucranianas estão se esvaziando",
-          "url": "https://www.globalresearch.ca/cidades-industriais-ucranianas-estao-se-esvaziando/5947636",
-          "source": "Global Research",
-          "ts": "Fri, 04 Dec 2026 23:32:40 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "Meta bans 1.8M accounts tied to West Africa sextortion",
@@ -694,13 +701,6 @@
           "source": "News - Army Times",
           "ts": "Fri, 04 Dec 2026 17:25:27 +0000",
           "section": ""
-        },
-        {
-          "title": "Lab Tests Find Hidden Chemicals in Nearly All Personal-Care and Household Products Tested",
-          "url": "https://www.globalresearch.ca/lab-tests-find-hidden-chemicals-nearly-all-personal-care-household-products-tested/5947529",
-          "source": "Global Research",
-          "ts": "Fri, 04 Dec 2026 17:24:01 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "France, UK, and 17 Partner Nations Pledge Stepped-Up Naval Boardings Against Russia’s Shadow Fleet",
@@ -965,10 +965,24 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "Israel bombs Gaza as winter rains flood families’ tents",
+          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/israel-bombs-gaza-winter-rains-flood-families-tents",
+          "source": "The Electronic Intifada",
+          "ts": "Fri, 04 Dec 2026 16:05:29 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "As winter storms batter Gaza, displaced families desperately improvise ways to survive the deadly rains",
           "url": "https://mondoweiss.net/2026/12/as-winter-storms-batter-gaza-displaced-families-desperately-improvise-ways-to-survive-the-deadly-rains/",
           "source": "Mondoweiss",
           "ts": "Fri, 04 Dec 2026 13:35:20 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Solidarity and survival through date harvest in Gaza",
+          "url": "https://electronicintifada.net/content/solidarity-and-survival-through-date-harvest-gaza/51792",
+          "source": "The Electronic Intifada",
+          "ts": "Thu, 03 Dec 2026 16:01:05 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -979,10 +993,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "How Israel lobby reached out to EU’s Kaja Kallas despite “blood libel” accusation - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjJTOE1neWlhQ0VXXzUwd1hHSGFoSUJjNl8wSk1RbkVydklINmRwekkyMDRrb1laSHVpeU1BdHhWRllQdzBxTnpsQTRhVkZDVC1QY1BGRVJUa2wyWnVJTUhGMTg1MExIQ1V4Xy1JY2dwS3NZeVNhZlhnLV9mTVZtZ3dKelJMWFM0ak5Rbk9URDdzbEVvOXN5NWUzX2ZBTnZhcW54dGQxZXNpOHp6UHNHVTJCV20yMHRWMldhdXFxTUtHdnM?oc=5",
-          "source": "via Google News",
-          "ts": "Wed, 02 Dec 2026 08:54:03 GMT",
+          "title": "Imtithal’s story: “I pray that God stands by me”",
+          "url": "https://electronicintifada.net/content/imtithals-story-i-pray-god-stands-me/51787",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 02 Dec 2026 15:04:23 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         }
       ]
@@ -990,6 +1004,13 @@
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
+        {
+          "title": "纽约遭青少年围殴华裔厨师去世  社区怒吼寻求正义及安全",
+          "url": "https://documentedny.com/2026/12/04/%e7%ba%bd%e7%ba%a6%e9%81%ad%e9%9d%92%e5%b0%91%e5%b9%b4%e5%9b%b4%e6%ae%b4%e5%8d%8e%e8%a3%94%e5%8e%a8%e5%b8%88%e5%8e%bb%e4%b8%96-%e7%a4%be%e5%8c%ba%e6%80%92%e5%90%bc%e5%af%bb%e6%b1%82%e6%ad%a3/",
+          "source": "Documented",
+          "ts": "Sat, 05 Dec 2026 01:01:06 +0000",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
         {
           "title": "Brooklyn Chef Jie Cai Liang Dies After Brutal Thanksgiving Eve Assault",
           "url": "https://documentedny.com/2026/12/04/jie-cai-jacky-liang-dies-brooklyn-subway-assault/",
@@ -1002,13 +1023,6 @@
           "url": "https://documentedny.com/2026/12/04/chinese-language-chinatown-jin-yu-killing-protest-safety-crime/",
           "source": "Documented",
           "ts": "Fri, 04 Dec 2026 15:22:02 +0000",
-          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "Immigration News Today: 200+ Immigrants on Hunger Strike in Detention",
-          "url": "https://documentedny.com/2026/12/04/immigrants-hunger-strike-detention/",
-          "source": "Documented",
-          "ts": "Fri, 04 Dec 2026 11:00:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         },
         {
