@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T19:32:58.160918Z",
+  "generated_at": "2026-12-05T19:47:38.616947Z",
   "headline": {
-    "title": "Nidal Hasan executed by firing squad at Fort Hood",
-    "url": "https://www.armytimes.com/news/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood/"
+    "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+    "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth"
   },
   "sections": [
     {
@@ -12,7 +12,7 @@
           "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
           "url": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Sat, 05 Dec 2026 19:26:22 +0000",
+          "ts": "Sat, 05 Dec 2026 19:31:32 +0000",
           "section": ""
         },
         {
@@ -44,24 +44,10 @@
           "section": ""
         },
         {
-          "title": "Trump Administration Revives Possibility of New Tax Cut for Wealthy Investors",
-          "url": "https://truthout.org/articles/trump-administration-revives-possibility-of-new-tax-cut-for-wealthy-investors/",
-          "source": "Truthout",
-          "ts": "Sat, 05 Dec 2026 17:57:17 +0000",
-          "section": ""
-        },
-        {
           "title": "More aftershocks rattle off the coast of Manhattan Beach",
           "url": "https://www.latimes.com/california/story/2026-12-05/more-aftershocks-rattle-off-coast-of-manhattan-beach",
           "source": "California",
           "ts": "Sat, 05 Dec 2026 17:41:15 GMT",
-          "section": ""
-        },
-        {
-          "title": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
-          "url": "https://www.latimes.com/california/story/2026-12-05/la-me-john-wayne-airport-trump",
-          "source": "California",
-          "ts": "Sat, 05 Dec 2026 17:30:44 GMT",
           "section": ""
         },
         {
@@ -76,13 +62,6 @@
           "url": "https://www.motherjones.com/politics/2026/12/trumps-new-press-secretary-once-leaked-yemen-airstrikes-to-a-journalist-by-accident/",
           "source": "Mother Jones",
           "ts": "Sat, 05 Dec 2026 16:41:27 +0000",
-          "section": ""
-        },
-        {
-          "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Sat, 05 Dec 2026 15:11:37 GMT",
           "section": ""
         },
         {
@@ -142,17 +121,24 @@
           "section": ""
         },
         {
-          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Sat, 05 Dec 2026 10:59:40 GMT",
-          "section": ""
-        },
-        {
           "title": "A Parent Raised Concerns About a Private School. His Son Wasn’t Allowed to Return.",
           "url": "https://www.propublica.org/article/private-school-enrollment-contracts-expulsions",
           "source": "ProPublica",
           "ts": "Sat, 05 Dec 2026 10:00:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+          "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sat, 05 Dec 2026 08:54:40 GMT",
+          "section": ""
+        },
+        {
+          "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sat, 05 Dec 2026 03:44:06 GMT",
           "section": ""
         },
         {
@@ -265,13 +251,6 @@
           "url": "https://www.truthdig.com/articles/democrats-and-the-filibuster-kill-or-be-killed/?utm_source=rss&utm_medium=rss&utm_campaign=democrats-and-the-filibuster-kill-or-be-killed",
           "source": "Truthdig",
           "ts": "Fri, 04 Dec 2026 16:27:20 +0000",
-          "section": ""
-        },
-        {
-          "title": "The Rise and Fall of the Union Steward",
-          "url": "https://www.truthdig.com/articles/the-rise-and-fall-of-the-union-steward/?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-and-fall-of-the-union-steward",
-          "source": "Truthdig",
-          "ts": "Fri, 04 Dec 2026 16:12:34 +0000",
           "section": ""
         },
         {
@@ -392,6 +371,20 @@
           "source": "In These Times",
           "ts": "Wed, 02 Dec 2026 10:30:00 -0600",
           "section": ""
+        },
+        {
+          "title": "Shackled and Filmed: Palestinian Prisoner Sent to Death Row Before Sentencing - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSXhRd1JHdTItRkxKVXNDMHVVWV9hRzZsdkxWZGwwYWhDUmp0NFRzaVFCMVFlOVNfOHpJLWlDcjRSQ1pObVU2amVJaTVZV2Vma1Atckx5NkNQaElUSHhBbi1wcXI0SU9SeDQtYk1lVlhQOFJkdEZ6eGgwR3NIYkdFV09Vd3lYSGhldlNvQnJMUjhWTmhPRkJDWlJDd1kyZndlXzJWanZnTE5QLU94ZG5vNmFB?oc=5",
+          "source": "via Google News",
+          "ts": "Wed, 02 Dec 2026 10:01:15 GMT",
+          "section": ""
+        },
+        {
+          "title": "Israeli Forces Raid Palestinian Towns after Settler Attacks on Churches - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE1rb2JpNXNiaXB5NHd2aHRETUx6Vmxndm5sMXhIanhhS2gwYWd2Y01ES0JoV0FYeW5OUFhjQ2xOaTVWdndQc3d3T25fRERKUGNPYlY5SjR1cW9sWUtGdVloWEN1R1ZndkhCQV9BWVdsVnRsa2pIZUdIT3pySzF1TFJLTGg2R2gxMDdmcU9WVUpYckRaaV9IRkpIdU9FTFVhc1JydTVRODEwZVE?oc=5",
+          "source": "via Google News",
+          "ts": "Wed, 02 Dec 2026 08:54:09 GMT",
+          "section": ""
         }
       ]
     },
@@ -432,24 +425,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 05 Dec 2026 19:32:56 GMT",
+          "section": ""
+        },
+        {
+          "title": "US executes Fort Hood shooter by military firing squad",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 05 Dec 2026 19:29:48 GMT",
+          "section": ""
+        },
+        {
           "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
           "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
           "source": "US news | The Guardian",
           "ts": "Sat, 05 Dec 2026 19:15:21 GMT",
-          "section": ""
-        },
-        {
-          "title": "Chicago man arrested in Michigan after allegedly activating sprinkler system on coast guard boat",
-          "url": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
-          "source": "US news | The Guardian",
-          "ts": "Sat, 05 Dec 2026 19:09:49 GMT",
-          "section": ""
-        },
-        {
-          "title": "Indiana reports state’s first measles-related death amid ongoing outbreak",
-          "url": "https://www.theguardian.com/us-news/2026/dec/05/indiana-first-measles-death-outbreak",
-          "source": "US news | The Guardian",
-          "ts": "Sat, 05 Dec 2026 18:58:52 GMT",
           "section": ""
         },
         {
@@ -584,6 +577,27 @@
           "section": ""
         },
         {
+          "title": "US executes Fort Hood gunman Nidal Hasan by firing squad",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 05 Dec 2026 19:24:53 +0000",
+          "section": ""
+        },
+        {
+          "title": "Nine killed in Baloch separatist attack on Pakistan mine",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 05 Dec 2026 19:17:39 +0000",
+          "section": ""
+        },
+        {
+          "title": "Massive fire engulfs two warehouses in St Louis",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 05 Dec 2026 19:06:12 +0000",
+          "section": ""
+        },
+        {
           "title": "Yemen: Saudi coalition launches operation against Houthis",
           "url": "https://www.dw.com/en/yemen-saudi-coalition-launches-operation-against-houthis/a-80150972?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -598,31 +612,17 @@
           "section": ""
         },
         {
+          "title": "Dinheiro destinado à Ucrânia “desaparece” na Bélgica",
+          "url": "https://www.globalresearch.ca/dinheiro-destinado-a-ucrania-desaparece-na-belgica/5947645",
+          "source": "Global Research",
+          "ts": "Sat, 05 Dec 2026 17:46:23 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
+        },
+        {
           "title": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)",
           "url": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
           "source": "TWZ",
           "ts": "Sat, 05 Dec 2026 12:20:04 -0500",
-          "section": ""
-        },
-        {
-          "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-          "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 05 Dec 2026 17:15:37 +0000",
-          "section": ""
-        },
-        {
-          "title": "Polls close in The Gambia as Adama Barrow seeks third term",
-          "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 05 Dec 2026 17:04:52 +0000",
-          "section": ""
-        },
-        {
-          "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
-          "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 05 Dec 2026 17:00:39 +0000",
           "section": ""
         },
         {
@@ -645,6 +645,20 @@
           "source": "Naval News",
           "ts": "Sat, 05 Dec 2026 09:37:16 +0000",
           "section": ""
+        },
+        {
+          "title": "Meloni estaria furiosa com Zelensky",
+          "url": "https://www.globalresearch.ca/meloni-estaria-furiosa-com-zelensky/5947638",
+          "source": "Global Research",
+          "ts": "Fri, 04 Dec 2026 23:37:09 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
+        },
+        {
+          "title": "Cidades industriais ucranianas estão se esvaziando",
+          "url": "https://www.globalresearch.ca/cidades-industriais-ucranianas-estao-se-esvaziando/5947636",
+          "source": "Global Research",
+          "ts": "Fri, 04 Dec 2026 23:32:40 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
@@ -763,6 +777,13 @@
           "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-270.html",
           "source": "Moon of Alabama",
           "ts": "Thu, 03 Dec 2026 13:44:34 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Searing of Consciousness: What Does Israel Really Want from Syria? - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzZJTUxBX0hVZ3JJQUFyMjhXd3RCS1V5SUFSYmxORkhnRUhSMkJTR0VGcHRDbkhZVEp3c21QMXBLZ2Jpdnk5VFlIdWstRkxUYzBDakdrOVJXc3dnUDI0ZWdkZUhBd1RyNDdmMTRWbXR0VHpQWWlmRjVnS0JrelgwRXRHMGNpUzNuQ3R5N3czWjZYUHRjM1ZUMWpFNHM4b1lfQ1M0TGZvRQ?oc=5",
+          "source": "via Google News",
+          "ts": "Thu, 03 Dec 2026 08:01:33 GMT",
           "section": ""
         }
       ]
@@ -1017,13 +1038,6 @@
           "source": "Documented",
           "ts": "Sat, 05 Dec 2026 00:01:43 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "ICE arrests and sightings across LA County, Nov. 25–Dec. 3",
-          "url": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
-          "source": "LA Public Press",
-          "ts": "Thu, 03 Dec 2026 22:41:45 +0000",
-          "section": ""
         }
       ]
     }
