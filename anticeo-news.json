@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T00:37:45.280517Z",
+  "generated_at": "2026-12-05T00:55:25.552086Z",
   "headline": {
-    "title": "US F-16 fighter jet goes down near Strait of Hormuz",
-    "url": "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-all-1573-rdf"
+    "title": "Protests outside Ronald Reagan presidential library as Trump arrives for speech in California – US politics live",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates"
   },
   "sections": [
     {
@@ -233,6 +233,13 @@
           "section": ""
         },
         {
+          "title": "Shop small this season: A guide to Eastside holiday markets",
+          "url": "https://thelalocal.org/art-and-culture/guide-to-eastside-holiday-markets/",
+          "source": "LA Local",
+          "ts": "Fri, 04 Dec 2026 13:30:00 +0000",
+          "section": ""
+        },
+        {
           "title": "Warren Buffett’s Climate Legacy: The Good, the Bad, and the Ugly",
           "url": "https://www.motherjones.com/politics/2026/12/warren-buffett-climate-legacy-death-berkshire-hathaway-portfolio-fossil-fuels-pollution-coal-oil-gas-insurance-renewables/",
           "source": "Mother Jones",
@@ -307,13 +314,6 @@
           "url": "https://www.aclu.org/news/free-speech/what-let-the-record-show-reveals-about-how-the-aclu-came-to-be",
           "source": "Posts | American Civil Liberties Union",
           "ts": "Thu, 03 Dec 2026 21:04:23 +0000",
-          "section": ""
-        },
-        {
-          "title": "Trump Exits Iran War – Europe Enters?",
-          "url": "https://www.youtube.com/watch?v=OBV2VMYaUZU",
-          "source": "Quincy Institute for Responsible Statecraft",
-          "ts": "Thu, 03 Dec 2026 20:42:00 +0000",
           "section": ""
         },
         {
@@ -406,6 +406,13 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "'Operation Dirty Pond' another black eye for L.A.'s 'corridor of corruption'",
+          "url": "https://www.latimes.com/california/story/2026-12-04/operation-dirty-pond-what-we-know",
+          "source": "California",
+          "ts": "Fri, 04 Dec 2026 18:02:10 GMT",
+          "section": ""
+        },
+        {
           "title": "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
           "url": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment",
           "source": "ProPublica",
@@ -435,7 +442,7 @@
           "title": "Protests outside Ronald Reagan presidential library as Trump arrives for speech in California – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Sat, 05 Dec 2026 00:22:43 GMT",
+          "ts": "Sat, 05 Dec 2026 00:34:12 GMT",
           "section": ""
         },
         {
@@ -724,13 +731,6 @@
           "section": ""
         },
         {
-          "title": "NATO-Russia Escalation – Threats of Nuclear War?",
-          "url": "https://www.youtube.com/watch?v=vne2TaxnZOM",
-          "source": "Quincy Institute for Responsible Statecraft",
-          "ts": "Fri, 04 Dec 2026 12:45:00 +0000",
-          "section": ""
-        },
-        {
           "title": "The Missing Evidence Behind Hegseth’s War College Reforms",
           "url": "https://warontherocks.com/the-missing-evidence-behind-hegseths-war-college-reforms/",
           "source": "War on the Rocks",
@@ -756,13 +756,6 @@
           "url": "https://news.antiwar.com/2026/12/03/us-general-claims-international-force-will-deploy-to-gaza-in-60-days-israel-continues-attacks/?utm_source=rss&utm_medium=rss&utm_campaign=us-general-claims-international-force-will-deploy-to-gaza-in-60-days-israel-continues-attacks",
           "source": "News From Antiwar.com",
           "ts": "Thu, 03 Dec 2026 21:51:26 +0000",
-          "section": ""
-        },
-        {
-          "title": "John Mearsheimer Receives Seventh Annual Quincy Award for Responsible Statecraft",
-          "url": "https://quincyinst.org/2026/12/03/john-mearsheimer-receives-seventh-annual-quincy-award-for-responsible-statecraft/",
-          "source": "Quincy Institute for Responsible Statecraft",
-          "ts": "Thu, 03 Dec 2026 20:58:15 +0000",
           "section": ""
         },
         {
@@ -1017,6 +1010,13 @@
           "source": "Documented",
           "ts": "Fri, 04 Dec 2026 11:00:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "ICE arrests and sightings across LA County, Nov. 25–Dec. 3",
+          "url": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
+          "source": "LA Public Press",
+          "ts": "Thu, 03 Dec 2026 22:41:45 +0000",
+          "section": ""
         },
         {
           "title": "How Five Newsrooms Investigated ICE’s Operation Metro Surge in Minnesota",
