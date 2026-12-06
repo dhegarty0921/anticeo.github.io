@@ -1,18 +1,25 @@
 {
-  "generated_at": "2026-12-06T12:04:41.389365Z",
+  "generated_at": "2026-12-06T12:21:51.653547Z",
   "headline": {
-    "title": "The Joy of Sharing Old Favorites With Loved Ones",
-    "url": "https://www.theatlantic.com/newsletters/2026/12/joy-sharing-old-favorites-with-loved-ones-culture-entertainment-recs/689683/?utm_source=feed"
+    "title": "Here’s the latest.",
+    "url": "https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
+          "title": "Here’s the latest.",
+          "url": "https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sun, 06 Dec 2026 12:05:16 +0000",
+          "section": ""
+        },
+        {
           "title": "Schumer Will Retire in 2028, Ending a Nearly Half-Century Run",
           "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Sun, 06 Dec 2026 11:56:56 +0000",
+          "ts": "Sun, 06 Dec 2026 11:56:57 +0000",
           "section": ""
         },
         {
@@ -37,15 +44,15 @@
           "section": ""
         },
         {
-          "title": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
-          "url": "https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near",
+          "title": "On this L.A. boulevard, a big change is coming. Bus riders will love it. Drivers will fume",
+          "url": "https://www.latimes.com/california/story/2026-12-06/noho-pasadena-rapid-bus-riders-drivers-eagle-rock",
           "source": "California",
           "ts": "Sun, 06 Dec 2026 11:00:00 GMT",
           "section": ""
         },
         {
-          "title": "On this L.A. boulevard, a big change is coming. Bus riders will love it. Drivers will fume",
-          "url": "https://www.latimes.com/california/story/2026-12-06/noho-pasadena-rapid-bus-riders-drivers-eagle-rock",
+          "title": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
+          "url": "https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near",
           "source": "California",
           "ts": "Sun, 06 Dec 2026 11:00:00 GMT",
           "section": ""
@@ -62,13 +69,6 @@
           "url": "https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sun, 06 Dec 2026 10:10:01 +0000",
-          "section": ""
-        },
-        {
-          "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
-          "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sun, 06 Dec 2026 10:00:19 +0000",
           "section": ""
         },
         {
@@ -198,13 +198,6 @@
           "section": ""
         },
         {
-          "title": "81 Percent of New Jersey Voters Support Giving Judges Final Say on Prosecuting Children as Adults",
-          "url": "https://www.hrw.org/news/2026/12/04/81-percent-of-new-jersey-voters-support-giving-judges-final-say-on-prosecuting",
-          "source": "Human Rights Watch News",
-          "ts": "Fri, 04 Dec 2026 15:39:02 -0500",
-          "section": ""
-        },
-        {
           "title": "Can LA’s Dodger Stadium gondola be stopped?",
           "url": "https://lapublicpress.org/2026/12/la-dodger-stadium-gondola-vote-state-parks/",
           "source": "LA Public Press",
@@ -289,24 +282,10 @@
           "section": ""
         },
         {
-          "title": "Georgia: Financial Measures Misused to Silence Civil Society",
-          "url": "https://www.hrw.org/news/2026/12/04/georgia-financial-measures-misused-to-silence-civil-society",
-          "source": "Human Rights Watch News",
-          "ts": "Fri, 04 Dec 2026 05:26:53 -0500",
-          "section": ""
-        },
-        {
           "title": "Why Is The NYT Ignoring Successful Houthi Strikes?",
           "url": "https://www.moonofalabama.org/2026/12/why-is-the-nyt-ignoring-successful-houthi-strikes.html",
           "source": "Moon of Alabama",
           "ts": "Fri, 04 Dec 2026 10:24:04 +0000",
-          "section": ""
-        },
-        {
-          "title": "Lebanon: UN Peacekeeper Withdrawal Endangers Civilians",
-          "url": "https://www.hrw.org/news/2026/12/04/lebanon-un-peacekeeper-withdrawal-endangers-civilians",
-          "source": "Human Rights Watch News",
-          "ts": "Fri, 04 Dec 2026 01:00:00 -0500",
           "section": ""
         },
         {
@@ -411,6 +390,20 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "The Anti-Gentrification Coffee Club wants Black Memphians to celebrate themselves",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/memphis-coffee-anti-gentrification",
+          "source": "US news | The Guardian",
+          "ts": "Sun, 06 Dec 2026 12:00:56 GMT",
+          "section": ""
+        },
+        {
+          "title": "Immigration authorities retaliate against hunger-striking detainees, families say",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/ice-detention-hunger-strike-alleged-retaliation",
+          "source": "US news | The Guardian",
+          "ts": "Sun, 06 Dec 2026 12:00:55 GMT",
+          "section": ""
+        },
+        {
           "title": "The Joy of Sharing Old Favorites With Loved Ones",
           "url": "https://www.theatlantic.com/newsletters/2026/12/joy-sharing-old-favorites-with-loved-ones-culture-entertainment-recs/689683/?utm_source=feed",
           "source": "The Atlantic",
@@ -439,13 +432,6 @@
           "section": ""
         },
         {
-          "title": "Former Alabama priest accused of preying on teen now evidently working for youth-mentoring non-profit",
-          "url": "https://www.theguardian.com/us-news/2026/dec/06/alabama-catholic-priest-sexual-abuse-allegations",
-          "source": "US news | The Guardian",
-          "ts": "Sun, 06 Dec 2026 11:00:53 GMT",
-          "section": ""
-        },
-        {
           "title": "Subpar Submarine Subversion",
           "url": "https://www.nationalreview.com/article/subpar-submarine-subversion",
           "source": "National Review",
@@ -464,13 +450,6 @@
           "url": "https://www.nationalreview.com/article/turkey-s-fantasy-sea-map-is-america-s-problem",
           "source": "National Review",
           "ts": "Sun, 06 Dec 2026 11:00:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "New York City activists rally against plan to raze and rebuild public housing",
-          "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
-          "source": "US news | The Guardian",
-          "ts": "Sun, 06 Dec 2026 00:43:28 GMT",
           "section": ""
         },
         {
@@ -556,24 +535,24 @@
           "section": ""
         },
         {
+          "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 06 Dec 2026 11:50:04 +0000",
+          "section": ""
+        },
+        {
+          "title": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
+          "url": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 06 Dec 2026 11:33:05 +0000",
+          "section": ""
+        },
+        {
           "title": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
           "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sun, 06 Dec 2026 10:52:20 +0000",
-          "section": ""
-        },
-        {
-          "title": "Premature births, deformities: The newborn victims of New Delhi’s toxic air",
-          "url": "https://www.aljazeera.com/news/2026/12/6/premature-births-deformities-the-newborn-victims-of-new-delhis-toxic-air?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 06 Dec 2026 10:30:54 +0000",
-          "section": ""
-        },
-        {
-          "title": "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
-          "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 06 Dec 2026 10:25:33 +0000",
           "section": ""
         },
         {
@@ -665,6 +644,13 @@
           "url": "https://www.navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier/",
           "source": "Naval News",
           "ts": "Sat, 05 Dec 2026 09:37:16 +0000",
+          "section": ""
+        },
+        {
+          "title": "Syrian Resistance Fighters Attack Israel as Damascus Focuses on Yemen - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYUV0UzQzcEZwdkJlTlRGVHhoZVFpUXdXM2xnaFo4RV9DXzVPMEQwNUNvR2hxdWlSQ2V4NFdNbG9mQWVMWGFiZXNqUnMtS0FmNnBvUnVDcF9pckJFRzlTY1JqSzZ4bmdPMjZZUDJEMjRZOEFjNUtDcDFVd3ZTLVJIX3JDY2NfS2t4MnZaTTdaTFdNLXJfZnJDUnNKTEVkY09mM0laZEVJdHM?oc=5",
+          "source": "via Google News",
+          "ts": "Sat, 05 Dec 2026 08:11:27 GMT",
           "section": ""
         },
         {
@@ -770,6 +756,13 @@
           "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-270.html",
           "source": "Moon of Alabama",
           "ts": "Thu, 03 Dec 2026 13:44:34 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Searing of Consciousness: What Does Israel Really Want from Syria? - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzZJTUxBX0hVZ3JJQUFyMjhXd3RCS1V5SUFSYmxORkhnRUhSMkJTR0VGcHRDbkhZVEp3c21QMXBLZ2Jpdnk5VFlIdWstRkxUYzBDakdrOVJXc3dnUDI0ZWdkZUhBd1RyNDdmMTRWbXR0VHpQWWlmRjVnS0JrelgwRXRHMGNpUzNuQ3R5N3czWjZYUHRjM1ZUMWpFNHM4b1lfQ1M0TGZvRQ?oc=5",
+          "source": "via Google News",
+          "ts": "Thu, 03 Dec 2026 08:01:33 GMT",
           "section": ""
         }
       ]
