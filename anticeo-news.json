@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:47:24.926642Z",
+  "generated_at": "2026-12-06T20:04:09.984848Z",
   "headline": {
     "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
     "url": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html"
@@ -12,7 +12,14 @@
           "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
           "url": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Sun, 06 Dec 2026 19:31:56 +0000",
+          "ts": "Sun, 06 Dec 2026 19:58:05 +0000",
+          "section": ""
+        },
+        {
+          "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sun, 06 Dec 2026 19:53:48 +0000",
           "section": ""
         },
         {
@@ -27,13 +34,6 @@
           "url": "https://news.antiwar.com/2026/12/06/israeli-helicopters-kill-six-men-in-southwest-syria/?utm_source=rss&utm_medium=rss&utm_campaign=israeli-helicopters-kill-six-men-in-southwest-syria",
           "source": "News From Antiwar.com",
           "ts": "Sun, 06 Dec 2026 18:35:18 +0000",
-          "section": ""
-        },
-        {
-          "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
-          "url": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sun, 06 Dec 2026 18:26:27 +0000",
           "section": ""
         },
         {
@@ -528,6 +528,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 06 Dec 2026 19:37:35 +0000",
+          "section": ""
+        },
+        {
           "title": "Schumer’s victory: The Establishment Strikes Back",
           "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -542,7 +549,7 @@
           "section": ""
         },
         {
-          "title": "Eisenkot secures agreement to form government in Israel",
+          "title": "Eisenkot secures agreement to form a government in Israel",
           "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sun, 06 Dec 2026 19:28:45 +0000",
@@ -553,13 +560,6 @@
           "url": "https://news.antiwar.com/2026/12/06/lebanese-pm-reports-over-80-wounded-in-hezbollah-protests-in-beirut/?utm_source=rss&utm_medium=rss&utm_campaign=lebanese-pm-reports-over-80-wounded-in-hezbollah-protests-in-beirut",
           "source": "News From Antiwar.com",
           "ts": "Sun, 06 Dec 2026 19:23:18 +0000",
-          "section": ""
-        },
-        {
-          "title": "Flash floods tear through villages in Indonesia’s Aceh",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 06 Dec 2026 18:48:24 +0000",
           "section": ""
         },
         {
