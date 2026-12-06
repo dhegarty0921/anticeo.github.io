@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:03:31.906050Z",
+  "generated_at": "2026-12-06T19:17:18.657149Z",
   "headline": {
     "title": "Flash floods tear through villages in Indonesia’s Aceh",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss"
@@ -114,13 +114,6 @@
           "section": ""
         },
         {
-          "title": "On this L.A. boulevard, a big change is coming. Bus riders will love it. Drivers will fume",
-          "url": "https://www.latimes.com/california/story/2026-12-06/noho-pasadena-rapid-bus-riders-drivers-eagle-rock",
-          "source": "California",
-          "ts": "Sun, 06 Dec 2026 11:00:00 GMT",
-          "section": ""
-        },
-        {
           "title": "Where Is the Scandal in the “Nvidia-Huang” Scandal?, by Paul Craig Roberts",
           "url": "https://www.unz.com/proberts/where-is-the-scandal-in-the-nvidia-huang-scandal/",
           "source": "The Unz Review:",
@@ -219,6 +212,13 @@
           "section": ""
         },
         {
+          "title": "81 Percent of New Jersey Voters Support Giving Judges Final Say on Prosecuting Children as Adults",
+          "url": "https://www.hrw.org/news/2026/12/04/81-percent-of-new-jersey-voters-support-giving-judges-final-say-on-prosecuting",
+          "source": "Human Rights Watch News",
+          "ts": "Fri, 04 Dec 2026 15:39:02 -0500",
+          "section": ""
+        },
+        {
           "title": "Can LA’s Dodger Stadium gondola be stopped?",
           "url": "https://lapublicpress.org/2026/12/la-dodger-stadium-gondola-vote-state-parks/",
           "source": "LA Public Press",
@@ -254,13 +254,6 @@
           "section": ""
         },
         {
-          "title": "The Pico Union Project, the nonprofit feeding the neighborhood, plans to relocate",
-          "url": "https://thelalocal.org/neighborhoods/pico-union/pico-union-project-relocate-nonprofit-december-2026/",
-          "source": "LA Local",
-          "ts": "Fri, 04 Dec 2026 18:00:00 +0000",
-          "section": ""
-        },
-        {
           "title": "The MLB Lockout Is About Profit, Not Fairness",
           "url": "https://www.truthdig.com/articles/the-mlb-lockout-is-about-profit-not-fairness/?utm_source=rss&utm_medium=rss&utm_campaign=the-mlb-lockout-is-about-profit-not-fairness",
           "source": "Truthdig",
@@ -293,6 +286,20 @@
           "url": "https://www.themarshallproject.org/2026/12/04/family-history-parchman-mississippi-death",
           "source": "The Marshall Project",
           "ts": "Fri, 04 Dec 2026 06:00:00 -0500",
+          "section": ""
+        },
+        {
+          "title": "Georgia: Financial Measures Misused to Silence Civil Society",
+          "url": "https://www.hrw.org/news/2026/12/04/georgia-financial-measures-misused-to-silence-civil-society",
+          "source": "Human Rights Watch News",
+          "ts": "Fri, 04 Dec 2026 05:26:53 -0500",
+          "section": ""
+        },
+        {
+          "title": "Lebanon: UN Peacekeeper Withdrawal Endangers Civilians",
+          "url": "https://www.hrw.org/news/2026/12/04/lebanon-un-peacekeeper-withdrawal-endangers-civilians",
+          "source": "Human Rights Watch News",
+          "ts": "Fri, 04 Dec 2026 01:00:00 -0500",
           "section": ""
         },
         {
@@ -989,13 +996,6 @@
           "source": "Documented",
           "ts": "Sat, 05 Dec 2026 00:01:43 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "ICE arrests and sightings across LA County, Nov. 25–Dec. 3",
-          "url": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
-          "source": "LA Public Press",
-          "ts": "Thu, 03 Dec 2026 22:41:45 +0000",
-          "section": ""
         }
       ]
     }
