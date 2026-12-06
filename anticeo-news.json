@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T17:17:05.785814Z",
+  "generated_at": "2026-12-06T17:32:45.391708Z",
   "headline": {
-    "title": "Fresh US amphibious group arrives in CENTCOM region amid Iran war",
-    "url": "https://www.middleeastmonitor.com/20261206-fresh-us-amphibious-group-arrives-in-centcom-region-amid-iran-war/"
+    "title": "Sudanese prime minister dismisses 3 Cabinet ministers",
+    "url": "https://www.middleeastmonitor.com/20261206-sudanese-prime-minister-dismisses-3-cabinet-ministers/"
   },
   "sections": [
     {
@@ -12,7 +12,14 @@
           "title": "Here’s the latest.",
           "url": "https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest",
           "source": "NYT > U.S. > Politics",
-          "ts": "Sun, 06 Dec 2026 17:07:21 +0000",
+          "ts": "Sun, 06 Dec 2026 17:16:14 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Hidden Cost of Getting Everything Right",
+          "url": "https://www.realclearpolitics.com/technology/links/the-hidden-cost-of-getting-everything-right-2026-12-06",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Sun, 06 Dec 2026 11:14:58 -0600",
           "section": ""
         },
         {
@@ -32,13 +39,6 @@
         {
           "title": "A Crime Is a Crime",
           "url": "https://www.realclearpolitics.com/crime/links/a-crime-is-a-crime-2026-12-06",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Sun, 06 Dec 2026 10:26:11 -0600",
-          "section": ""
-        },
-        {
-          "title": "America Can't Afford Amnesty for Illegal Immigration",
-          "url": "https://www.realclearpolitics.com/congress/links/america-cant-afford-amnesty-for-illegal-immigration-2026-12-06",
           "source": "RealClearPolitics - Homepage",
           "ts": "Sun, 06 Dec 2026 10:26:11 -0600",
           "section": ""
@@ -383,6 +383,13 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Chuck Schumer Sees The Writing on the Wall",
+          "url": "https://www.nationalreview.com/article/chuck-schumer-sees-the-writing-on-the-wall",
+          "source": "National Review",
+          "ts": "Sun, 06 Dec 2026 17:17:18 +0000",
+          "section": ""
+        },
+        {
           "title": "The Bookstore",
           "url": "https://www.theatlantic.com/magazine/2027/01/michael-collier-bookstore/689419/?utm_source=feed",
           "source": "The Atlantic",
@@ -460,13 +467,6 @@
           "section": ""
         },
         {
-          "title": "Turkey’s Fantasy Sea Map Is America’s Problem",
-          "url": "https://www.nationalreview.com/article/turkey-s-fantasy-sea-map-is-america-s-problem",
-          "source": "National Review",
-          "ts": "Sun, 06 Dec 2026 11:00:00 +0000",
-          "section": ""
-        },
-        {
           "title": "Jen Rubin on Democracy and America’s Future",
           "url": "https://religionnews.com/2026/12/05/jen-rubin-on-democracy-and-americas-future/",
           "source": "RNS",
@@ -521,7 +521,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "US Senator Chuck Schumer announces his retirement in 2029",
+          "title": "The execution of Nidal Hasan: A Reuters eyewitness account",
+          "url": "https://www.armytimes.com/news/2026/12/06/the-execution-of-nidal-hasan-a-reuters-eyewitness-account/",
+          "source": "News - Army Times",
+          "ts": "Sun, 06 Dec 2026 17:25:22 +0000",
+          "section": ""
+        },
+        {
+          "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
           "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sun, 06 Dec 2026 16:49:47 +0000",
@@ -686,13 +693,6 @@
           "url": "https://warontherocks.com/bridges-blockades-and-political-banishment/",
           "source": "War on the Rocks",
           "ts": "Fri, 04 Dec 2026 20:00:38 +0000",
-          "section": ""
-        },
-        {
-          "title": "Supreme Court won’t halt Fort Hood shooter’s execution",
-          "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/04/supreme-court-wont-halt-fort-hood-shooters-execution/",
-          "source": "News - Army Times",
-          "ts": "Fri, 04 Dec 2026 19:57:35 +0000",
           "section": ""
         },
         {
@@ -881,24 +881,24 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Sudanese prime minister dismisses 3 Cabinet ministers",
+          "url": "https://www.middleeastmonitor.com/20261206-sudanese-prime-minister-dismisses-3-cabinet-ministers/",
+          "source": "Middle East Monitor",
+          "ts": "Sun, 06 Dec 2026 17:32:02 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Can Middle Eastern energy contracts survive geopolitical fragmentation?",
+          "url": "https://www.middleeastmonitor.com/20261206-can-middle-eastern-energy-contracts-survive-geopolitical-fragmentation/",
+          "source": "Middle East Monitor",
+          "ts": "Sun, 06 Dec 2026 17:24:20 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Fresh US amphibious group arrives in CENTCOM region amid Iran war",
           "url": "https://www.middleeastmonitor.com/20261206-fresh-us-amphibious-group-arrives-in-centcom-region-amid-iran-war/",
           "source": "Middle East Monitor",
           "ts": "Sun, 06 Dec 2026 17:12:45 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Israel’s Eisenkot delays announcement on forming government until Sunday evening: Report",
-          "url": "https://www.middleeastmonitor.com/20261206-israels-eisenkot-delays-announcement-on-forming-government-until-sunday-evening-report/",
-          "source": "Middle East Monitor",
-          "ts": "Sun, 06 Dec 2026 17:07:13 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "US military probes possible friendly fire in F-16 crash near Strait of Hormuz",
-          "url": "https://www.middleeastmonitor.com/20261206-us-military-probes-possible-friendly-fire-in-f-16-crash-near-strait-of-hormuz/",
-          "source": "Middle East Monitor",
-          "ts": "Sun, 06 Dec 2026 17:01:33 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
