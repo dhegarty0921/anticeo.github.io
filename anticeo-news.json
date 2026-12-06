@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T02:23:13.887073Z",
+  "generated_at": "2026-12-06T02:33:41.418362Z",
   "headline": {
-    "title": "Human remains found after shark attack on surfer in Australia",
-    "url": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf"
+    "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+    "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss"
   },
   "sections": [
     {
@@ -13,6 +13,13 @@
           "url": "https://www.latimes.com/california/story/2026-12-05/roscoes-house-of-chicken-n-waffles-shutting-down-chain-announces",
           "source": "California",
           "ts": "Sun, 06 Dec 2026 01:22:34 GMT",
+          "section": ""
+        },
+        {
+          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sun, 06 Dec 2026 01:04:36 GMT",
           "section": ""
         },
         {
@@ -41,13 +48,6 @@
           "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sat, 05 Dec 2026 23:47:23 +0000",
-          "section": ""
-        },
-        {
-          "title": "Former L.A. County deputy sentenced to prison for sneaking heroin into jail in Pringles canisters",
-          "url": "https://www.latimes.com/california/story/2026-12-05/former-deputy-gets-9-years-for-hiding-heroin-in-pringles-cans",
-          "source": "California",
-          "ts": "Sat, 05 Dec 2026 20:40:40 GMT",
           "section": ""
         },
         {
@@ -111,13 +111,6 @@
           "url": "https://thelalocal.org/neighborhoods/long-beach/long-beach-fire-hydrant-thefts/",
           "source": "LA Local",
           "ts": "Sat, 05 Dec 2026 14:00:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-          "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Sat, 05 Dec 2026 12:57:42 GMT",
           "section": ""
         },
         {
@@ -198,6 +191,13 @@
           "section": ""
         },
         {
+          "title": "81 Percent of New Jersey Voters Support Giving Judges Final Say on Prosecuting Children as Adults",
+          "url": "https://www.hrw.org/news/2026/12/04/81-percent-of-new-jersey-voters-support-giving-judges-final-say-on-prosecuting",
+          "source": "Human Rights Watch News",
+          "ts": "Fri, 04 Dec 2026 15:39:02 -0500",
+          "section": ""
+        },
+        {
           "title": "Can LA’s Dodger Stadium gondola be stopped?",
           "url": "https://lapublicpress.org/2026/12/la-dodger-stadium-gondola-vote-state-parks/",
           "source": "LA Public Press",
@@ -261,13 +261,6 @@
           "section": ""
         },
         {
-          "title": "The Rise and Fall of the Union Steward",
-          "url": "https://www.truthdig.com/articles/the-rise-and-fall-of-the-union-steward/?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-and-fall-of-the-union-steward",
-          "source": "Truthdig",
-          "ts": "Fri, 04 Dec 2026 16:12:34 +0000",
-          "section": ""
-        },
-        {
           "title": "Sex Lives of College Girls’ Gavin Leatherwood joins queer Netflix series Enigma Variations",
           "url": "https://www.thepinknews.com/2026/12/04/sex-lives-of-college-girls-gavin-leatherwood-joins-queer-netflix-series-enigma-variations/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -289,10 +282,24 @@
           "section": ""
         },
         {
+          "title": "Georgia: Financial Measures Misused to Silence Civil Society",
+          "url": "https://www.hrw.org/news/2026/12/04/georgia-financial-measures-misused-to-silence-civil-society",
+          "source": "Human Rights Watch News",
+          "ts": "Fri, 04 Dec 2026 05:26:53 -0500",
+          "section": ""
+        },
+        {
           "title": "Why Is The NYT Ignoring Successful Houthi Strikes?",
           "url": "https://www.moonofalabama.org/2026/12/why-is-the-nyt-ignoring-successful-houthi-strikes.html",
           "source": "Moon of Alabama",
           "ts": "Fri, 04 Dec 2026 10:24:04 +0000",
+          "section": ""
+        },
+        {
+          "title": "Lebanon: UN Peacekeeper Withdrawal Endangers Civilians",
+          "url": "https://www.hrw.org/news/2026/12/04/lebanon-un-peacekeeper-withdrawal-endangers-civilians",
+          "source": "Human Rights Watch News",
+          "ts": "Fri, 04 Dec 2026 01:00:00 -0500",
           "section": ""
         },
         {
@@ -542,6 +549,20 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+          "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 06 Dec 2026 02:02:16 +0000",
+          "section": ""
+        },
+        {
+          "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 06 Dec 2026 02:00:38 +0000",
+          "section": ""
+        },
+        {
           "title": "Human remains found after shark attack on surfer in Australia",
           "url": "https://www.dw.com/en/human-remains-found-after-shark-attack-on-surfer-in-australia/a-80151431?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -553,20 +574,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sun, 06 Dec 2026 01:31:54 +0000",
-          "section": ""
-        },
-        {
-          "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-          "url": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 06 Dec 2026 01:04:55 +0000",
-          "section": ""
-        },
-        {
-          "title": "Cars swept away as floods devastate Portugal’s Azores",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 06 Dec 2026 00:21:19 +0000",
           "section": ""
         },
         {
@@ -1010,13 +1017,6 @@
           "source": "Documented",
           "ts": "Sat, 05 Dec 2026 00:01:43 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "ICE arrests and sightings across LA County, Nov. 25–Dec. 3",
-          "url": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
-          "source": "LA Public Press",
-          "ts": "Thu, 03 Dec 2026 22:41:45 +0000",
-          "section": ""
         }
       ]
     }
