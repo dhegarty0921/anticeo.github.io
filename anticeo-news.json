@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T09:32:58.427810Z",
+  "generated_at": "2026-12-06T09:47:32.146949Z",
   "headline": {
-    "title": "Israel’s involvement complicates efforts to resolve US-Iran nuclear dispute: Turkish foreign minister",
-    "url": "https://www.middleeastmonitor.com/20261206-israels-involvement-complicates-efforts-to-resolve-us-iran-nuclear-dispute-turkish-foreign-minister/"
+    "title": "Hundreds rally in Berlin in solidarity with Palestine",
+    "url": "https://www.middleeastmonitor.com/20261206-hundreds-rally-in-berlin-in-solidarity-with-palestine/"
   },
   "sections": [
     {
@@ -13,6 +13,13 @@
           "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sun, 06 Dec 2026 08:05:30 +0000",
+          "section": ""
+        },
+        {
+          "title": "Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch",
+          "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sun, 06 Dec 2026 07:57:37 GMT",
           "section": ""
         },
         {
@@ -27,13 +34,6 @@
           "url": "https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sun, 06 Dec 2026 02:41:51 +0000",
-          "section": ""
-        },
-        {
-          "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-          "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Sun, 06 Dec 2026 02:39:16 GMT",
           "section": ""
         },
         {
@@ -549,24 +549,31 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Search resumes for missing MH370 plane, families say",
+          "url": "https://www.dw.com/en/search-resumes-for-missing-mh370-plane-families-say/a-80151713?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-06T09:40:00Z",
+          "section": ""
+        },
+        {
+          "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
+          "url": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 06 Dec 2026 09:23:33 +0000",
+          "section": ""
+        },
+        {
+          "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
+          "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 06 Dec 2026 09:16:37 +0000",
+          "section": ""
+        },
+        {
           "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sun, 06 Dec 2026 09:03:59 +0000",
-          "section": ""
-        },
-        {
-          "title": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out",
-          "url": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 06 Dec 2026 08:28:15 +0000",
-          "section": ""
-        },
-        {
-          "title": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt",
-          "url": "https://www.aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 06 Dec 2026 08:14:56 +0000",
           "section": ""
         },
         {
@@ -588,13 +595,6 @@
           "url": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-06T06:10:00Z",
-          "section": ""
-        },
-        {
-          "title": "Barrow seeking third term in Gambia's presidential election",
-          "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-06T05:56:00Z",
           "section": ""
         },
         {
@@ -902,6 +902,20 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Hundreds rally in Berlin in solidarity with Palestine",
+          "url": "https://www.middleeastmonitor.com/20261206-hundreds-rally-in-berlin-in-solidarity-with-palestine/",
+          "source": "Middle East Monitor",
+          "ts": "Sun, 06 Dec 2026 09:45:24 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "R4 countries reaffirm support for regional mediation efforts by Pakistan, Qatar",
+          "url": "https://www.middleeastmonitor.com/20261206-r4-countries-reaffirm-support-for-regional-mediation-efforts-by-pakistan-qatar/",
+          "source": "Middle East Monitor",
+          "ts": "Sun, 06 Dec 2026 09:39:30 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Israel’s involvement complicates efforts to resolve US-Iran nuclear dispute: Turkish foreign minister",
           "url": "https://www.middleeastmonitor.com/20261206-israels-involvement-complicates-efforts-to-resolve-us-iran-nuclear-dispute-turkish-foreign-minister/",
           "source": "Middle East Monitor",
@@ -909,24 +923,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "4 killed in Israeli airstrike on residential building in Gaza",
-          "url": "https://www.middleeastmonitor.com/20261206-4-killed-in-israeli-airstrike-on-residential-building-in-gaza/",
-          "source": "Middle East Monitor",
-          "ts": "Sun, 06 Dec 2026 08:59:43 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Opinion | Take Gaza out of Israel's hands - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc0xnWlRCbG9POUlpeGl0YXRZZ2FXZnktYzhBQThZeG1oeGxyZmFyU0FramJ1NTFSZUN1bk9NazY0YTlHUm9aNnRTSl8wRnFfSGxVcHdpSkFMVzhCbkUtVHJ6YWJENFZIRmRkTjBJMmpHZHdKcldDbTlvZy13MktPM0lpcGhpeTFKaThmMkdoREZkY1NvMmd3SHJvN2labFRJU1JmRDFVLWdzTzFxbG44eGJza280SGppX096ek5NU015dC02VHRpRTE2NmRuemxyUzhJSg?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Sat, 05 Dec 2026 22:10:00 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Palestinian question remains at heart of Middle East instability, UN chief says",
-          "url": "https://www.middleeastmonitor.com/20261205-palestinian-question-remains-at-heart-of-middle-east-instability-un-chief-says/",
-          "source": "Middle East Monitor",
-          "ts": "Sat, 05 Dec 2026 18:42:59 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
