@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T07:18:35.591491Z",
+  "generated_at": "2026-12-07T07:35:06.975636Z",
   "headline": {
-    "title": "Hospital bosses given one month to draw up plans to end corridor care",
-    "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
+    "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss"
   },
   "sections": [
     {
@@ -48,6 +48,13 @@
           "url": "https://www.hrw.org/news/2026/12/07/sudan-uae-trained-instructed-colombian-and-rsf-fighters",
           "source": "Human Rights Watch News",
           "ts": "Mon, 07 Dec 2026 00:00:00 -0500",
+          "section": ""
+        },
+        {
+          "title": "Magnitude 3.2 aftershock rumbles off the South Bay coast",
+          "url": "https://www.latimes.com/california/story/2026-12-06/magnitude-3-2-aftershock-rumbles-off-south-bay-coast",
+          "source": "California",
+          "ts": "Mon, 07 Dec 2026 03:46:59 GMT",
           "section": ""
         },
         {
@@ -184,6 +191,13 @@
           "section": ""
         },
         {
+          "title": "Trump Administration Revives Possibility of New Tax Cut for Wealthy Investors",
+          "url": "https://truthout.org/articles/trump-administration-revives-possibility-of-new-tax-cut-for-wealthy-investors/",
+          "source": "Truthout",
+          "ts": "Sat, 05 Dec 2026 17:57:17 +0000",
+          "section": ""
+        },
+        {
           "title": "Malcolm Gladwell’s Controversy Shows Why Criminal Justice Data Choices Matter",
           "url": "https://www.themarshallproject.org/2026/12/05/number-data-police-los-angeles-crime",
           "source": "The Marshall Project",
@@ -286,6 +300,13 @@
           "url": "https://www.truthdig.com/articles/democrats-and-the-filibuster-kill-or-be-killed/?utm_source=rss&utm_medium=rss&utm_campaign=democrats-and-the-filibuster-kill-or-be-killed",
           "source": "Truthdig",
           "ts": "Fri, 04 Dec 2026 16:27:20 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Rise and Fall of the Union Steward",
+          "url": "https://www.truthdig.com/articles/the-rise-and-fall-of-the-union-steward/?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-and-fall-of-the-union-steward",
+          "source": "Truthdig",
+          "ts": "Fri, 04 Dec 2026 16:12:34 +0000",
           "section": ""
         },
         {
@@ -528,17 +549,24 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Gambia’s Barrow wins third term despite broken term-limit pledge",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 07 Dec 2026 07:09:40 +0000",
+          "section": ""
+        },
+        {
+          "title": "Nipah virus alert issued in southern India amid new infections",
+          "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 07 Dec 2026 07:06:04 +0000",
+          "section": ""
+        },
+        {
           "title": "The Democrats have a chance to rebuild US higher education",
           "url": "https://www.aljazeera.com/opinions/2026/12/7/the-democrats-have-a-chance-to-rebuild-us-higher-education?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Mon, 07 Dec 2026 06:38:16 +0000",
-          "section": ""
-        },
-        {
-          "title": "A force cannot peacekeep in Gaza without a peace to keep",
-          "url": "https://www.aljazeera.com/opinions/2026/12/7/a-force-cannot-peacekeep-in-gaza-without-a-peace-to-keep?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 07 Dec 2026 06:36:03 +0000",
           "section": ""
         },
         {
@@ -547,13 +575,6 @@
           "source": "Global Research",
           "ts": "Mon, 07 Dec 2026 06:30:38 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "Malaysia sends migrants back to war-torn Myanmar",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 07 Dec 2026 06:18:48 +0000",
-          "section": ""
         },
         {
           "title": "Leaked Macron and Burnham Call Reveals Plans to Keep Ukraine Fighting Until 2029",
@@ -1003,6 +1024,13 @@
           "source": "Documented",
           "ts": "Sat, 05 Dec 2026 00:01:43 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "ICE arrests and sightings across LA County, Nov. 25–Dec. 3",
+          "url": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
+          "source": "LA Public Press",
+          "ts": "Thu, 03 Dec 2026 22:41:45 +0000",
+          "section": ""
         }
       ]
     }
