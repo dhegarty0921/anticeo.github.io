@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:36:01.005951Z",
+  "generated_at": "2026-12-07T04:47:35.006890Z",
   "headline": {
     "title": "Massachusetts Town Wants You to Report 'Offensive Speech'",
     "url": "https://www.realclearpolitics.com/free-speech/links/massachusetts-town-wants-you-to-report-offensive-speech-2026-12-06"
@@ -111,6 +111,13 @@
           "url": "https://www.motherjones.com/politics/2026/12/chuck-schumer-will-retire-senate-in-2028/",
           "source": "Mother Jones",
           "ts": "Sun, 06 Dec 2026 17:53:43 +0000",
+          "section": ""
+        },
+        {
+          "title": "Gifts and memories can be made this holiday season at these L.A. Museum shops",
+          "url": "https://www.latimes.com/california/newsletter/2026-12-06/gifts-and-memories-can-be-made-at-these-la-museum-gift-shops",
+          "source": "California",
+          "ts": "Sun, 06 Dec 2026 14:30:00 GMT",
           "section": ""
         },
         {
@@ -226,13 +233,6 @@
           "section": ""
         },
         {
-          "title": "81 Percent of New Jersey Voters Support Giving Judges Final Say on Prosecuting Children as Adults",
-          "url": "https://www.hrw.org/news/2026/12/04/81-percent-of-new-jersey-voters-support-giving-judges-final-say-on-prosecuting",
-          "source": "Human Rights Watch News",
-          "ts": "Fri, 04 Dec 2026 15:39:02 -0500",
-          "section": ""
-        },
-        {
           "title": "Can LA’s Dodger Stadium gondola be stopped?",
           "url": "https://lapublicpress.org/2026/12/la-dodger-stadium-gondola-vote-state-parks/",
           "source": "LA Public Press",
@@ -282,6 +282,13 @@
           "section": ""
         },
         {
+          "title": "The Rise and Fall of the Union Steward",
+          "url": "https://www.truthdig.com/articles/the-rise-and-fall-of-the-union-steward/?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-and-fall-of-the-union-steward",
+          "source": "Truthdig",
+          "ts": "Fri, 04 Dec 2026 16:12:34 +0000",
+          "section": ""
+        },
+        {
           "title": "Sex Lives of College Girls’ Gavin Leatherwood joins queer Netflix series Enigma Variations",
           "url": "https://www.thepinknews.com/2026/12/04/sex-lives-of-college-girls-gavin-leatherwood-joins-queer-netflix-series-enigma-variations/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -300,20 +307,6 @@
           "url": "https://www.themarshallproject.org/2026/12/04/family-history-parchman-mississippi-death",
           "source": "The Marshall Project",
           "ts": "Fri, 04 Dec 2026 06:00:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "Georgia: Financial Measures Misused to Silence Civil Society",
-          "url": "https://www.hrw.org/news/2026/12/04/georgia-financial-measures-misused-to-silence-civil-society",
-          "source": "Human Rights Watch News",
-          "ts": "Fri, 04 Dec 2026 05:26:53 -0500",
-          "section": ""
-        },
-        {
-          "title": "Lebanon: UN Peacekeeper Withdrawal Endangers Civilians",
-          "url": "https://www.hrw.org/news/2026/12/04/lebanon-un-peacekeeper-withdrawal-endangers-civilians",
-          "source": "Human Rights Watch News",
-          "ts": "Fri, 04 Dec 2026 01:00:00 -0500",
           "section": ""
         },
         {
@@ -1003,6 +996,13 @@
           "source": "Documented",
           "ts": "Sat, 05 Dec 2026 00:01:43 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "ICE arrests and sightings across LA County, Nov. 25–Dec. 3",
+          "url": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
+          "source": "LA Public Press",
+          "ts": "Thu, 03 Dec 2026 22:41:45 +0000",
+          "section": ""
         }
       ]
     }
