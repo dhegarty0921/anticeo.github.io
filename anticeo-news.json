@@ -1,13 +1,20 @@
 {
-  "generated_at": "2026-12-07T22:04:07.515599Z",
+  "generated_at": "2026-12-07T22:17:41.767164Z",
   "headline": {
-    "title": "AIPAC-Linked Group Tried — and Failed — to Turn Black Voters Against El-Sayed",
-    "url": "https://truthout.org/articles/aipac-linked-group-tried-and-failed-to-turn-black-voters-against-el-sayed/"
+    "title": "TikTok settled with the feds — to fund Trump’s projects",
+    "url": "https://www.vox.com/politics/513531/trump-tiktok-ballroom-arch-dc-construction"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Why Americans Didn’t Condemn Luigi Mangione",
+          "url": "https://www.currentaffairs.org/news/why-americans-didnt-condemn-luigi-mangione",
+          "source": "blog",
+          "ts": "Mon, 07 Dec 2026 22:08:10 GMT",
+          "section": ""
+        },
         {
           "title": "Bronx Hospital Laid Off 12 Nurses to Replace Them With Outsourced AI Program",
           "url": "https://truthout.org/articles/bronx-hospital-laid-off-12-nurses-to-replace-them-with-outsourced-ai-program/",
@@ -16,7 +23,14 @@
           "section": ""
         },
         {
-          "title": "Trump Threatens to Halt Foreign Aid if the Government Shuts Down",
+          "title": "Haley Stevens, Democratic Outcast, Plans to Meet With Trump",
+          "url": "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Mon, 07 Dec 2026 22:00:34 +0000",
+          "section": ""
+        },
+        {
+          "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down",
           "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Mon, 07 Dec 2026 21:42:39 +0000",
@@ -69,13 +83,6 @@
           "url": "https://www.realclearpolitics.com/presidential/links/can-democrats-keep-their-new-map-2026-12-07",
           "source": "RealClearPolitics - Homepage",
           "ts": "Mon, 07 Dec 2026 14:51:57 -0600",
-          "section": ""
-        },
-        {
-          "title": "Key Lawmakers Agree on New Aviation Rules After 2025 Midair Collision",
-          "url": "https://www.nytimes.com/2026/12/07/us/politics/congress-air-safety-deal.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Mon, 07 Dec 2026 20:36:18 +0000",
           "section": ""
         },
         {
@@ -336,13 +343,6 @@
           "source": "The Marshall Project",
           "ts": "Fri, 04 Dec 2026 06:00:00 -0500",
           "section": ""
-        },
-        {
-          "title": "There Is a Viable Path to Medicare For All",
-          "url": "https://www.currentaffairs.org/news/there-is-a-viable-path-to-medicare-for-all",
-          "source": "blog",
-          "ts": "Thu, 03 Dec 2026 23:49:56 GMT",
-          "section": ""
         }
       ]
     },
@@ -383,17 +383,31 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Why is everything blue in the Hallmark Hanukkah movie?",
-          "url": "https://religionnews.com/2026/12/07/why-is-everything-blue-in-the-hallmark-hanukkah-movie/",
-          "source": "RNS",
-          "ts": "Mon, 07 Dec 2026 21:40:23 +0000",
+          "title": "TikTok settled with the feds — to fund Trump’s projects",
+          "url": "https://www.vox.com/politics/513531/trump-tiktok-ballroom-arch-dc-construction",
+          "source": "Vox",
+          "ts": "2026-12-07T17:15:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "The subway killing that shocked America",
+          "url": "https://www.vox.com/today-explained-newsletter/513154/jacky-liang-death",
+          "source": "Vox",
+          "ts": "2026-12-07T17:10:00-05:00",
           "section": ""
         },
         {
           "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Mon, 07 Dec 2026 21:40:10 GMT",
+          "ts": "Mon, 07 Dec 2026 22:03:59 GMT",
+          "section": ""
+        },
+        {
+          "title": "Why is everything blue in the Hallmark Hanukkah movie?",
+          "url": "https://religionnews.com/2026/12/07/why-is-everything-blue-in-the-hallmark-hanukkah-movie/",
+          "source": "RNS",
+          "ts": "Mon, 07 Dec 2026 21:40:23 +0000",
           "section": ""
         },
         {
@@ -474,13 +488,6 @@
           "section": ""
         },
         {
-          "title": "Should you avoid investing in AI — or get rich off it before AI takes your job?",
-          "url": "https://www.vox.com/advice/513407/ai-ethical-investing-stock-market-anthropic-nvidia",
-          "source": "Vox",
-          "ts": "2026-12-07T10:00:00-05:00",
-          "section": ""
-        },
-        {
           "title": "Review: ‘Fjord’",
           "url": "https://www.christianitytoday.com/2026/12/fjord-movie-review/",
           "source": "Christianity Today",
@@ -495,13 +502,6 @@
           "section": ""
         },
         {
-          "title": "Are floating homes the answer to rising seas? The Dutch are testing it out.",
-          "url": "https://www.vox.com/future-perfect/513314/floating-homes-netherlands-denmark-sea-level-rise-climate",
-          "source": "Vox",
-          "ts": "2026-12-07T06:00:00-05:00",
-          "section": ""
-        },
-        {
           "title": "Ethiopian Christians Grapple with Persistent Attacks and Displacement",
           "url": "https://www.christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement/",
           "source": "Christianity Today",
@@ -513,6 +513,20 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Lebanese army fires tear gas at Hezbollah supporters",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 07 Dec 2026 22:06:12 +0000",
+          "section": ""
+        },
+        {
+          "title": "Nvidia investor sues board for damage caused by rehiring Huang",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 07 Dec 2026 21:56:22 +0000",
+          "section": ""
+        },
         {
           "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
@@ -535,24 +549,10 @@
           "section": ""
         },
         {
-          "title": "Israeli cruise ship faces pro-Palestinian protests in Italy",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 07 Dec 2026 21:14:02 +0000",
-          "section": ""
-        },
-        {
           "title": "China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns",
           "url": "https://www.twz.com/news-features/chinas-confidence-it-can-take-taiwan-is-growing-top-u-s-commander-in-the-pacific-warns",
           "source": "TWZ",
           "ts": "Mon, 07 Dec 2026 16:13:17 -0500",
-          "section": ""
-        },
-        {
-          "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-          "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 07 Dec 2026 21:11:38 +0000",
           "section": ""
         },
         {
@@ -736,13 +736,6 @@
           "source": "Defense One - All Content",
           "ts": "Fri, 04 Dec 2026 13:35:00 -0500",
           "section": ""
-        },
-        {
-          "title": "Nvidia CEO says he never reported affair that raised Chinese spying concerns",
-          "url": "https://www.defenseone.com/business/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417561/",
-          "source": "Defense One - All Content",
-          "ts": "Thu, 03 Dec 2026 17:06:00 -0500",
-          "section": ""
         }
       ]
     },
@@ -776,6 +769,13 @@
           "source": "Ken Silva, Author at Headline USA",
           "ts": "Mon, 07 Dec 2026 20:39:35 +0000",
           "section": "PARA POLITICAL INTRIGUE"
+        },
+        {
+          "title": "Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds",
+          "url": "https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds",
+          "source": "Deeplinks",
+          "ts": "Mon, 07 Dec 2026 20:00:33 +0000",
+          "section": ""
         },
         {
           "title": "DOJ Dumps Minnesota ICE Protester Cases Ex-AG Pam Bondi Bragged About On Social Media",
@@ -848,6 +848,13 @@
           "section": ""
         },
         {
+          "title": "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless",
+          "url": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable",
+          "source": "Deeplinks",
+          "ts": "Mon, 07 Dec 2026 04:25:27 +0000",
+          "section": ""
+        },
+        {
           "title": "MAGA Fanatic With a “Messiah Complex”: The Pilot Who Invaded Cuba’s Airspace",
           "url": "https://www.dropsitenews.com/p/cuba-flight-leaflets-steven-mylrea",
           "source": "Drop Site News",
@@ -859,20 +866,6 @@
           "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
           "source": "Deeplinks",
           "ts": "Sat, 05 Dec 2026 00:04:57 +0000",
-          "section": ""
-        },
-        {
-          "title": "How EFF and Certbot Are Working to Protect Websites",
-          "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites",
-          "source": "Deeplinks",
-          "ts": "Fri, 04 Dec 2026 23:38:28 +0000",
-          "section": ""
-        },
-        {
-          "title": "EFF's Reflections from MozFest 2026",
-          "url": "https://www.eff.org/deeplinks/2026/12/effs-reflections-mozfest-2026",
-          "source": "Deeplinks",
-          "ts": "Fri, 04 Dec 2026 13:00:31 +0000",
           "section": ""
         }
       ]
