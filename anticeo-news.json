@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T15:04:03.596979Z",
+  "generated_at": "2026-12-07T15:18:46.885993Z",
   "headline": {
-    "title": "‘We’ve gone backward’: How Pete Hegseth is unraveling efforts to prevent military sexual assault",
-    "url": "https://www.armytimes.com/news/your-army/2026/12/07/weve-gone-backward-how-pete-hegseth-is-unraveling-efforts-to-prevent-military-sexual-assault/"
+    "title": "Congress’s Data Center Incoherence",
+    "url": "https://www.nationalreview.com/article/congress-s-data-center-incoherence"
   },
   "sections": [
     {
@@ -348,10 +348,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Congress’s Data Center Incoherence",
+          "url": "https://www.nationalreview.com/article/congress-s-data-center-incoherence",
+          "source": "National Review",
+          "ts": "Mon, 07 Dec 2026 15:12:44 +0000",
+          "section": ""
+        },
+        {
           "title": "Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Mon, 07 Dec 2026 14:39:57 GMT",
+          "ts": "Mon, 07 Dec 2026 15:03:53 GMT",
+          "section": ""
+        },
+        {
+          "title": "Should you avoid investing in AI — or get rich off it before AI takes your job?",
+          "url": "https://www.vox.com/advice/513407/ai-ethical-investing-stock-market-anthropic-nvidia",
+          "source": "Vox",
+          "ts": "2026-12-07T10:00:00-05:00",
           "section": ""
         },
         {
@@ -397,6 +411,13 @@
           "section": ""
         },
         {
+          "title": "Review: ‘Fjord’",
+          "url": "https://www.christianitytoday.com/2026/12/fjord-movie-review/",
+          "source": "Christianity Today",
+          "ts": "Mon, 07 Dec 2026 11:00:00 +0000",
+          "section": ""
+        },
+        {
           "title": "Making Room for the Inconvenient Child",
           "url": "https://www.nationalreview.com/article/making-room-for-the-inconvenient-child",
           "source": "National Review",
@@ -404,15 +425,15 @@
           "section": ""
         },
         {
-          "title": "The seas are rising. Here’s how our homes could rise with them.",
+          "title": "Are floating homes the answer to rising seas? The Dutch are testing it out.",
           "url": "https://www.vox.com/future-perfect/513314/floating-homes-netherlands-denmark-sea-level-rise-climate",
           "source": "Vox",
           "ts": "2026-12-07T06:00:00-05:00",
           "section": ""
         },
         {
-          "title": "Review: ‘Fjord’",
-          "url": "https://www.christianitytoday.com/2026/12/fjord-movie-review/",
+          "title": "An AI-Generated Tim Keller Voice Will Deliver His Sermons in 30 Languages",
+          "url": "https://www.christianitytoday.com/2026/12/tim-keller-sermons-translation-ai-global/",
           "source": "Christianity Today",
           "ts": "Mon, 07 Dec 2026 11:00:00 +0000",
           "section": ""
@@ -429,20 +450,6 @@
           "url": "https://www.vox.com/politics/513318/baaja-data-centers-permitting-congress",
           "source": "Vox",
           "ts": "2026-12-07T06:00:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "An AI-Generated Tim Keller Voice Will Deliver His Sermons in 30 Languages",
-          "url": "https://www.christianitytoday.com/2026/12/tim-keller-sermons-translation-ai-global/",
-          "source": "Christianity Today",
-          "ts": "Mon, 07 Dec 2026 11:00:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "How Republicans Could Reform Health Care",
-          "url": "https://www.nationalreview.com/article/how-republicans-could-reform-health-care",
-          "source": "National Review",
-          "ts": "Mon, 07 Dec 2026 11:00:00 +0000",
           "section": ""
         },
         {
@@ -467,13 +474,6 @@
           "section": ""
         },
         {
-          "title": "Why Chuck Schumer’s retirement matters",
-          "url": "https://www.vox.com/politics/513456/chuck-schumers-retirement-2028",
-          "source": "Vox",
-          "ts": "2026-12-06T12:40:00-05:00",
-          "section": ""
-        },
-        {
           "title": "Ethiopian Christians Grapple with Persistent Attacks and Displacement",
           "url": "https://www.christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement/",
           "source": "Christianity Today",
@@ -486,10 +486,38 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
+          "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 07 Dec 2026 15:05:55 +0000",
+          "section": ""
+        },
+        {
           "title": "‘We’ve gone backward’: How Pete Hegseth is unraveling efforts to prevent military sexual assault",
           "url": "https://www.armytimes.com/news/your-army/2026/12/07/weve-gone-backward-how-pete-hegseth-is-unraveling-efforts-to-prevent-military-sexual-assault/",
           "source": "News - Army Times",
           "ts": "Mon, 07 Dec 2026 15:00:57 +0000",
+          "section": ""
+        },
+        {
+          "title": "UNRWA hopes relationship with Israeli gov’t improves under Eisenkot",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/unrwa-hopes-relationship-with-israeli-govt-improves-under-eisenkot?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 07 Dec 2026 14:53:56 +0000",
+          "section": ""
+        },
+        {
+          "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Mon, 07 Dec 2026 14:50:49 GMT",
+          "section": ""
+        },
+        {
+          "title": "French billionaire Bollore slapped as he arrives at court for trial",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 07 Dec 2026 14:50:04 +0000",
           "section": ""
         },
         {
@@ -500,32 +528,11 @@
           "section": ""
         },
         {
-          "title": "Iranians fear renewed attacks despite Israel’s leadership change",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 07 Dec 2026 14:24:12 +0000",
-          "section": ""
-        },
-        {
-          "title": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/norway-fm-israeli-government-created-permissive-environment-for-gaza-war?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 07 Dec 2026 14:23:52 +0000",
-          "section": ""
-        },
-        {
           "title": "The “Black-Level” Cyberattack Psyop",
           "url": "https://www.globalresearch.ca/black-level-cyberattack-psyop/5947715",
           "source": "Global Research",
           "ts": "Mon, 07 Dec 2026 14:23:44 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "Qatar Red Crescent: ‘Time is not in our favour’ getting aid to Sudan",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatar-red-crescent-time-is-not-in-our-favour-getting-aid-to-sudan?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 07 Dec 2026 14:21:37 +0000",
-          "section": ""
         },
         {
           "title": "Russia and Africa: From Strategic Agreements to Concrete Projects",
@@ -574,13 +581,6 @@
           "url": "https://www.dw.com/en/taliban-crackdown-forces-afghan-women-into-informal-jobs/a-80159131?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-07T13:15:00Z",
-          "section": ""
-        },
-        {
-          "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-          "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Mon, 07 Dec 2026 13:10:26 GMT",
           "section": ""
         },
         {
@@ -729,6 +729,13 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "The Just Security Podcast: [R]evolution in the International Legal Order with International Law Chats",
+          "url": "https://www.justsecurity.org/167060/just-security-podcast-ilw-2026-abila/?utm_source=rss&utm_medium=rss&utm_campaign=just-security-podcast-ilw-2026-abila",
+          "source": "Just Security",
+          "ts": "Mon, 07 Dec 2026 15:08:13 +0000",
+          "section": ""
+        },
+        {
           "title": "If the U.N. Secretary-General Selection Stalls, What Options for the General Assembly?",
           "url": "https://www.justsecurity.org/167098/un-secretary-general-selection-stalls-options/?utm_source=rss&utm_medium=rss&utm_campaign=un-secretary-general-selection-stalls-options",
           "source": "Just Security",
@@ -740,13 +747,6 @@
           "url": "https://www.justsecurity.org/165365/genocide-after-myanmar-icj/?utm_source=rss&utm_medium=rss&utm_campaign=genocide-after-myanmar-icj",
           "source": "Just Security",
           "ts": "Mon, 07 Dec 2026 14:05:19 +0000",
-          "section": ""
-        },
-        {
-          "title": "Supreme Court Oral Argument Preview: DHS v DVD and Basic Procedural Fairness Prior to Third Country Removals",
-          "url": "https://www.justsecurity.org/167122/supreme-court-oral-arguments-dhs-v-dvd/?utm_source=rss&utm_medium=rss&utm_campaign=supreme-court-oral-arguments-dhs-v-dvd",
-          "source": "Just Security",
-          "ts": "Mon, 07 Dec 2026 13:49:40 +0000",
           "section": ""
         },
         {
