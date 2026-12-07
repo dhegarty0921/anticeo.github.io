@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T12:47:31.044514Z",
+  "generated_at": "2026-12-07T13:04:39.949204Z",
   "headline": {
-    "title": "What I Learned From Sen. Schumer",
-    "url": "https://www.realclearpolitics.com/congress/links/what-i-learned-from-sen-schumer-2026-12-07"
+    "title": "Saving the Worst Highway in New York City",
+    "url": "https://www.theatlantic.com/ideas/2026/12/bqe-highway-mamdani-nyc/689476/?utm_source=feed"
   },
   "sections": [
     {
@@ -362,17 +362,17 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 07 Dec 2026 12:32:18 GMT",
+          "title": "Saving the Worst Highway in New York City",
+          "url": "https://www.theatlantic.com/ideas/2026/12/bqe-highway-mamdani-nyc/689476/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-07T08:00:00-05:00",
           "section": ""
         },
         {
-          "title": "Palermo, Through the Eyes of “The Leopard”",
-          "url": "https://www.theatlantic.com/magazine/2027/01/writers-way-sicily-giuseppe-tomasi-di-lampedusa-travel/689404/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-07T07:30:00-05:00",
+          "title": "Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 07 Dec 2026 12:41:37 GMT",
           "section": ""
         },
         {
@@ -380,6 +380,13 @@
           "url": "https://www.motherjones.com/politics/2026/12/polls-showed-idahoans-backed-abortion-rights-then-the-mormon-church-weighed-in/",
           "source": "Mother Jones",
           "ts": "Mon, 07 Dec 2026 12:30:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "Palermo, Through the Eyes of “The Leopard”",
+          "url": "https://www.theatlantic.com/magazine/2027/01/writers-way-sicily-giuseppe-tomasi-di-lampedusa-travel/689404/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-07T07:30:00-05:00",
           "section": ""
         },
         {
@@ -411,13 +418,6 @@
           "section": ""
         },
         {
-          "title": "The seas are rising. Here’s how our homes could rise with them.",
-          "url": "https://www.vox.com/future-perfect/513314/floating-homes-netherlands-denmark-sea-level-rise-climate",
-          "source": "Vox",
-          "ts": "2026-12-07T06:00:00-05:00",
-          "section": ""
-        },
-        {
           "title": "Review: ‘Fjord’",
           "url": "https://www.christianitytoday.com/2026/12/fjord-movie-review/",
           "source": "Christianity Today",
@@ -432,13 +432,6 @@
           "section": ""
         },
         {
-          "title": "Did Congress just give a handout to data centers?",
-          "url": "https://www.vox.com/politics/513318/baaja-data-centers-permitting-congress",
-          "source": "Vox",
-          "ts": "2026-12-07T06:00:00-05:00",
-          "section": ""
-        },
-        {
           "title": "An AI-Generated Tim Keller Voice Will Deliver His Sermons in 30 Languages",
           "url": "https://www.christianitytoday.com/2026/12/tim-keller-sermons-translation-ai-global/",
           "source": "Christianity Today",
@@ -450,13 +443,6 @@
           "url": "https://www.nationalreview.com/article/how-republicans-could-reform-health-care",
           "source": "National Review",
           "ts": "Mon, 07 Dec 2026 11:00:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "Everyone Needs a Wife",
-          "url": "https://www.theatlantic.com/magazine/2027/01/parenting-help-wife-children-career/689399/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-07T05:55:00-05:00",
           "section": ""
         },
         {
@@ -488,6 +474,20 @@
           "section": ""
         },
         {
+          "title": "Can you profit from the AI stock boom without selling out your values?",
+          "url": "https://www.vox.com/advice/513407/ai-ethical-investing-stock-market-anthropic-nvidia",
+          "source": "Vox",
+          "ts": "2026-12-06T08:00:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "Why daughters become the default caregivers for elderly parents",
+          "url": "https://www.vox.com/podcasts/513118/daughters-elder-care-parents-snl-mulaney-sisters",
+          "source": "Vox",
+          "ts": "2026-12-06T07:30:00-05:00",
+          "section": ""
+        },
+        {
           "title": "Ethiopian Christians Grapple with Persistent Attacks and Displacement",
           "url": "https://www.christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement/",
           "source": "Christianity Today",
@@ -499,6 +499,20 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Nigeria is declared free of Ebola virus, WHO confirms",
+          "url": "https://www.dw.com/en/nigeria-is-declared-free-of-ebola-virus-who-confirms/a-80158569?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-07T12:50:00Z",
+          "section": ""
+        },
+        {
+          "title": "Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order",
+          "url": "https://www.navalnews.com/naval-news/2026/12/kongsberg-australian-nsm-phase-1-fat-order/",
+          "source": "Naval News",
+          "ts": "Mon, 07 Dec 2026 12:48:36 +0000",
+          "section": ""
+        },
         {
           "title": "The long reach of the US Army’s Multi-Domain Task Forces, explained",
           "url": "https://www.armytimes.com/news/your-army/2026/12/07/the-long-reach-of-the-us-armys-multi-domain-task-forces-explained/",
@@ -539,13 +553,6 @@
           "url": "https://www.dw.com/en/ukraine-zelenskyy-to-meet-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-07T11:34:00Z",
-          "section": ""
-        },
-        {
-          "title": "Syria 2 years after Assad's ouster: Progress, but obstacles remain",
-          "url": "https://www.dw.com/en/syria-2-years-after-assad-s-ouster-progress-but-obstacles-remain/a-80143413?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-07T11:07:00Z",
           "section": ""
         },
         {
@@ -665,13 +672,6 @@
           "url": "https://www.moonofalabama.org/2026/12/ukraine-open-thread-2026-272.html",
           "source": "Moon of Alabama",
           "ts": "Sun, 06 Dec 2026 13:45:41 +0000",
-          "section": ""
-        },
-        {
-          "title": "HII Lays Keel of Aircraft Carrier Doris Miller (CVN 81)",
-          "url": "https://www.navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81/",
-          "source": "Naval News",
-          "ts": "Sat, 05 Dec 2026 21:36:02 +0000",
           "section": ""
         },
         {
