@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T09:35:52.105327Z",
+  "generated_at": "2026-12-07T09:47:30.884091Z",
   "headline": {
-    "title": "French Navy Pushes CUES Update at Pacific Naval Summit in Papeete",
-    "url": "https://www.navalnews.com/features/2026/12/french-navy-cues-update-wpns-papeete/"
+    "title": "Malaysia resumes search for missing flight MH370",
+    "url": "https://www.dw.com/en/malaysia-resumes-search-for-missing-flight-mh370/a-80155166?maca=en-rss-en-all-1573-rdf"
   },
   "sections": [
     {
@@ -20,6 +20,13 @@
           "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Mon, 07 Dec 2026 08:24:52 +0000",
+          "section": ""
+        },
+        {
+          "title": "Brazil: Reject Trying Children as Adults",
+          "url": "https://www.hrw.org/news/2026/12/07/brazil-reject-trying-children-as-adults",
+          "source": "Human Rights Watch News",
+          "ts": "Mon, 07 Dec 2026 01:00:00 -0500",
           "section": ""
         },
         {
@@ -51,10 +58,10 @@
           "section": ""
         },
         {
-          "title": "Magnitude 3.2 aftershock rumbles off the South Bay coast",
-          "url": "https://www.latimes.com/california/story/2026-12-06/magnitude-3-2-aftershock-rumbles-off-south-bay-coast",
-          "source": "California",
-          "ts": "Mon, 07 Dec 2026 03:46:59 GMT",
+          "title": "Sudan: UAE Trained, Instructed Colombian and RSF Fighters",
+          "url": "https://www.hrw.org/news/2026/12/07/sudan-uae-trained-instructed-colombian-and-rsf-fighters",
+          "source": "Human Rights Watch News",
+          "ts": "Mon, 07 Dec 2026 00:00:00 -0500",
           "section": ""
         },
         {
@@ -279,13 +286,6 @@
           "url": "https://www.truthdig.com/articles/democrats-and-the-filibuster-kill-or-be-killed/?utm_source=rss&utm_medium=rss&utm_campaign=democrats-and-the-filibuster-kill-or-be-killed",
           "source": "Truthdig",
           "ts": "Fri, 04 Dec 2026 16:27:20 +0000",
-          "section": ""
-        },
-        {
-          "title": "The Rise and Fall of the Union Steward",
-          "url": "https://www.truthdig.com/articles/the-rise-and-fall-of-the-union-steward/?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-and-fall-of-the-union-steward",
-          "source": "Truthdig",
-          "ts": "Fri, 04 Dec 2026 16:12:34 +0000",
           "section": ""
         },
         {
@@ -528,10 +528,24 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Malaysia resumes search for missing flight MH370",
+          "url": "https://www.dw.com/en/malaysia-resumes-search-for-missing-flight-mh370/a-80155166?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-07T09:35:00Z",
+          "section": ""
+        },
+        {
           "title": "French Navy Pushes CUES Update at Pacific Naval Summit in Papeete",
           "url": "https://www.navalnews.com/features/2026/12/french-navy-cues-update-wpns-papeete/",
           "source": "Naval News",
           "ts": "Mon, 07 Dec 2026 09:28:29 +0000",
+          "section": ""
+        },
+        {
+          "title": "South Korea’s LG battery plants hit by cyberattack: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 07 Dec 2026 09:27:39 +0000",
           "section": ""
         },
         {
@@ -546,13 +560,6 @@
           "url": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Mon, 07 Dec 2026 09:16:45 +0000",
-          "section": ""
-        },
-        {
-          "title": "Nepal flood survivors wait for aid as winter sets in",
-          "url": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 07 Dec 2026 09:12:26 +0000",
           "section": ""
         },
         {
@@ -574,13 +581,6 @@
           "url": "https://www.dw.com/en/india-supreme-court-allows-bilkis-bano-to-join-convicts-appeals/live-80154444?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-07T08:42:00Z",
-          "section": ""
-        },
-        {
-          "title": "Thailand: PM Anutin faces no-confidence motion",
-          "url": "https://www.dw.com/en/thailand-pm-anutin-faces-no-confidence-motion/a-80154603?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-07T08:41:00Z",
           "section": ""
         },
         {
@@ -949,6 +949,13 @@
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
         {
+          "title": "South Africa Should Ensure Women’s Health Clinics Are Not Immigration Checks",
+          "url": "https://www.hrw.org/news/2026/12/07/south-africa-should-ensure-womens-health-clinics-are-not-immigration-checks",
+          "source": "Human Rights Watch News",
+          "ts": "Mon, 07 Dec 2026 01:00:00 -0500",
+          "section": ""
+        },
+        {
           "title": "DHS Agrees to Buy Controversial Immigrant Detention Center Delaney Hall",
           "url": "https://www.motherjones.com/politics/2026/12/dhs-agrees-to-buy-controversial-geo-group-immigrant-detention-center-delaney-hall/",
           "source": "Mother Jones",
@@ -989,13 +996,6 @@
           "source": "Documented",
           "ts": "Sat, 05 Dec 2026 00:01:43 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "ICE arrests and sightings across LA County, Nov. 25–Dec. 3",
-          "url": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county/",
-          "source": "LA Public Press",
-          "ts": "Thu, 03 Dec 2026 22:41:45 +0000",
-          "section": ""
         }
       ]
     }
