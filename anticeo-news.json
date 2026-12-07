@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T19:49:08.296492Z",
+  "generated_at": "2026-12-07T20:04:12.160225Z",
   "headline": {
-    "title": "Justices Seem Receptive to Parental Rights in Case Over Trans Minors",
-    "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html"
+    "title": "Israeli Airstrike in Gaza Kills Two Palestinians, Including 16-Year-Old Girl",
+    "url": "https://news.antiwar.com/2026/12/07/israeli-airstrike-in-gaza-kills-two-palestinians-including-16-year-old-girl/?utm_source=rss&utm_medium=rss&utm_campaign=israeli-airstrike-in-gaza-kills-two-palestinians-including-16-year-old-girl"
   },
   "sections": [
     {
@@ -383,24 +383,38 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+          "url": "https://religionnews.com/2026/12/07/supreme-court-rejects-emergency-appeal-for-religious-exemption-to-maine-school-vaccine-requirements/",
+          "source": "RNS",
+          "ts": "Mon, 07 Dec 2026 19:59:51 +0000",
+          "section": ""
+        },
+        {
+          "title": "‘Senseless violence’: outrage builds after death of chef beaten in New York subway",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 07 Dec 2026 19:59:22 GMT",
+          "section": ""
+        },
+        {
+          "title": "<em>The Atlantic</em> Hires Daniel Block, Julia Hornstein, Jon Mooallem, Arjun Singh, and Heena Srivastava",
+          "url": "https://www.theatlantic.com/press-releases/2026/12/atlantic-announces-new-editorial-hires-and-roles/689699/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-07T14:57:36-05:00",
+          "section": ""
+        },
+        {
+          "title": "Senator or President AOC? Schumer’s retirement puts her campaign plans in the spotlight",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/aoc-2028-campaign-plan-president-senate",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 07 Dec 2026 19:55:36 GMT",
+          "section": ""
+        },
+        {
           "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
           "source": "US news | The Guardian",
           "ts": "Mon, 07 Dec 2026 19:39:59 GMT",
-          "section": ""
-        },
-        {
-          "title": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
-          "url": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 07 Dec 2026 19:18:09 GMT",
-          "section": ""
-        },
-        {
-          "title": "US supreme court weighs challenge to trans youth protection law",
-          "url": "https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 07 Dec 2026 18:07:49 GMT",
           "section": ""
         },
         {
@@ -422,13 +436,6 @@
           "url": "https://www.theatlantic.com/photography/2026/12/day-7-2026-space-telescope-advent-calendar-gathering-ancient-stars/689630/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-07T12:15:08-05:00",
-          "section": ""
-        },
-        {
-          "title": "Best-selling spiritual classic Autobiography of a Yogi turns 80",
-          "url": "https://religionnews.com/2026/12/07/best-selling-spiritual-classic-autobiography-of-a-yogi-turns-80/",
-          "source": "RNS",
-          "ts": "Mon, 07 Dec 2026 16:45:00 +0000",
           "section": ""
         },
         {
@@ -457,13 +464,6 @@
           "url": "https://www.theatlantic.com/photography/2026/12/top-25-news-photos-2026/689686/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-07T09:22:02-05:00",
-          "section": ""
-        },
-        {
-          "title": "A Holiday Party for Introverts",
-          "url": "https://www.theatlantic.com/family/2026/12/jolabokaflod-holiday-book-party/689657/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-07T09:00:00-05:00",
           "section": ""
         },
         {
@@ -520,6 +520,20 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Israeli Airstrike in Gaza Kills Two Palestinians, Including 16-Year-Old Girl",
+          "url": "https://news.antiwar.com/2026/12/07/israeli-airstrike-in-gaza-kills-two-palestinians-including-16-year-old-girl/?utm_source=rss&utm_medium=rss&utm_campaign=israeli-airstrike-in-gaza-kills-two-palestinians-including-16-year-old-girl",
+          "source": "News From Antiwar.com",
+          "ts": "Mon, 07 Dec 2026 20:01:50 +0000",
+          "section": ""
+        },
+        {
+          "title": "Ukraine Compass: The Two Zelenskys, Part II",
+          "url": "https://warontherocks.com/ukraine-compass-the-two-zelenskys-part-ii/",
+          "source": "War on the Rocks",
+          "ts": "Mon, 07 Dec 2026 19:50:43 +0000",
+          "section": ""
+        },
         {
           "title": "China’s Surging AI-Fueled ‘Kill Web’ Battle Networks Risk Eroding Key U.S. Military Advantage",
           "url": "https://www.twz.com/news-features/chinas-surging-ai-fueled-kill-web-battle-networks-risk-eroding-key-u-s-military-advantage",
@@ -696,13 +710,6 @@
           "section": ""
         },
         {
-          "title": "Zelensky Says He Wants Ukraine Under the UK’s Nuclear Umbrella",
-          "url": "https://news.antiwar.com/2026/12/06/zelensky-says-he-wants-ukraine-under-the-uks-nuclear-umbrella/?utm_source=rss&utm_medium=rss&utm_campaign=zelensky-says-he-wants-ukraine-under-the-uks-nuclear-umbrella",
-          "source": "News From Antiwar.com",
-          "ts": "Mon, 07 Dec 2026 01:30:29 +0000",
-          "section": ""
-        },
-        {
           "title": "Drone Hits Riyadh’s Faisaliah Tower as Ansarallah Confirms Operation - Palestine Chronicle",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUE1NlY5dko5SnBCSjVkd242YWlqbGVTRzNvZjU2R2pNWGE1blpNSmlnVlVvQmVIdTdET3BhS0hLRHlTY1N6M2xVVWNiTkpDU1RLWGxpSFJtWEloS2RCRXRiWGtwdGUyT01TWEhMdExQY3p4UmFPUXJtMThSWWsxWEhTMXA3blZIV0xjaXRzVnQxTGNfczc2MzUyRU43cjJSVkRFN1NR?oc=5",
           "source": "via Google News",
@@ -735,13 +742,6 @@
           "url": "https://www.defenseone.com/business/2026/12/diu-picks-three-companies-project-hydra-connect-space-force-ground-systems/417584/",
           "source": "Defense One - All Content",
           "ts": "Fri, 04 Dec 2026 17:36:52 -0500",
-          "section": ""
-        },
-        {
-          "title": "Bridges, Blockades, and (Political) Banishment",
-          "url": "https://warontherocks.com/bridges-blockades-and-political-banishment/",
-          "source": "War on the Rocks",
-          "ts": "Fri, 04 Dec 2026 20:00:38 +0000",
           "section": ""
         },
         {
