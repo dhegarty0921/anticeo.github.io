@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T12:05:57.038080Z",
+  "generated_at": "2026-12-08T12:24:22.214227Z",
   "headline": {
-    "title": "Saudi-Led Coalition Strikes on Yemen’s Ports Are Threatening Food and Fuel Supplies",
-    "url": "https://www.dropsitenews.com/p/yemen-hodeidah-ports-saudi-coalition-strikes-food-fuel"
+    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
   },
   "sections": [
     {
@@ -34,13 +34,6 @@
           "url": "https://www.thepinknews.com/2026/12/08/glee-reboot-filming-spring-2027-ryan-murphy/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Tue, 08 Dec 2026 11:04:42 +0000",
-          "section": ""
-        },
-        {
-          "title": "‘Kids don’t stop being queer’: Velma Awards organisers warn of LGBTQ+ TV cuts",
-          "url": "https://www.thepinknews.com/2026/12/08/velma-awards-2026-disney-plus/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Tue, 08 Dec 2026 11:03:30 +0000",
           "section": ""
         },
         {
@@ -376,6 +369,13 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Supreme Court hears parents bid to sue over Washington trans youth shelter law despite no use of it",
+          "url": "https://www.thepinknews.com/2026/12/08/washington-trans-youth-law-2026/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Tue, 08 Dec 2026 12:08:23 +0000",
+          "section": ""
+        },
+        {
           "title": "Democrats, don’t overplay your hand | Charles M Blow",
           "url": "https://www.theguardian.com/us-news/2026/dec/08/democrats-midterms-track-record",
           "source": "US news | The Guardian",
@@ -507,10 +507,24 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Far right takes power in German state for first time since World War Two",
-          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "ts": "Tue, 08 Dec 2026 12:00:20 GMT",
+          "ts": "Tue, 08 Dec 2026 12:18:11 GMT",
+          "section": ""
+        },
+        {
+          "title": "Ethiopian athlete, 20, dies with husband named as suspect",
+          "url": "https://www.dw.com/en/ethiopian-athlete-20-dies-with-husband-named-as-suspect/a-80166772?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-08T12:10:00Z",
+          "section": ""
+        },
+        {
+          "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
+          "url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-08T12:07:00Z",
           "section": ""
         },
         {
@@ -542,24 +556,10 @@
           "section": ""
         },
         {
-          "title": "Soaring prices: Can central banks bring inflation under control?",
-          "url": "https://www.dw.com/en/soaring-prices-can-central-banks-bring-inflation-under-control/a-80154260?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-08T10:52:00Z",
-          "section": ""
-        },
-        {
           "title": "UK Royal Navy Readies Project ‘Mako’ Autonomous Mine Neutralisation System for Deployment",
           "url": "https://www.navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm/",
           "source": "Naval News",
           "ts": "Tue, 08 Dec 2026 10:51:51 +0000",
-          "section": ""
-        },
-        {
-          "title": "Australian police charge accountant with spying for China",
-          "url": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-08T10:45:00Z",
           "section": ""
         },
         {
