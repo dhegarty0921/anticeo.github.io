@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:04:42.971663Z",
+  "generated_at": "2026-12-08T05:19:10.158432Z",
   "headline": {
     "title": "Mali: Military Killed, Mutilated Civilians on Ethnic Basis",
     "url": "https://www.hrw.org/news/2026/12/08/mali-military-killed-mutilated-civilians-on-ethnic-basis"
@@ -481,13 +481,6 @@
           "section": ""
         },
         {
-          "title": "The Supreme Court flirts with rewriting the Constitution to benefit anti-trans parents",
-          "url": "https://www.vox.com/politics/513511/supreme-court-international-partners-ferguson-anti-transgender-parents",
-          "source": "Vox",
-          "ts": "2026-12-07T15:30:00-05:00",
-          "section": ""
-        },
-        {
           "title": "In Defense of ‘Bootstraps’",
           "url": "https://www.nationalreview.com/article/in-defense-of-bootstraps",
           "source": "National Review",
@@ -499,6 +492,13 @@
           "url": "https://www.nationalreview.com/article/cop31-stormy-weather",
           "source": "National Review",
           "ts": "Mon, 07 Dec 2026 16:36:40 +0000",
+          "section": ""
+        },
+        {
+          "title": "Should you avoid investing in AI — or get rich off it before AI takes your job?",
+          "url": "https://www.vox.com/advice/513407/ai-ethical-investing-stock-market-anthropic-nvidia",
+          "source": "Vox",
+          "ts": "2026-12-07T10:00:00-05:00",
           "section": ""
         },
         {
@@ -542,8 +542,8 @@
           "section": ""
         },
         {
-          "title": "India news: Bangladesh says Indian drones violated its airspace",
-          "url": "https://www.dw.com/en/india-news-bangladesh-says-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-rdf",
+          "title": "India news: Bangladesh claims Indian drones violated its airspace",
+          "url": "https://www.dw.com/en/india-news-bangladesh-claims-indian-drones-violated-its-airspace/live-80163838?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-08T04:45:00Z",
           "section": ""
