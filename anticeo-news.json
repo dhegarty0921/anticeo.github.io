@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T08:22:22.864724Z",
+  "generated_at": "2026-12-08T08:33:34.864231Z",
   "headline": {
-    "title": "Dutch rights groups file complaint against Microsoft over role in monitoring Palestinians",
-    "url": "https://www.middleeastmonitor.com/20261208-dutch-rights-groups-file-complaint-against-microsoft-over-role-in-monitoring-palestinians/"
+    "title": "Israeli channel: Trump refused to take Netanyahu’s call last week",
+    "url": "https://www.middleeastmonitor.com/20261208-israeli-channel-trump-refused-to-take-netanyahus-call-last-week/"
   },
   "sections": [
     {
@@ -13,6 +13,13 @@
           "url": "https://www.latimes.com/california/story/2026-12-07/man-who-sparked-massive-park-fire-is-sentenced-to-34-years-to-life",
           "source": "California",
           "ts": "Tue, 08 Dec 2026 06:16:31 GMT",
+          "section": ""
+        },
+        {
+          "title": "Judge restores transgender TSA officer's ability to conduct body pat-down searches",
+          "url": "https://www.washingtontimes.com/news/2026/dec/7/transgender-tsa-officer-danielle-mittereder-conduct-body-pat-searches/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 07 Dec 2026 23:03:55 -0500",
           "section": ""
         },
         {
@@ -79,17 +86,10 @@
           "section": ""
         },
         {
-          "title": "Flurry of new AI safety legislation put forward by California lawmakers at state level",
-          "url": "https://www.latimes.com/california/story/2026-12-07/flurry-of-new-ai-safety-legislation-put-forward-by-california-lawmakers-at-state-level",
-          "source": "California",
-          "ts": "Mon, 07 Dec 2026 23:25:47 GMT",
-          "section": ""
-        },
-        {
-          "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-          "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Mon, 07 Dec 2026 23:00:49 GMT",
+          "title": "Democrats plan to rewrite the tax code ahead of 2028 election, Schumer says",
+          "url": "https://www.washingtontimes.com/news/2026/dec/7/democrats-plan-rewrite-tax-code-ahead-2028-election-schumer-says/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 07 Dec 2026 18:04:49 -0500",
           "section": ""
         },
         {
@@ -97,6 +97,13 @@
           "url": "https://inthesetimes.com/article/us-china-global-security-superpower",
           "source": "In These Times",
           "ts": "Mon, 07 Dec 2026 16:50:00 -0600",
+          "section": ""
+        },
+        {
+          "title": "U.S. must deal with tainted water or risk oil-production cuts in Permian Basin, major study says",
+          "url": "https://www.washingtontimes.com/news/2026/dec/7/us-must-deal-tainted-water-risk-oil-production-cuts-permian-basin/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 07 Dec 2026 17:37:52 -0500",
           "section": ""
         },
         {
@@ -128,6 +135,13 @@
           "section": ""
         },
         {
+          "title": "'Already stepping up': UK and Canada push back on US Arctic defence criticism",
+          "url": "https://www.bbc.co.uk/news/articles/crkgv00dz7v1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Mon, 07 Dec 2026 21:12:07 GMT",
+          "section": ""
+        },
+        {
           "title": "“This Is Huge”: Dow Released 40 Tons of a Nasty Toxin Into the Air and Mississippi River in 2024",
           "url": "https://www.motherjones.com/environment/2026/12/dow-dumped-40-tons-carcinogen-cancer-causing-chemical-air-mississippi-river/",
           "source": "Mother Jones",
@@ -153,13 +167,6 @@
           "url": "https://www.aclu.org/news/voting-rights/inside-the-aclus-fight-to-protect-voters-in-the-midterms-elections",
           "source": "Posts | American Civil Liberties Union",
           "ts": "Mon, 07 Dec 2026 19:14:12 +0000",
-          "section": ""
-        },
-        {
-          "title": "New laws protect LA from another warehouse disaster. The rest of the state has to wait",
-          "url": "https://thelalocal.org/neighborhoods/boyle-heights/warehouse-protection-law/",
-          "source": "LA Local",
-          "ts": "Mon, 07 Dec 2026 18:37:56 +0000",
           "section": ""
         },
         {
@@ -254,27 +261,6 @@
           "section": ""
         },
         {
-          "title": "The Political Lynching of Jensen Huang, by Ron Unz",
-          "url": "https://www.unz.com/runz/the-political-lynching-of-jensen-huang/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 07 Dec 2026 05:10:26 +0000",
-          "section": ""
-        },
-        {
-          "title": "Trump Will Continue Fighting Israel’s War Against Iran, by Paul Craig Roberts",
-          "url": "https://www.unz.com/proberts/trump-will-continue-fighting-israels-war-against-iran/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 07 Dec 2026 05:00:57 +0000",
-          "section": ""
-        },
-        {
-          "title": "There’s Always Something Rotten in Jerusalem, by Philip Giraldi",
-          "url": "https://www.unz.com/pgiraldi/theres-always-something-rotten-in-jerusalem/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 07 Dec 2026 05:00:45 +0000",
-          "section": ""
-        },
-        {
           "title": "China Miéville Rouses History’s Ghosts",
           "url": "https://www.currentaffairs.org/news/china-mi%C3%A9ville-rouses-historys-ghosts",
           "source": "blog",
@@ -349,13 +335,6 @@
           "url": "https://www.currentaffairs.org/news/how-nickel-and-dimed-exposed-the-underbelly-of-the-service-economy",
           "source": "blog",
           "ts": "Fri, 04 Dec 2026 20:03:28 GMT",
-          "section": ""
-        },
-        {
-          "title": "Remembering West Hollywood’s lost lesbian bars and queer spaces",
-          "url": "https://lapublicpress.org/2026/12/la-lesbian-queer-bar-west-hollywood/",
-          "source": "LA Public Press",
-          "ts": "Fri, 04 Dec 2026 18:38:09 +0000",
           "section": ""
         },
         {
@@ -528,6 +507,13 @@
           "section": ""
         },
         {
+          "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 08 Dec 2026 08:00:47 +0000",
+          "section": ""
+        },
+        {
           "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
           "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -546,13 +532,6 @@
           "url": "https://www.dw.com/en/why-fields-medal-winner-peter-scholze-refuses-to-use-ai/a-80061029?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-08T07:40:00Z",
-          "section": ""
-        },
-        {
-          "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
-          "url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 08 Dec 2026 07:28:35 +0000",
           "section": ""
         },
         {
@@ -895,6 +874,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Israeli channel: Trump refused to take Netanyahu’s call last week",
+          "url": "https://www.middleeastmonitor.com/20261208-israeli-channel-trump-refused-to-take-netanyahus-call-last-week/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 08 Dec 2026 08:24:33 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Dutch rights groups file complaint against Microsoft over role in monitoring Palestinians",
           "url": "https://www.middleeastmonitor.com/20261208-dutch-rights-groups-file-complaint-against-microsoft-over-role-in-monitoring-palestinians/",
           "source": "Middle East Monitor",
@@ -906,13 +892,6 @@
           "url": "https://www.middleeastmonitor.com/20261208-human-rights-watch-accuses-uae-of-training-colombian-fighters-and-rsf-members-for-sudan-war/",
           "source": "Middle East Monitor",
           "ts": "Tue, 08 Dec 2026 08:11:13 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Senate Democrats call for 9/11-style commission to investigate Trump’s war with Iran",
-          "url": "https://www.middleeastmonitor.com/20261208-senate-democrats-call-for-9-11-style-commission-to-investigate-trumps-war-with-iran/",
-          "source": "Middle East Monitor",
-          "ts": "Tue, 08 Dec 2026 07:50:49 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -937,10 +916,24 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "Israel divestment wave sweeps across the US",
+          "url": "https://electronicintifada.net/content/israel-divestment-wave-sweeps-across-us/51798",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 07 Dec 2026 17:51:28 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Inside the DSA campaign to stop Israel-bound explosives from passing through U.S. airports",
           "url": "https://mondoweiss.net/2026/12/inside-the-dsa-campaign-to-stop-israel-bound-explosives-from-passing-through-u-s-airports/",
           "source": "Mondoweiss",
           "ts": "Mon, 07 Dec 2026 15:00:00 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Gaza’s children long to study in peace",
+          "url": "https://electronicintifada.net/content/gazas-children-long-study-peace/51780",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 07 Dec 2026 14:28:06 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -965,10 +958,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "“Speak up” — Refaat Alareer’s words still resonate - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTTFraDlubTdEbHhPazR1VzlXeEtmNGlaY3BiVC1sRTIydUpsYkVRd1VDelE1eE5VYnZPdnJhSDhkV1NvVVJuWDNXcXVUZGdCS0Z5dzM0MmlXby1sTVVrWjBXcmhBRE8xR3Bad3kzOUVwaVc0SjdGTnlaaU5uQjVvLU9Ja1R1a01XdmVXS1BsQXo?oc=5",
-          "source": "via Google News",
-          "ts": "Sat, 05 Dec 2026 11:02:21 GMT",
+          "title": "\"Speak up\" — Refaat Alareer's words still resonate",
+          "url": "https://electronicintifada.net/content/speak-refaat-alareers-words-still-resonate/51790",
+          "source": "The Electronic Intifada",
+          "ts": "Sat, 05 Dec 2026 11:00:56 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
