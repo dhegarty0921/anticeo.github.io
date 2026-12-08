@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T02:47:45.987489Z",
+  "generated_at": "2026-12-08T03:04:42.407519Z",
   "headline": {
-    "title": "French billionaire Vincent Bollore slapped at opening of graft trial",
-    "url": "https://www.dw.com/en/french-billionaire-vincent-bollore-slapped-at-opening-of-graft-trial/a-80163549?maca=en-rss-en-all-1573-rdf"
+    "title": "EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition",
+    "url": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition"
   },
   "sections": [
     {
@@ -365,7 +365,7 @@
           "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Tue, 08 Dec 2026 01:58:56 GMT",
+          "ts": "Tue, 08 Dec 2026 02:49:53 GMT",
           "section": ""
         },
         {
@@ -500,6 +500,13 @@
           "section": ""
         },
         {
+          "title": "Australian police arrest citizen accused of spying for China",
+          "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 08 Dec 2026 02:29:42 +0000",
+          "section": ""
+        },
+        {
           "title": "Reports of up to 100 killed in southern Somalia",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -518,13 +525,6 @@
           "url": "https://news.antiwar.com/2026/12/07/cia-director-john-ratcliffe-says-he-threatened-cuban-officials-with-venezuela-style-attack/?utm_source=rss&utm_medium=rss&utm_campaign=cia-director-john-ratcliffe-says-he-threatened-cuban-officials-with-venezuela-style-attack",
           "source": "News From Antiwar.com",
           "ts": "Tue, 08 Dec 2026 01:48:01 +0000",
-          "section": ""
-        },
-        {
-          "title": "US lawmakers release transcript of talk with Nvidia’s top lawyer Tim Teter",
-          "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 08 Dec 2026 01:44:35 +0000",
           "section": ""
         },
         {
@@ -736,6 +736,13 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition",
+          "url": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
+          "source": "Deeplinks",
+          "ts": "Tue, 08 Dec 2026 02:58:45 +0000",
+          "section": ""
+        },
+        {
           "title": "The Paramount-Warner Brothers Deal Could Usher In Another Age Of Lost Media",
           "url": "https://www.techdirt.com/2026/12/07/the-paramount-warner-brothers-deal-could-usher-in-another-age-of-lost-media/",
           "source": "Techdirt",
@@ -852,13 +859,6 @@
           "url": "https://www.dropsitenews.com/p/cuba-flight-leaflets-steven-mylrea",
           "source": "Drop Site News",
           "ts": "Sun, 06 Dec 2026 13:02:20 GMT",
-          "section": ""
-        },
-        {
-          "title": "Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote",
-          "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-          "source": "Deeplinks",
-          "ts": "Sat, 05 Dec 2026 00:04:57 +0000",
           "section": ""
         }
       ]
