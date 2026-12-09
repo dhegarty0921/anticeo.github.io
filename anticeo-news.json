@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:36:15.786853Z",
+  "generated_at": "2026-12-09T14:47:37.280122Z",
   "headline": {
     "title": "Mother of Henry Nowak's killer refused bail",
     "url": "https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss"
@@ -12,7 +12,21 @@
           "title": "Mother of Henry Nowak's killer refused bail",
           "url": "https://www.bbc.co.uk/news/articles/ck7v299nvee0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "ts": "Wed, 09 Dec 2026 14:31:28 GMT",
+          "ts": "Wed, 09 Dec 2026 14:44:57 GMT",
+          "section": ""
+        },
+        {
+          "title": "Wanda Sykes tells homophobes ‘we’re not going back in these closets’",
+          "url": "https://www.thepinknews.com/2026/12/09/wanda-sykes-pride-2027/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Wed, 09 Dec 2026 14:40:35 +0000",
+          "section": ""
+        },
+        {
+          "title": "Deportees claim they face abuse in South Sudan and elsewhere.",
+          "url": "https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country/deportees-claim-they-face-abuse-in-south-sudan-and-elsewhere",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Wed, 09 Dec 2026 14:38:24 +0000",
           "section": ""
         },
         {
@@ -48,13 +62,6 @@
           "url": "https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country/heres-the-latest",
           "source": "NYT > U.S. > Politics",
           "ts": "Wed, 09 Dec 2026 14:04:39 +0000",
-          "section": ""
-        },
-        {
-          "title": "Joe Locke reveals the strangest fan request he’s ever had",
-          "url": "https://www.thepinknews.com/2026/12/09/joe-locke-ear-mould/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Wed, 09 Dec 2026 14:00:58 +0000",
           "section": ""
         },
         {
@@ -97,13 +104,6 @@
           "url": "https://www.motherjones.com/environment/2026/12/utility-power-shutoffs-wildfire-prevention-data-outages-compensation/",
           "source": "Mother Jones",
           "ts": "Wed, 09 Dec 2026 12:30:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "Inside the Freakout Over Encryption",
-          "url": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Wed, 09 Dec 2026 11:00:10 +0000",
           "section": ""
         },
         {
@@ -195,13 +195,6 @@
           "url": "https://www.currentaffairs.org/news/the-democratic-leadership-revolt-was-mostly-theater",
           "source": "blog",
           "ts": "Tue, 08 Dec 2026 22:40:38 GMT",
-          "section": ""
-        },
-        {
-          "title": "Roscoe’s shutdown follows years of money woes and wrongful-death lawsuit in killing of rapper",
-          "url": "https://thelalocal.org/business-development/roscoes-closure-financial-woes-lawsuit/",
-          "source": "LA Local",
-          "ts": "Tue, 08 Dec 2026 21:52:01 +0000",
           "section": ""
         },
         {
@@ -460,7 +453,7 @@
           "section": ""
         },
         {
-          "title": "A new Congress could fix gerrymandering. Here are 5 ways to do it.",
+          "title": "5 ideas on how Congress could end gerrymandering",
           "url": "https://www.vox.com/politics/513623/gerrymandering-reforms-democrats-ideas-proportional-representation",
           "source": "Vox",
           "ts": "2026-12-09T06:00:00-05:00",
@@ -506,6 +499,34 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "United States and Its Gulf Ally Continue to Bomb Somalia",
+          "url": "https://www.globalresearch.ca/united-states-gulf-ally-continue-bomb-somalia/5947957",
+          "source": "Global Research",
+          "ts": "Wed, 09 Dec 2026 14:44:14 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
+        },
+        {
+          "title": "Ukraine Plans to Expand Mobilization. “Suffering Increasingly Heavy Casualties”",
+          "url": "https://www.globalresearch.ca/ukraine-plans-expand-mobilization/5947956",
+          "source": "Global Research",
+          "ts": "Wed, 09 Dec 2026 14:42:58 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
+        },
+        {
+          "title": "Germany’s Intelligence Service Prepares to Help Kyiv Target Russia",
+          "url": "https://www.globalresearch.ca/germany-intelligence-service-prepares-help-kyiv-target-russia/5947973",
+          "source": "Global Research",
+          "ts": "Wed, 09 Dec 2026 14:38:07 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
+        },
+        {
+          "title": "Bayern Munich reeling as problems pile up",
+          "url": "https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-09T14:34:00Z",
+          "section": ""
+        },
         {
           "title": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
           "url": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-all-1573-rdf",
@@ -561,34 +582,6 @@
           "source": "TWZ",
           "ts": "Wed, 09 Dec 2026 08:21:50 -0500",
           "section": ""
-        },
-        {
-          "title": "India boasts growth in 2026 report card, but who benefits?",
-          "url": "https://www.dw.com/en/india-boasts-growth-in-2026-report-card-but-who-benefits/a-80179871?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-09T12:57:00Z",
-          "section": ""
-        },
-        {
-          "title": "Following His Humiliating Iran Defeat, Trump Believes Invading Cuba Will Assuage His Bruised Ego",
-          "url": "https://www.globalresearch.ca/trump-believes-invading-cuba-assuage-bruised-ego/5947992",
-          "source": "Global Research",
-          "ts": "Wed, 09 Dec 2026 11:56:27 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "Dangerous Provocations by Western Europe Are Threatening the European Continent",
-          "url": "https://www.globalresearch.ca/dangerous-provocations-western-europe-threatening-european-continent/5948000",
-          "source": "Global Research",
-          "ts": "Wed, 09 Dec 2026 11:53:50 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "After France, Germany Will Deploy to Ukraine, and the UK Might Follow (If It Hasn’t Already)",
-          "url": "https://www.globalresearch.ca/after-france-germany-deploy-ukraine-uk-might-follow-if-it-hasnt-already/5947996",
-          "source": "Global Research",
-          "ts": "Wed, 09 Dec 2026 11:47:00 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "Japan Launches Combat Support Multipurpose USV Prototype",
