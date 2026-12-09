@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:07:53.951304Z",
+  "generated_at": "2026-12-09T08:26:18.389917Z",
   "headline": {
     "title": "Man charged with spying on UK Foreign Office staff",
     "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss"
@@ -12,7 +12,14 @@
           "title": "Man charged with spying on UK Foreign Office staff",
           "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "ts": "Wed, 09 Dec 2026 08:04:24 GMT",
+          "ts": "Wed, 09 Dec 2026 08:25:22 GMT",
+          "section": ""
+        },
+        {
+          "title": "Anthropic blocks Claude AI from being used to crack security systems",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Wed, 09 Dec 2026 06:36:58 GMT",
           "section": ""
         },
         {
@@ -20,13 +27,6 @@
           "url": "https://www.hrw.org/news/2026/12/09/proposed-african-charter-aims-to-roll-back-decades-on-womens-rights",
           "source": "Human Rights Watch News",
           "ts": "Wed, 09 Dec 2026 01:00:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Wed, 09 Dec 2026 05:46:52 GMT",
           "section": ""
         },
         {
@@ -48,6 +48,13 @@
           "url": "https://www.nytimes.com/2026/12/08/us/politics/biden-presidential-library-wilmington.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Wed, 09 Dec 2026 04:01:28 +0000",
+          "section": ""
+        },
+        {
+          "title": "Equal Employment Opportunity Commission to stop collecting race, sex data from employers",
+          "url": "https://www.washingtontimes.com/news/2026/dec/8/equal-employment-opportunity-commission-stop-collecting-race-sex-data/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Tue, 08 Dec 2026 22:41:48 -0500",
           "section": ""
         },
         {
@@ -79,6 +86,20 @@
           "section": ""
         },
         {
+          "title": "Trump declares Fort Hood shooting an act of terrorism",
+          "url": "https://www.washingtontimes.com/news/2026/dec/8/trump-declares-fort-hood-shooting-act-terrorism/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Tue, 08 Dec 2026 19:36:37 -0500",
+          "section": ""
+        },
+        {
+          "title": "Senate Republicans reject Democratic effort to block U.S.-Saudi nuclear deal",
+          "url": "https://www.washingtontimes.com/news/2026/dec/8/senate-republicans-reject-democratic-effort-block-us-saudi-nuclear/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Tue, 08 Dec 2026 19:28:42 -0500",
+          "section": ""
+        },
+        {
           "title": "Is Gen Z facing a dating recession? — and more UCLA media",
           "url": "https://newsroom.ucla.edu/in-the-news/is-gen-z-facing-a-dating-recession",
           "source": "UCLA",
@@ -90,13 +111,6 @@
           "url": "https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Tue, 08 Dec 2026 23:47:22 +0000",
-          "section": ""
-        },
-        {
-          "title": "Why two teens charged with murder in NY subway beating may face very different fates",
-          "url": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Tue, 08 Dec 2026 23:30:37 GMT",
           "section": ""
         },
         {
@@ -125,6 +139,13 @@
           "url": "https://news.antiwar.com/2026/12/08/congress-expected-to-remove-us-israeli-military-integration-provision-from-ndaa/?utm_source=rss&utm_medium=rss&utm_campaign=congress-expected-to-remove-us-israeli-military-integration-provision-from-ndaa",
           "source": "News From Antiwar.com",
           "ts": "Tue, 08 Dec 2026 21:28:07 +0000",
+          "section": ""
+        },
+        {
+          "title": "What AOC's Senate run could mean for her political future",
+          "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Tue, 08 Dec 2026 21:24:03 GMT",
           "section": ""
         },
         {
@@ -521,10 +542,24 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "British Palestinian filmmaker dedicates Best British Short award to Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-bifa-award-to-children-of-gaza?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 09 Dec 2026 08:09:37 +0000",
+          "section": ""
+        },
+        {
           "title": "Denmark Acquires ORCA USVs as First Step Toward a Hybrid Naval Fleet",
           "url": "https://www.navalnews.com/naval-news/2026/12/denmark-acquires-orca-usvs-hybrid-naval-fleet-seo-title/",
           "source": "Naval News",
           "ts": "Wed, 09 Dec 2026 07:59:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "Cyberattacks hit Australia’s top grocer as AI-enabled hacks mount",
+          "url": "https://www.aljazeera.com/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 09 Dec 2026 07:58:31 +0000",
           "section": ""
         },
         {
@@ -540,41 +575,6 @@
           "source": "Deutsche Welle",
           "ts": "2026-12-09T07:39:00Z",
           "section": ""
-        },
-        {
-          "title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
-          "url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 09 Dec 2026 07:37:51 +0000",
-          "section": ""
-        },
-        {
-          "title": "Mamdani unveils plan to tax the super rich",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 09 Dec 2026 07:36:09 +0000",
-          "section": ""
-        },
-        {
-          "title": "Putin’s “Rescue Mission” in Ukraine Was Aimed at Saving Lives Not Starting a War",
-          "url": "https://michelchossudovsky.substack.com/p/putin-rescue-mission-ukraine-aimed-saving-lives",
-          "source": "Global Research",
-          "ts": "Wed, 09 Dec 2026 07:29:31 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "The Specter of Germany Is Rising",
-          "url": "https://www.globalresearch.ca/specter-germany-rising-diana-johnstone/5793411",
-          "source": "Global Research",
-          "ts": "Wed, 09 Dec 2026 06:54:46 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "Dr. Chandra Muzaffar’s Analyses",
-          "url": "https://www.globalresearch.ca/author/chandra-muzaffar",
-          "source": "Global Research",
-          "ts": "Wed, 09 Dec 2026 06:48:59 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "South Korea Approves Basic Acquisition Strategy for Jangbogo-N Nuclear-Powered Submarine",
@@ -736,13 +736,6 @@
           "source": "Moon of Alabama",
           "ts": "Sun, 06 Dec 2026 13:46:05 +0000",
           "section": ""
-        },
-        {
-          "title": "Syrian Resistance Fighters Attack Israel as Damascus Focuses on Yemen - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYUV0UzQzcEZwdkJlTlRGVHhoZVFpUXdXM2xnaFo4RV9DXzVPMEQwNUNvR2hxdWlSQ2V4NFdNbG9mQWVMWGFiZXNqUnMtS0FmNnBvUnVDcF9pckJFRzlTY1JqSzZ4bmdPMjZZUDJEMjRZOEFjNUtDcDFVd3ZTLVJIX3JDY2NfS2t4MnZaTTdaTFdNLXJfZnJDUnNKTEVkY09mM0laZEVJdHM?oc=5",
-          "source": "via Google News",
-          "ts": "Sat, 05 Dec 2026 08:11:27 GMT",
-          "section": ""
         }
       ]
     },
@@ -813,13 +806,6 @@
           "section": ""
         },
         {
-          "title": "Ex-FBI Agent Sentenced for Stealing Undercover Credit Cards and More",
-          "url": "https://headlineusa.com/ex-fbi-agent-sentenced-for-stealing-undercover-credit-cards-and-more/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Tue, 08 Dec 2026 15:59:00 +0000",
-          "section": "PARA POLITICAL INTRIGUE"
-        },
-        {
           "title": "Guantanamo Dispatches: Death Penalty May Be Off Table in 9/11 Case",
           "url": "https://www.justsecurity.org/167213/guantanamo-dispatches-death-penalty-9-11-case/?utm_source=rss&utm_medium=rss&utm_campaign=guantanamo-dispatches-death-penalty-9-11-case",
           "source": "Just Security",
@@ -853,20 +839,6 @@
           "source": "Drop Site News",
           "ts": "Mon, 07 Dec 2026 21:33:49 GMT",
           "section": ""
-        },
-        {
-          "title": "Info on ‘Unusual Biological’ Material Linked to UFOs Sought by Rep. Burlison",
-          "url": "https://headlineusa.com/info-on-unusual-biological-material-linked-to-ufos-sought-by-rep-burlison/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Mon, 07 Dec 2026 21:28:36 +0000",
-          "section": "PARA POLITICAL INTRIGUE"
-        },
-        {
-          "title": "Report: SPLC Contractor Founded Neo-Confederate Group",
-          "url": "https://headlineusa.com/report-splc-official-was-married-to-leader-of-neo-confederate-group/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Mon, 07 Dec 2026 20:39:35 +0000",
-          "section": "PARA POLITICAL INTRIGUE"
         },
         {
           "title": "Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds",
@@ -909,6 +881,13 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "Elbit retreats from fifth UK site, despite Palestine Action ban",
+          "url": "https://electronicintifada.net/blogs/asa-winstanley/elbit-retreats-fifth-uk-site-despite-palestine-action-ban",
+          "source": "The Electronic Intifada",
+          "ts": "Tue, 08 Dec 2026 16:49:31 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "How a statewide grassroots campaign put BDS on the ballot in Illinois",
           "url": "https://mondoweiss.net/2026/12/how-a-statewide-grassroots-campaign-put-bds-on-the-ballot-in-illinois/",
           "source": "Mondoweiss",
@@ -923,10 +902,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Israel divestment wave sweeps across the US - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYU9kc1VRVi1qV2lLOFY2T2NsWFl4Zlo3U1M0TldhVmFtcmk5YWVtcERJLUw1UEJmb1RJNjRyTENOQkduclhWRURhVV9IV2JaREJKR3VTdmplS2pkN0ZNa25iS1MwMTdyS0Z1MWJ2ejNVSG84bDNmZzk4ejFSbFRfRm5tZXo0QWNlTVhMTQ?oc=5",
-          "source": "via Google News",
-          "ts": "Mon, 07 Dec 2026 18:05:50 GMT",
+          "title": "Israel divestment wave sweeps across the US",
+          "url": "https://electronicintifada.net/content/israel-divestment-wave-sweeps-across-us/51798",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 07 Dec 2026 17:51:28 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -934,6 +913,13 @@
           "url": "https://mondoweiss.net/2026/12/inside-the-dsa-campaign-to-stop-israel-bound-explosives-from-passing-through-u-s-airports/",
           "source": "Mondoweiss",
           "ts": "Mon, 07 Dec 2026 15:00:00 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Gaza’s children long to study in peace",
+          "url": "https://electronicintifada.net/content/gazas-children-long-study-peace/51780",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 07 Dec 2026 14:28:06 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -955,13 +941,6 @@
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPc0xnWlRCbG9POUlpeGl0YXRZZ2FXZnktYzhBQThZeG1oeGxyZmFyU0FramJ1NTFSZUN1bk9NazY0YTlHUm9aNnRTSl8wRnFfSGxVcHdpSkFMVzhCbkUtVHJ6YWJENFZIRmRkTjBJMmpHZHdKcldDbTlvZy13MktPM0lpcGhpeTFKaThmMkdoREZkY1NvMmd3SHJvN2labFRJU1JmRDFVLWdzTzFxbG44eGJza280SGppX096ek5NU015dC02VHRpRTE2NmRuemxyUzhJSg?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Sat, 05 Dec 2026 22:10:00 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "“Speak up” — Refaat Alareer’s words still resonate - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTTFraDlubTdEbHhPazR1VzlXeEtmNGlaY3BiVC1sRTIydUpsYkVRd1VDelE1eE5VYnZPdnJhSDhkV1NvVVJuWDNXcXVUZGdCS0Z5dzM0MmlXby1sTVVrWjBXcmhBRE8xR3Bad3kzOUVwaVc0SjdGTnlaaU5uQjVvLU9Ja1R1a01XdmVXS1BsQXo?oc=5",
-          "source": "via Google News",
-          "ts": "Sat, 05 Dec 2026 11:02:21 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         }
       ]
