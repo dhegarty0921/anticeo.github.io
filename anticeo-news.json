@@ -1,13 +1,20 @@
 {
-  "generated_at": "2026-12-09T02:47:48.325446Z",
+  "generated_at": "2026-12-09T03:05:22.875374Z",
   "headline": {
-    "title": "A Messy, Wide-Open Race for President",
-    "url": "https://www.theatlantic.com/politics/2026/12/2028-presidential-election-democrats/689712/?utm_source=feed"
+    "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Houthi strike on Riyadh skyscraper injures at least 13, Saudi officials say",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Wed, 09 Dec 2026 02:56:05 GMT",
+          "section": ""
+        },
         {
           "title": "How AOC Decided to Run for Senate Instead of for President",
           "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
@@ -34,13 +41,6 @@
           "url": "https://www.nytimes.com/2026/12/08/us/politics/prosecutors-rescind-subpoenas-trump-grand-conspiracy-case.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Wed, 09 Dec 2026 01:30:41 +0000",
-          "section": ""
-        },
-        {
-          "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-          "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Wed, 09 Dec 2026 01:21:51 GMT",
           "section": ""
         },
         {
@@ -390,17 +390,17 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "A Messy, Wide-Open Race for President",
-          "url": "https://www.theatlantic.com/politics/2026/12/2028-presidential-election-democrats/689712/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-08T21:13:00-05:00",
-          "section": ""
-        },
-        {
           "title": "Alexandria Ocasio-Cortez Senate run gets backing of prominent Democrats – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Wed, 09 Dec 2026 02:07:32 GMT",
+          "ts": "Wed, 09 Dec 2026 02:59:59 GMT",
+          "section": ""
+        },
+        {
+          "title": "Does Anyone Out There Want to Be President?",
+          "url": "https://www.theatlantic.com/politics/2026/12/2028-presidential-election-democrats/689712/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-08T21:13:00-05:00",
           "section": ""
         },
         {
