@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T17:04:30.668108Z",
+  "generated_at": "2026-12-09T17:18:41.273047Z",
   "headline": {
-    "title": "🔞 New Year, New Age Gates | EFFector 38.22",
-    "url": "https://www.eff.org/deeplinks/2026/12/new-year-new-age-gates-effector-3822"
+    "title": "Israel’s United Torah Judaism signs coalition deal with premier-designate Eisenkot’s Yashar party",
+    "url": "https://www.middleeastmonitor.com/20261209-israels-united-torah-judaism-signs-coalition-deal-with-premier-designate-eisenkots-yashar-party/"
   },
   "sections": [
     {
@@ -58,6 +58,13 @@
           "section": ""
         },
         {
+          "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Wed, 09 Dec 2026 16:08:33 GMT",
+          "section": ""
+        },
+        {
           "title": "Justices Will Weigh Whether Trump Policy Violates Anti-Torture Laws",
           "url": "https://www.nytimes.com/2026/12/09/us/politics/justices-will-weigh-whether-trump-policy-violates-anti-torture-laws.html",
           "source": "NYT > U.S. > Politics",
@@ -83,13 +90,6 @@
           "url": "https://www.nytimes.com/2026/12/09/us/politics/what-happens-to-deported-immigrants.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Wed, 09 Dec 2026 15:32:41 +0000",
-          "section": ""
-        },
-        {
-          "title": "Supreme Court weighs Trump administration deportations to countries where immigrants have no ties",
-          "url": "https://www.washingtontimes.com/news/2026/dec/9/supreme-court-weighs-trump-admin-deportations-countries-immigrants-no/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Wed, 09 Dec 2026 10:29:45 -0500",
           "section": ""
         },
         {
@@ -125,27 +125,6 @@
           "url": "https://www.latimes.com/california/newsletter/2026-12-09/another-storm-another-sewage-spill-closes-miles-of-coastline-how-did-we-get-used-to-this",
           "source": "California",
           "ts": "Wed, 09 Dec 2026 14:30:00 GMT",
-          "section": ""
-        },
-        {
-          "title": "Trump lobbies Fed for interest-rate cuts",
-          "url": "https://www.washingtontimes.com/news/2026/dec/9/donald-trump-lobbies-fed-interest-rate-cuts/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Wed, 09 Dec 2026 08:41:55 -0500",
-          "section": ""
-        },
-        {
-          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Wed, 09 Dec 2026 13:08:04 GMT",
-          "section": ""
-        },
-        {
-          "title": "Defense Department name change missing from NDAA despite Republican efforts",
-          "url": "https://www.washingtontimes.com/news/2026/dec/9/defense-department-name-change-missing-ndaa-despite-republican/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Wed, 09 Dec 2026 08:00:40 -0500",
           "section": ""
         },
         {
@@ -188,6 +167,27 @@
           "url": "https://www.hrw.org/news/2026/12/09/proposed-african-charter-aims-to-roll-back-decades-on-womens-rights",
           "source": "Human Rights Watch News",
           "ts": "Wed, 09 Dec 2026 01:00:00 -0500",
+          "section": ""
+        },
+        {
+          "title": "Savagery, Stupidity and Spite, by Tobias Langdon",
+          "url": "https://www.unz.com/article/savagery-stupidity-and-spite/",
+          "source": "The Unz Review:",
+          "ts": "Wed, 09 Dec 2026 05:00:41 +0000",
+          "section": ""
+        },
+        {
+          "title": "Anti-Zionism Surge Is Driving Zionists Crazy, by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/anti-zionism-surge-is-driving-zionists-crazy/",
+          "source": "The Unz Review:",
+          "ts": "Wed, 09 Dec 2026 05:00:39 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Starvation of the German People, by John Wear",
+          "url": "https://www.unz.com/article/the-starvation-of-the-german-people/",
+          "source": "The Unz Review:",
+          "ts": "Wed, 09 Dec 2026 05:00:39 +0000",
           "section": ""
         },
         {
@@ -365,7 +365,7 @@
           "title": "US supreme court hears arguments over Trump policy of deporting migrants to third countries – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/09/supreme-court-oral-arguments-deportations-third-country-follow-updates",
           "source": "US news | The Guardian",
-          "ts": "Wed, 09 Dec 2026 16:51:54 GMT",
+          "ts": "Wed, 09 Dec 2026 16:58:06 GMT",
           "section": ""
         },
         {
@@ -507,6 +507,20 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Military acquisition reforms risk keeping old system ‘under a new label,’ GAO says",
+          "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/09/military-acquisition-reforms-risk-keeping-old-system-under-a-new-label-gao-says/",
+          "source": "News - Army Times",
+          "ts": "Wed, 09 Dec 2026 17:12:25 +0000",
+          "section": ""
+        },
+        {
+          "title": "Germany Revives Army Air Defense Force To Counter Drone Threat",
+          "url": "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat",
+          "source": "TWZ",
+          "ts": "Wed, 09 Dec 2026 12:08:26 -0500",
+          "section": ""
+        },
+        {
           "title": "EU announces economic protection measures",
           "url": "https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -514,7 +528,7 @@
           "section": ""
         },
         {
-          "title": "AfD government in Saxony-Anhalt: How far right is it?",
+          "title": "AfD government in Saxony-Anhalt: How far-right is it?",
           "url": "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-09T16:42:00Z",
@@ -679,20 +693,6 @@
           "url": "https://www.youtube.com/watch?v=cfN1TpuDWvc",
           "source": "Quincy Institute for Responsible Statecraft",
           "ts": "Tue, 08 Dec 2026 22:14:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "China’s Shahed-Like Drones Point To A Potentially Alarming New Scale Of Aerial Warfare",
-          "url": "https://www.twz.com/air/chinas-shahed-like-drones-point-to-a-potentially-alarming-new-scale-of-aerial-warfare",
-          "source": "TWZ",
-          "ts": "Tue, 08 Dec 2026 16:49:08 -0500",
-          "section": ""
-        },
-        {
-          "title": "Pentagon plan would cut military tuition assistance as early as January",
-          "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/08/pentagon-plan-would-cut-military-tuition-assistance-as-early-as-january/",
-          "source": "News - Army Times",
-          "ts": "Tue, 08 Dec 2026 21:30:45 +0000",
           "section": ""
         },
         {
@@ -888,6 +888,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Israel’s United Torah Judaism signs coalition deal with premier-designate Eisenkot’s Yashar party",
+          "url": "https://www.middleeastmonitor.com/20261209-israels-united-torah-judaism-signs-coalition-deal-with-premier-designate-eisenkots-yashar-party/",
+          "source": "Middle East Monitor",
+          "ts": "Wed, 09 Dec 2026 17:13:51 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Iran’s supreme leader warns of US-Israeli attempts to sow discord among Iranians",
           "url": "https://www.middleeastmonitor.com/20261209-irans-supreme-leader-warns-of-us-israeli-attempts-to-sow-discord-among-iranians/",
           "source": "Middle East Monitor",
@@ -909,31 +916,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Israel plans to transfer management of Syrian Druze affairs from army to premier’s office: Report",
-          "url": "https://www.middleeastmonitor.com/20261209-israel-plans-to-transfer-management-of-syrian-druze-affairs-from-army-to-premiers-office-report/",
-          "source": "Middle East Monitor",
-          "ts": "Wed, 09 Dec 2026 15:53:57 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Livestream: Prison strengthened my fervor for Palestine, says Fergie Chambers",
-          "url": "https://electronicintifada.net/blogs/eli-gerzon/livestream-prison-strengthened-my-fervor-palestine-says-fergie-chambers",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 09 Dec 2026 15:48:29 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Protests are mounting in southern Syria as locals fight back Israeli encroachment",
           "url": "https://mondoweiss.net/2026/12/protests-are-mounting-in-southern-syria-as-locals-fight-back-israeli-encroachment/",
           "source": "Mondoweiss",
           "ts": "Wed, 09 Dec 2026 14:09:35 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Fresh evidence of Ireland's groveling towards Israel lobby",
-          "url": "https://electronicintifada.net/blogs/david-cronin/fresh-evidence-irelands-groveling-towards-israel-lobby",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 09 Dec 2026 08:30:11 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -942,13 +928,6 @@
           "source": "Quincy Institute for Responsible Statecraft",
           "ts": "Tue, 08 Dec 2026 21:24:00 +0000",
           "section": ""
-        },
-        {
-          "title": "Elbit retreats from fifth UK site, despite Palestine Action ban",
-          "url": "https://electronicintifada.net/blogs/asa-winstanley/elbit-retreats-fifth-uk-site-despite-palestine-action-ban",
-          "source": "The Electronic Intifada",
-          "ts": "Tue, 08 Dec 2026 16:49:31 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
           "title": "How a statewide grassroots campaign put BDS on the ballot in Illinois",
@@ -962,6 +941,13 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcmE1QnpPT3c2VnpRY0FyWnNuTTFtWXVMaV84ZGhMbXUxNkVQOHVQMFJtVElRdndQM0RRdkV0TUQydE05b1lGVnQyaFJlaTUyNlpCN1pDZHlhTmFkektzRnI1VVRoVWNnNGp1RWNSdm9QTk9YZE5Nc212SlV3dGo1MElVZEo2ZGtoMHNZckJDVWdOam9LSmV5UTc5WXRsa0pITXB6bkg0VjhwQ2Jnb3hTYTlDOVpCaldsYVE?oc=5",
           "source": "CODEPINK",
           "ts": "Mon, 07 Dec 2026 21:37:23 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Israel divestment wave sweeps across the US - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYU9kc1VRVi1qV2lLOFY2T2NsWFl4Zlo3U1M0TldhVmFtcmk5YWVtcERJLUw1UEJmb1RJNjRyTENOQkduclhWRURhVV9IV2JaREJKR3VTdmplS2pkN0ZNa25iS1MwMTdyS0Z1MWJ2ejNVSG84bDNmZzk4ejFSbFRfRm5tZXo0QWNlTVhMTQ?oc=5",
+          "source": "via Google News",
+          "ts": "Mon, 07 Dec 2026 18:05:50 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
