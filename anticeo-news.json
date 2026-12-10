@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T03:51:26.161653Z",
+  "generated_at": "2026-12-10T04:04:56.653561Z",
   "headline": {
-    "title": "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime",
-    "url": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html"
+    "title": "Mariah Carey Wins Attorney’s Fees After Winning Silly ‘All I Want For Christmas’ Copyright Suit",
+    "url": "https://www.techdirt.com/2026/12/09/mariah-carey-wins-attorneys-fees-after-winning-silly-all-i-want-for-christmas-copyright-suit/"
   },
   "sections": [
     {
@@ -156,13 +156,6 @@
           "section": ""
         },
         {
-          "title": "As El Niño threats continue, L.A. City Council moves to expand emergency shelter options",
-          "url": "https://www.latimes.com/california/story/2026-12-09/as-el-nino-threats-continue-la-city-council-moves-to-expand-emergency-shelter-options",
-          "source": "California",
-          "ts": "Wed, 09 Dec 2026 21:18:20 GMT",
-          "section": ""
-        },
-        {
           "title": "Trump Wants a Pretend White House—Forever",
           "url": "https://www.motherjones.com/politics/2026/12/trump-red-cross-gsa-eviction-presidential-library-headquarters/",
           "source": "Mother Jones",
@@ -181,13 +174,6 @@
           "url": "https://www.hrw.org/news/2026/12/09/south-korean-bill-extends-working-lives",
           "source": "Human Rights Watch News",
           "ts": "Wed, 09 Dec 2026 15:55:40 -0500",
-          "section": ""
-        },
-        {
-          "title": "Where to find toy giveaways in Inglewood and South LA",
-          "url": "https://thelalocal.org/resources/toy-drives-holidays-south-la-inglewood/",
-          "source": "LA Local",
-          "ts": "Wed, 09 Dec 2026 19:41:05 +0000",
           "section": ""
         },
         {
@@ -300,13 +286,6 @@
           "url": "https://www.thecanary.co/discovery/travel/2026/12/08/best-places-to-stay-on-the-south-west-coast-path/",
           "source": "Canary",
           "ts": "Tue, 08 Dec 2026 10:43:31 +0000",
-          "section": ""
-        },
-        {
-          "title": "Here’s what’s on LAPD’s $3.1 million dollar equipment wishlist",
-          "url": "https://lapublicpress.org/2026/12/lapd-military-machine-guns-equipment-less-lethal/",
-          "source": "LA Public Press",
-          "ts": "Mon, 07 Dec 2026 23:36:58 +0000",
           "section": ""
         },
         {
@@ -528,6 +507,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+          "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 10 Dec 2026 03:42:56 +0000",
+          "section": ""
+        },
+        {
           "title": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
           "url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -546,13 +532,6 @@
           "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 10 Dec 2026 02:21:22 +0000",
-          "section": ""
-        },
-        {
-          "title": "Ukraine, US and Europe weigh peace talks with Russia",
-          "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 10 Dec 2026 02:05:53 +0000",
           "section": ""
         },
         {
@@ -771,6 +750,20 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "Mariah Carey Wins Attorney’s Fees After Winning Silly ‘All I Want For Christmas’ Copyright Suit",
+          "url": "https://www.techdirt.com/2026/12/09/mariah-carey-wins-attorneys-fees-after-winning-silly-all-i-want-for-christmas-copyright-suit/",
+          "source": "Techdirt",
+          "ts": "Thu, 10 Dec 2026 04:04:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "The UN, Mozilla, EFF, Citizen Lab, And Even Meta Warn Canada’s C-22 Will Break Encryption. The Senate Overwhelmingly Passes It Anyway.",
+          "url": "https://www.techdirt.com/2026/12/09/the-un-mozilla-eff-citizen-lab-and-even-meta-warn-canadas-c-22-will-break-encryption-the-senate-overwhelmingly-passes-it-anyway/",
+          "source": "Techdirt",
+          "ts": "Wed, 09 Dec 2026 23:27:31 +0000",
+          "section": ""
+        },
+        {
           "title": "UAE Paid Firm Led by Senior Democratic Operatives to Lobby on Sudan War",
           "url": "https://www.dropsitenews.com/p/uae-thegroupdc-democrats-sudan-genocide",
           "source": "Drop Site News",
@@ -789,6 +782,13 @@
           "url": "https://www.dropsitenews.com/p/new-iran-weapons-show-how-they-are",
           "source": "Drop Site News",
           "ts": "Wed, 09 Dec 2026 21:30:15 GMT",
+          "section": ""
+        },
+        {
+          "title": "Techdirt Podcast Episode 456: The USAID Files Nothingburger",
+          "url": "https://www.techdirt.com/2026/12/09/techdirt-podcast-episode-456-the-usaid-files-nothingburger/",
+          "source": "Techdirt",
+          "ts": "Wed, 09 Dec 2026 21:30:00 +0000",
           "section": ""
         },
         {
