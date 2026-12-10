@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T02:06:49.507396Z",
+  "generated_at": "2026-12-10T02:29:07.037240Z",
   "headline": {
-    "title": "A polite request to ICE sparks public feud between O.C. sheriff and L.A.'s top federal prosecutor",
-    "url": "https://www.latimes.com/california/story/2026-12-09/oc-sheriff-request-to-ice-sparks-backlash-from-bill-essayli"
+    "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+    "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
   },
   "sections": [
     {
@@ -72,6 +72,20 @@
           "section": ""
         },
         {
+          "title": "Government shutdown looms as Senate test vote on year-end 'megabill' fails",
+          "url": "https://www.washingtontimes.com/news/2026/dec/9/government-shutdown-looms-senate-test-vote-year-end-megabill-fails/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 09 Dec 2026 19:24:35 -0500",
+          "section": ""
+        },
+        {
+          "title": "House approves ban on stock trading for leaders in all three branches of federal government",
+          "url": "https://www.washingtontimes.com/news/2026/dec/9/house-approves-ban-stock-trading-leaders-three-branches-federal/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 09 Dec 2026 18:51:18 -0500",
+          "section": ""
+        },
+        {
           "title": "César Chávez accused of rape and sexual misconduct involving children in two new lawsuits",
           "url": "https://www.latimes.com/california/story/2026-12-09/cesar-chavez-lawsuits-allegations",
           "source": "California",
@@ -83,6 +97,13 @@
           "url": "https://lapublicpress.org/2026/12/la-holiday-family-events-free-toys-food-santa/",
           "source": "LA Public Press",
           "ts": "Wed, 09 Dec 2026 23:24:17 +0000",
+          "section": ""
+        },
+        {
+          "title": "John Fetterman joins Trump at White House Hanukkah reception",
+          "url": "https://www.washingtontimes.com/news/2026/dec/9/john-fetterman-joins-trump-white-house-hanukkah-reception/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 09 Dec 2026 18:19:40 -0500",
           "section": ""
         },
         {
@@ -233,13 +254,6 @@
           "section": ""
         },
         {
-          "title": "The Starvation of the German People, by John Wear",
-          "url": "https://www.unz.com/article/the-starvation-of-the-german-people/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 09 Dec 2026 05:10:39 +0000",
-          "section": ""
-        },
-        {
           "title": "Dana White Says Obama ‘Gave It to Me’ After Offensive UFC White House Moment",
           "url": "https://www.rollingstone.com/politics/politics-news/dana-white-obama-response-ufc-white-house-fight-1235672622/",
           "source": "Politics News",
@@ -355,6 +369,13 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 10 Dec 2026 02:11:31 GMT",
+          "section": ""
+        },
+        {
           "title": "Trump’s DoJ claims New York City needs ‘surge’ of national guard officers, citing crime on subway – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
           "source": "US news | The Guardian",
@@ -373,13 +394,6 @@
           "url": "https://www.theatlantic.com/newsletters/2026/12/stock-market-trading-hours-night/689730/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-09T19:52:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Row over Biden’s presidential library plans escalate after new pushback",
-          "url": "https://www.theguardian.com/us-news/2026/dec/09/delaware-joe-biden-presidential-library",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 10 Dec 2026 00:49:27 GMT",
           "section": ""
         },
         {
@@ -507,6 +521,20 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Ukraine, US and Europe weigh peace talks with Russia",
+          "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 10 Dec 2026 02:05:53 +0000",
+          "section": ""
+        },
+        {
+          "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 10 Dec 2026 02:00:56 +0000",
+          "section": ""
+        },
+        {
           "title": "Congress moves to raise military and danger pay, increase force size",
           "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/09/congress-moves-to-raise-military-and-danger-pay-increase-force-size/",
           "source": "News - Army Times",
@@ -518,20 +546,6 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 10 Dec 2026 01:16:11 +0000",
-          "section": ""
-        },
-        {
-          "title": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
-          "url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 10 Dec 2026 01:15:44 +0000",
-          "section": ""
-        },
-        {
-          "title": "Fifth round of US-backed talks begin in Venezuela but no elections in sight",
-          "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 10 Dec 2026 01:01:13 +0000",
           "section": ""
         },
         {
@@ -693,20 +707,6 @@
           "url": "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america/",
           "source": "War on the Rocks",
           "ts": "Wed, 09 Dec 2026 08:30:52 +0000",
-          "section": ""
-        },
-        {
-          "title": "US & Israel Vote Against Entire World 30 TIMES In 28 Minutes At UN Meeting, Openly Supporting Colonialism, by Ben Norton",
-          "url": "https://www.unz.com/article/us-israel-vote-against-entire-world-30-times-in-28-minutes-at-un-meeting-openly-supporting-colonialism/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 09 Dec 2026 05:20:27 +0000",
-          "section": ""
-        },
-        {
-          "title": "Exposed in West Asia: How Yemen and Iran Revealed America’s Military Weaknesses, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/exposed-in-west-asia-how-yemen-and-iran-revealed-americas-military-weaknesses/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 09 Dec 2026 05:15:18 +0000",
           "section": ""
         },
         {
@@ -902,6 +902,13 @@
           "section": ""
         },
         {
+          "title": "Gaza runs on generators. But who runs the generators?",
+          "url": "https://electronicintifada.net/content/gaza-runs-generators-who-runs-generators/51806",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 09 Dec 2026 20:01:13 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Houthis claim 5 attacks in Saudi Arabia, targeting Riyadh’s Kingdom Tower, Jeddah port",
           "url": "https://www.middleeastmonitor.com/20261209-houthis-claim-5-attacks-in-saudi-arabia-targeting-riyadhs-kingdom-tower-jeddah-port/",
           "source": "Middle East Monitor",
@@ -930,10 +937,24 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "Livestream: Prison strengthened my fervor for Palestine, says Fergie Chambers",
+          "url": "https://electronicintifada.net/blogs/eli-gerzon/livestream-prison-strengthened-my-fervor-palestine-says-fergie-chambers",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 09 Dec 2026 15:48:29 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Protests are mounting in southern Syria as locals fight back Israeli encroachment",
           "url": "https://mondoweiss.net/2026/12/protests-are-mounting-in-southern-syria-as-locals-fight-back-israeli-encroachment/",
           "source": "Mondoweiss",
           "ts": "Wed, 09 Dec 2026 14:09:35 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Fresh evidence of Ireland's groveling towards Israel lobby",
+          "url": "https://electronicintifada.net/blogs/david-cronin/fresh-evidence-irelands-groveling-towards-israel-lobby",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 09 Dec 2026 08:30:11 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -955,13 +976,6 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcmE1QnpPT3c2VnpRY0FyWnNuTTFtWXVMaV84ZGhMbXUxNkVQOHVQMFJtVElRdndQM0RRdkV0TUQydE05b1lGVnQyaFJlaTUyNlpCN1pDZHlhTmFkektzRnI1VVRoVWNnNGp1RWNSdm9QTk9YZE5Nc212SlV3dGo1MElVZEo2ZGtoMHNZckJDVWdOam9LSmV5UTc5WXRsa0pITXB6bkg0VjhwQ2Jnb3hTYTlDOVpCaldsYVE?oc=5",
           "source": "CODEPINK",
           "ts": "Mon, 07 Dec 2026 21:37:23 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Israel divestment wave sweeps across the US - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYU9kc1VRVi1qV2lLOFY2T2NsWFl4Zlo3U1M0TldhVmFtcmk5YWVtcERJLUw1UEJmb1RJNjRyTENOQkduclhWRURhVV9IV2JaREJKR3VTdmplS2pkN0ZNa25iS1MwMTdyS0Z1MWJ2ejNVSG84bDNmZzk4ejFSbFRfRm5tZXo0QWNlTVhMTQ?oc=5",
-          "source": "via Google News",
-          "ts": "Mon, 07 Dec 2026 18:05:50 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         }
       ]
