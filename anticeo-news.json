@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T09:37:07.113038Z",
+  "generated_at": "2026-12-10T09:48:45.454305Z",
   "headline": {
-    "title": "Knesset tells Netanyahu to vacate office ahead of handover to Eisenkot: Report",
-    "url": "https://www.middleeastmonitor.com/20261210-knesset-tells-netanyahu-to-vacate-office-ahead-of-handover-to-eisenkot-report/"
+    "title": "On Human Rights Day, FEDA calls on Egyptian authorities to release detainees held beyond the legal limit for pretrial detention",
+    "url": "https://www.middleeastmonitor.com/20261210-on-human-rights-day-feda-calls-on-egyptian-authorities-to-release-detainees-held-beyond-the-legal-limit-for-pretrial-detention/"
   },
   "sections": [
     {
@@ -41,6 +41,13 @@
           "url": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Thu, 10 Dec 2026 03:35:32 +0000",
+          "section": ""
+        },
+        {
+          "title": "Haley Stevens, John Fetterman attend Trump's White House Hanukkah receptions",
+          "url": "https://www.washingtontimes.com/news/2026/dec/9/haley-stevens-john-fetterman-attend-trumps-white-house-hanukkah/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 09 Dec 2026 22:07:12 -0500",
           "section": ""
         },
         {
@@ -90,6 +97,20 @@
           "url": "https://newsroom.ucla.edu/in-the-news/its-the-first-study-to-gauge-what-actually-happened-with-hiv-deaths-after-usaid-cuts-and-more-ucla-media",
           "source": "UCLA",
           "ts": "Thu, 10 Dec 2026 00:26:00 GMT",
+          "section": ""
+        },
+        {
+          "title": "Government shutdown looms as Senate test vote on year-end 'megabill' fails",
+          "url": "https://www.washingtontimes.com/news/2026/dec/9/government-shutdown-looms-senate-test-vote-year-end-megabill-fails/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 09 Dec 2026 19:24:35 -0500",
+          "section": ""
+        },
+        {
+          "title": "House approves ban on stock trading for leaders in all three branches of federal government",
+          "url": "https://www.washingtontimes.com/news/2026/dec/9/house-approves-ban-stock-trading-leaders-three-branches-federal/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 09 Dec 2026 18:51:18 -0500",
           "section": ""
         },
         {
@@ -230,13 +251,6 @@
           "url": "https://www.propublica.org/article/oklahoma-risky-oil-wells-pollution-resource-guide",
           "source": "ProPublica",
           "ts": "Wed, 09 Dec 2026 10:05:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "The Starvation of the German People, by John Wear",
-          "url": "https://www.unz.com/article/the-starvation-of-the-german-people/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 09 Dec 2026 05:10:39 +0000",
           "section": ""
         },
         {
@@ -507,10 +521,31 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "EU reaches key agreement on digital euro",
+          "url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-10T09:40:00Z",
+          "section": ""
+        },
+        {
+          "title": "Global temperatures exceed 2 degrees for first time on record",
+          "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 10 Dec 2026 09:25:15 +0000",
+          "section": ""
+        },
+        {
           "title": "Russia's Putin responds to questions in annual press conference",
           "url": "https://www.dw.com/en/russia-s-putin-responds-to-questions-in-annual-press-conference/a-80187081?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-10T09:25:00Z",
+          "section": ""
+        },
+        {
+          "title": "North Korea spends second day launching ballistic missiles",
+          "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 10 Dec 2026 09:20:20 +0000",
           "section": ""
         },
         {
@@ -556,31 +591,10 @@
           "section": ""
         },
         {
-          "title": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
-          "url": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 10 Dec 2026 08:05:01 +0000",
-          "section": ""
-        },
-        {
-          "title": "Eisenkot’s minority government set for confidence vote",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 10 Dec 2026 08:04:55 +0000",
-          "section": ""
-        },
-        {
           "title": "ASELSAN Scales Up Serial Production of KILIÇ Autonomous Underwater Vehicles",
           "url": "https://www.navalnews.com/naval-news/2026/12/aselsan-kilic-autonomous-underwater-vehicle/",
           "source": "Naval News",
           "ts": "Thu, 10 Dec 2026 07:52:49 +0000",
-          "section": ""
-        },
-        {
-          "title": "India news: Modi kicks off 4-nation tour with trip to Czech Republic",
-          "url": "https://www.dw.com/en/india-news-modi-kicks-off-4-nation-tour-with-trip-to-czech-republic/live-80186470?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-10T07:07:00Z",
           "section": ""
         },
         {
@@ -700,20 +714,6 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaHlLX3Jva0lGN010bmtjX0xSQUlVenNyYWdDMkNmQ0pPcER4ellzZ1lUcmtMRFFubFdOOVBJbVJ5RkhjcW9WRWNQSUdhZ2toVy1vUnFmNkVBMUN3a3o5dTNXMWx6bnp0cEpsRjVYVHpQeHJpdzdmYURzeE9YZUFMSnY5LVRkS1pWZmt4dUlSX01Ed0RQLUJGeFV0ZFl2c1pGc0ZjUFlXa015NWM?oc=5",
           "source": "via Google News",
           "ts": "Wed, 09 Dec 2026 09:39:22 GMT",
-          "section": ""
-        },
-        {
-          "title": "US & Israel Vote Against Entire World 30 TIMES In 28 Minutes At UN Meeting, Openly Supporting Colonialism, by Ben Norton",
-          "url": "https://www.unz.com/article/us-israel-vote-against-entire-world-30-times-in-28-minutes-at-un-meeting-openly-supporting-colonialism/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 09 Dec 2026 05:20:27 +0000",
-          "section": ""
-        },
-        {
-          "title": "Exposed in West Asia: How Yemen and Iran Revealed America’s Military Weaknesses, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/exposed-in-west-asia-how-yemen-and-iran-revealed-americas-military-weaknesses/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 09 Dec 2026 05:15:18 +0000",
           "section": ""
         },
         {
@@ -888,6 +888,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "On Human Rights Day, FEDA calls on Egyptian authorities to release detainees held beyond the legal limit for pretrial detention",
+          "url": "https://www.middleeastmonitor.com/20261210-on-human-rights-day-feda-calls-on-egyptian-authorities-to-release-detainees-held-beyond-the-legal-limit-for-pretrial-detention/",
+          "source": "Middle East Monitor",
+          "ts": "Thu, 10 Dec 2026 09:43:50 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Knesset tells Netanyahu to vacate office ahead of handover to Eisenkot: Report",
           "url": "https://www.middleeastmonitor.com/20261210-knesset-tells-netanyahu-to-vacate-office-ahead-of-handover-to-eisenkot-report/",
           "source": "Middle East Monitor",
@@ -899,13 +906,6 @@
           "url": "https://www.middleeastmonitor.com/20261210-saudi-deputy-governor-of-riyadh-inspects-towers-damaged-by-houthi-attacks/",
           "source": "Middle East Monitor",
           "ts": "Thu, 10 Dec 2026 09:30:11 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Mansour Abbas announces support for Eisenkot’s government as Joint List weighs its position",
-          "url": "https://www.middleeastmonitor.com/20261210-mansour-abbas-announces-support-for-eisenkots-government-as-joint-list-weighs-its-position/",
-          "source": "Middle East Monitor",
-          "ts": "Thu, 10 Dec 2026 09:22:57 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -923,6 +923,13 @@
           "section": ""
         },
         {
+          "title": "Gaza runs on generators. But who runs the generators?",
+          "url": "https://electronicintifada.net/content/gaza-runs-generators-who-runs-generators/51806",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 09 Dec 2026 20:01:13 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Protests spread across Lebanon as government moves to prosecute the resistance",
           "url": "https://mondoweiss.net/2026/12/protests-spread-across-lebanon-as-government-moves-to-prosecute-the-resistance/",
           "source": "Mondoweiss",
@@ -930,10 +937,24 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "Livestream: Prison strengthened my fervor for Palestine, says Fergie Chambers",
+          "url": "https://electronicintifada.net/blogs/eli-gerzon/livestream-prison-strengthened-my-fervor-palestine-says-fergie-chambers",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 09 Dec 2026 15:48:29 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Protests are mounting in southern Syria as locals fight back Israeli encroachment",
           "url": "https://mondoweiss.net/2026/12/protests-are-mounting-in-southern-syria-as-locals-fight-back-israeli-encroachment/",
           "source": "Mondoweiss",
           "ts": "Wed, 09 Dec 2026 14:09:35 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Fresh evidence of Ireland's groveling towards Israel lobby",
+          "url": "https://electronicintifada.net/blogs/david-cronin/fresh-evidence-irelands-groveling-towards-israel-lobby",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 09 Dec 2026 08:30:11 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -955,13 +976,6 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcmE1QnpPT3c2VnpRY0FyWnNuTTFtWXVMaV84ZGhMbXUxNkVQOHVQMFJtVElRdndQM0RRdkV0TUQydE05b1lGVnQyaFJlaTUyNlpCN1pDZHlhTmFkektzRnI1VVRoVWNnNGp1RWNSdm9QTk9YZE5Nc212SlV3dGo1MElVZEo2ZGtoMHNZckJDVWdOam9LSmV5UTc5WXRsa0pITXB6bkg0VjhwQ2Jnb3hTYTlDOVpCaldsYVE?oc=5",
           "source": "CODEPINK",
           "ts": "Mon, 07 Dec 2026 21:37:23 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Israel divestment wave sweeps across the US - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYU9kc1VRVi1qV2lLOFY2T2NsWFl4Zlo3U1M0TldhVmFtcmk5YWVtcERJLUw1UEJmb1RJNjRyTENOQkduclhWRURhVV9IV2JaREJKR3VTdmplS2pkN0ZNa25iS1MwMTdyS0Z1MWJ2ejNVSG84bDNmZzk4ejFSbFRfRm5tZXo0QWNlTVhMTQ?oc=5",
-          "source": "via Google News",
-          "ts": "Mon, 07 Dec 2026 18:05:50 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         }
       ]
