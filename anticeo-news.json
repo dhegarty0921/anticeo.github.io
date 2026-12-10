@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:25:29.329856Z",
+  "generated_at": "2026-12-10T04:39:18.195288Z",
   "headline": {
     "title": "Fire breaks out at Rick Caruso's Brentwood home",
     "url": "https://www.latimes.com/california/story/2026-12-09/fire-at-billionaire-developer-rick-caruso-brentwood-home"
@@ -44,17 +44,17 @@
           "section": ""
         },
         {
-          "title": "Every pregnant woman in England to have named midwife in maternity overhaul",
-          "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Thu, 10 Dec 2026 02:38:14 GMT",
-          "section": ""
-        },
-        {
           "title": "Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant",
           "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Thu, 10 Dec 2026 01:46:20 +0000",
+          "section": ""
+        },
+        {
+          "title": "India: Anti-Christian Violence on the Rise",
+          "url": "https://www.hrw.org/news/2026/12/09/india-anti-christian-violence-on-the-rise",
+          "source": "Human Rights Watch News",
+          "ts": "Wed, 09 Dec 2026 20:30:00 -0500",
           "section": ""
         },
         {
@@ -86,17 +86,17 @@
           "section": ""
         },
         {
+          "title": "Why this super El Niño is raising new questions about our changing climate",
+          "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Thu, 10 Dec 2026 00:27:23 GMT",
+          "section": ""
+        },
+        {
           "title": "It’s the first study to gauge what actually happened with HIV deaths after USAID cuts — and more UCLA media",
           "url": "https://newsroom.ucla.edu/in-the-news/its-the-first-study-to-gauge-what-actually-happened-with-hiv-deaths-after-usaid-cuts-and-more-ucla-media",
           "source": "UCLA",
           "ts": "Thu, 10 Dec 2026 00:26:00 GMT",
-          "section": ""
-        },
-        {
-          "title": "César Chávez accused of rape and sexual misconduct involving children in two new lawsuits",
-          "url": "https://www.latimes.com/california/story/2026-12-09/cesar-chavez-lawsuits-allegations",
-          "source": "California",
-          "ts": "Wed, 09 Dec 2026 23:38:49 GMT",
           "section": ""
         },
         {
@@ -170,6 +170,13 @@
           "section": ""
         },
         {
+          "title": "South Korean Bill Extends Working Lives",
+          "url": "https://www.hrw.org/news/2026/12/09/south-korean-bill-extends-working-lives",
+          "source": "Human Rights Watch News",
+          "ts": "Wed, 09 Dec 2026 15:55:40 -0500",
+          "section": ""
+        },
+        {
           "title": "Where to find toy giveaways in Inglewood and South LA",
           "url": "https://thelalocal.org/resources/toy-drives-holidays-south-la-inglewood/",
           "source": "LA Local",
@@ -226,6 +233,13 @@
           "section": ""
         },
         {
+          "title": "Proposed African Charter Aims to Roll Back Decades on Women’s Rights",
+          "url": "https://www.hrw.org/news/2026/12/09/proposed-african-charter-aims-to-roll-back-decades-on-womens-rights",
+          "source": "Human Rights Watch News",
+          "ts": "Wed, 09 Dec 2026 01:00:00 -0500",
+          "section": ""
+        },
+        {
           "title": "The Starvation of the German People, by John Wear",
           "url": "https://www.unz.com/article/the-starvation-of-the-german-people/",
           "source": "The Unz Review:",
@@ -258,13 +272,6 @@
           "url": "https://www.aclu.org/news/voting-rights/people-power-newsletter-december-2026",
           "source": "Posts | American Civil Liberties Union",
           "ts": "Tue, 08 Dec 2026 17:19:11 +0000",
-          "section": ""
-        },
-        {
-          "title": "Los médicos que no regresan a Puerto Rico: ¿Cuál es la responsabilidad de la junta de EEUU?",
-          "url": "https://www.truthdig.com/articles/los-medicos-que-no-regresan-a-puerto-rico-cual-es-la-responsabilidad-de-la-junta-de-eeuu/?utm_source=rss&utm_medium=rss&utm_campaign=los-medicos-que-no-regresan-a-puerto-rico-cual-es-la-responsabilidad-de-la-junta-de-eeuu",
-          "source": "Truthdig",
-          "ts": "Tue, 08 Dec 2026 17:00:09 +0000",
           "section": ""
         },
         {
@@ -514,6 +521,20 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Colombia’s president says drone missed him but killed a woman",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 10 Dec 2026 04:08:43 +0000",
+          "section": ""
+        },
+        {
+          "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+          "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 10 Dec 2026 04:07:08 +0000",
+          "section": ""
+        },
+        {
           "title": "Colombia president says he was targeted by drone strike",
           "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -532,20 +553,6 @@
           "url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-10T03:30:00Z",
-          "section": ""
-        },
-        {
-          "title": "Iraq bans Grand Theft Auto VI over ‘harmful’ content",
-          "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 10 Dec 2026 02:36:28 +0000",
-          "section": ""
-        },
-        {
-          "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
-          "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 10 Dec 2026 02:21:22 +0000",
           "section": ""
         },
         {
@@ -988,13 +995,6 @@
           "url": "https://www.motherjones.com/politics/2026/12/ice-dhs-third-country-deportations-scotus-detention-sierra-leone-ghana-kuyateh/",
           "source": "Mother Jones",
           "ts": "Wed, 09 Dec 2026 23:39:19 +0000",
-          "section": ""
-        },
-        {
-          "title": "DOJ Threatened Immigration Judges Who Resisted Trump Admin Demands, Report Says",
-          "url": "https://truthout.org/articles/doj-threatened-immigration-judges-who-resisted-trump-admin-demands-report-says/",
-          "source": "Truthout",
-          "ts": "Wed, 09 Dec 2026 21:15:07 +0000",
           "section": ""
         },
         {
