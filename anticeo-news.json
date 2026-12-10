@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T05:36:48.402345Z",
+  "generated_at": "2026-12-10T05:49:07.785062Z",
   "headline": {
-    "title": "Is Lebanon’s political system reaching breaking point?",
-    "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss"
+    "title": "How Russia's war in Ukraine is changing life in Kaliningrad",
+    "url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf"
   },
   "sections": [
     {
@@ -13,6 +13,13 @@
           "url": "https://www.hrw.org/news/2026/12/10/eus-engagement-with-sahel-juntas-should-prioritize-human-rights",
           "source": "Human Rights Watch News",
           "ts": "Thu, 10 Dec 2026 00:00:01 -0500",
+          "section": ""
+        },
+        {
+          "title": "Relaunching Human Rights Press Awards in Asia",
+          "url": "https://www.hrw.org/news/2026/12/10/relaunching-human-rights-press-awards-in-asia",
+          "source": "Human Rights Watch News",
+          "ts": "Wed, 09 Dec 2026 23:58:50 -0500",
           "section": ""
         },
         {
@@ -174,13 +181,6 @@
           "url": "https://thelalocal.org/neighborhoods/inglewood/inglewood-edward-vincent-jr-park-construction-delays-records-request/",
           "source": "LA Local",
           "ts": "Wed, 09 Dec 2026 21:16:49 +0000",
-          "section": ""
-        },
-        {
-          "title": "South Korean Bill Extends Working Lives",
-          "url": "https://www.hrw.org/news/2026/12/09/south-korean-bill-extends-working-lives",
-          "source": "Human Rights Watch News",
-          "ts": "Wed, 09 Dec 2026 15:55:40 -0500",
           "section": ""
         },
         {
@@ -507,6 +507,20 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "How Russia's war in Ukraine is changing life in Kaliningrad",
+          "url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-10T05:46:00Z",
+          "section": ""
+        },
+        {
+          "title": "What part did ChatGPT play in Canadian mass shooting?",
+          "url": "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-10T05:43:00Z",
+          "section": ""
+        },
+        {
           "title": "Is Lebanon’s political system reaching breaking point?",
           "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -535,13 +549,6 @@
           "section": ""
         },
         {
-          "title": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
-          "url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-10T03:30:00Z",
-          "section": ""
-        },
-        {
           "title": "Congress moves to raise military and danger pay, increase force size",
           "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/09/congress-moves-to-raise-military-and-danger-pay-increase-force-size/",
           "source": "News - Army Times",
@@ -553,13 +560,6 @@
           "url": "https://www.defenseone.com/policy/2026/12/trumps-contracting-reforms-loss-federal-workers/417693/",
           "source": "Defense One - All Content",
           "ts": "Wed, 09 Dec 2026 20:00:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "Trump lashes out at Fed after US interest rate hike",
-          "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-10T00:39:00Z",
           "section": ""
         },
         {
