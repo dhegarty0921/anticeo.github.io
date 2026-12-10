@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T05:49:07.785062Z",
+  "generated_at": "2026-12-10T06:07:20.408734Z",
   "headline": {
-    "title": "How Russia's war in Ukraine is changing life in Kaliningrad",
-    "url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf"
+    "title": "Israeli who lost parents on October 7 holds government accountable",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss"
   },
   "sections": [
     {
@@ -34,27 +34,6 @@
           "url": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Thu, 10 Dec 2026 03:35:32 +0000",
-          "section": ""
-        },
-        {
-          "title": "It's Obvious That Putin Is Not Preparing for Peace",
-          "url": "https://www.realclearpolitics.com/foreign-policy-national-security/links/its-obvious-that-putin-is-not-preparing-for-peace-2026-12-09",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Wed, 09 Dec 2026 21:14:08 -0600",
-          "section": ""
-        },
-        {
-          "title": "How Does Russia-Ukraine War End?",
-          "url": "https://www.realclearpolitics.com/foreign-policy-national-security/links/how-does-russia-ukraine-war-end-2026-12-09",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Wed, 09 Dec 2026 21:14:08 -0600",
-          "section": ""
-        },
-        {
-          "title": "Why Dark Forces Tried To Do a Number on Huang",
-          "url": "https://www.realclearpolitics.com/technology/links/why-dark-forces-tried-to-do-a-number-on-huang-2026-12-09",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Wed, 09 Dec 2026 21:13:32 -0600",
           "section": ""
         },
         {
@@ -184,6 +163,13 @@
           "section": ""
         },
         {
+          "title": "A Republican Party for Working Americans",
+          "url": "https://www.realclearpolitics.com/jobs-and-labor/links/a-republican-party-for-working-americans-2026-12-09",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Wed, 09 Dec 2026 13:23:39 -0600",
+          "section": ""
+        },
+        {
           "title": "'Bruin Stories': The power of digital humanities",
           "url": "https://newsroom.ucla.edu/stories/podcast-power-digital-humanities-bruin-stories",
           "source": "UCLA",
@@ -216,6 +202,20 @@
           "url": "https://www.thepinknews.com/2026/12/09/they-them-cv-study-2026/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Wed, 09 Dec 2026 15:33:05 +0000",
+          "section": ""
+        },
+        {
+          "title": "Washington Voted for Girls Sports. Can a Judge Say No?",
+          "url": "https://www.realclearpolitics.com/education/links/washington-voted-for-girls-sports-can-a-judge-say-no-2026-12-09",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Wed, 09 Dec 2026 08:43:56 -0600",
+          "section": ""
+        },
+        {
+          "title": "Merz's Political Future Now in Dire Jeopardy",
+          "url": "https://www.realclearpolitics.com/europe/links/merzs-political-future-now-in-dire-jeopardy-2026-12-09",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Wed, 09 Dec 2026 08:43:56 -0600",
           "section": ""
         },
         {
@@ -507,6 +507,27 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Israeli who lost parents on October 7 holds government accountable",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 10 Dec 2026 05:57:38 +0000",
+          "section": ""
+        },
+        {
+          "title": "Defense Business Brief: RNDF vibes; Coast Guard drone boats; and a little more",
+          "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-rndf-vibes-coast-guard-drone-boats-and-little-more/417695/",
+          "source": "Defense One - All Content",
+          "ts": "Thu, 10 Dec 2026 00:54:01 -0500",
+          "section": ""
+        },
+        {
+          "title": "Drone warfare belies Nvidia CEO’s claims that China’s military can’t use older chips",
+          "url": "https://www.defenseone.com/technology/2026/12/drone-warfare-belies-nvidia-ceos-claims-chinas-military-cant-use-older-chips/417694/",
+          "source": "Defense One - All Content",
+          "ts": "Thu, 10 Dec 2026 00:51:39 -0500",
+          "section": ""
+        },
+        {
           "title": "How Russia's war in Ukraine is changing life in Kaliningrad",
           "url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -535,13 +556,6 @@
           "section": ""
         },
         {
-          "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 10 Dec 2026 05:03:17 +0000",
-          "section": ""
-        },
-        {
           "title": "Colombia president says he was targeted by drone strike",
           "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -560,13 +574,6 @@
           "url": "https://www.defenseone.com/policy/2026/12/trumps-contracting-reforms-loss-federal-workers/417693/",
           "source": "Defense One - All Content",
           "ts": "Wed, 09 Dec 2026 20:00:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "The Space Force has a war plan for its orbital weapons, combatant commander says",
-          "url": "https://www.defenseone.com/threats/2026/12/space-force-has-war-plan-its-orbital-weapons-combatant-commander-says/417689/",
-          "source": "Defense One - All Content",
-          "ts": "Wed, 09 Dec 2026 19:21:31 -0500",
           "section": ""
         },
         {
@@ -616,13 +623,6 @@
           "url": "https://www.armytimes.com/industry/techwatch/2026/12/09/mq-9-locates-missing-child-along-trail-on-arizona-mountain-range/",
           "source": "News - Army Times",
           "ts": "Wed, 09 Dec 2026 19:02:11 +0000",
-          "section": ""
-        },
-        {
-          "title": "Congress is putting Iran war and counter-cartel oversight, and more, into law",
-          "url": "https://www.defenseone.com/threats/2026/12/congress-hegseth-iran-oversight/417661/",
-          "source": "Defense One - All Content",
-          "ts": "Wed, 09 Dec 2026 13:54:29 -0500",
           "section": ""
         },
         {
