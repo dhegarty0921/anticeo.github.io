@@ -1,13 +1,41 @@
 {
-  "generated_at": "2026-12-11T10:47:47.459707Z",
+  "generated_at": "2026-12-11T11:04:31.374283Z",
   "headline": {
-    "title": "Naval Group Pitches 2030 FDI Delivery Slot to Belgium as ASWF Delays Mount",
-    "url": "https://www.navalnews.com/features/2026/12/naval-group-pitches-fdi-frigate-belgium-2030/"
+    "title": "The Supreme Court Weighs In on Third-Country Deportations",
+    "url": "https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "The Supreme Court Weighs In on Third-Country Deportations",
+          "url": "https://www.nytimes.com/2026/12/11/podcasts/the-daily/supreme-court-third-country-deportations.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Fri, 11 Dec 2026 11:03:35 +0000",
+          "section": ""
+        },
+        {
+          "title": "As El Niño intensifies, these iconic California piers are living on borrowed time",
+          "url": "https://www.latimes.com/california/story/2026-12-11/as-el-nino-intensifies-these-iconic-california-piers-are-living-on-borrowed-time",
+          "source": "California",
+          "ts": "Fri, 11 Dec 2026 11:00:00 GMT",
+          "section": ""
+        },
+        {
+          "title": "The Las Vegas boom cools down: Sin City is just too expensive",
+          "url": "https://www.latimes.com/california/story/2026-12-11/las-vegas-boom-cools-down-sin-city-is-just-too-expensive",
+          "source": "California",
+          "ts": "Fri, 11 Dec 2026 11:00:00 GMT",
+          "section": ""
+        },
+        {
+          "title": "L.A.'s powerful Unite Here union is escalating its battle with L.A. Olympics organizers",
+          "url": "https://www.latimes.com/california/story/2026-12-11/oly-unite",
+          "source": "California",
+          "ts": "Fri, 11 Dec 2026 11:00:00 GMT",
+          "section": ""
+        },
         {
           "title": "Mark Gatiss says ‘lavender marriages’ are still common in Hollywood",
           "url": "https://www.thepinknews.com/2026/12/11/mark-gatiss-lavender-marriages/",
@@ -51,31 +79,10 @@
           "section": ""
         },
         {
-          "title": "Authorities give chase on I-10 after driver threatens passengers. 1 found dead in vehicle",
-          "url": "https://www.latimes.com/california/story/2026-12-10/one-person-is-dead-another-seriously-injured-after-pursuit-on-i-10",
-          "source": "California",
-          "ts": "Fri, 11 Dec 2026 04:32:33 GMT",
-          "section": ""
-        },
-        {
-          "title": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
-          "url": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Fri, 11 Dec 2026 03:33:54 +0000",
-          "section": ""
-        },
-        {
           "title": "‘Nice Feet’: Republicans Release Texts Meant to Tarnish Fauci",
           "url": "https://www.nytimes.com/2026/12/10/us/politics/fauci-rand-paul-text-messages.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Fri, 11 Dec 2026 02:26:29 +0000",
-          "section": ""
-        },
-        {
-          "title": "SoCal woman recruited young kids to steal packages from porches, police say",
-          "url": "https://www.latimes.com/california/story/2026-12-10/socal-woman-recruited-young-kids-to-steal-packages-from-porches-police-say",
-          "source": "California",
-          "ts": "Fri, 11 Dec 2026 01:51:44 GMT",
           "section": ""
         },
         {
@@ -100,6 +107,13 @@
           "section": ""
         },
         {
+          "title": "Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship",
+          "url": "https://www.washingtontimes.com/news/2026/dec/10/matt-zandi-advances-despite-concerns-pregnancy-rights-bipartisanship/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Thu, 10 Dec 2026 19:23:53 -0500",
+          "section": ""
+        },
+        {
           "title": "Angelenos whose bodies went unclaimed were laid to rest. These neighbors honored them",
           "url": "https://thelalocal.org/neighborhoods/boyle-heights/la-county-unclaimed-dead-burial-2026/",
           "source": "LA Local",
@@ -111,6 +125,20 @@
           "url": "https://lapublicpress.org/2026/12/la-county-el-nino-preparation-sandbags-emergency-kit-alerts/",
           "source": "LA Public Press",
           "ts": "Thu, 10 Dec 2026 23:52:15 +0000",
+          "section": ""
+        },
+        {
+          "title": "House votes again to end Iran war, but with no new GOP support",
+          "url": "https://www.washingtontimes.com/news/2026/dec/10/house-votes-end-iran-war-no-new-gop-support/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Thu, 10 Dec 2026 18:42:18 -0500",
+          "section": ""
+        },
+        {
+          "title": "Freedom Caucus holds big bills hostage, seeks conservative wins before Democrats take over",
+          "url": "https://www.washingtontimes.com/news/2026/dec/10/freedom-caucus-holds-big-bills-hostage-seeking-last-conservative-wins/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Thu, 10 Dec 2026 18:33:03 -0500",
           "section": ""
         },
         {
@@ -163,10 +191,24 @@
           "section": ""
         },
         {
+          "title": "Trump Denies Friendship With Epstein as Epstein Files Bill Remains on His Desk",
+          "url": "https://truthout.org/articles/trump-denies-friendship-with-epstein-as-epstein-files-bill-remains-on-his-desk/",
+          "source": "Truthout",
+          "ts": "Thu, 10 Dec 2026 21:22:32 +0000",
+          "section": ""
+        },
+        {
           "title": "Palestinian Christian Finds Bomb Decorated as Christmas Tree in Office of US Sen. Lankford",
           "url": "https://news.antiwar.com/2026/12/10/palestinian-christian-finds-bomb-decorated-as-christmas-tree-in-office-of-us-sen-lankford/?utm_source=rss&utm_medium=rss&utm_campaign=palestinian-christian-finds-bomb-decorated-as-christmas-tree-in-office-of-us-sen-lankford",
           "source": "News From Antiwar.com",
           "ts": "Thu, 10 Dec 2026 21:07:09 +0000",
+          "section": ""
+        },
+        {
+          "title": "LA City Council temporarily bans cold storage warehouses in Boyle Heights",
+          "url": "https://thelalocal.org/los-angeles-city/la-city-council-pauses-cold-storage-warehouses-lineage/",
+          "source": "LA Local",
+          "ts": "Thu, 10 Dec 2026 20:41:11 +0000",
           "section": ""
         },
         {
@@ -219,6 +261,13 @@
           "section": ""
         },
         {
+          "title": "The World Just Got Its First Taste of Life at 2 Degrees of Warming",
+          "url": "https://www.truthdig.com/articles/the-world-just-got-its-first-taste-of-life-at-2c-of-warming/?utm_source=rss&utm_medium=rss&utm_campaign=the-world-just-got-its-first-taste-of-life-at-2c-of-warming",
+          "source": "Truthdig",
+          "ts": "Thu, 10 Dec 2026 16:25:10 +0000",
+          "section": ""
+        },
+        {
           "title": "The Trouble With Blaming Wokeness on Women",
           "url": "https://www.realclearpolitics.com/cultural-issues/links/the-trouble-with-blaming-wokeness-on-women-2026-12-10",
           "source": "RealClearPolitics - Homepage",
@@ -247,24 +296,10 @@
           "section": ""
         },
         {
-          "title": "A Tartan Suit. A Leather Satchel. I Knew What to Look For on the D.C. Metro. But I Wasn’t Sure Who.",
-          "url": "https://www.propublica.org/article/smithsonian-overhaul-metro-reporting-story",
-          "source": "ProPublica",
-          "ts": "Thu, 10 Dec 2026 10:00:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "What I Wanted to Ask Putin, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/what-i-wanted-to-ask-putin/",
-          "source": "The Unz Review:",
-          "ts": "Thu, 10 Dec 2026 05:10:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "Breakthrough in Germany!, by Jared Taylor",
-          "url": "https://www.unz.com/jtaylor/breakthrough-in-germany/",
-          "source": "The Unz Review:",
-          "ts": "Thu, 10 Dec 2026 05:05:23 +0000",
+          "title": "Here’s where to find family-friendly holiday events across LA",
+          "url": "https://lapublicpress.org/2026/12/la-holiday-family-events-free-toys-food-santa/",
+          "source": "LA Public Press",
+          "ts": "Wed, 09 Dec 2026 23:24:17 +0000",
           "section": ""
         },
         {
@@ -348,6 +383,48 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Warren Buffett Showed the Value of Private Equity",
+          "url": "https://www.nationalreview.com/article/warren-buffett-showed-the-value-of-private-equity",
+          "source": "National Review",
+          "ts": "Fri, 11 Dec 2026 11:00:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Endangered Species Act faces its biggest threat in years",
+          "url": "https://www.vox.com/climate/514011/baaja-endangered-species-clean-water-act",
+          "source": "Vox",
+          "ts": "2026-12-11T06:00:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "The Pastor Elected to Run a Controversial Sheriff’s Office",
+          "url": "https://www.christianitytoday.com/2026/12/the-pastor-elected-to-run-a-controversial-sheriffs-office-shannon-long-alamance-county/",
+          "source": "Christianity Today",
+          "ts": "Fri, 11 Dec 2026 11:00:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Week: Mamdani vs. NR",
+          "url": "https://www.nationalreview.com/article/the-week-mamdani-vs-nr",
+          "source": "National Review",
+          "ts": "Fri, 11 Dec 2026 11:00:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "Is Biblical Authority in Crisis?",
+          "url": "https://www.christianitytoday.com/2026/12/crisis-of-biblical-authority-book-reviews/",
+          "source": "Christianity Today",
+          "ts": "Fri, 11 Dec 2026 11:00:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "Remember the Heroes?",
+          "url": "https://www.nationalreview.com/article/remember-the-heroes",
+          "source": "National Review",
+          "ts": "Fri, 11 Dec 2026 11:00:00 +0000",
+          "section": ""
+        },
+        {
           "title": "Rare cat-sized crocodile roamed land in North America 100m years ago, study finds",
           "url": "https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery",
           "source": "US news | The Guardian",
@@ -383,13 +460,6 @@
           "section": ""
         },
         {
-          "title": "Gadi Eisenkot’s Fragile Government in Israel",
-          "url": "https://www.nationalreview.com/article/gadi-eisenkot-s-fragile-government-in-israel",
-          "source": "National Review",
-          "ts": "Fri, 11 Dec 2026 00:08:32 +0000",
-          "section": ""
-        },
-        {
           "title": "The meat industry is finally getting an alternative to slaughterhouses. And the Trump administration really hates it.",
           "url": "https://www.vox.com/future-perfect/513975/usda-cell-cultivated-meat-ban-rollins-fda",
           "source": "Vox",
@@ -411,13 +481,6 @@
           "section": ""
         },
         {
-          "title": "Meet Gadi Eisenkot, Israel’s new prime minister",
-          "url": "https://www.vox.com/today-explained-newsletter/513789/gadi-eisenkot-vote",
-          "source": "Vox",
-          "ts": "2026-12-10T17:15:00-05:00",
-          "section": ""
-        },
-        {
           "title": "Russell Moore leaves Christianity Today for Belmont University, Dispatch gigs",
           "url": "https://religionnews.com/2026/12/10/russell-moore-former-ct-editor-named-professor-at-belmont-joins-the-dispatch/",
           "source": "RNS",
@@ -432,20 +495,6 @@
           "section": ""
         },
         {
-          "title": "Trump Breaks the ABA Monopoly over Law Schools",
-          "url": "https://www.nationalreview.com/article/trump-breaks-the-aba-monopoly-over-law-schools",
-          "source": "National Review",
-          "ts": "Thu, 10 Dec 2026 19:45:29 +0000",
-          "section": ""
-        },
-        {
-          "title": "The Battle of Oriel College: My Harrowing Experience at a Nathan Cofnas Lecture",
-          "url": "https://www.nationalreview.com/article/the-battle-of-oriel-college-my-harrowing-experience-at-a-nathan-cofnas-lecture",
-          "source": "National Review",
-          "ts": "Thu, 10 Dec 2026 19:20:17 +0000",
-          "section": ""
-        },
-        {
           "title": "Horns on a Cosmic Cloud",
           "url": "https://www.theatlantic.com/photography/2026/12/day-10-2026-space-telescope-advent-calendar-horns-cosmic-cloud/689633/?utm_source=feed",
           "source": "The Atlantic",
@@ -457,20 +506,6 @@
           "url": "https://www.christianitytoday.com/news-releases/dr-russell-moore-steps-down-as-editor-at-large-to-join-belmont-university/",
           "source": "Christianity Today",
           "ts": "Thu, 10 Dec 2026 15:45:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "Review: ‘Zero A.D.’",
-          "url": "https://www.christianitytoday.com/2026/12/review-zero-a-d/",
-          "source": "Christianity Today",
-          "ts": "Thu, 10 Dec 2026 11:00:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "Spending Advent with the Minor Prophets",
-          "url": "https://www.christianitytoday.com/2026/12/spending-advent-with-minor-prophets/",
-          "source": "Christianity Today",
-          "ts": "Thu, 10 Dec 2026 11:00:00 +0000",
           "section": ""
         },
         {
@@ -492,6 +527,13 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "India news: New H-1B visa salary requirements could hit Indian workers",
+          "url": "https://www.dw.com/en/india-news-new-h-1b-visa-salary-requirements-could-hit-indian-workers/live-80196014?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-11T10:54:00Z",
+          "section": ""
+        },
         {
           "title": "Naval Group Pitches 2030 FDI Delivery Slot to Belgium as ASWF Delays Mount",
           "url": "https://www.navalnews.com/features/2026/12/naval-group-pitches-fdi-frigate-belgium-2030/",
@@ -535,13 +577,6 @@
           "section": ""
         },
         {
-          "title": "Significant surge in migration thorough Canary Islands: Frontex",
-          "url": "https://www.dw.com/en/significant-surge-in-migration-thorough-canary-islands-frontex/a-80197102?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-11T09:41:00Z",
-          "section": ""
-        },
-        {
           "title": "France Launches NCM Mk2 Naval Cruise Missile Program with MBDA",
           "url": "https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda/",
           "source": "Naval News",
@@ -554,20 +589,6 @@
           "source": "War on the Rocks",
           "ts": "Fri, 11 Dec 2026 08:30:45 +0000",
           "section": ""
-        },
-        {
-          "title": "The Formation of NATO: World War II did not End, It was Reconfigured, Directed Eastwards",
-          "url": "https://www.globalresearch.ca/the-formation-of-nato-world-war-ii-did-not-end-it-was-reconfigured-directed-eastwards/5854676",
-          "source": "Global Research",
-          "ts": "Fri, 11 Dec 2026 06:55:00 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "China: Rise, Fall and Re-Emergence as a Global Power",
-          "url": "https://www.globalresearch.ca/china-rise-fall-and-re-emergence-as-a-global-power-2/29644",
-          "source": "Global Research",
-          "ts": "Fri, 11 Dec 2026 06:48:29 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "Foreign hackers targeted Cyber Command: sources",
@@ -668,13 +689,6 @@
           "section": ""
         },
         {
-          "title": "Building Africa through ‘Ubuntu’ Philosophy. Pan-Africanism, Collectivism and Humanism.",
-          "url": "https://www.globalresearch.ca/building-africa-through-ubuntu-philosophy/5947825",
-          "source": "Global Research",
-          "ts": "Thu, 10 Dec 2026 16:16:15 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
           "title": "Iran Open Thread 2026-276",
           "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-276.html",
           "source": "Moon of Alabama",
@@ -700,13 +714,6 @@
           "url": "https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology/",
           "source": "War on the Rocks",
           "ts": "Thu, 10 Dec 2026 09:00:36 +0000",
-          "section": ""
-        },
-        {
-          "title": "Israel Bets on Alberto Núñez Feijóo to End Its Spanish Nightmare, by Jose Alberto Nino",
-          "url": "https://www.unz.com/jnino/israel-bets-on-alberto-nunez-feijoo-to-end-its-spanish-nightmare/",
-          "source": "The Unz Review:",
-          "ts": "Thu, 10 Dec 2026 05:00:59 +0000",
           "section": ""
         },
         {
@@ -763,6 +770,13 @@
     {
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
+        {
+          "title": "How Should the Left Respond to Youth Crime?",
+          "url": "https://theintercept.com/2026/12/11/new-york-jacky-liang-juvenile-youth-crime/",
+          "source": "The Intercept",
+          "ts": "Fri, 11 Dec 2026 11:00:00 +0000",
+          "section": ""
+        },
         {
           "title": "The Game Informer Vault Drama Just Got Dumber",
           "url": "https://www.techdirt.com/2026/12/10/the-game-informer-vault-drama-just-got-dumber/",
@@ -862,34 +876,6 @@
           "section": ""
         },
         {
-          "title": "Establishment Dems Push to Slip Domestic Spying Into “Must-Pass” Funding Bills",
-          "url": "https://theintercept.com/2026/12/09/fisa-702-surveillance-extension-congress/",
-          "source": "The Intercept",
-          "ts": "Wed, 09 Dec 2026 22:51:18 +0000",
-          "section": ""
-        },
-        {
-          "title": "Fauci’s Female Assistant Sent Him Feet Pics and Other Flirtatious Texts",
-          "url": "https://headlineusa.com/faucis-female-assistant-sent-him-feet-pics-and-other-flirtatious-texts/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Wed, 09 Dec 2026 21:12:50 +0000",
-          "section": "PARA POLITICAL INTRIGUE"
-        },
-        {
-          "title": "Ex-FBI Agent Sentenced for Stealing Undercover Credit Cards and More",
-          "url": "https://headlineusa.com/ex-fbi-agent-sentenced-for-stealing-undercover-credit-cards-and-more/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Tue, 08 Dec 2026 15:59:00 +0000",
-          "section": "PARA POLITICAL INTRIGUE"
-        },
-        {
-          "title": "Info on ‘Unusual Biological’ Material Linked to UFOs Sought by Rep. Burlison",
-          "url": "https://headlineusa.com/info-on-unusual-biological-material-linked-to-ufos-sought-by-rep-burlison/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Mon, 07 Dec 2026 21:28:36 +0000",
-          "section": "PARA POLITICAL INTRIGUE"
-        },
-        {
           "title": "EP004: The Unlimited Hangout Podcast - Creative Destruction",
           "url": "https://unlimitedhangout.com/ep004-the-unlimited-hangout-podcast-creative-destruction/",
           "source": "Unlimited Hangout",
@@ -902,6 +888,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "UAE announces $43.2bn in water financing as Pakistan presses India on Indus treaty",
+          "url": "https://www.middleeastmonitor.com/20261211-uae-announces-43-2bn-in-water-financing-as-pakistan-presses-india-on-indus-treaty/",
+          "source": "Middle East Monitor",
+          "ts": "Fri, 11 Dec 2026 10:56:30 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Chair of IHRC Trust resigns following unprecedented meddling by Charity Commission to exert control",
           "url": "https://www.middleeastmonitor.com/20261211-chair-of-ihrc-trust-resigns-following-unprecedented-meddling-by-charity-commission-to-exert-control/",
           "source": "Middle East Monitor",
@@ -913,13 +906,6 @@
           "url": "https://www.middleeastmonitor.com/20261211-joint-list-our-vote-brought-down-netanyahu-government-paved-way-for-eisenkot/",
           "source": "Middle East Monitor",
           "ts": "Fri, 11 Dec 2026 10:02:40 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Hamas says change of Israeli government will not alter nature of occupation",
-          "url": "https://www.middleeastmonitor.com/20261211-hamas-says-change-of-israeli-government-will-not-alter-nature-of-occupation/",
-          "source": "Middle East Monitor",
-          "ts": "Fri, 11 Dec 2026 09:27:34 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -944,6 +930,13 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "Creating moments of childhood in the dark of winter",
+          "url": "https://electronicintifada.net/content/creating-moments-childhood-dark-winter/51805",
+          "source": "The Electronic Intifada",
+          "ts": "Thu, 10 Dec 2026 16:40:10 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Book Review: If you will it, it is no dream — but a nightmare",
           "url": "https://mondoweiss.net/2026/12/book-review-if-you-will-it-it-is-no-dream-but-a-nightmare/",
           "source": "Mondoweiss",
@@ -965,10 +958,24 @@
           "section": ""
         },
         {
+          "title": "Gaza runs on generators. But who runs the generators?",
+          "url": "https://electronicintifada.net/content/gaza-runs-generators-who-runs-generators/51806",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 09 Dec 2026 20:01:13 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Protests spread across Lebanon as government moves to prosecute the resistance",
           "url": "https://mondoweiss.net/2026/12/protests-spread-across-lebanon-as-government-moves-to-prosecute-the-resistance/",
           "source": "Mondoweiss",
           "ts": "Wed, 09 Dec 2026 16:12:04 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Livestream: Prison strengthened my fervor for Palestine, says Fergie Chambers",
+          "url": "https://electronicintifada.net/blogs/eli-gerzon/livestream-prison-strengthened-my-fervor-palestine-says-fergie-chambers",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 09 Dec 2026 15:48:29 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -979,13 +986,6 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Fresh evidence of Ireland’s groveling towards Israel lobby - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTndFY25QYlZyVVNSa2JYQk5QeV9sY3BOblNyamFwZzdibkNCLWZqZ3BJa01RRmlkOEVhMlpzb2toR3N3VzZxSHVBcm1ncE02YVRqbzFmeS1nTDZBQ2ozOXFmYm11VXdQb1Q2SE02VFd1czNWalFKNDNzZFdEOWVMTWJXWnpFSElIRU5GM0JhWktKdWZfVDBOSXRtd3Z5RjJ0NkNvODg0QQ?oc=5",
-          "source": "via Google News",
-          "ts": "Wed, 09 Dec 2026 09:13:53 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Beyond Netanyahu: Will Israel’s Next Leader Actually Change Course?",
           "url": "https://www.usnews.com/news/national-news/articles/2026-12-08/eisenkots-enigmatic-approach-to-trump-iran-palestinians",
           "source": "Quincy Institute for Responsible Statecraft",
@@ -993,17 +993,17 @@
           "section": ""
         },
         {
+          "title": "Israeli ministry seeks to bar Nobel Peace Prize winner Navi Pillay from country - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNUXBTRXoxX2pZRGJTOWpuaTNJbGJIQnN5QnJSUi1adUtBano2enZEaDFsMUxjMWN6S21kalF1TkdEQ1dNTGxlRUlhcF9WU0tCaHAwd2dyZWEzQktTQjFiTUFFQnlGU2YyQTZQOG9MVDdHMVJ6S0VCTWNYdk9JaFJXSmZrajZCeVhtSXk0THo5RElGdU1zS1ozbUQ4UmhYRDk3ZVE0cThqNFFwYkZmc2NBNDBaWHh2Q2I2cG9YdXdPeFJ6b1NleDJkaXRwa0RNSWFMOU95Y2l3MU0wRUl4WVJaRk9NWTd3dmZKNkdMem9RTFhTQkFWTUhvNTZsUVBQSjhiQjFRTVdDTjBVVm11dnFLaU5UTDluT294ZUx3RFlGZFRod2Y3VEE?oc=5",
+          "source": "Gideon Levy (Haaretz)",
+          "ts": "Tue, 08 Dec 2026 19:21:00 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Cubans Under Siege: Trump Escalates Economic Warfare as Threats of Military Intervention Mount - CODEPINK - Women for Peace",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcmE1QnpPT3c2VnpRY0FyWnNuTTFtWXVMaV84ZGhMbXUxNkVQOHVQMFJtVElRdndQM0RRdkV0TUQydE05b1lGVnQyaFJlaTUyNlpCN1pDZHlhTmFkektzRnI1VVRoVWNnNGp1RWNSdm9QTk9YZE5Nc212SlV3dGo1MElVZEo2ZGtoMHNZckJDVWdOam9LSmV5UTc5WXRsa0pITXB6bkg0VjhwQ2Jnb3hTYTlDOVpCaldsYVE?oc=5",
           "source": "CODEPINK",
           "ts": "Mon, 07 Dec 2026 21:37:23 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Israel divestment wave sweeps across the US - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYU9kc1VRVi1qV2lLOFY2T2NsWFl4Zlo3U1M0TldhVmFtcmk5YWVtcERJLUw1UEJmb1RJNjRyTENOQkduclhWRURhVV9IV2JaREJKR3VTdmplS2pkN0ZNa25iS1MwMTdyS0Z1MWJ2ejNVSG84bDNmZzk4ejFSbFRfRm5tZXo0QWNlTVhMTQ?oc=5",
-          "source": "via Google News",
-          "ts": "Mon, 07 Dec 2026 18:05:50 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         }
       ]
@@ -1011,6 +1011,27 @@
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
+        {
+          "title": "Immigration News Today: Trump’s Immigration Crackdown Separated 260,000 Children from Parents",
+          "url": "https://documentedny.com/2026/12/11/immigration-crackdown-family-separation/",
+          "source": "Documented",
+          "ts": "Fri, 11 Dec 2026 11:00:00 +0000",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "The Lost Senior Year: Students Describe the Wreckage of Trump’s Mass Deportation Campaign",
+          "url": "https://projects.propublica.org/lost-senior-year-immigration-trump/",
+          "source": "ProPublica",
+          "ts": "Fri, 11 Dec 2026 11:00:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "Freed From ICE Custody, They Faced a Difficult Choice: Stay and Fight or Leave",
+          "url": "https://www.themarshallproject.org/2026/12/11/mn-ice-metro-surge-detain-release",
+          "source": "The Marshall Project",
+          "ts": "Fri, 11 Dec 2026 06:00:00 -0500",
+          "section": ""
+        },
         {
           "title": "Analysis-Ice cream sector in investors’ sights as demand for sweet treats remains strong - WTVB",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUURNbzdrTjJuV0tLRUNBVGs2SmVwV3pZZ1hMNUtWSWFCUFdsQXZQcUhVYlR6VlQ1dnNMdHhndE8tMHV2RDhyQU41UnZjMnVCaVlSQVFoaVR5WHdSRTQyUnEyZmVKaGNqWmI5QzVIZ05xSUR0WllGTGZpVXFpN041T1hvNll6blpEMERELTF6UHFldHZET0FDMGZyUTQ4T21GQkRYNUVBZjBsdGFwMXhNV1h6TE9EcnlxM2c?oc=5",
@@ -1056,13 +1077,6 @@
         {
           "title": "圣诞节玩具免费派发，纽约市五大区哪里领？",
           "url": "https://documentedny.com/2026/12/10/chinese-language-free-toy-giveaways-nyc/",
-          "source": "Documented",
-          "ts": "Thu, 10 Dec 2026 12:00:00 +0000",
-          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "Qué hacer si sufres un accidente mientras trabajas como repartidor en Nueva York",
-          "url": "https://documentedny.com/2026/12/10/guia-accidentes-repartidores-ny/",
           "source": "Documented",
           "ts": "Thu, 10 Dec 2026 12:00:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
