@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T09:22:57.957443Z",
+  "generated_at": "2026-12-11T09:36:26.700248Z",
   "headline": {
-    "title": "Germany news: CDU votes to expel Mohring over AfD government role",
-    "url": "https://www.dw.com/en/germany-news-cdu-votes-to-expel-mohring-over-afd-government-role/live-80196796?maca=en-rss-en-all-1573-rdf"
+    "title": "France Launches NCM Mk2 Naval Cruise Missile Program with MBDA",
+    "url": "https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda/"
   },
   "sections": [
     {
@@ -86,13 +86,6 @@
           "section": ""
         },
         {
-          "title": "Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship",
-          "url": "https://www.washingtontimes.com/news/2026/dec/10/matt-zandi-advances-despite-concerns-pregnancy-rights-bipartisanship/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Thu, 10 Dec 2026 19:23:53 -0500",
-          "section": ""
-        },
-        {
           "title": "Angelenos whose bodies went unclaimed were laid to rest. These neighbors honored them",
           "url": "https://thelalocal.org/neighborhoods/boyle-heights/la-county-unclaimed-dead-burial-2026/",
           "source": "LA Local",
@@ -104,20 +97,6 @@
           "url": "https://lapublicpress.org/2026/12/la-county-el-nino-preparation-sandbags-emergency-kit-alerts/",
           "source": "LA Public Press",
           "ts": "Thu, 10 Dec 2026 23:52:15 +0000",
-          "section": ""
-        },
-        {
-          "title": "House votes again to end Iran war, but with no new GOP support",
-          "url": "https://www.washingtontimes.com/news/2026/dec/10/house-votes-end-iran-war-no-new-gop-support/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Thu, 10 Dec 2026 18:42:18 -0500",
-          "section": ""
-        },
-        {
-          "title": "Freedom Caucus holds big bills hostage, seeks conservative wins before Democrats take over",
-          "url": "https://www.washingtontimes.com/news/2026/dec/10/freedom-caucus-holds-big-bills-hostage-seeking-last-conservative-wins/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Thu, 10 Dec 2026 18:33:03 -0500",
           "section": ""
         },
         {
@@ -272,6 +251,20 @@
           "url": "https://www.propublica.org/article/smithsonian-overhaul-metro-reporting-story",
           "source": "ProPublica",
           "ts": "Thu, 10 Dec 2026 10:00:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "What I Wanted to Ask Putin, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/what-i-wanted-to-ask-putin/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 10 Dec 2026 05:10:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "Breakthrough in Germany!, by Jared Taylor",
+          "url": "https://www.unz.com/jtaylor/breakthrough-in-germany/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 10 Dec 2026 05:05:23 +0000",
           "section": ""
         },
         {
@@ -500,10 +493,45 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "France Launches NCM Mk2 Naval Cruise Missile Program with MBDA",
+          "url": "https://www.navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda/",
+          "source": "Naval News",
+          "ts": "Fri, 11 Dec 2026 09:28:10 +0000",
+          "section": ""
+        },
+        {
+          "title": "Punch the monkey, dies at Japan's Ichikawa zoo",
+          "url": "https://www.dw.com/en/punch-the-monkey-dies-at-japan-s-ichikawa-zoo/a-80197679?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-11T09:23:00Z",
+          "section": ""
+        },
+        {
+          "title": "Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’",
+          "url": "https://www.aljazeera.com/sports/2026/12/11/infantinos-presidency-rival-tashima-says-fifa-facing-final-crossroads?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 11 Dec 2026 09:21:52 +0000",
+          "section": ""
+        },
+        {
           "title": "Germany news: CDU votes to expel Mohring over AfD government role",
           "url": "https://www.dw.com/en/germany-news-cdu-votes-to-expel-mohring-over-afd-government-role/live-80196796?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-11T09:18:00Z",
+          "section": ""
+        },
+        {
+          "title": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+          "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 11 Dec 2026 09:13:11 +0000",
+          "section": ""
+        },
+        {
+          "title": "Fury vs Joshua: Unhyped and years late, but ‘huge’ fight is finally here",
+          "url": "https://www.aljazeera.com/sports/2026/12/11/tyson-fury-vs-anthony-joshua-preview-british-boxing-heavyweight-bout?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 11 Dec 2026 09:04:11 +0000",
           "section": ""
         },
         {
@@ -514,38 +542,10 @@
           "section": ""
         },
         {
-          "title": "US chip controls are alienating allies rather than containing China",
-          "url": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 11 Dec 2026 08:30:44 +0000",
-          "section": ""
-        },
-        {
-          "title": "Battle against armed gangs leaves Haitian neighbourhood under siege",
-          "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 11 Dec 2026 08:27:52 +0000",
-          "section": ""
-        },
-        {
-          "title": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
-          "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 11 Dec 2026 08:21:20 +0000",
-          "section": ""
-        },
-        {
           "title": "India searches for escaped tiger with drones, elephants and commandos",
           "url": "https://www.dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-11T07:54:00Z",
-          "section": ""
-        },
-        {
-          "title": "Can humans have babies on Mars? Why science isn't ready yet",
-          "url": "https://www.dw.com/en/can-humans-have-babies-on-mars-why-science-isn-t-ready-yet/a-80169534?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-11T06:57:00Z",
           "section": ""
         },
         {
@@ -689,13 +689,6 @@
           "section": ""
         },
         {
-          "title": "Europe’s MMPC Patrol Corvette Enters Stage 2 Development",
-          "url": "https://www.navalnews.com/naval-news/2026/12/mmpc-patrol-corvette-stage-2-development/",
-          "source": "Naval News",
-          "ts": "Thu, 10 Dec 2026 14:32:52 +0000",
-          "section": ""
-        },
-        {
           "title": "NEW: Iran's Old Guard and the Politics of Wartime Succession",
           "url": "https://www.merip.org/2026/12/new-irans-old-guard-and-the-politics-of-wartime-succession/",
           "source": "Middle East Research and Information Project",
@@ -707,6 +700,13 @@
           "url": "https://warontherocks.com/cogs-of-war/how-the-pentagon-opened-its-doors-to-commercial-technology/",
           "source": "War on the Rocks",
           "ts": "Thu, 10 Dec 2026 09:00:36 +0000",
+          "section": ""
+        },
+        {
+          "title": "Israel Bets on Alberto Núñez Feijóo to End Its Spanish Nightmare, by Jose Alberto Nino",
+          "url": "https://www.unz.com/jnino/israel-bets-on-alberto-nunez-feijoo-to-end-its-spanish-nightmare/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 10 Dec 2026 05:00:59 +0000",
           "section": ""
         },
         {
@@ -902,6 +902,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Hamas says change of Israeli government will not alter nature of occupation",
+          "url": "https://www.middleeastmonitor.com/20261211-hamas-says-change-of-israeli-government-will-not-alter-nature-of-occupation/",
+          "source": "Middle East Monitor",
+          "ts": "Fri, 11 Dec 2026 09:27:34 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Burhan: Sudan does not oppose humanitarian truce but rejects one being imposed on it",
           "url": "https://www.middleeastmonitor.com/20261211-burhan-sudan-does-not-oppose-humanitarian-truce-but-rejects-one-being-imposed-on-it/",
           "source": "Middle East Monitor",
@@ -913,13 +920,6 @@
           "url": "https://www.middleeastmonitor.com/20261211-the-uranium-trap-washington-demands-a-key-it-cannot-repay/",
           "source": "Middle East Monitor",
           "ts": "Fri, 11 Dec 2026 08:56:39 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Egyptian businessman Naguib Sawiris strongly criticises government decision on mobile phone customs fees",
-          "url": "https://www.middleeastmonitor.com/20261211-egyptian-businessman-naguib-sawiris-strongly-criticises-government-decision-on-mobile-phone-customs-fees/",
-          "source": "Middle East Monitor",
-          "ts": "Fri, 11 Dec 2026 08:44:55 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -944,13 +944,6 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Creating moments of childhood in the dark of winter",
-          "url": "https://electronicintifada.net/content/creating-moments-childhood-dark-winter/51805",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 10 Dec 2026 16:40:10 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Book Review: If you will it, it is no dream — but a nightmare",
           "url": "https://mondoweiss.net/2026/12/book-review-if-you-will-it-it-is-no-dream-but-a-nightmare/",
           "source": "Mondoweiss",
@@ -972,13 +965,6 @@
           "section": ""
         },
         {
-          "title": "Gaza runs on generators. But who runs the generators?",
-          "url": "https://electronicintifada.net/content/gaza-runs-generators-who-runs-generators/51806",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 09 Dec 2026 20:01:13 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Protests spread across Lebanon as government moves to prosecute the resistance",
           "url": "https://mondoweiss.net/2026/12/protests-spread-across-lebanon-as-government-moves-to-prosecute-the-resistance/",
           "source": "Mondoweiss",
@@ -986,17 +972,17 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Livestream: Prison strengthened my fervor for Palestine, says Fergie Chambers",
-          "url": "https://electronicintifada.net/blogs/eli-gerzon/livestream-prison-strengthened-my-fervor-palestine-says-fergie-chambers",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 09 Dec 2026 15:48:29 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Protests are mounting in southern Syria as locals fight back Israeli encroachment",
           "url": "https://mondoweiss.net/2026/12/protests-are-mounting-in-southern-syria-as-locals-fight-back-israeli-encroachment/",
           "source": "Mondoweiss",
           "ts": "Wed, 09 Dec 2026 14:09:35 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Fresh evidence of Ireland’s groveling towards Israel lobby - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTndFY25QYlZyVVNSa2JYQk5QeV9sY3BOblNyamFwZzdibkNCLWZqZ3BJa01RRmlkOEVhMlpzb2toR3N3VzZxSHVBcm1ncE02YVRqbzFmeS1nTDZBQ2ozOXFmYm11VXdQb1Q2SE02VFd1czNWalFKNDNzZFdEOWVMTWJXWnpFSElIRU5GM0JhWktKdWZfVDBOSXRtd3Z5RjJ0NkNvODg0QQ?oc=5",
+          "source": "via Google News",
+          "ts": "Wed, 09 Dec 2026 09:13:53 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -1011,6 +997,13 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcmE1QnpPT3c2VnpRY0FyWnNuTTFtWXVMaV84ZGhMbXUxNkVQOHVQMFJtVElRdndQM0RRdkV0TUQydE05b1lGVnQyaFJlaTUyNlpCN1pDZHlhTmFkektzRnI1VVRoVWNnNGp1RWNSdm9QTk9YZE5Nc212SlV3dGo1MElVZEo2ZGtoMHNZckJDVWdOam9LSmV5UTc5WXRsa0pITXB6bkg0VjhwQ2Jnb3hTYTlDOVpCaldsYVE?oc=5",
           "source": "CODEPINK",
           "ts": "Mon, 07 Dec 2026 21:37:23 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Israel divestment wave sweeps across the US - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYU9kc1VRVi1qV2lLOFY2T2NsWFl4Zlo3U1M0TldhVmFtcmk5YWVtcERJLUw1UEJmb1RJNjRyTENOQkduclhWRURhVV9IV2JaREJKR3VTdmplS2pkN0ZNa25iS1MwMTdyS0Z1MWJ2ejNVSG84bDNmZzk4ejFSbFRfRm5tZXo0QWNlTVhMTQ?oc=5",
+          "source": "via Google News",
+          "ts": "Mon, 07 Dec 2026 18:05:50 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         }
       ]
