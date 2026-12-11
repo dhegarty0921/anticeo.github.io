@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T21:32:25.816149Z",
+  "generated_at": "2026-12-11T21:48:13.773634Z",
   "headline": {
-    "title": "Two dead, including suspected attacker, in shooting at Milwaukee mosque",
-    "url": "https://religionnews.com/2026/12/11/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possiblly-multiple-victims/"
+    "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
+    "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html"
   },
   "sections": [
     {
@@ -12,7 +12,21 @@
           "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
           "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Fri, 11 Dec 2026 21:29:24 +0000",
+          "ts": "Fri, 11 Dec 2026 21:41:12 +0000",
+          "section": ""
+        },
+        {
+          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Fri, 11 Dec 2026 21:30:05 GMT",
+          "section": ""
+        },
+        {
+          "title": "Dashing through the ‘know’: The employee guide to UCLA’s winter closure",
+          "url": "https://newsroom.ucla.edu/stories/employee-guide-to-uclas-winter-closure-2026-27",
+          "source": "UCLA",
+          "ts": "Fri, 11 Dec 2026 21:27:00 GMT",
           "section": ""
         },
         {
@@ -37,13 +51,6 @@
           "section": ""
         },
         {
-          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Fri, 11 Dec 2026 20:56:01 GMT",
-          "section": ""
-        },
-        {
           "title": "Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China",
           "url": "https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html",
           "source": "NYT > U.S. > Politics",
@@ -62,13 +69,6 @@
           "url": "https://lapublicpress.org/2026/12/los-angeles-nithya-raman-mayor-inauguration-corporate-donors/",
           "source": "LA Public Press",
           "ts": "Fri, 11 Dec 2026 20:10:50 +0000",
-          "section": ""
-        },
-        {
-          "title": "Newsom seeks to bolster state's defenses against AI-related attacks",
-          "url": "https://www.latimes.com/california/story/2026-12-11/newsom-seeks-to-bolster-states-defenses-against-ai-related-attacks",
-          "source": "California",
-          "ts": "Fri, 11 Dec 2026 19:58:29 GMT",
           "section": ""
         },
         {
@@ -104,13 +104,6 @@
           "url": "https://truthout.org/articles/progressives-release-tax-the-rich-policies-to-crack-down-on-a-rigged-system/",
           "source": "Truthout",
           "ts": "Fri, 11 Dec 2026 19:31:31 +0000",
-          "section": ""
-        },
-        {
-          "title": "Our Measure of Justice for Jacky Liang Must Not Be Dehumanization or Vengeance",
-          "url": "https://truthout.org/articles/our-measure-of-justice-for-jacky-liang-must-not-be-dehumanization-or-vengeance/",
-          "source": "Truthout",
-          "ts": "Fri, 11 Dec 2026 19:26:53 +0000",
           "section": ""
         },
         {
@@ -156,13 +149,6 @@
           "section": ""
         },
         {
-          "title": "2026: A Free Press Under Attack",
-          "url": "https://www.truthdig.com/articles/2026-a-free-press-under-attack/?utm_source=rss&utm_medium=rss&utm_campaign=2026-a-free-press-under-attack",
-          "source": "Truthdig",
-          "ts": "Fri, 11 Dec 2026 16:22:14 +0000",
-          "section": ""
-        },
-        {
           "title": "A Little-Known Penal System Is Ruining Doctors’ Lives",
           "url": "https://www.motherjones.com/politics/2026/12/a-little-known-penal-system-is-ruining-doctors-lives/",
           "source": "Mother Jones",
@@ -205,13 +191,6 @@
           "section": ""
         },
         {
-          "title": "Inglewood officials say the “Bermuda Triangle of accidents” does not have a speeding problem. Residents say otherwise.",
-          "url": "https://thelalocal.org/transportation/inglewood-bermuda-triangle-of-accidents-speeding-officials-response-local-concerns/",
-          "source": "LA Local",
-          "ts": "Fri, 11 Dec 2026 14:00:00 +0000",
-          "section": ""
-        },
-        {
           "title": "Trump Administration Sues Landowners to Advance Loathed Big Bend Border Wall",
           "url": "https://www.motherjones.com/politics/2026/12/trump-big-bend-border-wall-fight-lawsuits-eminent-domain-texas-national-park/",
           "source": "Mother Jones",
@@ -233,17 +212,17 @@
           "section": ""
         },
         {
+          "title": "Machines Like Gods: Artificial Intelligence Versus Jewish Power and Leftist Lies, by Tobias Langdon",
+          "url": "https://www.unz.com/article/machines-like-gods-artificial-intelligence-versus-jewish-power-and-leftist-lies-2/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 11 Dec 2026 05:00:12 +0000",
+          "section": ""
+        },
+        {
           "title": "New Fighting in DR Congo Renews Concerns for Protection of Civilians",
           "url": "https://www.hrw.org/news/2026/12/11/new-fighting-in-dr-congo-renews-concerns-for-protection-of-civilians",
           "source": "Human Rights Watch News",
           "ts": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "It’s hot now, but don’t forget about El Niño. Here’s how to prepare",
-          "url": "https://lapublicpress.org/2026/12/la-county-el-nino-preparation-sandbags-emergency-kit-alerts/",
-          "source": "LA Public Press",
-          "ts": "Thu, 10 Dec 2026 23:52:15 +0000",
           "section": ""
         },
         {
@@ -258,13 +237,6 @@
           "url": "https://news.antiwar.com/2026/12/10/house-passes-iran-war-powers-resolution-for-fourth-time/?utm_source=rss&utm_medium=rss&utm_campaign=house-passes-iran-war-powers-resolution-for-fourth-time",
           "source": "News From Antiwar.com",
           "ts": "Thu, 10 Dec 2026 23:17:17 +0000",
-          "section": ""
-        },
-        {
-          "title": "TV streamers struggle to reflect diversity onscreen and behind the camera  — and more UCLA media",
-          "url": "https://newsroom.ucla.edu/in-the-news/tv-streamers-struggle-to-reflect-diversity-onscreen-and-behind-the-camera-and-more-ucla-media",
-          "source": "UCLA",
-          "ts": "Thu, 10 Dec 2026 22:37:00 GMT",
           "section": ""
         },
         {
@@ -376,6 +348,27 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Here’s how bad the Nvidia scandal could get",
+          "url": "https://www.vox.com/technology/514184/nvidia-jensen-huang-ai-stock-market-crash",
+          "source": "Vox",
+          "ts": "2026-12-11T16:36:02-05:00",
+          "section": ""
+        },
+        {
+          "title": "Milwaukee Islamic center shooting latest updates: police respond to incident as official says ‘multiple victims’ possible",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+          "source": "US news | The Guardian",
+          "ts": "Fri, 11 Dec 2026 21:33:30 GMT",
+          "section": ""
+        },
+        {
+          "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Fri, 11 Dec 2026 21:32:17 GMT",
+          "section": ""
+        },
+        {
           "title": "Two dead, including suspected attacker, in shooting at Milwaukee mosque",
           "url": "https://religionnews.com/2026/12/11/police-respond-to-milwaukee-islamic-center-shooting-mayors-office-says-possiblly-multiple-victims/",
           "source": "RNS",
@@ -383,17 +376,10 @@
           "section": ""
         },
         {
-          "title": "Milwaukee Islamic center shooting latest updates: police respond to incident as official says ‘multiple victims’ possible",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+          "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
           "source": "US news | The Guardian",
-          "ts": "Fri, 11 Dec 2026 21:15:14 GMT",
-          "section": ""
-        },
-        {
-          "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 11 Dec 2026 21:14:30 GMT",
+          "ts": "Fri, 11 Dec 2026 21:17:05 GMT",
           "section": ""
         },
         {
@@ -408,13 +394,6 @@
           "url": "https://religionnews.com/2026/12/11/court-allows-silver-spring-jewish-center-members-to-carry-guns-on-their-way-to-synagogue/",
           "source": "RNS",
           "ts": "Fri, 11 Dec 2026 21:06:59 +0000",
-          "section": ""
-        },
-        {
-          "title": "Police respond to shooting at the Milwaukee Islamic Da’wa Center",
-          "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 11 Dec 2026 20:49:41 GMT",
           "section": ""
         },
         {
@@ -488,13 +467,6 @@
           "section": ""
         },
         {
-          "title": "A legal victory for trans athletes just put them in even greater danger",
-          "url": "https://www.vox.com/politics/514003/supreme-court-trans-sports-kmk-washington",
-          "source": "Vox",
-          "ts": "2026-12-11T06:30:00-05:00",
-          "section": ""
-        },
-        {
           "title": "The Pastor Elected to Run a Controversial Sheriff’s Office",
           "url": "https://www.christianitytoday.com/2026/12/the-pastor-elected-to-run-a-controversial-sheriffs-office-shannon-long-alamance-county/",
           "source": "Christianity Today",
@@ -535,10 +507,31 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+          "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 11 Dec 2026 21:26:44 +0000",
+          "section": ""
+        },
+        {
           "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
           "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-11T21:22:00Z",
+          "section": ""
+        },
+        {
+          "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 11 Dec 2026 21:15:44 +0000",
+          "section": ""
+        },
+        {
+          "title": "Police swarm scene of Milwaukee mosque shooting",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/police-swarm-scene-of-milwaukee-mosque-shooting?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 11 Dec 2026 21:15:32 +0000",
           "section": ""
         },
         {
@@ -556,31 +549,10 @@
           "section": ""
         },
         {
-          "title": "Why India’s Modi visit to Canada is dividing the diaspora",
-          "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 11 Dec 2026 20:58:33 +0000",
-          "section": ""
-        },
-        {
           "title": "Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace, Ukrainian Arms Maker Warns",
           "url": "https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns",
           "source": "TWZ",
           "ts": "Fri, 11 Dec 2026 15:56:53 -0500",
-          "section": ""
-        },
-        {
-          "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
-          "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 11 Dec 2026 20:36:31 +0000",
-          "section": ""
-        },
-        {
-          "title": "Police responding to shooting at Milwaukee Islamic centre in US",
-          "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 11 Dec 2026 20:32:00 +0000",
           "section": ""
         },
         {
@@ -665,6 +637,13 @@
           "url": "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design/",
           "source": "War on the Rocks",
           "ts": "Fri, 11 Dec 2026 08:30:45 +0000",
+          "section": ""
+        },
+        {
+          "title": "EU Sanctions Palestinian Journalist On Trial for ‘Financing Terror’ with Aid to Gaza, by Igor Bohm",
+          "url": "https://www.unz.com/article/eu-sanctions-palestinian-journalist-on-trial-for-financing-terror-with-aid-to-gaza/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 11 Dec 2026 05:00:27 +0000",
           "section": ""
         },
         {
@@ -771,6 +750,13 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "Phony CIA Agent Arrested for Participating in ‘Elaborate’ Gold Scam",
+          "url": "https://headlineusa.com/phony-cia-agent-arrested-for-participating-in-elaborate-gold-scam/",
+          "source": "Ken Silva, Author at Headline USA",
+          "ts": "Fri, 11 Dec 2026 21:31:30 +0000",
+          "section": "PARA POLITICAL INTRIGUE"
+        },
+        {
           "title": "The Democrats Just Doubled Down on Gerontocracy",
           "url": "https://theintercept.com/2026/12/11/democrats-gerontocracy-aging-leadership/",
           "source": "The Intercept",
@@ -869,6 +855,13 @@
           "section": ""
         },
         {
+          "title": "When the BBC’s Alan Hart Broke His Silence About 9/11, by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/when-the-bbcs-alan-hart-broke-his-silence-about-9-11/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 11 Dec 2026 05:00:19 +0000",
+          "section": ""
+        },
+        {
           "title": "Unofficial “Recomps” of Grand Theft Auto 6 Spotlight the Need For Stronger User Rights",
           "url": "https://www.eff.org/deeplinks/2026/12/unofficial-recomps-grand-theft-auto-6-spotlight-need-stronger-user-rights",
           "source": "Deeplinks",
@@ -887,13 +880,6 @@
           "url": "https://headlineusa.com/faucis-female-assistant-sent-him-feet-pics-and-other-flirtatious-texts/",
           "source": "Ken Silva, Author at Headline USA",
           "ts": "Wed, 09 Dec 2026 21:12:50 +0000",
-          "section": "PARA POLITICAL INTRIGUE"
-        },
-        {
-          "title": "Ex-FBI Agent Sentenced for Stealing Undercover Credit Cards and More",
-          "url": "https://headlineusa.com/ex-fbi-agent-sentenced-for-stealing-undercover-credit-cards-and-more/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Tue, 08 Dec 2026 15:59:00 +0000",
           "section": "PARA POLITICAL INTRIGUE"
         }
       ]
@@ -1000,24 +986,17 @@
           "section": ""
         },
         {
+          "title": "Fresh evidence of Ireland’s groveling towards Israel lobby - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTndFY25QYlZyVVNSa2JYQk5QeV9sY3BOblNyamFwZzdibkNCLWZqZ3BJa01RRmlkOEVhMlpzb2toR3N3VzZxSHVBcm1ncE02YVRqbzFmeS1nTDZBQ2ozOXFmYm11VXdQb1Q2SE02VFd1czNWalFKNDNzZFdEOWVMTWJXWnpFSElIRU5GM0JhWktKdWZfVDBOSXRtd3Z5RjJ0NkNvODg0QQ?oc=5",
+          "source": "via Google News",
+          "ts": "Wed, 09 Dec 2026 09:13:53 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Israeli ministry seeks to bar Nobel Peace Prize winner Navi Pillay from country - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNUXBTRXoxX2pZRGJTOWpuaTNJbGJIQnN5QnJSUi1adUtBano2enZEaDFsMUxjMWN6S21kalF1TkdEQ1dNTGxlRUlhcF9WU0tCaHAwd2dyZWEzQktTQjFiTUFFQnlGU2YyQTZQOG9MVDdHMVJ6S0VCTWNYdk9JaFJXSmZrajZCeVhtSXk0THo5RElGdU1zS1ozbUQ4UmhYRDk3ZVE0cThqNFFwYkZmc2NBNDBaWHh2Q2I2cG9YdXdPeFJ6b1NleDJkaXRwa0RNSWFMOU95Y2l3MU0wRUl4WVJaRk9NWTd3dmZKNkdMem9RTFhTQkFWTUhvNTZsUVBQSjhiQjFRTVdDTjBVVm11dnFLaU5UTDluT294ZUx3RFlGZFRod2Y3VEE?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Tue, 08 Dec 2026 19:21:00 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Elbit retreats from fifth UK site, despite Palestine Action ban - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0dYRXFkQkZjV25uQ0Z4RkpjNHIxaUx3dzRJVEwyWFhWWVVYaXAzNlo1TXJ5bWtzRXhuZHg1aTdaRWR6VGxfeF83TTA0ODFaVDNhOFJUdTA1b2ctYXZQZF82eTFHaFNNRkVOQVJMWTJIc1dxMHFranhmYzA2dTZPSzBnUGZQY05uN1RYbUVCWjdaTTBFR3JDdzNHTzRPY3FjaUktSlVOUXlMaXF4WlE?oc=5",
-          "source": "via Google News",
-          "ts": "Tue, 08 Dec 2026 17:15:27 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Cubans Under Siege: Trump Escalates Economic Warfare as Threats of Military Intervention Mount - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcmE1QnpPT3c2VnpRY0FyWnNuTTFtWXVMaV84ZGhMbXUxNkVQOHVQMFJtVElRdndQM0RRdkV0TUQydE05b1lGVnQyaFJlaTUyNlpCN1pDZHlhTmFkektzRnI1VVRoVWNnNGp1RWNSdm9QTk9YZE5Nc212SlV3dGo1MElVZEo2ZGtoMHNZckJDVWdOam9LSmV5UTc5WXRsa0pITXB6bkg0VjhwQ2Jnb3hTYTlDOVpCaldsYVE?oc=5",
-          "source": "CODEPINK",
-          "ts": "Mon, 07 Dec 2026 21:37:53 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         }
       ]
