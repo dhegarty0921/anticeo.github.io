@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T03:05:33.368792Z",
+  "generated_at": "2026-12-11T03:25:01.049601Z",
   "headline": {
-    "title": "NBA star Dwyane Wade’s eldest son charged with attempted murder and animal cruelty",
-    "url": "https://www.theguardian.com/us-news/2026/dec/10/zaire-wade-attempted-murder-animal-cruelty-charge"
+    "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – as it happened",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates"
   },
   "sections": [
     {
@@ -76,6 +76,13 @@
           "url": "https://newsroom.ucla.edu/releases/ucla-experts-pride-prejudice-and-adaptation",
           "source": "UCLA",
           "ts": "Thu, 10 Dec 2026 23:33:00 GMT",
+          "section": ""
+        },
+        {
+          "title": "Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images",
+          "url": "https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Thu, 10 Dec 2026 23:23:08 GMT",
           "section": ""
         },
         {
@@ -167,13 +174,6 @@
           "url": "https://readsludge.com/2026/12/10/house-democrats-may-help-renew-trumps-warrantless-surveillance-powers/",
           "source": "Sludge",
           "ts": "Thu, 10 Dec 2026 17:37:53 GMT",
-          "section": ""
-        },
-        {
-          "title": "Inside the courtroom during Luigi Mangione’s latest hearing",
-          "url": "https://www.bbc.co.uk/news/videos/c3wy0l1verw7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Thu, 10 Dec 2026 17:34:10 GMT",
           "section": ""
         },
         {
@@ -348,17 +348,17 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Fri, 11 Dec 2026 02:59:20 GMT",
+          "section": ""
+        },
+        {
           "title": "NBA star Dwyane Wade’s eldest son charged with attempted murder and animal cruelty",
           "url": "https://www.theguardian.com/us-news/2026/dec/10/zaire-wade-attempted-murder-animal-cruelty-charge",
           "source": "US news | The Guardian",
           "ts": "Fri, 11 Dec 2026 02:44:46 GMT",
-          "section": ""
-        },
-        {
-          "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 11 Dec 2026 01:50:48 GMT",
           "section": ""
         },
         {
@@ -493,6 +493,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Netanyahu is out. So what’s next for Palestinians?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 11 Dec 2026 02:45:56 +0000",
+          "section": ""
+        },
+        {
           "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
           "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -504,13 +511,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Fri, 11 Dec 2026 02:04:58 +0000",
-          "section": ""
-        },
-        {
-          "title": "US lawmakers blast Nvidia CEO after classified hearing",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 11 Dec 2026 01:50:51 +0000",
           "section": ""
         },
         {
