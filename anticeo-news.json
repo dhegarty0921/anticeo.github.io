@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T01:36:52.884370Z",
+  "generated_at": "2026-12-12T01:50:17.408452Z",
   "headline": {
-    "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-    "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+    "title": "Tyson Fury vs Anthony Joshua LIVE: WBA Heavyweight boxing fight",
+    "url": "https://www.aljazeera.com/sports/liveblog/2026/12/12/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss"
   },
   "sections": [
     {
@@ -41,13 +41,6 @@
           "url": "https://newsroom.ucla.edu/releases/ucla-film-television-archive-presents-free-winter-2027-programs",
           "source": "UCLA",
           "ts": "Sat, 12 Dec 2026 00:14:00 GMT",
-          "section": ""
-        },
-        {
-          "title": "LADWP shuts down billing website after attempted cyberattack",
-          "url": "https://www.latimes.com/california/story/2026-12-11/ladwp-shuts-down-billing-website-after-attempted-cyberattack",
-          "source": "California",
-          "ts": "Fri, 11 Dec 2026 23:58:33 GMT",
           "section": ""
         },
         {
@@ -170,6 +163,20 @@
           "section": ""
         },
         {
+          "title": "Washington is More Confused About China Than You Think",
+          "url": "https://www.politico.com/news/magazine/2026/12/11/washington-beijing-china-crises-01205157",
+          "source": "Quincy Institute for Responsible Statecraft",
+          "ts": "Fri, 11 Dec 2026 17:14:43 +0000",
+          "section": ""
+        },
+        {
+          "title": "US foreign policy after Trump",
+          "url": "https://www.chathamhouse.org/2026/12/us-foreign-policy-after-trump/02-five-key-ideological-camps-shaping-us-foreign-policy",
+          "source": "Quincy Institute for Responsible Statecraft",
+          "ts": "Fri, 11 Dec 2026 17:02:26 +0000",
+          "section": ""
+        },
+        {
           "title": "MERIP Joins Statement In Solidarity with Matsadaash",
           "url": "https://www.merip.org/2026/12/merip-joins-statement-in-solidarity-with-matsadaash/",
           "source": "Middle East Research and Information Project",
@@ -194,13 +201,6 @@
           "title": "LA Holiday photos from back in the day",
           "url": "https://lapublicpress.org/2026/12/la-holiday-archive-photos-christmas-posadas-santa/",
           "source": "LA Public Press",
-          "ts": "Fri, 11 Dec 2026 16:00:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "Snow, toys y mas: Holiday events around Koreatown, Pico Union, Westlake",
-          "url": "https://thelalocal.org/los-angeles-city/snow-toys-events-holiday-koreatown-pico-union-westlake-december-2026/",
-          "source": "LA Local",
           "ts": "Fri, 11 Dec 2026 16:00:00 +0000",
           "section": ""
         },
@@ -244,13 +244,6 @@
           "url": "https://www.hrw.org/news/2026/12/11/new-fighting-in-dr-congo-renews-concerns-for-protection-of-civilians",
           "source": "Human Rights Watch News",
           "ts": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "It’s hot now, but don’t forget about El Niño. Here’s how to prepare",
-          "url": "https://lapublicpress.org/2026/12/la-county-el-nino-preparation-sandbags-emergency-kit-alerts/",
-          "source": "LA Public Press",
-          "ts": "Thu, 10 Dec 2026 23:52:15 +0000",
           "section": ""
         },
         {
@@ -500,6 +493,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Tyson Fury vs Anthony Joshua LIVE: WBA Heavyweight boxing fight",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/12/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 12 Dec 2026 01:30:36 +0000",
+          "section": ""
+        },
+        {
           "title": "UE avança proposta de ‘Schengen de defesa’",
           "url": "https://www.globalresearch.ca/ue-avanca-proposta-de-schengen-de-defesa/5948363",
           "source": "Global Research",
@@ -539,13 +539,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 12 Dec 2026 00:00:40 +0000",
-          "section": ""
-        },
-        {
-          "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 12 Dec 2026 00:00:00 +0000",
           "section": ""
         },
         {
@@ -602,6 +595,13 @@
           "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/11/measure-gains-traction-to-end-remarriage-penalty-for-military-spouses/",
           "source": "News - Army Times",
           "ts": "Fri, 11 Dec 2026 18:43:25 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Messy Geopolitics of the Jensen Huang Scandal",
+          "url": "https://quincyinst.org/2026/12/11/the-messy-geopolitics-of-the-jensen-huang-scandal/",
+          "source": "Quincy Institute for Responsible Statecraft",
+          "ts": "Fri, 11 Dec 2026 17:12:00 +0000",
           "section": ""
         },
         {
