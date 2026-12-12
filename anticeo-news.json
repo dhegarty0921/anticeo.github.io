@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T03:38:32.331312Z",
+  "generated_at": "2026-12-12T03:49:25.604400Z",
   "headline": {
-    "title": "Man held over suspected Cologne Christmas market attack plot",
-    "url": "https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf"
+    "title": "Ryanair data breach exposes personal details of 500,000 passengers",
+    "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf"
   },
   "sections": [
     {
@@ -493,6 +493,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Ryanair data breach exposes personal details of 500,000 passengers",
+          "url": "https://www.dw.com/en/ryanair-data-breach-exposes-personal-details-of-500-000-passengers/a-80206375?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-12T03:45:00Z",
+          "section": ""
+        },
+        {
           "title": "Man held over suspected Cologne Christmas market attack plot",
           "url": "https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -574,13 +581,6 @@
           "url": "https://www.armytimes.com/news/your-army/2026/12/11/northcom-nominee-faces-questions-on-iran-war-deadly-port-shuaiba-attack/",
           "source": "News - Army Times",
           "ts": "Fri, 11 Dec 2026 21:58:14 +0000",
-          "section": ""
-        },
-        {
-          "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
-          "url": "https://www.dw.com/en/ukraine-zelenskyy-backs-holiday-ceasefires-announced-by-trump/live-80204878?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-11T21:22:00Z",
           "section": ""
         },
         {
@@ -729,6 +729,13 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "Game Dev Level-5 Pretends It Can Restrict The Public’s Online Discussion Of Its Game",
+          "url": "https://www.techdirt.com/2026/12/11/game-dev-level-5-pretends-it-can-restrict-the-publics-online-discussion-of-its-game/",
+          "source": "Techdirt",
+          "ts": "Sat, 12 Dec 2026 03:39:00 +0000",
+          "section": ""
+        },
+        {
           "title": "Skydance Preps Massive Wave Of New Layoffs, Because Pointless Media Consolidation Always Sucks",
           "url": "https://www.techdirt.com/2026/12/11/skydance-preps-massive-wave-of-new-layoffs-because-pointless-media-consolidation-always-sucks/",
           "source": "Techdirt",
@@ -783,13 +790,6 @@
           "source": "Ken Silva, Author at Headline USA",
           "ts": "Fri, 11 Dec 2026 19:59:03 +0000",
           "section": "PARA POLITICAL INTRIGUE"
-        },
-        {
-          "title": "After Months Of Negative Press, Flock Is Converting Mass Surveillance Into Mass Layoffs",
-          "url": "https://www.techdirt.com/2026/12/11/after-months-of-negative-press-flock-is-converting-mass-surveillance-into-mass-layoffs/",
-          "source": "Techdirt",
-          "ts": "Fri, 11 Dec 2026 19:36:52 +0000",
-          "section": ""
         },
         {
           "title": "The U.S. Combined Federal Campaign Is Back",
