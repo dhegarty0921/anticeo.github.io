@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:26:06.813019Z",
+  "generated_at": "2026-12-12T02:39:08.883988Z",
   "headline": {
     "title": "Senate passes bill to avert government shutdown, sending it to Trump",
     "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/11/senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump/"
@@ -55,13 +55,6 @@
           "url": "https://newsroom.ucla.edu/releases/ucla-film-television-archive-presents-free-winter-2027-programs",
           "source": "UCLA",
           "ts": "Sat, 12 Dec 2026 00:14:00 GMT",
-          "section": ""
-        },
-        {
-          "title": "LADWP shuts down billing website after attempted cyberattack",
-          "url": "https://www.latimes.com/california/story/2026-12-11/ladwp-shuts-down-billing-website-after-attempted-cyberattack",
-          "source": "California",
-          "ts": "Fri, 11 Dec 2026 23:58:33 GMT",
           "section": ""
         },
         {
@@ -212,13 +205,6 @@
           "section": ""
         },
         {
-          "title": "Snow, toys y mas: Holiday events around Koreatown, Pico Union, Westlake",
-          "url": "https://thelalocal.org/los-angeles-city/snow-toys-events-holiday-koreatown-pico-union-westlake-december-2026/",
-          "source": "LA Local",
-          "ts": "Fri, 11 Dec 2026 16:00:00 +0000",
-          "section": ""
-        },
-        {
           "title": "People Power",
           "url": "https://www.motherjones.com/politics/2026/12/2026-midterms-nonprofit-journalism-blue-wave/",
           "source": "Mother Jones",
@@ -265,13 +251,6 @@
           "url": "https://www.hrw.org/news/2026/12/11/new-fighting-in-dr-congo-renews-concerns-for-protection-of-civilians",
           "source": "Human Rights Watch News",
           "ts": "Fri, 11 Dec 2026 00:00:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "It’s hot now, but don’t forget about El Niño. Here’s how to prepare",
-          "url": "https://lapublicpress.org/2026/12/la-county-el-nino-preparation-sandbags-emergency-kit-alerts/",
-          "source": "LA Public Press",
-          "ts": "Thu, 10 Dec 2026 23:52:15 +0000",
           "section": ""
         },
         {
@@ -1045,6 +1024,13 @@
           "source": "ProPublica",
           "ts": "Fri, 11 Dec 2026 11:00:00 +0000",
           "section": ""
+        },
+        {
+          "title": "Comment on EOIR Bias for the United Nations Special Rapporteur - National Immigration Project",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeUd5cU1kMTgtSWltcmxLUUdYVG4yWGJUemJPMmtqRnJ3ejlocUdDYXdzZGVqbUxxX256aEJNbEpFRVVqTkhMLUxXbGdvakl2SmpfMVZaYWdIZ0RaamxXYUdOUWJ0V3NzLWFKTGNBWXhETHR4N3pNS1RxYVctSThaSzN4SW8wT0dTZk16bXhB?oc=5",
+          "source": "National Immigration Project",
+          "ts": "Thu, 10 Dec 2026 19:37:55 GMT",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         },
         {
           "title": "After Being Detained By ICE for Almost a Year, Chicago Couple is Reunited",
