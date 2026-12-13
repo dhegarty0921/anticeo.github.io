@@ -1,25 +1,32 @@
 {
-  "generated_at": "2026-12-13T22:04:16.596063Z",
+  "generated_at": "2026-12-13T22:19:27.583986Z",
   "headline": {
-    "title": "Indonesia military helicopter crash kills six soldiers, injures another",
-    "url": "https://www.aljazeera.com/news/2026/12/13/indonesia-military-helicopter-crash-kills-six-soldiers-injures-another?traffic_source=rss"
+    "title": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims",
+    "url": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
-          "title": "Philadelphia to Host 2028 Democratic National Convention",
-          "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
+          "title": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims",
+          "url": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Sun, 13 Dec 2026 21:59:12 +0000",
+          "ts": "Sun, 13 Dec 2026 22:14:02 +0000",
           "section": ""
         },
         {
           "title": "Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress",
           "url": "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Sun, 13 Dec 2026 21:51:33 +0000",
+          "ts": "Sun, 13 Dec 2026 22:02:29 +0000",
+          "section": ""
+        },
+        {
+          "title": "Philadelphia to Host 2028 Democratic National Convention",
+          "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sun, 13 Dec 2026 21:59:12 +0000",
           "section": ""
         },
         {
@@ -76,13 +83,6 @@
           "url": "https://www.motherjones.com/politics/2026/12/judge-sends-trumps-dc-golf-plans-out-of-bounds/",
           "source": "Mother Jones",
           "ts": "Sun, 13 Dec 2026 17:53:59 +0000",
-          "section": ""
-        },
-        {
-          "title": "Trump and China at Odds Over Nuclear Arms Control Ahead of G20",
-          "url": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sun, 13 Dec 2026 16:23:15 +0000",
           "section": ""
         },
         {
@@ -156,13 +156,6 @@
           "section": ""
         },
         {
-          "title": "1 person, 3 dogs die in Sylmar fire; 2 other people injured",
-          "url": "https://www.latimes.com/california/story/2026-12-12/1-person-3-dogs-died-in-sylmar-fire-saturday-2-others-injured",
-          "source": "California",
-          "ts": "Sun, 13 Dec 2026 03:35:46 GMT",
-          "section": ""
-        },
-        {
           "title": "The Department of Health Once Fought Misinformation. Now It Spreads It.",
           "url": "https://truthout.org/articles/the-department-of-health-once-fought-misinformation-now-it-spreads-it/",
           "source": "Truthout",
@@ -181,13 +174,6 @@
           "url": "https://www.themarshallproject.org/2026/12/12/ohio-death-penalty-us-dewine",
           "source": "The Marshall Project",
           "ts": "Sat, 12 Dec 2026 12:00:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "LA Mayor-elect Nithya Raman announces first hires. And they’re all women",
-          "url": "https://thelalocal.org/los-angeles-city/nithya-raman-first-hires/",
-          "source": "LA Local",
-          "ts": "Sat, 12 Dec 2026 14:11:00 +0000",
           "section": ""
         },
         {
@@ -240,6 +226,13 @@
           "section": ""
         },
         {
+          "title": "Rejecting corporate donations was a cornerstone of Nithya Raman’s campaign. For her inauguration, she hasn’t ruled them out",
+          "url": "https://lapublicpress.org/2026/12/los-angeles-nithya-raman-mayor-inauguration-corporate-donors/",
+          "source": "LA Public Press",
+          "ts": "Fri, 11 Dec 2026 20:10:50 +0000",
+          "section": ""
+        },
+        {
           "title": "What Was the Marxist-Leninist Western?",
           "url": "https://www.truthdig.com/articles/what-was-the-marxist-leninist-western/?utm_source=rss&utm_medium=rss&utm_campaign=what-was-the-marxist-leninist-western",
           "source": "Truthdig",
@@ -272,6 +265,13 @@
           "url": "https://www.truthdig.com/articles/data-center-tax-breaks-face-repeal-across-the-country/?utm_source=rss&utm_medium=rss&utm_campaign=data-center-tax-breaks-face-repeal-across-the-country",
           "source": "Truthdig",
           "ts": "Fri, 11 Dec 2026 16:31:59 +0000",
+          "section": ""
+        },
+        {
+          "title": "LA Holiday photos from back in the day",
+          "url": "https://lapublicpress.org/2026/12/la-holiday-archive-photos-christmas-posadas-santa/",
+          "source": "LA Public Press",
+          "ts": "Fri, 11 Dec 2026 16:00:00 +0000",
           "section": ""
         },
         {
