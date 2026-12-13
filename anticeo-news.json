@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T05:05:03.797106Z",
+  "generated_at": "2026-12-13T05:21:03.145108Z",
   "headline": {
-    "title": "Midterms End With Republican Victories in Louisiana House Runoffs",
-    "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html"
+    "title": "Australia: Two dead, three critical after Sydney music festival",
+    "url": "https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf"
   },
   "sections": [
     {
@@ -486,24 +486,31 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Australia: Two dead, three critical after Sydney music festival",
+          "url": "https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-13T05:15:00Z",
+          "section": ""
+        },
+        {
+          "title": "French right-wing mayor to hold first major presidential campaign rally",
+          "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 13 Dec 2026 04:59:58 +0000",
+          "section": ""
+        },
+        {
+          "title": "South Africa probing teen’s flight to Hong Kong without documents check",
+          "url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 13 Dec 2026 04:37:08 +0000",
+          "section": ""
+        },
+        {
           "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
           "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sun, 13 Dec 2026 04:18:59 +0000",
-          "section": ""
-        },
-        {
-          "title": "Trump says Milwaukee mosque shooting ‘terrible thing’",
-          "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 13 Dec 2026 03:25:20 +0000",
-          "section": ""
-        },
-        {
-          "title": "Vance warns against the rise of socialism in US",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_vance-warns-against-the-rise-of-socialism-in-us-121226?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 13 Dec 2026 03:25:13 +0000",
           "section": ""
         },
         {
@@ -525,13 +532,6 @@
           "url": "https://www.armytimes.com/news/your-army/2026/12/12/army-beats-navy-27-24-in-127th-clash/",
           "source": "News - Army Times",
           "ts": "Sat, 12 Dec 2026 23:52:37 +0000",
-          "section": ""
-        },
-        {
-          "title": "Rallies and recrimination in wake of brutal NY killing of Asian cook",
-          "url": "https://www.dw.com/en/rallies-and-recrimination-in-wake-of-brutal-ny-killing-of-asian-cook/a-80210725?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-12T23:35:00Z",
           "section": ""
         },
         {
@@ -708,6 +708,13 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "Timeline of Boat Strikes and Related Actions",
+          "url": "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions",
+          "source": "Just Security",
+          "ts": "Sun, 13 Dec 2026 05:01:50 +0000",
+          "section": ""
+        },
+        {
           "title": "Get Ready! The Public Domain Game Jam Starts In January",
           "url": "https://www.techdirt.com/2026/12/12/get-ready-the-public-domain-game-jam-starts-in-january/",
           "source": "Techdirt",
@@ -719,13 +726,6 @@
           "url": "https://www.dropsitenews.com/p/congress-ndaa-pentagon-strikes-caribbean-latin-america",
           "source": "Drop Site News",
           "ts": "Sat, 12 Dec 2026 13:42:23 GMT",
-          "section": ""
-        },
-        {
-          "title": "Timeline of Boat Strikes and Related Actions",
-          "url": "https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/?utm_source=rss&utm_medium=rss&utm_campaign=timeline-vessel-strikes-related-actions",
-          "source": "Just Security",
-          "ts": "Sat, 12 Dec 2026 12:00:50 +0000",
           "section": ""
         },
         {
