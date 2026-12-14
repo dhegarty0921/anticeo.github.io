@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T09:06:35.388839Z",
+  "generated_at": "2026-12-14T09:27:29.194819Z",
   "headline": {
-    "title": "A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing",
-    "url": "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing/"
+    "title": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+    "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss"
   },
   "sections": [
     {
@@ -83,6 +83,13 @@
           "url": "https://www.latimes.com/california/story/2026-12-13/nithya-raman-is-sworn-in-as-los-angeles-mayor",
           "source": "California",
           "ts": "Mon, 14 Dec 2026 00:12:31 GMT",
+          "section": ""
+        },
+        {
+          "title": "'We need justice': Mother mourns daughter killed by off-duty federal officer in San Francisco",
+          "url": "https://www.latimes.com/california/story/2026-12-13/olivia-kim-quinn-mourned-san-francisco",
+          "source": "California",
+          "ts": "Mon, 14 Dec 2026 00:01:48 GMT",
           "section": ""
         },
         {
@@ -310,6 +317,13 @@
           "section": ""
         },
         {
+          "title": "It’s hot now, but don’t forget about El Niño. Here’s how to prepare",
+          "url": "https://lapublicpress.org/2026/12/la-county-el-nino-preparation-sandbags-emergency-kit-alerts/",
+          "source": "LA Public Press",
+          "ts": "Thu, 10 Dec 2026 23:52:15 +0000",
+          "section": ""
+        },
+        {
           "title": "House Democrats May Help Renew Trump’s Warrantless Surveillance Powers",
           "url": "https://readsludge.com/2026/12/10/house-democrats-may-help-renew-trumps-warrantless-surveillance-powers/",
           "source": "Sludge",
@@ -340,20 +354,6 @@
           "url": "https://publictrusttracker.org/case/inv-070-east-potomac-golf-course-park-fee-money-and-a-court-inquiry/",
           "source": "Public Trust Tracker",
           "ts": "2026-12-12T00:00:00Z",
-          "section": "YOU LIVE IN A SHITHOLE COUNTRY"
-        },
-        {
-          "title": "Hospitalizations and Deaths | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwQ0QwT1l5cTI5UGQxYWIwa1JNbTliRzdvNF9OQy05VlhYMkc1Y0hrOXVMTktHZ0xtSC1DdWxVUGNmeEE5bEdyWWxIT2hSeXVVRERVR1dnWWdsM2R1RTBaRzRxUWNKLWpxdkFLZDMxNlJYaWFY?oc=5",
-          "source": "CDC Overdose Data",
-          "ts": "Fri, 11 Dec 2026 08:00:00 GMT",
-          "section": "YOU LIVE IN A SHITHOLE COUNTRY"
-        },
-        {
-          "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5",
-          "source": "CDC Overdose Data",
-          "ts": "Fri, 11 Dec 2026 08:00:00 GMT",
           "section": "YOU LIVE IN A SHITHOLE COUNTRY"
         }
       ]
@@ -493,6 +493,27 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+          "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 14 Dec 2026 09:07:40 +0000",
+          "section": ""
+        },
+        {
+          "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 14 Dec 2026 09:06:21 +0000",
+          "section": ""
+        },
+        {
+          "title": "Serbia bolsters security at military facilities following deadly blast",
+          "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 14 Dec 2026 09:02:28 +0000",
+          "section": ""
+        },
+        {
           "title": "A Perfect Storm of Risk: The Rise of the Neo-Primes and the Retreat of Independent Testing",
           "url": "https://warontherocks.com/cogs-of-war/a-perfect-storm-of-risk-the-rise-of-the-neo-primes-and-the-retreat-of-independent-testing/",
           "source": "War on the Rocks",
@@ -514,20 +535,6 @@
           "section": ""
         },
         {
-          "title": "Can you guess how oil, gold and the dollar moved in 2026?",
-          "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 14 Dec 2026 08:44:45 +0000",
-          "section": ""
-        },
-        {
-          "title": "Even the dead are not safe from settlers as Palestinian cemeteries attacked",
-          "url": "https://www.aljazeera.com/news/2026/12/14/even-the-dead-are-not-safe-from-settlers-as-palestinian-cemeteries-attacked?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 14 Dec 2026 08:34:18 +0000",
-          "section": ""
-        },
-        {
           "title": "AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed",
           "url": "https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/",
           "source": "War on the Rocks",
@@ -535,11 +542,11 @@
           "section": ""
         },
         {
-          "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 14 Dec 2026 07:58:46 +0000",
-          "section": ""
+          "title": "The Hiroshima-Nagasaki “Dress Rehearsal”: Oppenheimer and the U.S. War Department’s Secret September 15, 1945 “Doomsday Word War III Blueprint” to “Wipe the Soviet Union Off the Map”",
+          "url": "https://michelchossudovsky.substack.com/p/hiroshima-nagasaki-dress-rehearsal-doomsday-blueprint-wipe-soviet-union-off-map",
+          "source": "Global Research",
+          "ts": "Mon, 14 Dec 2026 08:15:28 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "Selected Articles: Trump Wants to Send Cuban Leaders to Türkiye",
@@ -567,13 +574,6 @@
           "url": "https://www.globalresearch.ca/ice-breaks-norways-ties-russia/5948441",
           "source": "Global Research",
           "ts": "Mon, 14 Dec 2026 05:59:20 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "Over 75,000 Killed in 15 Months — Historic Lancet Study Reveals Far Greater Horror in Gaza",
-          "url": "https://www.globalresearch.ca/over-75000-killed-15-months-historic-lancet-study-reveals-far-greater-horror-gaza/5948400",
-          "source": "Global Research",
-          "ts": "Mon, 14 Dec 2026 05:43:26 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
@@ -969,13 +969,6 @@
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
-        {
-          "title": "Has ice cream brand Ben & Jerry’s sold its soul? CEO Jochanan Senf thinks not: ‘The soul is very much alive’ - Het Parool",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPM09IR05MU0luVEM1aHFPRGR0S2ZzM2Y0Z2RIMUhzZ3NWSTdjRjdvN1F4V01ZcFY4OWFqV3llOGpoSW1aYWh3OWdqbklWbWpLWW42MzRTMDlTYWo3TkhMb2I0V21lRThoYkpmc2NpMFJpT1hTb0t3bTdKNlhGNi0wb3NmUHFVaWlPWUtjckZEbXFWRTBRTWhzcnE4aktLTXg3SUJvaEx4MXBBR0xYMGRYRmZJSXZ2eVNsTkRKNzRIcTgzN1ZJaU8xOXpEXzNLTzI2VHVsd28yeHB2YUg0czdDc3Rsdw?oc=5",
-          "source": "Ben Cohen (Ben & Jerry's)",
-          "ts": "Sun, 13 Dec 2026 16:00:06 GMT",
-          "section": ""
-        },
         {
           "title": "She Just Graduated High School. After Her Mother Was Deported, She Took Custody of Her Younger Sisters.",
           "url": "https://www.propublica.org/article/immigration-third-country-deportation-family-story",
