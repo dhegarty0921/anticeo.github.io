@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T13:05:01.110083Z",
+  "generated_at": "2026-12-14T13:23:59.949041Z",
   "headline": {
-    "title": "Carney Won’t Get a Trade Deal at the G20, but He Will Want to Get Close",
-    "url": "https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html"
+    "title": "Saab delivers first Combat Boat 90 CX to Sweden",
+    "url": "https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden/"
   },
   "sections": [
     {
@@ -41,6 +41,13 @@
           "url": "https://www.thepinknews.com/2026/12/14/halle-bailey-lgbtq-fans-2026/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Mon, 14 Dec 2026 12:43:56 +0000",
+          "section": ""
+        },
+        {
+          "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Mon, 14 Dec 2026 12:36:25 GMT",
           "section": ""
         },
         {
@@ -118,13 +125,6 @@
           "url": "https://www.hrw.org/news/2026/12/14/eu-database-delay-undermines-new-forced-labor-law",
           "source": "Human Rights Watch News",
           "ts": "Mon, 14 Dec 2026 04:51:43 -0500",
-          "section": ""
-        },
-        {
-          "title": "Watch Joanne Young in BBC interview: 'I could have died'",
-          "url": "https://www.bbc.co.uk/news/videos/c6x2ern0j8r9o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Mon, 14 Dec 2026 06:02:20 GMT",
           "section": ""
         },
         {
@@ -216,6 +216,13 @@
           "url": "https://thelalocal.org/art-and-culture/food/long-beach-backyard-filipino-burger-stand/",
           "source": "LA Local",
           "ts": "Sun, 13 Dec 2026 14:05:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "David Sheen on Jewish Supremacism, Part 1, by Kevin MacDonald",
+          "url": "https://www.unz.com/article/david-sheen-on-jewish-supremacism-part-1/",
+          "source": "The Unz Review:",
+          "ts": "Sun, 13 Dec 2026 05:10:46 +0000",
           "section": ""
         },
         {
@@ -376,24 +383,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Testing finds microplastics in every water sample from Chesapeake Bay",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 14 Dec 2026 13:00:52 GMT",
+          "section": ""
+        },
+        {
+          "title": "Their parents survived Japanese American incarceration during WW2. Now, they’re standing up to ICE",
+          "url": "https://www.theguardian.com/us-news/2026/dec/14/japanese-incarceration-ice",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 14 Dec 2026 13:00:51 GMT",
+          "section": ""
+        },
+        {
           "title": "G20 leaders warn tech CEOs of AI threat as Putin prepares to address Miami summit | First Thing",
           "url": "https://www.theguardian.com/us-news/2026/dec/14/first-thing-g20-leaders-threat-ai-putin-miami-summit",
           "source": "US news | The Guardian",
           "ts": "Mon, 14 Dec 2026 12:23:22 GMT",
-          "section": ""
-        },
-        {
-          "title": "‘Bigger than one man’: Democrats on what new Israeli government means for Gaza",
-          "url": "https://www.theguardian.com/us-news/2026/dec/14/democrats-congress-gadi-eisenkot-israel-government-gaza",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 14 Dec 2026 12:00:52 GMT",
-          "section": ""
-        },
-        {
-          "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-          "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 14 Dec 2026 12:00:22 GMT",
           "section": ""
         },
         {
@@ -507,6 +514,20 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Saab delivers first Combat Boat 90 CX to Sweden",
+          "url": "https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden/",
+          "source": "Naval News",
+          "ts": "Mon, 14 Dec 2026 13:20:40 +0000",
+          "section": ""
+        },
+        {
+          "title": "Humanity, The Great Fall and the Greater Rising Up",
+          "url": "https://www.globalresearch.ca/humanity-great-fall-greater-rising-up/5948455",
+          "source": "Global Research",
+          "ts": "Mon, 14 Dec 2026 12:57:19 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
+        },
+        {
           "title": "Gunmen kill 2 workers conducting polio vaccine campaign in Pakistan",
           "url": "https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -591,13 +612,6 @@
           "section": ""
         },
         {
-          "title": "The Hiroshima-Nagasaki “Dress Rehearsal”: Oppenheimer and the U.S. War Department’s Secret September 15, 1945 “Doomsday Word War III Blueprint” to “Wipe the Soviet Union Off the Map”",
-          "url": "https://michelchossudovsky.substack.com/p/hiroshima-nagasaki-dress-rehearsal-doomsday-blueprint-wipe-soviet-union-off-map",
-          "source": "Global Research",
-          "ts": "Mon, 14 Dec 2026 08:15:28 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
           "title": "Yemen: Authorities Curb Information During Conflict",
           "url": "https://www.hrw.org/news/2026/12/14/yemen-authorities-curb-information-during-conflict",
           "source": "Human Rights Watch News",
@@ -630,20 +644,6 @@
           "url": "https://www.moonofalabama.org/2026/12/ukraine-open-thread-2026-278.html",
           "source": "Moon of Alabama",
           "ts": "Sun, 13 Dec 2026 15:04:26 +0000",
-          "section": ""
-        },
-        {
-          "title": "Norway Advances Procurement of New Standardized Vessels",
-          "url": "https://www.navalnews.com/naval-news/2026/12/norway-advances-procurement-of-new-standardized-vessels/",
-          "source": "Naval News",
-          "ts": "Sun, 13 Dec 2026 08:55:43 +0000",
-          "section": ""
-        },
-        {
-          "title": "Putin Opposes War But He Seems to Be Bringing One On, by Paul Craig Roberts",
-          "url": "https://www.unz.com/proberts/putin-opposes-war-but-he-seems-to-be-bringing-one-on/",
-          "source": "The Unz Review:",
-          "ts": "Sun, 13 Dec 2026 05:00:57 +0000",
           "section": ""
         },
         {
@@ -750,6 +750,13 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "Early Edition: December 14, 2026",
+          "url": "https://www.justsecurity.org/178661/early-edition-december-14-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-14-2026",
+          "source": "Just Security",
+          "ts": "Mon, 14 Dec 2026 13:15:34 +0000",
+          "section": ""
+        },
+        {
           "title": "Pentagon Pushes for Less Oversight on Weapons Spending as Trump Seeks $1.5T Budget",
           "url": "https://theintercept.com/2026/12/14/pentagon-oversight-trillion-budget/",
           "source": "The Intercept",
@@ -855,13 +862,6 @@
           "section": ""
         },
         {
-          "title": "Guantanamo Dispatches",
-          "url": "https://www.justsecurity.org/160761/guantanamo-dispatches/?utm_source=rss&utm_medium=rss&utm_campaign=guantanamo-dispatches",
-          "source": "Just Security",
-          "ts": "Fri, 11 Dec 2026 16:03:53 +0000",
-          "section": ""
-        },
-        {
           "title": "Unofficial “Recomps” of Grand Theft Auto 6 Spotlight the Need For Stronger User Rights",
           "url": "https://www.eff.org/deeplinks/2026/12/unofficial-recomps-grand-theft-auto-6-spotlight-need-stronger-user-rights",
           "source": "Deeplinks",
@@ -874,24 +874,24 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Beyond Washington. The Gulf must write its own security",
+          "url": "https://www.middleeastmonitor.com/20261214-beyond-washington-the-gulf-must-write-its-own-security/",
+          "source": "Middle East Monitor",
+          "ts": "Mon, 14 Dec 2026 13:09:05 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "UK MP demands BBC explain why it hosted Herzog after UN inquiry found he incited genocide",
+          "url": "https://www.middleeastmonitor.com/20261214-uk-mp-demands-bbc-explain-why-it-hosted-herzog-after-un-inquiry-found-he-incited-genocide/",
+          "source": "Middle East Monitor",
+          "ts": "Mon, 14 Dec 2026 13:07:18 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Israel approves state inquiry into October 2023 events",
           "url": "https://www.middleeastmonitor.com/20261214-israel-approves-state-inquiry-into-october-2023-events/",
           "source": "Middle East Monitor",
           "ts": "Mon, 14 Dec 2026 12:46:41 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Iran says 4 oil tankers caught fire after hitting mines east of Hormuz",
-          "url": "https://www.middleeastmonitor.com/20261214-iran-says-4-oil-tankers-caught-fire-after-hitting-mines-east-of-hormuz/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 14 Dec 2026 12:06:15 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Germany calls on Israel to accelerate Gaza aid as winter conditions worsen",
-          "url": "https://www.middleeastmonitor.com/20261214-germany-calls-on-israel-to-accelerate-gaza-aid-as-winter-conditions-worsen/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 14 Dec 2026 11:55:22 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
