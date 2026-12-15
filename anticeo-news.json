@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T23:21:30.443122Z",
+  "generated_at": "2026-12-15T23:33:33.487723Z",
   "headline": {
-    "title": "Trump’s Revenge on Minnesota",
-    "url": "https://www.theatlantic.com/newsletters/2026/12/minnesota-funding-cuts-trump/689791/?utm_source=feed"
+    "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+    "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss"
   },
   "sections": [
     {
@@ -13,6 +13,13 @@
           "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Tue, 15 Dec 2026 22:49:07 +0000",
+          "section": ""
+        },
+        {
+          "title": "Trump says he didn't criticize Putin because he's a deal person",
+          "url": "https://www.washingtontimes.com/news/2026/dec/15/trump-says-didnt-criticize-putin-hes-deal-person/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Tue, 15 Dec 2026 17:45:19 -0500",
           "section": ""
         },
         {
@@ -62,6 +69,20 @@
           "url": "https://truthout.org/articles/trump-white-house-blocks-fema-aid-to-minnesota-amid-ongoing-feud-with-state/",
           "source": "Truthout",
           "ts": "Tue, 15 Dec 2026 22:09:07 +0000",
+          "section": ""
+        },
+        {
+          "title": "Rep. Haley Stevens accidentally says antisemitic slur on TV",
+          "url": "https://www.washingtontimes.com/news/2026/dec/15/rep-haley-stevens-accidentally-says-antisemitic-slur-tv/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Tue, 15 Dec 2026 17:05:56 -0500",
+          "section": ""
+        },
+        {
+          "title": "Federal panel moves to exempt Trump's plan for Lincoln Memorial promenade from its authority",
+          "url": "https://www.washingtontimes.com/news/2026/dec/15/key-panel-moves-exempt-trumps-plan-lincoln-memorial-promenade/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Tue, 15 Dec 2026 17:02:09 -0500",
           "section": ""
         },
         {
@@ -230,27 +251,6 @@
           "url": "https://www.hrw.org/news/2026/12/15/the-eu-should-implement-its-new-human-rights-action-plan",
           "source": "Human Rights Watch News",
           "ts": "Tue, 15 Dec 2026 01:00:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "A Giant Jewish Jest, by Tobias Langdon",
-          "url": "https://www.unz.com/article/a-giant-jewish-jest/",
-          "source": "The Unz Review:",
-          "ts": "Tue, 15 Dec 2026 05:00:40 +0000",
-          "section": ""
-        },
-        {
-          "title": "A Clockwork Yellow, by Steven Tucker",
-          "url": "https://www.unz.com/article/a-clockwork-yellow/",
-          "source": "The Unz Review:",
-          "ts": "Tue, 15 Dec 2026 05:00:30 +0000",
-          "section": ""
-        },
-        {
-          "title": "The Move from Analogue to Digital Has Already Proved to Be a Massively Costly Blunder, Perhaps a Fatal One, by Paul Craig Roberts",
-          "url": "https://www.unz.com/proberts/the-move-from-analogue-to-digital-has-already-proved-to-be-a-massively-costly-blunder-perhaps-a-fatal-one/",
-          "source": "The Unz Review:",
-          "ts": "Tue, 15 Dec 2026 05:00:25 +0000",
           "section": ""
         },
         {
@@ -514,6 +514,20 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+          "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 15 Dec 2026 23:24:19 +0000",
+          "section": ""
+        },
+        {
+          "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 15 Dec 2026 23:22:31 +0000",
+          "section": ""
+        },
+        {
           "title": "Soldier sentenced for pulling firearm on commander, first sergeant",
           "url": "https://www.armytimes.com/news/your-army/2026/12/15/soldier-sentenced-for-pulling-firearm-on-commander-first-sergeant/",
           "source": "News - Army Times",
@@ -542,24 +556,10 @@
           "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
-          "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
-          "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 15 Dec 2026 22:23:41 +0000",
-          "section": ""
-        },
-        {
           "title": "Germany: Success of AfD puts democracy to the test",
           "url": "https://www.dw.com/en/germany-success-of-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-15T22:06:00Z",
-          "section": ""
-        },
-        {
-          "title": "US immigration agent who shot Alex Pretti charged with second-degree murder",
-          "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 15 Dec 2026 22:03:24 +0000",
           "section": ""
         },
         {
@@ -895,6 +895,20 @@
           "section": ""
         },
         {
+          "title": "Always primed for the next catastrophe",
+          "url": "https://electronicintifada.net/content/always-primed-next-catastrophe/51809",
+          "source": "The Electronic Intifada",
+          "ts": "Tue, 15 Dec 2026 16:21:38 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "How does one teach Gazan dialect? Shway, shway.",
+          "url": "https://electronicintifada.net/content/how-does-one-teach-gazan-dialect-shway-shway/51811",
+          "source": "The Electronic Intifada",
+          "ts": "Tue, 15 Dec 2026 15:00:32 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Sign Our Letter of Support to Jacky Liang's Family! - CODEPINK - Women for Peace",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Qek1Ma3QtckxzbnVIdTM5TFY4cFlzN2ZRQzM2ZnJXbGN4V2VKNVZ2aGRJcm9TeGxIWXNyazJ5a05HWnlOY29SYmg0OA?oc=5",
           "source": "CODEPINK",
@@ -906,6 +920,13 @@
           "url": "https://thegrayzone.com/2026/12/14/bondi-beach-australian-commission-whitewashes-intelligence/",
           "source": "The Grayzone",
           "ts": "Mon, 14 Dec 2026 18:52:30 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Why the Israel lobby wants to influence Wikipedia",
+          "url": "https://electronicintifada.net/blogs/tamara-nassar/why-israel-lobby-wants-influence-wikipedia",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 14 Dec 2026 17:00:29 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -998,6 +1019,13 @@
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         },
         {
+          "title": "Private equity may scoop up the world's top ice cream maker - Axios",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGtOM0NGREZtUlBMRjZEaW5GdkgwcFBGc0U4NGJCbDRNQ0F0d2tsNFhyaUJEQXFzaW5xTFZsMXpLZzNFbmtGb1Nqbmh3Nmc0ZUtiV20tMkhrdjNYWnoyMHJGNDFqR3VlZHRWZEwxbzFMZHF3cWtyQUhvN2UtUUIwMg?oc=5",
+          "source": "Ben Cohen (Ben & Jerry's)",
+          "ts": "Tue, 15 Dec 2026 13:16:23 GMT",
+          "section": ""
+        },
+        {
           "title": "The Ultimate Guide to Free Holiday Meals in NYC",
           "url": "https://documentedny.com/2026/12/15/free-holiday-christmas-food-nyc/",
           "source": "Documented",
@@ -1016,13 +1044,6 @@
           "url": "https://www.aclu.org/news/immigrants-rights/what-happens-to-the-thousands-of-children-immigration-enforcement-has-taken-into-detention",
           "source": "Posts | American Civil Liberties Union",
           "ts": "Mon, 14 Dec 2026 20:09:07 +0000",
-          "section": ""
-        },
-        {
-          "title": "Private equity may scoop up the world's top ice cream maker - Axios",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGtOM0NGREZtUlBMRjZEaW5GdkgwcFBGc0U4NGJCbDRNQ0F0d2tsNFhyaUJEQXFzaW5xTFZsMXpLZzNFbmtGb1Nqbmh3Nmc0ZUtiV20tMkhrdjNYWnoyMHJGNDFqR3VlZHRWZEwxbzFMZHF3cWtyQUhvN2UtUUIwMg?oc=5",
-          "source": "Ben Cohen (Ben & Jerry's)",
-          "ts": "Mon, 14 Dec 2026 15:21:54 GMT",
           "section": ""
         },
         {
