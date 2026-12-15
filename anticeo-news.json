@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T11:21:28.803197Z",
+  "generated_at": "2026-12-15T11:33:58.913680Z",
   "headline": {
-    "title": "Alan Cumming turns heads at Avengers: Doomsday premiere as he brings Monica Lewinsky",
-    "url": "https://www.thepinknews.com/2026/12/15/alan-cumming-avengers-doomsday-premiere-monica-lewinsky/"
+    "title": "Inside the harrowing experiments behind America’s cheap meat",
+    "url": "https://www.vox.com/future-perfect/514322/university-livestock-farm-experimental-research"
   },
   "sections": [
     {
@@ -44,6 +44,13 @@
           "section": ""
         },
         {
+          "title": "Oklahoma town reels after police force quits following violent traffic stop",
+          "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Tue, 15 Dec 2026 11:00:17 GMT",
+          "section": ""
+        },
+        {
           "title": "The Toll of E.P.A. Rollbacks in One Texas Town",
           "url": "https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html",
           "source": "NYT > U.S. > Politics",
@@ -58,15 +65,15 @@
           "section": ""
         },
         {
-          "title": "From the classroom to the courtroom: A Long Beach high school student is D.A. for a day",
-          "url": "https://www.latimes.com/california/story/2026-12-15/long-beach-student-district-attorney-for-a-day",
+          "title": "Top attorney parts ways with Los Angeles police union without explanation",
+          "url": "https://www.latimes.com/california/story/2026-12-15/los-angeles-police-union-attorney-robert-rico",
           "source": "California",
           "ts": "Tue, 15 Dec 2026 11:00:00 GMT",
           "section": ""
         },
         {
-          "title": "Top attorney parts ways with Los Angeles police union without explanation",
-          "url": "https://www.latimes.com/california/story/2026-12-15/los-angeles-police-union-attorney-robert-rico",
+          "title": "How California prisoners use smuggled cellphones to order murders",
+          "url": "https://www.latimes.com/california/story/2026-12-15/california-prisoners-smuggled-cell-phones-murders",
           "source": "California",
           "ts": "Tue, 15 Dec 2026 11:00:00 GMT",
           "section": ""
@@ -104,13 +111,6 @@
           "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Tue, 15 Dec 2026 10:04:04 +0000",
-          "section": ""
-        },
-        {
-          "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
-          "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Tue, 15 Dec 2026 10:02:22 GMT",
           "section": ""
         },
         {
@@ -355,6 +355,20 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Inside the harrowing experiments behind America’s cheap meat",
+          "url": "https://www.vox.com/future-perfect/514322/university-livestock-farm-experimental-research",
+          "source": "Vox",
+          "ts": "2026-12-15T06:30:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "Trump to host day two of G20 after saying he does not like or respect ‘a few’ of his fellow leaders – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 15 Dec 2026 11:16:15 GMT",
+          "section": ""
+        },
+        {
           "title": "Louisiana police chief-elect to step down amid pending child molestation charges",
           "url": "https://www.theguardian.com/us-news/2026/dec/15/louisiana-police-chief-child-molestation-charges-steps-down",
           "source": "US news | The Guardian",
@@ -418,13 +432,6 @@
           "section": ""
         },
         {
-          "title": "Bruised at home, a Trump-branded G20 keeps the president front and centre on the world stage",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-branded-g20-summit-miami-resorts",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 15 Dec 2026 06:00:15 GMT",
-          "section": ""
-        },
-        {
           "title": "How the U.S. Prompted the Rise of the Global Far Right",
           "url": "https://www.theatlantic.com/podcasts/2026/12/ra-global-far-right/689775/?utm_source=feed",
           "source": "The Atlantic",
@@ -457,13 +464,6 @@
           "url": "https://www.vox.com/today-explained-newsletter/514333/us-vietnam-trade-deal",
           "source": "Vox",
           "ts": "2026-12-14T17:35:34-05:00",
-          "section": ""
-        },
-        {
-          "title": "Do you owe your kids religion?",
-          "url": "https://www.vox.com/future-perfect/378423/religion-humanism-atheism-parenting-good-without-god",
-          "source": "Vox",
-          "ts": "2026-12-14T12:00:00-05:00",
           "section": ""
         },
         {
