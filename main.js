@@ -1,0 +1,194 @@
+const elements = {
+  currentDate: document.querySelector('#current-date'),
+  storyCount: document.querySelector('#story-count'),
+  loading: document.querySelector('#loading-status'),
+  error: document.querySelector('#error-status'),
+  lead: document.querySelector('#lead'),
+  leadLink: document.querySelector('#lead-link'),
+  leadTitle: document.querySelector('#lead-title'),
+  leadSource: document.querySelector('#lead-source'),
+  newsGrid: document.querySelector('#news-grid'),
+};
+
+const dateFormatter = new Intl.DateTimeFormat('en-US', {
+  month: 'short',
+  day: 'numeric',
+  year: 'numeric',
+});
+const updatedFormatter = new Intl.DateTimeFormat('en-US', {
+  month: 'short',
+  day: 'numeric',
+  year: 'numeric',
+  hour: 'numeric',
+  minute: '2-digit',
+  timeZoneName: 'short',
+});
+
+function validHttpUrl(value) {
+  if (typeof value !== 'string') return null;
+  try {
+    const url = new URL(value);
+    return url.protocol === 'http:' || url.protocol === 'https:' ? url.href : null;
+  } catch {
+    return null;
+  }
+}
+
+function cleanText(value, fallback = '') {
+  return typeof value === 'string' && value.trim() ? value.trim() : fallback;
+}
+
+function parseDate(value) {
+  const timestamp = Date.parse(value);
+  return Number.isFinite(timestamp) ? new Date(timestamp) : null;
+}
+
+function hostName(url) {
+  return new URL(url).hostname.replace(/^www\./, '').toUpperCase();
+}
+
+function relativeTime(date, referenceDate) {
+  if (!date || !referenceDate) return '';
+  const elapsedMinutes = Math.floor((referenceDate - date) / 60000);
+  if (elapsedMinutes < 0) return 'JUST IN';
+  if (elapsedMinutes < 60) return `${Math.max(1, elapsedMinutes)} MIN AGO`;
+  const elapsedHours = Math.floor(elapsedMinutes / 60);
+  if (elapsedHours < 24) return `${elapsedHours} HR AGO`;
+  return dateFormatter.format(date);
+}
+
+function isNew(date, referenceDate) {
+  if (!date || !referenceDate) return false;
+  const age = referenceDate - date;
+  return age >= 0 && age <= 24 * 60 * 60 * 1000;
+}
+
+function makeStory(item, referenceDate) {
+  const url = validHttpUrl(item?.url);
+  const title = cleanText(item?.title);
+  if (!url || !title) return null;
+
+  const published = parseDate(item.ts);
+  const listItem = document.createElement('li');
+  listItem.className = 'story';
+
+  const link = document.createElement('a');
+  link.className = 'story-link';
+  link.href = url;
+  link.target = '_blank';
+  link.rel = 'noopener noreferrer';
+  link.textContent = title;
+  listItem.append(link);
+
+  if (isNew(published, referenceDate)) {
+    const badge = document.createElement('span');
+    badge.className = 'new-badge';
+    badge.textContent = 'NEW';
+    badge.setAttribute('aria-label', 'New in the last 24 hours');
+    listItem.append(document.createTextNode(' '), badge);
+  }
+
+  const meta = document.createElement('div');
+  meta.className = 'story-meta';
+  const source = document.createElement('span');
+  source.textContent = cleanText(item.source, hostName(url));
+  meta.append(source);
+
+  const timeText = relativeTime(published, referenceDate);
+  if (timeText) {
+    const time = document.createElement('time');
+    time.dateTime = published.toISOString();
+    time.textContent = timeText;
+    meta.append(time);
+  }
+  listItem.append(meta);
+  return listItem;
+}
+
+function makeSection(section, referenceDate) {
+  const sectionElement = document.createElement('section');
+  sectionElement.className = 'news-section';
+
+  const heading = document.createElement('h2');
+  heading.className = 'section-title';
+  heading.textContent = cleanText(section?.title, 'LATEST HEADLINES');
+  sectionElement.append(heading);
+
+  const list = document.createElement('ul');
+  list.className = 'story-list';
+  const items = Array.isArray(section?.items) ? section.items : [];
+  for (const item of items) {
+    const story = makeStory(item, referenceDate);
+    if (story) list.append(story);
+  }
+  sectionElement.append(list);
+  return { element: sectionElement, count: list.children.length };
+}
+
+function renderLead(headline) {
+  const url = validHttpUrl(headline?.url);
+  const title = cleanText(headline?.title);
+  if (!url || !title) return 0;
+  elements.leadLink.href = url;
+  elements.leadTitle.textContent = title;
+  elements.leadSource.textContent = `Via ${hostName(url)} ↗`;
+  elements.lead.hidden = false;
+  return 1;
+}
+
+function renderSections(sections, referenceDate) {
+  const columns = [0, 1, 2].map(() => {
+    const element = document.createElement('div');
+    element.className = 'news-column';
+    return { element, count: 0 };
+  });
+
+  let total = 0;
+  for (const section of sections) {
+    if (!Array.isArray(section?.items)) continue;
+    const rendered = makeSection(section, referenceDate);
+    if (!rendered.count) continue;
+    const target = columns.reduce((least, column) => column.count < least.count ? column : least);
+    target.element.append(rendered.element);
+    target.count += rendered.count;
+    total += rendered.count;
+  }
+
+  const fragment = document.createDocumentFragment();
+  for (const column of columns) fragment.append(column.element);
+  elements.newsGrid.replaceChildren(fragment);
+  elements.newsGrid.hidden = total === 0;
+  return total;
+}
+
+async function loadHeadlines() {
+  elements.loading.hidden = false;
+  elements.error.hidden = true;
+  elements.newsGrid.hidden = true;
+  elements.lead.hidden = true;
+
+  try {
+    const response = await fetch('./anticeo-news.json', { cache: 'no-store' });
+    if (!response.ok) throw new Error(`News feed returned ${response.status}`);
+    const data = await response.json();
+    const generatedAt = parseDate(data.generated_at);
+    const leadCount = renderLead(data.headline);
+    const sectionCount = renderSections(Array.isArray(data.sections) ? data.sections : [], generatedAt);
+
+    if (!leadCount && !sectionCount) throw new Error('No valid headlines were found');
+
+    elements.storyCount.textContent = `${leadCount + sectionCount} headlines${generatedAt ? ` / Updated ${updatedFormatter.format(generatedAt)}` : ''}`;
+    elements.loading.hidden = true;
+  } catch (error) {
+    console.error('Unable to load ANTICEO headlines:', error);
+    elements.loading.hidden = true;
+    elements.newsGrid.hidden = true;
+    elements.lead.hidden = true;
+    elements.storyCount.textContent = 'Headlines unavailable';
+    elements.error.textContent = 'HEADLINES COULD NOT BE LOADED. RELOAD THIS PAGE TO TRY AGAIN.';
+    elements.error.hidden = false;
+  }
+}
+
+elements.currentDate.textContent = dateFormatter.format(new Date());
+loadHeadlines();
