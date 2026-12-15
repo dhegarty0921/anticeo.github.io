@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T18:05:31.215566Z",
+  "generated_at": "2026-12-15T18:25:40.984338Z",
   "headline": {
-    "title": "Police partially clear Berlin anarchist squat, Rigaer Strasse 94",
-    "url": "https://www.dw.com/en/police-partially-clear-berlin-anarchist-squat-rigaer-strasse-94/a-80229621?maca=en-rss-en-all-1573-rdf"
+    "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+    "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html"
   },
   "sections": [
     {
@@ -12,7 +12,14 @@
           "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
           "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Tue, 15 Dec 2026 17:53:04 +0000",
+          "ts": "Tue, 15 Dec 2026 18:21:06 +0000",
+          "section": ""
+        },
+        {
+          "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Tue, 15 Dec 2026 18:02:43 GMT",
           "section": ""
         },
         {
@@ -69,13 +76,6 @@
           "url": "https://www.truthdig.com/articles/superstition-on-drug-development-is-a-roadblock-to-medicare-for-all/?utm_source=rss&utm_medium=rss&utm_campaign=superstition-on-drug-development-is-a-roadblock-to-medicare-for-all",
           "source": "Truthdig",
           "ts": "Tue, 15 Dec 2026 16:55:28 +0000",
-          "section": ""
-        },
-        {
-          "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-          "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Tue, 15 Dec 2026 16:46:39 GMT",
           "section": ""
         },
         {
@@ -310,6 +310,13 @@
           "section": ""
         },
         {
+          "title": "Meet the Real People Behind the Brands: Mrs. Fields, Ben & Jerry and More - People.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeVlkaU1XMFZwRkt2RmstOXIxV1ZwTE5hSkpHNUJYdXFnd0tUN2pxUURFV1FZTnJtS1I0NVIxX2lINzRuWVFNQ3Ziai1BLTh6VWZPSDlRUzMzVXZrMnV4dmk4djdRUVB2Y0ZjbHNkbl8zRUpmcU1kQUJPSHJ6dUZFRldTUmphRDlfMjFXUVZmVjViRGR6?oc=5",
+          "source": "Ben Cohen (Ben & Jerry's)",
+          "ts": "Sat, 12 Dec 2026 11:15:00 GMT",
+          "section": ""
+        },
+        {
           "title": "Rejecting corporate donations was a cornerstone of Nithya Raman’s campaign. For her inauguration, she hasn’t ruled them out",
           "url": "https://lapublicpress.org/2026/12/los-angeles-nithya-raman-mayor-inauguration-corporate-donors/",
           "source": "LA Public Press",
@@ -341,6 +348,20 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Tell us: have US immigration rules stopped you from attending a funeral or visiting sick relatives?",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/immigration-restrictions-funerals-visas",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 15 Dec 2026 18:10:11 GMT",
+          "section": ""
+        },
+        {
+          "title": "An Execution That Haunted Artists and Writers for 150 Years",
+          "url": "https://www.theatlantic.com/culture/2026/12/manet-firing-squad/689719/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-15T13:02:00-05:00",
+          "section": ""
+        },
+        {
           "title": "Trump official who revoked visas charged with stealing passport database information",
           "url": "https://www.theguardian.com/us-news/2026/dec/15/state-department-joe-rittenhouse-charges-stealing",
           "source": "US news | The Guardian",
@@ -359,13 +380,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/15/food-product-recalls-callout",
           "source": "US news | The Guardian",
           "ts": "Tue, 15 Dec 2026 17:04:26 GMT",
-          "section": ""
-        },
-        {
-          "title": "Trump’s ‘friendship’ with Putin blocking Ukraine progress, UK ambassador told Burnham",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 15 Dec 2026 17:00:36 GMT",
           "section": ""
         },
         {
@@ -401,13 +415,6 @@
           "url": "https://religionnews.com/2026/12/15/bible-memory-app-remember-me-turns-chatgpt-and-claude-into-a-scripture-coach/",
           "source": "RNS",
           "ts": "Tue, 15 Dec 2026 15:52:28 +0000",
-          "section": ""
-        },
-        {
-          "title": "The Least Heroic Form of Government",
-          "url": "https://www.theatlantic.com/ideas/2026/12/charles-de-gaulle-france-wwii/689781/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-15T09:00:00-05:00",
           "section": ""
         },
         {
@@ -471,6 +478,34 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "US Initiative Envisions Direct Israel-Lebanon Military Coordination Against Hezbollah",
+          "url": "https://news.antiwar.com/2026/12/15/us-initiative-envisions-direct-israel-lebanon-military-coordination-against-hezbollah/?utm_source=rss&utm_medium=rss&utm_campaign=us-initiative-envisions-direct-israel-lebanon-military-coordination-against-hezbollah",
+          "source": "News From Antiwar.com",
+          "ts": "Tue, 15 Dec 2026 18:20:13 +0000",
+          "section": ""
+        },
+        {
+          "title": "Saudi Airstrikes on Homes in Yemen’s Taiz Province Kill Three Children, Injure Others: Health Ministry",
+          "url": "https://news.antiwar.com/2026/12/15/saudi-airstrikes-on-homes-in-yemens-taiz-province-kill-three-children-injure-others-health-ministry/?utm_source=rss&utm_medium=rss&utm_campaign=saudi-airstrikes-on-homes-in-yemens-taiz-province-kill-three-children-injure-others-health-ministry",
+          "source": "News From Antiwar.com",
+          "ts": "Tue, 15 Dec 2026 18:19:06 +0000",
+          "section": ""
+        },
+        {
+          "title": "Soldier testifies he thought Polymarket bets on Maduro’s ouster were legal",
+          "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/15/soldier-testifies-he-thought-polymarket-bets-on-maduros-ouster-were-legal/",
+          "source": "News - Army Times",
+          "ts": "Tue, 15 Dec 2026 18:13:11 +0000",
+          "section": ""
+        },
+        {
+          "title": "MQ-9 Reaper Back In Production After Heavy Losses, New Variant In Development",
+          "url": "https://www.twz.com/news-features/mq-9-reaper-is-back-into-production-after-heavy-losses-new-variant-in-development",
+          "source": "TWZ",
+          "ts": "Tue, 15 Dec 2026 13:09:27 -0500",
+          "section": ""
+        },
         {
           "title": "Police partially clear Berlin anarchist squat, Rigaer Strasse 94",
           "url": "https://www.dw.com/en/police-partially-clear-berlin-anarchist-squat-rigaer-strasse-94/a-80229621?maca=en-rss-en-all-1573-rdf",
@@ -626,31 +661,10 @@
           "section": ""
         },
         {
-          "title": "Tricare permanently expands coverage for dialysis patients",
-          "url": "https://www.armytimes.com/news/your-army/2026/12/14/tricare-permanently-expands-coverage-for-dialysis-patients/",
-          "source": "News - Army Times",
-          "ts": "Mon, 14 Dec 2026 23:14:54 +0000",
-          "section": ""
-        },
-        {
-          "title": "US, Saudi Arabia Finalizing F-35 Deal as Saudi Airstrikes Massacre Civilians in Yemen",
-          "url": "https://news.antiwar.com/2026/12/14/us-saudi-arabia-finalizing-f-35-deal-as-saudi-airstrikes-massacre-civilians-in-yemen/?utm_source=rss&utm_medium=rss&utm_campaign=us-saudi-arabia-finalizing-f-35-deal-as-saudi-airstrikes-massacre-civilians-in-yemen",
-          "source": "News From Antiwar.com",
-          "ts": "Mon, 14 Dec 2026 22:38:49 +0000",
-          "section": ""
-        },
-        {
           "title": "Trump settlement gives hiring preference to federal workers laid off last year",
           "url": "https://www.defenseone.com/policy/2026/12/federal-workers-layoff-lawsuit/417780/",
           "source": "Defense One - All Content",
           "ts": "Mon, 14 Dec 2026 17:00:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "Iran’s Rezaei Says the ‘First Order’ To Break US Blockade Has Been Issued",
-          "url": "https://news.antiwar.com/2026/12/14/irans-rezaei-says-the-first-order-to-break-us-blockade-has-been-issued/?utm_source=rss&utm_medium=rss&utm_campaign=irans-rezaei-says-the-first-order-to-break-us-blockade-has-been-issued",
-          "source": "News From Antiwar.com",
-          "ts": "Mon, 14 Dec 2026 21:43:55 +0000",
           "section": ""
         },
         {
@@ -679,13 +693,6 @@
           "url": "https://warontherocks.com/the-information-front-ukraine-looks-to-europe-as-elections-near/",
           "source": "War on the Rocks",
           "ts": "Mon, 14 Dec 2026 20:30:34 +0000",
-          "section": ""
-        },
-        {
-          "title": "Carrier Tracker December 14, 2026: USS George Washington Returns Home To Japan",
-          "url": "https://www.twz.com/sea/navys-only-forward-deployed-carrier-uss-george-washington-returns-to-japan-after-combat-ops-against-iran",
-          "source": "TWZ",
-          "ts": "Mon, 14 Dec 2026 15:24:49 -0500",
           "section": ""
         },
         {
@@ -860,17 +867,24 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Syria grants SpaceX license to provide Starlink satellite internet",
+          "url": "https://www.middleeastmonitor.com/20261215-syria-grants-spacex-license-to-provide-starlink-satellite-internet/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 15 Dec 2026 18:19:49 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Sumaya Bashir becomes 2nd hijab-wearing woman in Israel’s Knesset",
+          "url": "https://www.middleeastmonitor.com/20261215-sumaya-bashir-becomes-2nd-hijab-wearing-woman-in-israels-knesset/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 15 Dec 2026 18:11:29 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Eisenkot sacks Netanyahu’s former chief of staff amid probe into October 2023 records",
           "url": "https://www.middleeastmonitor.com/20261215-eisenkot-sacks-netanyahus-former-chief-of-staff-amid-probe-into-october-2023-records/",
           "source": "Middle East Monitor",
           "ts": "Tue, 15 Dec 2026 17:58:06 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Turkiye, 7 other countries warn against military escalation in Sudan",
-          "url": "https://www.middleeastmonitor.com/20261215-turkiye-7-other-countries-warn-against-military-escalation-in-sudan/",
-          "source": "Middle East Monitor",
-          "ts": "Tue, 15 Dec 2026 17:52:57 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -879,13 +893,6 @@
           "source": "Sludge",
           "ts": "Tue, 15 Dec 2026 17:19:11 GMT",
           "section": ""
-        },
-        {
-          "title": "Israeli foreign minister acknowledges ‘terrible human tragedy’ in Gaza",
-          "url": "https://www.middleeastmonitor.com/20261215-israeli-foreign-minister-acknowledges-terrible-human-tragedy-in-gaza/",
-          "source": "Middle East Monitor",
-          "ts": "Tue, 15 Dec 2026 17:10:36 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
           "title": "Sign Our Letter of Support to Jacky Liang's Family! - CODEPINK - Women for Peace",
@@ -1031,13 +1038,6 @@
           "source": "American Immigration Council",
           "ts": "Mon, 14 Dec 2026 14:00:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSW5ZcmtkU2xUOVVCNVkycjU3cFRkbUF6V2JxVnJKTkM0eUdfcEZyUGJwVktlTTFLcTNDYzN3ZThZVmpDelVGdG5FLUl0WFpLSUp3YUtpZjRQYVk4aGRMaF9TUEswTVR4eGl5WG9XVjQ0TWlOSHBKNFNWMHQ4ZGU2bkt5c1VDbmlJNmNHV3lMb3JtQUk?oc=5",
-          "source": "Ben Cohen (Ben & Jerry's)",
-          "ts": "Sun, 13 Dec 2026 10:00:34 GMT",
-          "section": ""
         }
       ]
     }
