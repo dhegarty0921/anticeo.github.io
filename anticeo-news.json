@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T10:36:30.907475Z",
+  "generated_at": "2026-12-15T10:48:55.933784Z",
   "headline": {
-    "title": "UN to honour David Bowie on what would have been his 80th birthday with new Global Limelight Award",
-    "url": "https://www.thepinknews.com/2026/12/15/david-bowie-un-award-2027/"
+    "title": "Can the US stop Nvidia's AI chips reaching China?",
+    "url": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf"
   },
   "sections": [
     {
@@ -20,6 +20,13 @@
           "url": "https://www.propublica.org/article/joseph-mercola-vitamin-k-shot-retractions",
           "source": "ProPublica",
           "ts": "Tue, 15 Dec 2026 10:30:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Tue, 15 Dec 2026 10:24:52 GMT",
           "section": ""
         },
         {
@@ -146,13 +153,6 @@
           "url": "https://www.rollingstone.com/politics/politics-news/muslim-gun-rights-mosque-attack-1235676011/",
           "source": "Politics News",
           "ts": "Mon, 14 Dec 2026 21:40:10 +0000",
-          "section": ""
-        },
-        {
-          "title": "Diplomacy and Trump branding collide at G20 summit",
-          "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Mon, 14 Dec 2026 21:38:18 GMT",
           "section": ""
         },
         {
@@ -362,6 +362,13 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "BBC apologises for trans toilet debate that featured no ‘gender-critical’ view",
+          "url": "https://www.thepinknews.com/2026/12/15/bbc-trans-debate-apology-2026/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Tue, 15 Dec 2026 10:39:30 +0000",
+          "section": ""
+        },
+        {
           "title": "Unaccompanied immigrant children detained for exponentially longer periods under Trump 2.0",
           "url": "https://www.theguardian.com/us-news/2026/dec/15/trump-administration-orr-unaccompanied-immigrant-children-custody",
           "source": "US news | The Guardian",
@@ -500,6 +507,27 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Can the US stop Nvidia's AI chips reaching China?",
+          "url": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-15T10:43:00Z",
+          "section": ""
+        },
+        {
+          "title": "Palestine Action barrister appeals UK contempt of court charges",
+          "url": "https://www.aljazeera.com/news/2026/12/15/palestine-action-barrister-appeals-uk-contempt-of-court-charges?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 15 Dec 2026 10:28:24 +0000",
+          "section": ""
+        },
+        {
+          "title": "Imane Khelif vs Elsa Hemat – boxing fight: Start time, venue, gender row",
+          "url": "https://www.aljazeera.com/sports/2026/12/15/imane-khelif-vs-elsa-hemat-boxing-fight-start-time-venue-gender-row?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 15 Dec 2026 10:16:19 +0000",
+          "section": ""
+        },
+        {
           "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
           "url": "https://www.dw.com/en/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua/a-80226434?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -514,20 +542,6 @@
           "section": ""
         },
         {
-          "title": "Photos: Deadly quake in China leaves thousands homeless in freezing cold",
-          "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 15 Dec 2026 09:46:33 +0000",
-          "section": ""
-        },
-        {
-          "title": "Rebuke over absences, clashes over Ukraine: Key takeaways from Day 1 of G20",
-          "url": "https://www.aljazeera.com/news/2026/12/15/rebuke-over-absences-clashes-over-ukraine-key-takeaways-from-day-1-of-g20?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 15 Dec 2026 09:38:50 +0000",
-          "section": ""
-        },
-        {
           "title": "Saxony-Anhalt's AfD government moves to defund public broadcaster",
           "url": "https://www.dw.com/en/saxony-anhalt-s-afd-government-moves-to-defund-public-broadcaster/a-80227523?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -539,13 +553,6 @@
           "url": "https://www.navalnews.com/naval-news/2026/12/kongsberg-nsm-sl-submarine-cruise-missile-spain-solo-funding/",
           "source": "Naval News",
           "ts": "Tue, 15 Dec 2026 09:32:13 +0000",
-          "section": ""
-        },
-        {
-          "title": "Russia and Ukraine set for largest prisoner exchange",
-          "url": "https://www.dw.com/en/russia-and-ukraine-set-for-largest-prisoner-exchange/live-80226795?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-15T09:32:00Z",
           "section": ""
         },
         {
@@ -983,13 +990,6 @@
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
-        {
-          "title": "Karoline Leavitt brands James Talarico ‘not Christian’ as he says ‘ICE would detain Jesus’",
-          "url": "https://www.thepinknews.com/2026/12/15/karoline-leavitt-baby-jesus-ice-james-talarico/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Tue, 15 Dec 2026 10:04:40 +0000",
-          "section": ""
-        },
         {
           "title": "ICE-free zone signs are now posted outside the East LA Sheriff’s Station after months of questions",
           "url": "https://thelalocal.org/immigration/ice-free-zone-signs-posted-east-la-sheriffs-station/",
