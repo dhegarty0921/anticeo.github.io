@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-15T23:33:33.487723Z",
+  "generated_at": "2026-12-15T23:48:11.513545Z",
   "headline": {
-    "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
-    "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss"
+    "title": "Trump questions Zelenskyy's interest in peace deal with Russia",
+    "url": "https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-rdf"
   },
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
+          "title": "How to prepare for the next big L.A. earthquake: Everything you need to know",
+          "url": "https://www.latimes.com/california/story/2026-12-15/how-to-prepare-for-next-big-la-earthquake-everything-you-need-to-know",
+          "source": "California",
+          "ts": "Tue, 15 Dec 2026 23:39:14 GMT",
+          "section": ""
+        },
+        {
           "title": "Trump Ally Tries to Advance Lincoln Memorial Promenade Before Democrats Take Power",
           "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-ally-lincoln-memorial-promenade-vote.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Tue, 15 Dec 2026 22:49:07 +0000",
-          "section": ""
-        },
-        {
-          "title": "Trump says he didn't criticize Putin because he's a deal person",
-          "url": "https://www.washingtontimes.com/news/2026/dec/15/trump-says-didnt-criticize-putin-hes-deal-person/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 15 Dec 2026 17:45:19 -0500",
           "section": ""
         },
         {
@@ -51,13 +51,6 @@
           "section": ""
         },
         {
-          "title": "California man shot in the head with a huge arrow over a perceived slight, police say",
-          "url": "https://www.latimes.com/california/story/2026-12-15/california-man-shot-in-head-with-huge-arrow-over-perceived-slight-police-say",
-          "source": "California",
-          "ts": "Tue, 15 Dec 2026 22:32:19 GMT",
-          "section": ""
-        },
-        {
           "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
           "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -72,24 +65,17 @@
           "section": ""
         },
         {
-          "title": "Rep. Haley Stevens accidentally says antisemitic slur on TV",
-          "url": "https://www.washingtontimes.com/news/2026/dec/15/rep-haley-stevens-accidentally-says-antisemitic-slur-tv/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 15 Dec 2026 17:05:56 -0500",
-          "section": ""
-        },
-        {
-          "title": "Federal panel moves to exempt Trump's plan for Lincoln Memorial promenade from its authority",
-          "url": "https://www.washingtontimes.com/news/2026/dec/15/key-panel-moves-exempt-trumps-plan-lincoln-memorial-promenade/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 15 Dec 2026 17:02:09 -0500",
-          "section": ""
-        },
-        {
           "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
           "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Tue, 15 Dec 2026 22:00:03 GMT",
+          "section": ""
+        },
+        {
+          "title": "Gary Orfield has died. He was a relentless advocate for school integration — and more UCLA media",
+          "url": "https://newsroom.ucla.edu/in-the-news/gary-orfield-has-died-he-was-a-relentless-advocate-for-school-integration-and-more-ucla-media",
+          "source": "UCLA",
+          "ts": "Tue, 15 Dec 2026 21:34:00 GMT",
           "section": ""
         },
         {
@@ -254,6 +240,27 @@
           "section": ""
         },
         {
+          "title": "A Giant Jewish Jest, by Tobias Langdon",
+          "url": "https://www.unz.com/article/a-giant-jewish-jest/",
+          "source": "The Unz Review:",
+          "ts": "Tue, 15 Dec 2026 05:00:40 +0000",
+          "section": ""
+        },
+        {
+          "title": "A Clockwork Yellow, by Steven Tucker",
+          "url": "https://www.unz.com/article/a-clockwork-yellow/",
+          "source": "The Unz Review:",
+          "ts": "Tue, 15 Dec 2026 05:00:30 +0000",
+          "section": ""
+        },
+        {
+          "title": "The Move from Analogue to Digital Has Already Proved to Be a Massively Costly Blunder, Perhaps a Fatal One, by Paul Craig Roberts",
+          "url": "https://www.unz.com/proberts/the-move-from-analogue-to-digital-has-already-proved-to-be-a-massively-costly-blunder-perhaps-a-fatal-one/",
+          "source": "The Unz Review:",
+          "ts": "Tue, 15 Dec 2026 05:00:25 +0000",
+          "section": ""
+        },
+        {
           "title": "Costa Rica: Nicaraguans Left Unprotected",
           "url": "https://www.hrw.org/news/2026/12/15/costa-rica-nicaraguans-left-unprotected",
           "source": "Human Rights Watch News",
@@ -286,13 +293,6 @@
           "url": "https://www.currentaffairs.org/news/how-bill-maher-lost-it",
           "source": "blog",
           "ts": "Mon, 14 Dec 2026 21:05:27 GMT",
-          "section": ""
-        },
-        {
-          "title": "'Michael Jordan of Mathematics' Terence Tao handicaps end of civilization on 'The Daily Show'",
-          "url": "https://newsroom.ucla.edu/stories/terence-tao-daily-show-ronny-chieng",
-          "source": "UCLA",
-          "ts": "Mon, 14 Dec 2026 20:23:00 GMT",
           "section": ""
         },
         {
@@ -383,6 +383,13 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 15 Dec 2026 23:23:42 GMT",
+          "section": ""
+        },
+        {
           "title": "Trump’s Revenge on Minnesota",
           "url": "https://www.theatlantic.com/newsletters/2026/12/minnesota-funding-cuts-trump/689791/?utm_source=feed",
           "source": "The Atlantic",
@@ -397,7 +404,7 @@
           "section": ""
         },
         {
-          "title": "How Many More Dutiful Marvel Movies Can We Take?",
+          "title": "Well, It Could Be Worse",
           "url": "https://www.theatlantic.com/culture/2026/12/avengers-doomsday-movie-review/689784/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-15T18:00:00-05:00",
@@ -415,13 +422,6 @@
           "url": "https://www.vox.com/the-logoff-newsletter-trump/514447/trump-triumphal-arch-national-security-court-filing",
           "source": "Vox",
           "ts": "2026-12-15T17:50:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Minnesota prosecutors charge federal agent with murder of Alex Pretti",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 15 Dec 2026 22:18:24 GMT",
           "section": ""
         },
         {
@@ -514,17 +514,31 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Trump questions Zelenskyy's interest in peace deal with Russia",
+          "url": "https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-15T23:41:00Z",
+          "section": ""
+        },
+        {
+          "title": "Protesters target British company with links to Israeli arms firm",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/protesters-target-british-company-with-links-to-israeli-arms-firm?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 15 Dec 2026 23:38:09 +0000",
+          "section": ""
+        },
+        {
+          "title": "EU seeks ban on AI use to discipline, fire employees",
+          "url": "https://www.aljazeera.com/news/2026/12/15/eu-seeks-ban-on-ai-use-to-discipline-fire-employees?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 15 Dec 2026 23:29:56 +0000",
+          "section": ""
+        },
+        {
           "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
           "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Tue, 15 Dec 2026 23:24:19 +0000",
-          "section": ""
-        },
-        {
-          "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 15 Dec 2026 23:22:31 +0000",
           "section": ""
         },
         {
@@ -539,13 +553,6 @@
           "url": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
           "source": "TWZ",
           "ts": "Tue, 15 Dec 2026 17:53:16 -0500",
-          "section": ""
-        },
-        {
-          "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
-          "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 15 Dec 2026 22:40:47 +0000",
           "section": ""
         },
         {
@@ -602,13 +609,6 @@
           "url": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-15T19:52:00Z",
-          "section": ""
-        },
-        {
-          "title": "How Germany wants to attract more people to voluntary service",
-          "url": "https://www.dw.com/en/how-germany-wants-to-attract-more-people-to-voluntary-service/a-80220322?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-15T19:15:00Z",
           "section": ""
         },
         {
@@ -895,20 +895,6 @@
           "section": ""
         },
         {
-          "title": "Always primed for the next catastrophe",
-          "url": "https://electronicintifada.net/content/always-primed-next-catastrophe/51809",
-          "source": "The Electronic Intifada",
-          "ts": "Tue, 15 Dec 2026 16:21:38 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "How does one teach Gazan dialect? Shway, shway.",
-          "url": "https://electronicintifada.net/content/how-does-one-teach-gazan-dialect-shway-shway/51811",
-          "source": "The Electronic Intifada",
-          "ts": "Tue, 15 Dec 2026 15:00:32 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Sign Our Letter of Support to Jacky Liang's Family! - CODEPINK - Women for Peace",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Qek1Ma3QtckxzbnVIdTM5TFY4cFlzN2ZRQzM2ZnJXbGN4V2VKNVZ2aGRJcm9TeGxIWXNyazJ5a05HWnlOY29SYmg0OA?oc=5",
           "source": "CODEPINK",
@@ -920,13 +906,6 @@
           "url": "https://thegrayzone.com/2026/12/14/bondi-beach-australian-commission-whitewashes-intelligence/",
           "source": "The Grayzone",
           "ts": "Mon, 14 Dec 2026 18:52:30 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Why the Israel lobby wants to influence Wikipedia",
-          "url": "https://electronicintifada.net/blogs/tamara-nassar/why-israel-lobby-wants-influence-wikipedia",
-          "source": "The Electronic Intifada",
-          "ts": "Mon, 14 Dec 2026 17:00:29 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
