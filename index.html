@@ -70,6 +70,7 @@
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
+      align-items: center;
       gap: 5px 16px;
       padding: 7px 0;
       border-top: 4px solid var(--rule);
@@ -78,6 +79,9 @@
       letter-spacing: .05em;
       text-transform: uppercase;
     }
+    .visitor-counter { display: inline-flex; align-items: center; min-height: 20px; }
+    .visitor-counter:hover { text-decoration: none; }
+    .visitor-counter img { display: block; width: auto; height: 20px; }
     .lead {
       padding: 24px 0 26px;
       border-bottom: 4px solid var(--rule);
@@ -233,6 +237,9 @@
       <div class="masthead-sub">
         <span>Automatically aggregated / Updated throughout the day</span>
         <span id="story-count">Loading headlines…</span>
+        <a class="visitor-counter" href="https://hits.sh/anticeo.com/" target="_blank" rel="noopener noreferrer" aria-label="View ANTICEO visit statistics">
+          <img src="https://hits.sh/anticeo.com.svg?label=VISITS&amp;style=flat-square&amp;color=111111&amp;labelColor=e5e0d8" alt="ANTICEO total visits" height="20" decoding="async">
+        </a>
       </div>
     </header>
 
