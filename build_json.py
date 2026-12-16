@@ -7,6 +7,12 @@ NDJSON = pathlib.Path("scraper_out.ndjson")
 OUT    = pathlib.Path("anticeo-news.json")
 CFG    = pathlib.Path("categories.yml")   # optional
 
+# Manual lead override; set to None to resume newest-story selection.
+HEADLINE_OVERRIDE = {
+    "title": "Hospitalizations and Deaths | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwQ0QwT1l5cTI5UGQxYWIwa1JNbTliRzdvNF9OQy05VlhYMkc1Y0hrOXVMTktHZ0xtSC1DdWxVUGNmeEE5bEdyWWxIT2hSeXVVRERVR1dnWWdsM2R1RTBaRzRxUWNKLWpxdkFLZDMxNlJYaWFY?oc=5",
+}
+
 # ---------- Optional YAML config ----------
 skip_domains = set()
 per_domain_cap = 3
@@ -244,7 +250,9 @@ for s in sections:
     for it in s["items"]:
         if newest is None or _ts_key(it) > _ts_key(newest):
             newest = it
-if newest:
+if HEADLINE_OVERRIDE:
+    headline_item = HEADLINE_OVERRIDE.copy()
+elif newest:
     headline_item = {"title": newest["title"], "url": newest["url"]}
 else:
     headline_item = {"title": "ANTICEO", "url": "https://anticeo.com"}
