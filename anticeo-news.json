@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:17:27.525967Z",
+  "generated_at": "2026-12-16T22:33:01.287950Z",
   "lead_date": "2026-12-16",
   "headline": {
     "title": "Hospitalizations and Deaths | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -31,7 +31,14 @@
           "section": ""
         },
         {
-          "title": "Tennessee Woman Wins $400k Settlement for Being Fired Over Charlie Kirk Posts",
+          "title": "Judith Gasson named UCLA interim vice provost for research, innovation and creative activities",
+          "url": "https://newsroom.ucla.edu/releases/judith-gasson-named-interim-vice-provost-for-research",
+          "source": "UCLA",
+          "ts": "Wed, 16 Dec 2026 21:41:00 GMT",
+          "section": ""
+        },
+        {
+          "title": "Tennessee Woman Wins $400k Settlement After Being Fired Over Charlie Kirk Posts",
           "url": "https://truthout.org/articles/tennessee-woman-wins-400k-settlement-for-being-fired-over-charlie-kirk-posts/",
           "source": "Truthout",
           "ts": "Wed, 16 Dec 2026 21:28:09 +0000",
@@ -175,13 +182,6 @@
           "url": "https://www.truthdig.com/articles/november-was-so-hot-scientists-needed-new-shades-of-red/?utm_source=rss&utm_medium=rss&utm_campaign=november-was-so-hot-scientists-needed-new-shades-of-red",
           "source": "Truthdig",
           "ts": "Wed, 16 Dec 2026 16:32:12 +0000",
-          "section": ""
-        },
-        {
-          "title": "UCLA scientists help create most comprehensive map of the mouse brain",
-          "url": "https://newsroom.ucla.edu/releases/scientists-unveil-most-comprehensive-map-mouse-brain",
-          "source": "UCLA",
-          "ts": "Wed, 16 Dec 2026 16:30:00 GMT",
           "section": ""
         },
         {
@@ -349,10 +349,10 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Tickets to see Leonardo’s ‘Last Supper’ will be easier to get and pricier",
-          "url": "https://religionnews.com/2026/12/16/tickets-to-see-leonardos-last-supper-will-be-easier-to-get-and-pricier/",
+          "title": "RNS’ top 10 religion and spirituality books of 2026",
+          "url": "https://religionnews.com/2026/12/16/rns-top-10-religion-and-spirituality-books-of-2026/",
           "source": "RNS",
-          "ts": "Wed, 16 Dec 2026 21:55:00 +0000",
+          "ts": "Wed, 16 Dec 2026 22:19:43 +0000",
           "section": ""
         },
         {
@@ -360,6 +360,13 @@
           "url": "https://www.vox.com/today-explained-newsletter/514477/alex-pretti-agent-prosecution",
           "source": "Vox",
           "ts": "2026-12-16T16:55:00-05:00",
+          "section": ""
+        },
+        {
+          "title": "Tickets to see Leonardo’s ‘Last Supper’ will be easier to get and pricier",
+          "url": "https://religionnews.com/2026/12/16/tickets-to-see-leonardos-last-supper-will-be-easier-to-get-and-pricier/",
+          "source": "RNS",
+          "ts": "Wed, 16 Dec 2026 21:55:00 +0000",
           "section": ""
         },
         {
@@ -381,13 +388,6 @@
           "url": "https://www.vox.com/podcasts/514426/elizabeth-warren-nvidia-scandal-jensen-huang-ai-regulation",
           "source": "Vox",
           "ts": "2026-12-16T16:50:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Australia marks first Bondi attack anniversary as fear and trauma linger for Jews",
-          "url": "https://religionnews.com/2026/12/16/australia-marks-first-bondi-attack-anniversary-as-fear-and-trauma-linger-for-jews/",
-          "source": "RNS",
-          "ts": "Wed, 16 Dec 2026 21:48:52 +0000",
           "section": ""
         },
         {
@@ -903,6 +903,13 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "Fort Wayne Co-working Session - CODEPINK - Women for Peace",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tNGFwQWxpWTJGMlYzMTB6bENIQ25IcDdzM1I5emdsWWgxZjZJSXFOSVcxMDFDNDlvcHRhZm1WUlIybjdPd0VRZmJKQ1ZBUVE?oc=5",
+          "source": "CODEPINK",
+          "ts": "Wed, 16 Dec 2026 13:21:26 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "A new mass grave at Al-Shifa Hospital reopens the wounds of Gaza’s missing",
           "url": "https://mondoweiss.net/2026/12/a-new-mass-grave-at-al-shifa-hospital-reopens-the-wounds-of-gazas-missing/",
           "source": "Mondoweiss",
@@ -910,10 +917,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Close Guantanamo Rally - LA - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2WnFsb3NOcjFFcDg5cFdsUFh4TTFiZ1RnNHFnWjhUV0RIVFdUUWhuMVBZLTVtcGd1eGZ2dDV4bFlXQmZKM0E?oc=5",
+          "title": "No ICE, No War! Del Mar & Carmel Valley - CODEPINK - Women for Peace",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5GbHdmUXJsWTJscHNDa1NpRjFmTzUxTVFkWkYwM0xvRzVIWW9DMVpFeXJEVVdxbmZtVG5kYXR0MkhLbVZjalE?oc=5",
           "source": "CODEPINK",
-          "ts": "Wed, 16 Dec 2026 03:55:38 GMT",
+          "ts": "Tue, 15 Dec 2026 20:36:38 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
