@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:03:39.774418Z",
+  "generated_at": "2026-12-16T01:18:32.227506Z",
   "headline": {
     "title": "Bangladesh: Horrific Prison Conditions Leave Detainees at Risk",
     "url": "https://www.hrw.org/news/2026/12/15/bangladesh-horrific-prison-conditions-leave-detainees-at-risk"
@@ -34,6 +34,13 @@
           "url": "https://newsroom.ucla.edu/stories/2026-roundup-moments-that-defined-ucla-sports",
           "source": "UCLA",
           "ts": "Wed, 16 Dec 2026 00:46:00 GMT",
+          "section": ""
+        },
+        {
+          "title": "In memoriam: Gary Orfield, 85, professor of education who championed civil rights and desegregation",
+          "url": "https://newsroom.ucla.edu/stories/gary-orfield-in-memoriam-education-civil-rights-desegregation",
+          "source": "UCLA",
+          "ts": "Wed, 16 Dec 2026 00:38:00 GMT",
           "section": ""
         },
         {
@@ -202,13 +209,6 @@
           "url": "https://x.com/bbcpersian/status/2132926267821285569?s=46",
           "source": "Quincy Institute for Responsible Statecraft",
           "ts": "Tue, 15 Dec 2026 16:43:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "How to connect with adolescents and their values",
-          "url": "https://newsroom.ucla.edu/releases/ucla-teen-survey-gen-z-gen-alpha-2026",
-          "source": "UCLA",
-          "ts": "Tue, 15 Dec 2026 15:00:00 GMT",
           "section": ""
         },
         {
@@ -549,8 +549,8 @@
           "section": ""
         },
         {
-          "title": "Trump questions Zelenskyy's interest in peace deal with Russia",
-          "url": "https://www.dw.com/en/trump-questions-zelenskyy-s-interest-in-peace-deal-with-russia/live-80226795?maca=en-rss-en-all-1573-rdf",
+          "title": "Ukraine: Trump questions Zelenskyy's interest in Russia peace deal",
+          "url": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-15T23:41:00Z",
           "section": ""
