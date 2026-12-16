@@ -1,17 +1,15 @@
 #!/usr/bin/env python3
 import json, pathlib, datetime, re
 from urllib.parse import urlparse
+from zoneinfo import ZoneInfo
 
 # ---------- Inputs ----------
 NDJSON = pathlib.Path("scraper_out.ndjson")
 OUT    = pathlib.Path("anticeo-news.json")
 CFG    = pathlib.Path("categories.yml")   # optional
 
-# Manual lead override; set to None to resume newest-story selection.
-HEADLINE_OVERRIDE = {
-    "title": "Hospitalizations and Deaths | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwQ0QwT1l5cTI5UGQxYWIwa1JNbTliRzdvNF9OQy05VlhYMkc1Y0hrOXVMTktHZ0xtSC1DdWxVUGNmeEE5bEdyWWxIT2hSeXVVRERVR1dnWWdsM2R1RTBaRzRxUWNKLWpxdkFLZDMxNlJYaWFY?oc=5",
-}
+# Keep each day's lead stable between crawls; rotate at local midnight.
+LEAD_TIMEZONE = ZoneInfo("America/Los_Angeles")
 
 # ---------- Optional YAML config ----------
 skip_domains = set()
@@ -244,14 +242,26 @@ for sec in sections:
     sec["items"].sort(key=_ts_key, reverse=True)  # re-sort after global cap
 
 # ---------- Headline & write ----------
+lead_date = _now().astimezone(LEAD_TIMEZONE).date().isoformat()
+previous_headline = None
+if OUT.exists():
+    try:
+        previous_news = json.loads(OUT.read_text(encoding="utf-8"))
+        candidate = previous_news.get("headline") or {}
+        if (previous_news.get("lead_date") == lead_date
+                and candidate.get("title") and candidate.get("url")):
+            previous_headline = {"title": candidate["title"], "url": candidate["url"]}
+    except (OSError, ValueError, TypeError, AttributeError):
+        pass
+
 headline_item = None
 newest = None
 for s in sections:
     for it in s["items"]:
         if newest is None or _ts_key(it) > _ts_key(newest):
             newest = it
-if HEADLINE_OVERRIDE:
-    headline_item = HEADLINE_OVERRIDE.copy()
+if previous_headline:
+    headline_item = previous_headline
 elif newest:
     headline_item = {"title": newest["title"], "url": newest["url"]}
 else:
@@ -259,6 +269,7 @@ else:
 
 news = {
     "generated_at": _nowz(),
+    "lead_date": lead_date,
     "headline": headline_item,
     "sections": sections,
 }
