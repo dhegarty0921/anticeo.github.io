@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:03:05.447818Z",
+  "generated_at": "2026-12-16T23:17:27.947981Z",
   "lead_date": "2026-12-16",
   "headline": {
     "title": "Hospitalizations and Deaths | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -101,10 +101,31 @@
           "section": ""
         },
         {
+          "title": "Four states seek court injunction to halt high-risk AI development",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/four-states-seek-court-injunction-halt-high-risk-ai-development/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 16 Dec 2026 15:57:35 -0500",
+          "section": ""
+        },
+        {
+          "title": "OMB leadership gaps are stalling federal customer service overhaul, GAO says",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/omb-leadership-gaps-stalling-federal-customer-service-overhaul-gao/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 16 Dec 2026 15:52:38 -0500",
+          "section": ""
+        },
+        {
           "title": "Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan",
           "url": "https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Wed, 16 Dec 2026 20:52:12 +0000",
+          "section": ""
+        },
+        {
+          "title": "Clock running out for college sports bill",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/clock-running-college-sports-bill/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 16 Dec 2026 15:27:14 -0500",
           "section": ""
         },
         {
@@ -227,13 +248,6 @@
           "section": ""
         },
         {
-          "title": "The Same Old Genocide, by Chris Hedges",
-          "url": "https://www.unz.com/article/the-same-old-genocide/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 16 Dec 2026 05:00:49 +0000",
-          "section": ""
-        },
-        {
           "title": "Defund or fund? Mayor Nithya Raman’s possible plan to fund the LAPD",
           "url": "https://lapublicpress.org/2026/12/lapd-budget-nithya-raman-defund-police/",
           "source": "LA Public Press",
@@ -266,20 +280,6 @@
           "url": "https://www.currentaffairs.org/news/of-course-abdul-should-run",
           "source": "blog",
           "ts": "Tue, 15 Dec 2026 10:00:00 GMT",
-          "section": ""
-        },
-        {
-          "title": "The Making of An American Marxist In A Country Afraid to Question Capitalism, by Richard Wolff",
-          "url": "https://www.unz.com/article/the-making-of-an-american-marxist-in-a-country-afraid-to-question-capitalism/",
-          "source": "The Unz Review:",
-          "ts": "Tue, 15 Dec 2026 05:10:04 +0000",
-          "section": ""
-        },
-        {
-          "title": "Humans vs Capitalism, by Caitlin Johnstone",
-          "url": "https://www.unz.com/cjohnstone/humans-vs-capitalism/",
-          "source": "The Unz Review:",
-          "ts": "Tue, 15 Dec 2026 05:00:56 +0000",
           "section": ""
         },
         {
@@ -349,6 +349,20 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Wed, 16 Dec 2026 23:10:17 GMT",
+          "section": ""
+        },
+        {
+          "title": "Supreme court to consider whether New Jersey law limiting ammunition is legal",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case",
+          "source": "US news | The Guardian",
+          "ts": "Wed, 16 Dec 2026 23:07:00 GMT",
+          "section": ""
+        },
+        {
           "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
           "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
           "source": "US news | The Guardian",
@@ -377,13 +391,6 @@
           "section": ""
         },
         {
-          "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 16 Dec 2026 21:51:57 GMT",
-          "section": ""
-        },
-        {
           "title": "Israel’s new government approves powerful state inquiry into failures around the Oct. 7 attack",
           "url": "https://religionnews.com/2026/12/16/israels-new-government-approves-powerful-state-inquiry-into-failures-around-the-oct-7-attack/",
           "source": "RNS",
@@ -395,13 +402,6 @@
           "url": "https://www.vox.com/podcasts/514426/elizabeth-warren-nvidia-scandal-jensen-huang-ai-regulation",
           "source": "Vox",
           "ts": "2026-12-16T16:50:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Historic Route 66 diner wins landmark status amid demolition threat",
-          "url": "https://www.theguardian.com/us-news/2026/dec/16/mels-drive-in-landmark-demolition",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 16 Dec 2026 21:33:47 GMT",
           "section": ""
         },
         {
@@ -903,6 +903,13 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "UK rejected Hamas appeal without reading it, court hears",
+          "url": "https://electronicintifada.net/blogs/asa-winstanley/uk-rejected-hamas-appeal-without-reading-it-court-hears",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 16 Dec 2026 19:34:02 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "US repeatedly urged Israel to scale back operations in southern Syria before deadly shelling of UN facility: Report",
           "url": "https://www.middleeastmonitor.com/20261216-us-repeatedly-urged-israel-to-scale-back-operations-in-southern-syria-before-deadly-shelling-of-un-facility-report/",
           "source": "Middle East Monitor",
@@ -924,6 +931,13 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "\"Reset\" talk ignores how EU helped Israel to make genocide respectable",
+          "url": "https://electronicintifada.net/blogs/david-cronin/reset-talk-ignores-how-eu-helped-israel-make-genocide-respectable",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 16 Dec 2026 08:05:07 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Iranian Ballistic Missiles ‘Annihilate’ US Drone Comms Centre As Ansarallah Capture Taiz Positions",
           "url": "https://www.mintpressnews.com/iranian-ballistic-missiles-annihilate-us-drone-comms-centre-as-ansarallah-capture-taiz-positions/291353/",
           "source": "MintPress News",
@@ -936,6 +950,13 @@
           "source": "Sludge",
           "ts": "Tue, 15 Dec 2026 17:19:11 GMT",
           "section": ""
+        },
+        {
+          "title": "Always primed for the next catastrophe",
+          "url": "https://electronicintifada.net/content/always-primed-next-catastrophe/51809",
+          "source": "The Electronic Intifada",
+          "ts": "Tue, 15 Dec 2026 16:21:38 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
           "title": "Sign Our Letter of Support to Jacky Liang's Family! - CODEPINK - Women for Peace",
