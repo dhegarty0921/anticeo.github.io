@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:03:53.048198Z",
+  "generated_at": "2026-12-17T05:17:40.663351Z",
   "lead_date": "2026-12-16",
   "headline": {
     "title": "Hospitalizations and Deaths | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -13,7 +13,7 @@
           "title": "Trump Vetoes Epstein Files Bill",
           "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 17 Dec 2026 04:53:35 +0000",
+          "ts": "Thu, 17 Dec 2026 05:10:18 +0000",
           "section": ""
         },
         {
@@ -80,6 +80,13 @@
           "section": ""
         },
         {
+          "title": "Australia’s Indigenous Deaths in Custody Reach Record High",
+          "url": "https://www.hrw.org/news/2026/12/17/australias-indigenous-deaths-in-custody-reach-record-high",
+          "source": "Human Rights Watch News",
+          "ts": "Wed, 16 Dec 2026 20:00:00 -0500",
+          "section": ""
+        },
+        {
           "title": "UK to have warmest year ever in 2026, Met Office says",
           "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -105,13 +112,6 @@
           "url": "https://newsroom.ucla.edu/in-the-news/giant-freeways-are-restricting-the-movement-of-californias-state-bird-and-more-ucla-media",
           "source": "UCLA",
           "ts": "Thu, 17 Dec 2026 00:18:00 GMT",
-          "section": ""
-        },
-        {
-          "title": "Inglewood swears in new Board of Education trustees",
-          "url": "https://thelalocal.org/education/inglewood-board-of-education-trustees-joyce-randall-joe-w-bowers-jr-yaritza-gonzalez-trustees/",
-          "source": "LA Local",
-          "ts": "Wed, 16 Dec 2026 23:57:35 +0000",
           "section": ""
         },
         {
@@ -480,10 +480,38 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
+          "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 17 Dec 2026 05:01:19 +0000",
+          "section": ""
+        },
+        {
+          "title": "Ethiopia: Drone Strike in Tigray Kills Civilians",
+          "url": "https://www.hrw.org/news/2026/12/17/ethiopia-drone-strike-in-tigray-kills-civilians",
+          "source": "Human Rights Watch News",
+          "ts": "Thu, 17 Dec 2026 00:00:01 -0500",
+          "section": ""
+        },
+        {
+          "title": "Gaza: Israeli Forces Kill, Wound Children",
+          "url": "https://www.hrw.org/news/2026/12/17/gaza-israeli-forces-kill-wound-children",
+          "source": "Human Rights Watch News",
+          "ts": "Thu, 17 Dec 2026 00:00:00 -0500",
+          "section": ""
+        },
+        {
           "title": "Lawmakers pass aviation safety bill prompted by fatal collision",
           "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/16/lawmakers-pass-aviation-safety-bill-prompted-by-fatal-collision/",
           "source": "News - Army Times",
           "ts": "Thu, 17 Dec 2026 04:58:23 +0000",
+          "section": ""
+        },
+        {
+          "title": "Former marine extradited to US over China pilot training allegations",
+          "url": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 17 Dec 2026 04:47:38 +0000",
           "section": ""
         },
         {
@@ -501,24 +529,10 @@
           "section": ""
         },
         {
-          "title": "Arabs bear the brunt of anti-govt protests in Israel",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 17 Dec 2026 04:17:18 +0000",
-          "section": ""
-        },
-        {
           "title": "$200 million of Nvidia chips found in stolen trucks in California",
           "url": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-17T04:07:00Z",
-          "section": ""
-        },
-        {
-          "title": "PSG beat Sundowns to retain Intercontinental Cup title",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 17 Dec 2026 03:48:46 +0000",
           "section": ""
         },
         {
@@ -964,11 +978,11 @@
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
         {
-          "title": "Senator demands to know why California's largest immigrant prison restricts family contact, including hugs",
-          "url": "https://www.latimes.com/california/story/2026-12-16/senator-demands-to-know-why-californias-largest-immigrant-prison-restricts-family-contact-including-hugs",
-          "source": "California",
-          "ts": "Thu, 17 Dec 2026 00:30:58 GMT",
-          "section": ""
+          "title": "New ICE Facility Opens in Louisiana to Detain Families and Children - National Immigration Project",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1Q0RzJ3ZWlTZy03NTNUMHhrR09YX0R0Z0lIUmVnWjJVbDNXWWFOU21meV85aFFwQmU2SjhmZ2xuZmxrcDc3N2xrU1NXR2VFVlBLN0RVV055WFFNd0M1RC1fRTFYZDZ4d2xnTjB4QndMNmk2T2hMdGdiS0VtSVVheDFCdDVVT3pJU2VLM1V6VlRLQkhlYTVjMzBuMDU3WHRwNUE?oc=5",
+          "source": "National Immigration Project",
+          "ts": "Wed, 16 Dec 2026 21:28:18 GMT",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         },
         {
           "title": "Delaney Hall Detainee Says She Contracted HIV From ‘Unsanitary’ Blood Draw",
@@ -1038,13 +1052,6 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGtOM0NGREZtUlBMRjZEaW5GdkgwcFBGc0U4NGJCbDRNQ0F0d2tsNFhyaUJEQXFzaW5xTFZsMXpLZzNFbmtGb1Nqbmh3Nmc0ZUtiV20tMkhrdjNYWnoyMHJGNDFqR3VlZHRWZEwxbzFMZHF3cWtyQUhvN2UtUUIwMg?oc=5",
           "source": "Ben Cohen (Ben & Jerry's)",
           "ts": "Tue, 15 Dec 2026 13:16:23 GMT",
-          "section": ""
-        },
-        {
-          "title": "Advocates want Adelanto detention center shut down after wrongful death settlement",
-          "url": "https://lapublicpress.org/2026/12/la-adelanto-lawsuit-immigrants-geo-group-ice-detention-death/",
-          "source": "LA Public Press",
-          "ts": "Tue, 15 Dec 2026 00:05:16 +0000",
           "section": ""
         },
         {
