@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:37:28.447679Z",
+  "generated_at": "2026-12-17T06:46:57.712546Z",
   "lead_date": "2026-12-16",
   "headline": {
     "title": "Hospitalizations and Deaths | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -13,7 +13,14 @@
           "title": "Trump Announces Veto of Epstein Files Bill, Minutes Before It Was to Become Law",
           "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 17 Dec 2026 06:33:48 +0000",
+          "ts": "Thu, 17 Dec 2026 06:38:49 +0000",
+          "section": ""
+        },
+        {
+          "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
+          "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Thu, 17 Dec 2026 06:38:15 +0000",
           "section": ""
         },
         {
@@ -21,13 +28,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Thu, 17 Dec 2026 06:10:50 GMT",
-          "section": ""
-        },
-        {
-          "title": "Congress Passes Sweeping Bill to Prevent Midair Collisions",
-          "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 17 Dec 2026 04:40:58 +0000",
           "section": ""
         },
         {
@@ -84,6 +84,13 @@
           "url": "https://newsroom.ucla.edu/in-the-news/giant-freeways-are-restricting-the-movement-of-californias-state-bird-and-more-ucla-media",
           "source": "UCLA",
           "ts": "Thu, 17 Dec 2026 00:18:00 GMT",
+          "section": ""
+        },
+        {
+          "title": "Inglewood swears in new Board of Education trustees",
+          "url": "https://thelalocal.org/education/inglewood-board-of-education-trustees-joyce-randall-joe-w-bowers-jr-yaritza-gonzalez-trustees/",
+          "source": "LA Local",
+          "ts": "Wed, 16 Dec 2026 23:57:35 +0000",
           "section": ""
         },
         {
@@ -480,6 +487,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Tunisia is in revolt again, but this time it is different",
+          "url": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 17 Dec 2026 06:25:33 +0000",
+          "section": ""
+        },
+        {
           "title": "Australia Taps Austal to Plan Local Build of Eight Mogami-Class Frigates",
           "url": "https://www.navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning/",
           "source": "Naval News",
@@ -498,13 +512,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 17 Dec 2026 05:40:54 +0000",
-          "section": ""
-        },
-        {
-          "title": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
-          "url": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 17 Dec 2026 05:31:23 +0000",
           "section": ""
         },
         {
@@ -931,13 +938,6 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "CODEPINK San Pedro Chapter Meeting - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZOXQwbE1hT0o5aTA2SzhQR0hxUmtYalpnME13SHBYRm5rWHo5eWVPLUo4ZF9JRUNQOHF1RWJEeW5DMTZPdVdyTHF1R1h0NGpN?oc=5",
-          "source": "CODEPINK",
-          "ts": "Wed, 16 Dec 2026 14:51:31 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Fort Wayne Co-working Session - CODEPINK - Women for Peace",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tNGFwQWxpWTJGMlYzMTB6bENIQ25IcDdzM1I5emdsWWgxZjZJSXFOSVcxMDFDNDlvcHRhZm1WUlIybjdPd0VRZmJKQ1ZBUVE?oc=5",
           "source": "CODEPINK",
@@ -1062,10 +1062,10 @@
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         },
         {
-          "title": "Private equity may scoop up the world's top ice cream maker - Axios",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGtOM0NGREZtUlBMRjZEaW5GdkgwcFBGc0U4NGJCbDRNQ0F0d2tsNFhyaUJEQXFzaW5xTFZsMXpLZzNFbmtGb1Nqbmh3Nmc0ZUtiV20tMkhrdjNYWnoyMHJGNDFqR3VlZHRWZEwxbzFMZHF3cWtyQUhvN2UtUUIwMg?oc=5",
-          "source": "Ben Cohen (Ben & Jerry's)",
-          "ts": "Tue, 15 Dec 2026 13:16:23 GMT",
+          "title": "Advocates want Adelanto detention center shut down after wrongful death settlement",
+          "url": "https://lapublicpress.org/2026/12/la-adelanto-lawsuit-immigrants-geo-group-ice-detention-death/",
+          "source": "LA Public Press",
+          "ts": "Tue, 15 Dec 2026 00:05:16 +0000",
           "section": ""
         },
         {
