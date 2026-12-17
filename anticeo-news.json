@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:04:30.215449Z",
+  "generated_at": "2026-12-17T08:21:30.378841Z",
   "lead_date": "2026-12-17",
   "headline": {
     "title": "India: Delhi wakes to first fog of winter as cold grips north India",
@@ -13,7 +13,14 @@
           "title": "Poundland saved in last-minute rescue deal",
           "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "ts": "Thu, 17 Dec 2026 07:55:58 GMT",
+          "ts": "Thu, 17 Dec 2026 08:15:16 GMT",
+          "section": ""
+        },
+        {
+          "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Thu, 17 Dec 2026 08:03:11 +0000",
           "section": ""
         },
         {
@@ -24,10 +31,10 @@
           "section": ""
         },
         {
-          "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
-          "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 17 Dec 2026 07:25:27 +0000",
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Thu, 17 Dec 2026 07:32:21 GMT",
           "section": ""
         },
         {
@@ -59,13 +66,6 @@
           "section": ""
         },
         {
-          "title": "Trump administration change allows guns inside US national parks facilities",
-          "url": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Thu, 17 Dec 2026 02:20:44 GMT",
-          "section": ""
-        },
-        {
           "title": "Raman announces appointment of new Los Angeles health advisors",
           "url": "https://www.latimes.com/california/story/2026-12-16/raman-announces-appointment-of-new-los-angeles-health-advisors",
           "source": "California",
@@ -91,13 +91,6 @@
           "url": "https://newsroom.ucla.edu/in-the-news/giant-freeways-are-restricting-the-movement-of-californias-state-bird-and-more-ucla-media",
           "source": "UCLA",
           "ts": "Thu, 17 Dec 2026 00:18:00 GMT",
-          "section": ""
-        },
-        {
-          "title": "Inglewood swears in new Board of Education trustees",
-          "url": "https://thelalocal.org/education/inglewood-board-of-education-trustees-joyce-randall-joe-w-bowers-jr-yaritza-gonzalez-trustees/",
-          "source": "LA Local",
-          "ts": "Wed, 16 Dec 2026 23:57:35 +0000",
           "section": ""
         },
         {
@@ -356,6 +349,13 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Our Very Own Newlywed Game + Early Marriage Surprises",
+          "url": "https://religionnews.com/2026/12/17/our-very-own-newlywed-game-early-marriage-surprises/",
+          "source": "RNS",
+          "ts": "Thu, 17 Dec 2026 08:05:49 +0000",
+          "section": ""
+        },
+        {
           "title": "US House rejects defense policy bill, raising prospect of its first-ever failure",
           "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
           "source": "US news | The Guardian",
@@ -405,13 +405,6 @@
           "section": ""
         },
         {
-          "title": "Tickets to see Leonardo’s ‘Last Supper’ will be easier to get and pricier",
-          "url": "https://religionnews.com/2026/12/16/tickets-to-see-leonardos-last-supper-will-be-easier-to-get-and-pricier/",
-          "source": "RNS",
-          "ts": "Wed, 16 Dec 2026 21:55:00 +0000",
-          "section": ""
-        },
-        {
           "title": "Why Alex Pretti may never get the justice he deserves",
           "url": "https://www.vox.com/today-explained-newsletter/514477/alex-pretti-agent-prosecution",
           "source": "Vox",
@@ -419,10 +412,10 @@
           "section": ""
         },
         {
-          "title": "Israel’s new government approves powerful state inquiry into failures around the Oct. 7 attack",
-          "url": "https://religionnews.com/2026/12/16/israels-new-government-approves-powerful-state-inquiry-into-failures-around-the-oct-7-attack/",
+          "title": "Tickets to see Leonardo’s ‘Last Supper’ will be easier to get and pricier",
+          "url": "https://religionnews.com/2026/12/16/tickets-to-see-leonardos-last-supper-will-be-easier-to-get-and-pricier/",
           "source": "RNS",
-          "ts": "Wed, 16 Dec 2026 21:51:42 +0000",
+          "ts": "Wed, 16 Dec 2026 21:55:00 +0000",
           "section": ""
         },
         {
@@ -494,6 +487,20 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Lebanon: Restoring sovereignty and securing justice",
+          "url": "https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 17 Dec 2026 08:09:15 +0000",
+          "section": ""
+        },
+        {
+          "title": "FIFA confirms all six host countries automatically qualify for the 2030 World Cup",
+          "url": "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 17 Dec 2026 08:02:31 +0000",
+          "section": ""
+        },
+        {
           "title": "India: Delhi wakes to first fog of winter as cold grips north India",
           "url": "https://www.dw.com/en/india-delhi-wakes-to-first-fog-of-winter-as-cold-grips-north-india/live-80246953?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -508,11 +515,18 @@
           "section": ""
         },
         {
-          "title": "Death toll rises to 33 in India coal mine explosion",
-          "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
+          "title": "Gaza live: Severe storms continue to batter Gaza amid Israeli blockade",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 17 Dec 2026 07:29:23 +0000",
+          "ts": "Thu, 17 Dec 2026 07:49:26 +0000",
           "section": ""
+        },
+        {
+          "title": "Alberta Premier Danielle Smith RCMP Arrest Watch",
+          "url": "https://makisw.substack.com/p/alberta-premier-danielle-smith-rcmp?utm_source=post-email-title&publication_id=1385328&post_id=229603571&utm_campaign=email-post-title&isFreemail=true&r=6fupxd&triedRedirect=true&utm_medium=email",
+          "source": "Global Research",
+          "ts": "Thu, 17 Dec 2026 07:45:12 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "Between hope and regret: South African refugees in the US",
@@ -533,20 +547,6 @@
           "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/",
           "source": "Defense One - All Content",
           "ts": "Thu, 17 Dec 2026 02:05:32 -0500",
-          "section": ""
-        },
-        {
-          "title": "Massive fire engulfs Texas petrochemical plant",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 17 Dec 2026 06:56:22 +0000",
-          "section": ""
-        },
-        {
-          "title": "Pre-schooler tempts fate with 100 kilogram pet python",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/pre-schooler-tempts-fate-with-100-kilogram-pet-python?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 17 Dec 2026 06:43:21 +0000",
           "section": ""
         },
         {
@@ -673,13 +673,6 @@
           "url": "https://korybko.substack.com/p/lavrov-shared-russias-most-up-to",
           "source": "Global Research",
           "ts": "Wed, 16 Dec 2026 14:56:11 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "“Naza” – A Documentary About Israel’s AI-Assisted Genocide in Gaza",
-          "url": "https://www.globalresearch.ca/naza-documentary-about-israel-ai-assisted-genocide-gaza/5948588",
-          "source": "Global Research",
-          "ts": "Wed, 16 Dec 2026 13:30:17 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
@@ -903,7 +896,7 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
-          "title": "Opinion | Lapid's tears for dead children offer a welcome dose of humanity. It's a trap - Haaretz",
+          "title": "Opinion | Yair Lapid mourns dead children. But it's a trap - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdnFVTDl2TXI3bHVzcFJlZExMT3FJcEJlUG1zcjRmNnhwamhMeDgxWnhvUVdBQ1ZwZmNkVE9NYUszQTl5dlpiZXRxVS1QNmZLX3otd2hWbXFKRzhMS21ma09pUzJmN1pzTmczVWg5dldnaGJLc2N5dk5oZXJwZWRSdjNwR3NkTlc5VmhIWWg4MGU0blZXdk93NEdHZm5Tbzk1QjlrZ054bmFDcnd1MW1qTlE4eWl4NC1sLUxRT29PLWVQeWdtVnJZSUtDNlpaY254YWxNNjVuYTlZdnZMVmw4dnM5YmJTM3F6YXVnTTRQeGVxQ1RHakFWa0M2T2RmVzhRQ2pZMTVTT21SdHZaYV9Z?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Wed, 16 Dec 2026 23:05:00 GMT",
@@ -999,13 +992,6 @@
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         },
         {
-          "title": "Senator demands to know why California's largest immigrant prison restricts family contact, including hugs",
-          "url": "https://www.latimes.com/california/story/2026-12-16/senator-demands-to-know-why-californias-largest-immigrant-prison-restricts-family-contact-including-hugs",
-          "source": "California",
-          "ts": "Thu, 17 Dec 2026 00:30:58 GMT",
-          "section": ""
-        },
-        {
           "title": "New ICE Facility Opens in Louisiana to Detain Families and Children - National Immigration Project",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1Q0RzJ3ZWlTZy03NTNUMHhrR09YX0R0Z0lIUmVnWjJVbDNXWWFOU21meV85aFFwQmU2SjhmZ2xuZmxrcDc3N2xrU1NXR2VFVlBLN0RVV055WFFNd0M1RC1fRTFYZDZ4d2xnTjB4QndMNmk2T2hMdGdiS0VtSVVheDFCdDVVT3pJU2VLM1V6VlRLQkhlYTVjMzBuMDU3WHRwNUE?oc=5",
           "source": "National Immigration Project",
@@ -1074,13 +1060,6 @@
           "source": "Borderless Magazine NFP",
           "ts": "Tue, 15 Dec 2026 17:47:06 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "Advocates want Adelanto detention center shut down after wrongful death settlement",
-          "url": "https://lapublicpress.org/2026/12/la-adelanto-lawsuit-immigrants-geo-group-ice-detention-death/",
-          "source": "LA Public Press",
-          "ts": "Tue, 15 Dec 2026 00:05:16 +0000",
-          "section": ""
         },
         {
           "title": "What Happens to the Thousands of Children Immigration Enforcement Has Taken Into Detention?",
