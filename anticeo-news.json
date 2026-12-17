@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:17:40.663351Z",
+  "generated_at": "2026-12-17T05:32:50.664958Z",
   "lead_date": "2026-12-16",
   "headline": {
     "title": "Hospitalizations and Deaths | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -13,7 +13,7 @@
           "title": "Trump Vetoes Epstein Files Bill",
           "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 17 Dec 2026 05:10:18 +0000",
+          "ts": "Thu, 17 Dec 2026 05:19:33 +0000",
           "section": ""
         },
         {
@@ -342,6 +342,13 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "US House rejects defense policy bill, raising prospect of its first-ever failure",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 17 Dec 2026 05:24:42 GMT",
+          "section": ""
+        },
+        {
           "title": "House approves short-term extension of powerful surveillance law",
           "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-reauthorizes-fisa",
           "source": "US news | The Guardian",
@@ -360,13 +367,6 @@
           "url": "https://www.theatlantic.com/technology/2026/12/ai-doomer-warnings-lawsuit/689805/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-16T20:59:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
-          "url": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 16 Dec 2026 23:44:59 GMT",
           "section": ""
         },
         {
@@ -480,6 +480,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Trump vetoes Epstein Bill",
+          "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 17 Dec 2026 05:09:15 +0000",
+          "section": ""
+        },
+        {
           "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
           "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -519,13 +526,6 @@
           "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/16/congress-sends-sweeping-veterans-benefits-bill-to-trump-for-signature/",
           "source": "News - Army Times",
           "ts": "Thu, 17 Dec 2026 04:37:58 +0000",
-          "section": ""
-        },
-        {
-          "title": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
-          "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 17 Dec 2026 04:29:46 +0000",
           "section": ""
         },
         {
@@ -1048,13 +1048,6 @@
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         },
         {
-          "title": "Private equity may scoop up the world's top ice cream maker - Axios",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGtOM0NGREZtUlBMRjZEaW5GdkgwcFBGc0U4NGJCbDRNQ0F0d2tsNFhyaUJEQXFzaW5xTFZsMXpLZzNFbmtGb1Nqbmh3Nmc0ZUtiV20tMkhrdjNYWnoyMHJGNDFqR3VlZHRWZEwxbzFMZHF3cWtyQUhvN2UtUUIwMg?oc=5",
-          "source": "Ben Cohen (Ben & Jerry's)",
-          "ts": "Tue, 15 Dec 2026 13:16:23 GMT",
-          "section": ""
-        },
-        {
           "title": "What Happens to the Thousands of Children Immigration Enforcement Has Taken Into Detention?",
           "url": "https://www.aclu.org/news/immigrants-rights/what-happens-to-the-thousands-of-children-immigration-enforcement-has-taken-into-detention",
           "source": "Posts | American Civil Liberties Union",
@@ -1067,6 +1060,13 @@
           "source": "American Immigration Council",
           "ts": "Mon, 14 Dec 2026 14:00:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "The C.E.O. Who Eats Ice Cream All Day Thinks You Should, Too - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSW5ZcmtkU2xUOVVCNVkycjU3cFRkbUF6V2JxVnJKTkM0eUdfcEZyUGJwVktlTTFLcTNDYzN3ZThZVmpDelVGdG5FLUl0WFpLSUp3YUtpZjRQYVk4aGRMaF9TUEswTVR4eGl5WG9XVjQ0TWlOSHBKNFNWMHQ4ZGU2bkt5c1VDbmlJNmNHV3lMb3JtQUk?oc=5",
+          "source": "Ben Cohen (Ben & Jerry's)",
+          "ts": "Sun, 13 Dec 2026 10:00:34 GMT",
+          "section": ""
         }
       ]
     }
