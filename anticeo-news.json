@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:04:58.938037Z",
+  "generated_at": "2026-12-17T02:20:39.504334Z",
   "lead_date": "2026-12-16",
   "headline": {
     "title": "Hospitalizations and Deaths | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -352,7 +352,14 @@
           "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Thu, 17 Dec 2026 01:03:40 GMT",
+          "ts": "Thu, 17 Dec 2026 02:07:34 GMT",
+          "section": ""
+        },
+        {
+          "title": "Do AI Companies Believe Their Own Warnings?",
+          "url": "https://www.theatlantic.com/technology/2026/12/ai-doomer-warnings-lawsuit/689805/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-16T20:59:00-05:00",
           "section": ""
         },
         {
@@ -437,13 +444,6 @@
           "url": "https://www.nationalreview.com/article/continuity-maga-won-t-work",
           "source": "National Review",
           "ts": "Wed, 16 Dec 2026 19:17:51 +0000",
-          "section": ""
-        },
-        {
-          "title": "The Better-Late-Than-Never China Hawk",
-          "url": "https://www.theatlantic.com/national-security/2026/12/howard-lutnick-china-nvidia-commerce/689795/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-16T13:42:01-05:00",
           "section": ""
         },
         {
@@ -917,6 +917,13 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "CODEPINK San Pedro Chapter Meeting - CODEPINK - Women for Peace",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZOXQwbE1hT0o5aTA2SzhQR0hxUmtYalpnME13SHBYRm5rWHo5eWVPLUo4ZF9JRUNQOHF1RWJEeW5DMTZPdVdyTHF1R1h0NGpN?oc=5",
+          "source": "CODEPINK",
+          "ts": "Wed, 16 Dec 2026 14:51:31 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Fort Wayne Co-working Session - CODEPINK - Women for Peace",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tNGFwQWxpWTJGMlYzMTB6bENIQ25IcDdzM1I5emdsWWgxZjZJSXFOSVcxMDFDNDlvcHRhZm1WUlIybjdPd0VRZmJKQ1ZBUVE?oc=5",
           "source": "CODEPINK",
@@ -943,13 +950,6 @@
           "source": "Sludge",
           "ts": "Tue, 15 Dec 2026 17:19:11 GMT",
           "section": ""
-        },
-        {
-          "title": "Sign Our Letter of Support to Jacky Liang's Family! - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Qek1Ma3QtckxzbnVIdTM5TFY4cFlzN2ZRQzM2ZnJXbGN4V2VKNVZ2aGRJcm9TeGxIWXNyazJ5a05HWnlOY29SYmg0OA?oc=5",
-          "source": "CODEPINK",
-          "ts": "Tue, 15 Dec 2026 09:35:47 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
           "title": "Bondi Beach cover-up: Australian commission to whitewash rogue intelligence agency’s role",
@@ -1046,6 +1046,13 @@
           "source": "Borderless Magazine NFP",
           "ts": "Tue, 15 Dec 2026 17:47:06 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "Private equity may scoop up the world's top ice cream maker - Axios",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGtOM0NGREZtUlBMRjZEaW5GdkgwcFBGc0U4NGJCbDRNQ0F0d2tsNFhyaUJEQXFzaW5xTFZsMXpLZzNFbmtGb1Nqbmh3Nmc0ZUtiV20tMkhrdjNYWnoyMHJGNDFqR3VlZHRWZEwxbzFMZHF3cWtyQUhvN2UtUUIwMg?oc=5",
+          "source": "Ben Cohen (Ben & Jerry's)",
+          "ts": "Tue, 15 Dec 2026 13:16:23 GMT",
+          "section": ""
         },
         {
           "title": "What Happens to the Thousands of Children Immigration Enforcement Has Taken Into Detention?",
