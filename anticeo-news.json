@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:32:54.869269Z",
+  "generated_at": "2026-12-17T17:47:08.093416Z",
   "lead_date": "2026-12-17",
   "headline": {
     "title": "India: Delhi wakes to first fog of winter as cold grips north India",
@@ -13,7 +13,14 @@
           "title": "Trump Said He’d Keep Vetoing the Epstein Bill. That’s Not How It Works.",
           "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-veto-how-it-works.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 17 Dec 2026 17:13:19 +0000",
+          "ts": "Thu, 17 Dec 2026 17:36:25 +0000",
+          "section": ""
+        },
+        {
+          "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+          "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Thu, 17 Dec 2026 17:26:57 GMT",
           "section": ""
         },
         {
@@ -157,6 +164,13 @@
           "section": ""
         },
         {
+          "title": "After 52 years, a mother's lost baby finally comes home",
+          "url": "https://www.latimes.com/california/newsletter/2026-12-17/after-52-years-mothers-lost-baby-finally-comes-home",
+          "source": "California",
+          "ts": "Thu, 17 Dec 2026 14:30:00 GMT",
+          "section": ""
+        },
+        {
           "title": "Trump’s Iran War Has Been a Record Payday For Weapons Manufacturers",
           "url": "https://www.motherjones.com/politics/2026/12/trump-cip-iran-war-corruption-report-lockheed-raytheon-grumman-palantir/",
           "source": "Mother Jones",
@@ -199,17 +213,17 @@
           "section": ""
         },
         {
-          "title": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
-          "url": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Thu, 17 Dec 2026 13:23:16 GMT",
-          "section": ""
-        },
-        {
           "title": "Australia: Protect Diasporas from Cross-Border Abuses",
           "url": "https://www.hrw.org/news/2026/12/17/australia-protect-diasporas-from-cross-border-abuses",
           "source": "Human Rights Watch News",
           "ts": "Thu, 17 Dec 2026 08:01:00 -0500",
+          "section": ""
+        },
+        {
+          "title": "A new fence in Boyle Heights is changing how neighbors see their LA skyline",
+          "url": "https://thelalocal.org/neighborhoods/boyle-heights/fence-boyle-heights-downtown-l-a-skyline/",
+          "source": "LA Local",
+          "ts": "Thu, 17 Dec 2026 13:00:00 +0000",
           "section": ""
         },
         {
@@ -384,17 +398,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Howard Lutnick says suspected Chinese spy could soon be indicted but Nvidia chief shouldn’t face charges – live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/17/howard-lutnick-commerce-secretary-senate-testimony-nvidia-latest-updates",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 17 Dec 2026 17:23:39 GMT",
-          "section": ""
-        },
-        {
           "title": "House overrides Trump’s veto of Epstein bill – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Thu, 17 Dec 2026 17:21:13 GMT",
+          "ts": "Thu, 17 Dec 2026 17:36:11 GMT",
+          "section": ""
+        },
+        {
+          "title": "Trump fires deputy US ambassador to UN after he reportedly grew frustrated with her",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 17 Dec 2026 17:32:22 GMT",
+          "section": ""
+        },
+        {
+          "title": "Howard Lutnick says suspected Chinese spy could soon be indicted but Nvidia chief shouldn’t face charges – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/17/howard-lutnick-commerce-secretary-senate-testimony-nvidia-latest-updates",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 17 Dec 2026 17:27:56 GMT",
           "section": ""
         },
         {
@@ -402,13 +423,6 @@
           "url": "https://www.theatlantic.com/newsletters/2026/12/best-movies-2026-honorable-mentions-fatherland-resident-evil/689812/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-17T12:16:30-05:00",
-          "section": ""
-        },
-        {
-          "title": "US House votes to override Trump’s veto of Epstein bill in bid to make it law without his approval",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 17 Dec 2026 17:02:28 GMT",
           "section": ""
         },
         {
@@ -613,6 +627,20 @@
           "section": ""
         },
         {
+          "title": "Bombs, Hunger and Repression: Yemen’s Widening War Doubles Women’s Suffering",
+          "url": "https://www.truthdig.com/articles/bombs-hunger-and-repression-yemens-widening-war-doubles-womens-suffering/?utm_source=rss&utm_medium=rss&utm_campaign=bombs-hunger-and-repression-yemens-widening-war-doubles-womens-suffering",
+          "source": "Truthdig",
+          "ts": "Thu, 17 Dec 2026 16:18:33 +0000",
+          "section": ""
+        },
+        {
+          "title": "US Military Unlawfully Moved Troops to Civilian Areas During Iran War",
+          "url": "https://truthout.org/articles/us-military-unlawfully-moved-troops-to-civilian-areas-during-iran-war/",
+          "source": "Truthout",
+          "ts": "Thu, 17 Dec 2026 16:17:52 +0000",
+          "section": ""
+        },
+        {
           "title": "BREAKING: Gates Foundation Spends $3.7 Million on Injectable Microcapsules That Automatically Release mRNA “Vaccine” Boosters Inside Your Body for Four Months",
           "url": "https://www.thefocalpoints.com/p/breaking-gates-foundation-spends?utm_source=post-email-title&publication_id=1119676&post_id=229753453&utm_campaign=email-post-title&isFreemail=true&r=2qoi8a&triedRedirect=true&utm_medium=email",
           "source": "Global Research",
@@ -753,24 +781,10 @@
           "section": ""
         },
         {
-          "title": "Gaza Crews Recover 12 Bodies as Israel Kills 33 in Eisenkot’s First 100 Hours - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMUE1NlVMaWt2NlFhcjQtQkppQldsQXN6T2tHU0UzUFozamR0VVdLQWh1V3dTTnVnVzZWeVFzVm9ETTItT042ZzRORW55aEpDaVdKaDJRamhzbGlzQVNjb21oay1XUXhHbzhJOXE5YldBdVNLWkZxUnp1dTZlWWQ2N0J5M1l6MnRTM2VyalJfR19NTVpRSVlHaXdVWHktWUhOV0oxOWZPT3J6dVVmS1lrNEZR?oc=5",
-          "source": "via Google News",
-          "ts": "Tue, 15 Dec 2026 18:54:22 GMT",
-          "section": ""
-        },
-        {
           "title": "NEW: 25 Years of the War on Terror–Precedents and Legacies",
           "url": "https://www.merip.org/2026/12/new-25-years-of-the-war-on-terror-precedents-and-legacies/",
           "source": "Middle East Research and Information Project",
           "ts": "Tue, 15 Dec 2026 13:55:35 GMT",
-          "section": ""
-        },
-        {
-          "title": "'Balance of Power Shifting': Iran Says US-Israeli War Has Strengthened Regional Resistance - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMjIxSlhRUEtKN2dMdXlLVHJQbEhOMFZ6aks2OTNkRFhkVkVaNXpPbVVnOEQ1TEF4aUpadUJZYnN2MkJ6d29mNHJQOFdjOUZlNUhwa19XNzhMaDZiRkZDNmFNVE1NWmxYWDlDSmgyQzM3TTVybktWRFBzTFhaLUJWOENCSG1oNmhPOEZZSTRrNGw5cHVrYTJUQnA4OVNDSHkxQVFpU1BGMGNJRzlJeTE3YktSV3lMal9KeWc?oc=5",
-          "source": "via Google News",
-          "ts": "Tue, 15 Dec 2026 08:41:52 GMT",
           "section": ""
         }
       ]
@@ -910,6 +924,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Gaza storms kill at least 18 Palestinians, affect over 500,000 displaced people: Officials",
+          "url": "https://www.middleeastmonitor.com/20261217-gaza-storms-kill-at-least-18-palestinians-affect-over-500000-displaced-people-officials/",
+          "source": "Middle East Monitor",
+          "ts": "Thu, 17 Dec 2026 17:43:22 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "After Netanyahu: Can a new political reality reshape the Middle East",
           "url": "https://www.middleeastmonitor.com/20261217-after-netanyahu-can-a-new-political-reality-reshape-the-middle-east/",
           "source": "Middle East Monitor",
@@ -924,24 +945,17 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "‘My No. 1 negative’: Defeated US congressman says AIPAC’s backing was his biggest weakness with voters",
-          "url": "https://www.middleeastmonitor.com/20261217-my-no-1-negative-defeated-us-congressman-says-aipacs-backing-was-his-biggest-weakness-with-voters/",
-          "source": "Middle East Monitor",
-          "ts": "Thu, 17 Dec 2026 15:37:04 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Opinion | Yair Lapid mourns dead children. But it's a trap - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdnFVTDl2TXI3bHVzcFJlZExMT3FJcEJlUG1zcjRmNnhwamhMeDgxWnhvUVdBQ1ZwZmNkVE9NYUszQTl5dlpiZXRxVS1QNmZLX3otd2hWbXFKRzhMS21ma09pUzJmN1pzTmczVWg5dldnaGJLc2N5dk5oZXJwZWRSdjNwR3NkTlc5VmhIWWg4MGU0blZXdk93NEdHZm5Tbzk1QjlrZ054bmFDcnd1MW1qTlE4eWl4NC1sLUxRT29PLWVQeWdtVnJZSUtDNlpaY254YWxNNjVuYTlZdnZMVmw4dnM5YmJTM3F6YXVnTTRQeGVxQ1RHakFWa0M2T2RmVzhRQ2pZMTVTT21SdHZaYV9Z?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Wed, 16 Dec 2026 23:05:00 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "A new Israeli government takes its role in the genocide in Gaza",
           "url": "https://mondoweiss.net/2026/12/a-new-israeli-government-takes-its-role-in-the-genocide-in-gaza/",
           "source": "Mondoweiss",
           "ts": "Wed, 16 Dec 2026 20:23:56 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "UK rejected Hamas appeal without reading it, court hears - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNjUxVUtXSHNxd21kZVF5dWNwZ2FvejdEX2dSVlFqZ0UwdjJFV1VNQlA2YTZNSU1JOUJocFpyRE1Ca090ZV9KSERDdlFkMlNQekx6YUZBcWI4dHIwNU9EdkJlV0tYeEdPbkZZd2xETHZtV09veTZwTHlFckZpQXFKal9qN3NmakVGUUJtazVyWk42U2h0NFlhUGc1c2I0clVLV04wZGFyV09lOEU?oc=5",
+          "source": "via Google News",
+          "ts": "Wed, 16 Dec 2026 20:16:38 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -957,13 +971,6 @@
           "source": "via Google News",
           "ts": "Wed, 16 Dec 2026 09:48:53 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Israel’s New Prime Minister: Why Eisenkot is Netanyahu Repackaged - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRFZRUWZCMXZUYVJNNm1xM1ZZMm02OGRwRWZuY29IZkJKd0NsWHNpMDlYc3NWRmttcEV3UTd6SFpIV0pYNzg3LVBxZXE3ck9TOWZOTGNMc2FyNlQ4U3BHdlp4SENjbEc3bjVpV25ERnVJdjZDeTNuOGVCLWJGUkh5dFlSMEhvbW9Ga1djcW9nbXhYOEFUby15dWRxNkZSNGVy?oc=5",
-          "source": "via Google News",
-          "ts": "Tue, 15 Dec 2026 23:09:50 GMT",
-          "section": ""
         },
         {
           "title": "Iranian Ballistic Missiles ‘Annihilate’ US Drone Comms Centre As Ansarallah Capture Taiz Positions",
@@ -1080,6 +1087,13 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGtOM0NGREZtUlBMRjZEaW5GdkgwcFBGc0U4NGJCbDRNQ0F0d2tsNFhyaUJEQXFzaW5xTFZsMXpLZzNFbmtGb1Nqbmh3Nmc0ZUtiV20tMkhrdjNYWnoyMHJGNDFqR3VlZHRWZEwxbzFMZHF3cWtyQUhvN2UtUUIwMg?oc=5",
           "source": "Ben Cohen (Ben & Jerry's)",
           "ts": "Tue, 15 Dec 2026 13:16:23 GMT",
+          "section": ""
+        },
+        {
+          "title": "Advocates want Adelanto detention center shut down after wrongful death settlement",
+          "url": "https://lapublicpress.org/2026/12/la-adelanto-lawsuit-immigrants-geo-group-ice-detention-death/",
+          "source": "LA Public Press",
+          "ts": "Tue, 15 Dec 2026 00:05:16 +0000",
           "section": ""
         },
         {
