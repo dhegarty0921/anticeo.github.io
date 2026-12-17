@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:47:24.344629Z",
+  "generated_at": "2026-12-17T23:03:43.896538Z",
   "lead_date": "2026-12-17",
   "headline": {
     "title": "India: Delhi wakes to first fog of winter as cold grips north India",
@@ -9,6 +9,20 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Millions of Renters Could Benefit From $360M in Settlements Over Alleged Price-Fixing Scheme",
+          "url": "https://www.propublica.org/article/realpage-yieldstar-rent-landlord-price-fixing-settlement",
+          "source": "ProPublica",
+          "ts": "Thu, 17 Dec 2026 23:00:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "UCLA co-leads research behind Mayor Raman’s day-one tree directive",
+          "url": "https://newsroom.ucla.edu/releases/nithya-raman-tree-planting-directive-shadela",
+          "source": "UCLA",
+          "ts": "Thu, 17 Dec 2026 22:47:00 GMT",
+          "section": ""
+        },
         {
           "title": "In Mayor Raman’s first week in office, she’s acting on a promise made after the Lineage fire",
           "url": "https://thelalocal.org/health/6-months-lineage-fire-mayor-raman-health-advisors/",
@@ -192,13 +206,6 @@
           "section": ""
         },
         {
-          "title": "UCLA scientists engineer ready-to-use T cells that recognize solid tumors in 3 distinct ways",
-          "url": "https://newsroom.ucla.edu/releases/scientists-engineer-ready-to-use-t-cells-recognize-solid-tumors-3-ways",
-          "source": "UCLA",
-          "ts": "Thu, 17 Dec 2026 18:28:00 GMT",
-          "section": ""
-        },
-        {
           "title": "Lutnick Is Apparently Okay With Nvidia Policing Itself",
           "url": "https://www.motherjones.com/politics/2026/12/lutnick-is-apparently-okay-with-nvidia-policing-itself/",
           "source": "Mother Jones",
@@ -280,13 +287,6 @@
           "url": "https://www.merip.org/2026/12/the-merip-podcast-episode-34-in-the-archive-with-sharon-rose/",
           "source": "Middle East Research and Information Project",
           "ts": "Thu, 17 Dec 2026 14:00:00 GMT",
-          "section": ""
-        },
-        {
-          "title": "DraftKings Dismissed Our Investigation as a One-Off. It Wasn’t. Most VIPs in Our Data Showed At-Risk Betting Behavior.",
-          "url": "https://www.propublica.org/article/draftkings-fanduel-vip-data-analysis",
-          "source": "ProPublica",
-          "ts": "Thu, 17 Dec 2026 11:30:00 +0000",
           "section": ""
         },
         {
@@ -419,6 +419,13 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "The most self-sabotaging veto in presidential history?",
+          "url": "https://www.vox.com/today-explained-newsletter/514597/trump-epstein-veto-override",
+          "source": "Vox",
+          "ts": "2026-12-17T17:45:00-05:00",
+          "section": ""
+        },
+        {
           "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
           "source": "US news | The Guardian",
@@ -507,13 +514,6 @@
           "url": "https://www.nationalreview.com/article/britain-s-bbc-extortion-racket",
           "source": "National Review",
           "ts": "Thu, 17 Dec 2026 15:18:49 +0000",
-          "section": ""
-        },
-        {
-          "title": "American fire trucks are way too big",
-          "url": "https://www.vox.com/future-perfect/514614/american-fire-trucks-too-big-cost-delay",
-          "source": "Vox",
-          "ts": "2026-12-17T08:00:00-05:00",
           "section": ""
         },
         {
@@ -793,6 +793,13 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
+          "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+          "source": "Deeplinks",
+          "ts": "Thu, 17 Dec 2026 21:52:28 +0000",
+          "section": ""
+        },
+        {
           "title": "DOJ Hid Failure To Indict James Comey From The Court, Comey’s Lawyers",
           "url": "https://www.techdirt.com/2026/12/17/doj-hid-failure-to-indict-james-comey-from-the-court-comeys-lawyers/",
           "source": "Techdirt",
@@ -888,13 +895,6 @@
           "url": "https://www.eff.org/press/releases/californias-incarcerated-youth-need-access-technology-law-requires",
           "source": "Deeplinks",
           "ts": "Thu, 17 Dec 2026 08:00:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer",
-          "url": "https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer",
-          "source": "Deeplinks",
-          "ts": "Wed, 16 Dec 2026 20:20:49 +0000",
           "section": ""
         },
         {
