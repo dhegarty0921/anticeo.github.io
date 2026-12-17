@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:48:40.973207Z",
+  "generated_at": "2026-12-17T09:03:52.934798Z",
   "lead_date": "2026-12-17",
   "headline": {
     "title": "India: Delhi wakes to first fog of winter as cold grips north India",
@@ -38,6 +38,13 @@
           "section": ""
         },
         {
+          "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+          "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Thu, 17 Dec 2026 07:52:54 GMT",
+          "section": ""
+        },
+        {
           "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
           "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
           "source": "NYT > U.S. > Politics",
@@ -56,13 +63,6 @@
           "url": "https://www.latimes.com/california/story/2026-12-16/orange-county-sheriffs-deputy-shot-fiancee-nine-times-sentenced",
           "source": "California",
           "ts": "Thu, 17 Dec 2026 02:32:53 GMT",
-          "section": ""
-        },
-        {
-          "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Thu, 17 Dec 2026 02:23:09 GMT",
           "section": ""
         },
         {
@@ -494,10 +494,38 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Military Readiness in an Age of Contractor-Managed Infrastructure",
+          "url": "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/",
+          "source": "War on the Rocks",
+          "ts": "Thu, 17 Dec 2026 09:00:12 +0000",
+          "section": ""
+        },
+        {
+          "title": "Trump defends decision to veto Epstein bill",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/trump-defends-decision-to-veto-epstein-bill?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 17 Dec 2026 08:37:10 +0000",
+          "section": ""
+        },
+        {
+          "title": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+          "url": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 17 Dec 2026 08:35:06 +0000",
+          "section": ""
+        },
+        {
           "title": "Europe’s Glue: NATO 3.0 and the Risk of Fragmentation",
           "url": "https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/",
           "source": "War on the Rocks",
           "ts": "Thu, 17 Dec 2026 08:30:43 +0000",
+          "section": ""
+        },
+        {
+          "title": "US House rejects $1.15 trillion defence bill for third time",
+          "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 17 Dec 2026 08:28:33 +0000",
           "section": ""
         },
         {
@@ -508,31 +536,10 @@
           "section": ""
         },
         {
-          "title": "What is the ‘singularity’ that tech leaders are sounding the alarm over?",
-          "url": "https://www.aljazeera.com/news/2026/12/17/what-is-the-singularity-that-tech-leaders-are-sounding-the-alarm-over?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 17 Dec 2026 08:19:51 +0000",
-          "section": ""
-        },
-        {
           "title": "Nine Olympic sports fight for survival ahead of Brisbane",
           "url": "https://www.dw.com/en/nine-olympic-sports-fight-for-survival-ahead-of-brisbane/a-80240868?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-17T08:19:00Z",
-          "section": ""
-        },
-        {
-          "title": "Lebanon: Restoring sovereignty and securing justice",
-          "url": "https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 17 Dec 2026 08:09:15 +0000",
-          "section": ""
-        },
-        {
-          "title": "FIFA confirms all six host countries automatically qualify for the 2030 World Cup",
-          "url": "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 17 Dec 2026 08:02:31 +0000",
           "section": ""
         },
         {
@@ -701,13 +708,6 @@
           "url": "https://warontherocks.com/cogs-of-war/thirty-days-not-years-shortening-workforce-training-pipelines/",
           "source": "War on the Rocks",
           "ts": "Wed, 16 Dec 2026 09:00:06 +0000",
-          "section": ""
-        },
-        {
-          "title": "How Sudan’s Conflict Explains the World",
-          "url": "https://warontherocks.com/how-sudans-conflict-explains-the-world/",
-          "source": "War on the Rocks",
-          "ts": "Wed, 16 Dec 2026 08:30:46 +0000",
           "section": ""
         },
         {
@@ -903,6 +903,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Israel’s new government: New packaging, same old content",
+          "url": "https://www.middleeastmonitor.com/20261217-israels-new-government-new-packaging-same-old-content/",
+          "source": "Middle East Monitor",
+          "ts": "Thu, 17 Dec 2026 09:00:43 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Opinion | Yair Lapid mourns dead children. But it's a trap - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdnFVTDl2TXI3bHVzcFJlZExMT3FJcEJlUG1zcjRmNnhwamhMeDgxWnhvUVdBQ1ZwZmNkVE9NYUszQTl5dlpiZXRxVS1QNmZLX3otd2hWbXFKRzhMS21ma09pUzJmN1pzTmczVWg5dldnaGJLc2N5dk5oZXJwZWRSdjNwR3NkTlc5VmhIWWg4MGU0blZXdk93NEdHZm5Tbzk1QjlrZ054bmFDcnd1MW1qTlE4eWl4NC1sLUxRT29PLWVQeWdtVnJZSUtDNlpaY254YWxNNjVuYTlZdnZMVmw4dnM5YmJTM3F6YXVnTTRQeGVxQ1RHakFWa0M2T2RmVzhRQ2pZMTVTT21SdHZaYV9Z?oc=5",
           "source": "Gideon Levy (Haaretz)",
@@ -928,13 +935,6 @@
           "url": "https://www.middleeastmonitor.com/20261216-international-legitimacy-eisenkot-and-the-rebranding-of-a-genocidal-war/",
           "source": "Middle East Monitor",
           "ts": "Wed, 16 Dec 2026 19:58:41 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "US repeatedly urged Israel to scale back operations in southern Syria before deadly shelling of UN facility: Report",
-          "url": "https://www.middleeastmonitor.com/20261216-us-repeatedly-urged-israel-to-scale-back-operations-in-southern-syria-before-deadly-shelling-of-un-facility-report/",
-          "source": "Middle East Monitor",
-          "ts": "Wed, 16 Dec 2026 19:16:58 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
