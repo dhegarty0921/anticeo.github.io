@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:32:37.243136Z",
+  "generated_at": "2026-12-18T20:47:16.914937Z",
   "lead_date": "2026-12-18",
   "headline": {
     "title": "Somalia urges UAE to reverse appointment of representative in breakaway Somaliland",
@@ -10,7 +10,21 @@
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
-          "title": "'He has changed us all' - Brian Thompson's tearful family address Luigi Mangione in court",
+          "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
+          "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Fri, 18 Dec 2026 20:41:04 +0000",
+          "section": ""
+        },
+        {
+          "title": "'Claremont lost a true champion.' Beloved elementary school principal dies after being hit by car",
+          "url": "https://www.latimes.com/california/story/2026-12-18/claremont-principal-amy-stanger-dies-after-being-hit-by-car",
+          "source": "California",
+          "ts": "Fri, 18 Dec 2026 20:33:33 GMT",
+          "section": ""
+        },
+        {
+          "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
           "url": "https://www.bbc.co.uk/news/articles/cqd010ej0977o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Fri, 18 Dec 2026 20:24:07 GMT",
@@ -80,13 +94,6 @@
           "section": ""
         },
         {
-          "title": "'Birds not of a feather': Friendly turkey spotted hanging out with wild peacocks in Arcadia",
-          "url": "https://www.latimes.com/california/story/2026-12-18/family-finds-friendly-turkey-hanging-out-with-wild-peacocks-in-arcadia",
-          "source": "California",
-          "ts": "Fri, 18 Dec 2026 19:24:30 GMT",
-          "section": ""
-        },
-        {
           "title": "AI for the Factory Floor",
           "url": "https://www.realclearpolitics.com/trade/links/ai-for-the-factory-floor-2026-12-18",
           "source": "RealClearPolitics - Homepage",
@@ -122,38 +129,10 @@
           "section": ""
         },
         {
-          "title": "Court strikes down DHS policy letting migrants be detained at Gitmo",
-          "url": "https://www.washingtontimes.com/news/2026/dec/18/court-strikes-dhs-policy-letting-migrants-detained-guantanamo-bay/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 18 Dec 2026 13:46:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "Senate Democrats promise 'down payment' on affordability agenda in first 100 days of majority",
-          "url": "https://www.washingtontimes.com/news/2026/dec/18/senate-democrats-promise-payment-affordability-agenda-first-100-days/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 18 Dec 2026 13:36:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "Migrant gets 30-month sentence for fake FEMA scam",
-          "url": "https://www.washingtontimes.com/news/2026/dec/18/migrant-gets-30-month-sentence-fake-fema-scam/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 18 Dec 2026 13:23:00 -0500",
-          "section": ""
-        },
-        {
           "title": "MAGA’s Mask",
           "url": "https://inthesetimes.com/article/maga-mask-neofascism-trump-midterms-strasserism-blue-wave",
           "source": "In These Times",
           "ts": "Fri, 18 Dec 2026 12:15:00 -0600",
-          "section": ""
-        },
-        {
-          "title": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
-          "url": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Fri, 18 Dec 2026 17:27:15 +0000",
           "section": ""
         },
         {
@@ -206,13 +185,6 @@
           "section": ""
         },
         {
-          "title": "Here’s how LA’s new mayor says she’ll get people off the streets and into housing faster and cheaper",
-          "url": "https://thelalocal.org/housing/nithya-raman-la-homelessness-housing/",
-          "source": "LA Local",
-          "ts": "Fri, 18 Dec 2026 14:01:00 +0000",
-          "section": ""
-        },
-        {
           "title": "Civilians Can Now Pack Heat in National Park Visitor Centers, Agency Announces",
           "url": "https://www.motherjones.com/politics/2026/12/national-parks-guns-restrictions-rules-loosened-trump-administration/",
           "source": "Mother Jones",
@@ -245,6 +217,27 @@
           "url": "https://www.themarshallproject.org/2026/12/18/federal-prison-sexual-abuse-women-profiles",
           "source": "The Marshall Project",
           "ts": "Fri, 18 Dec 2026 05:00:00 -0500",
+          "section": ""
+        },
+        {
+          "title": "The Strange Political Journey of Jeffrey Sachs, by Jose Alberto Nino",
+          "url": "https://www.unz.com/jnino/the-strange-political-journey-of-jeffrey-sachs/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 18 Dec 2026 05:00:45 +0000",
+          "section": ""
+        },
+        {
+          "title": "The British Labour Party Prepares to Abolish a Historic Institution, by Paul Craig Roberts",
+          "url": "https://www.unz.com/proberts/the-british-labour-party-prepares-to-abolish-a-historic-institution/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 18 Dec 2026 05:00:31 +0000",
+          "section": ""
+        },
+        {
+          "title": "What Is the Real State of Chinese Economy in 2026?, by Hua Bin",
+          "url": "https://www.unz.com/bhua/what-is-the-real-state-of-chinese-economy-in-2026/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 18 Dec 2026 05:00:17 +0000",
           "section": ""
         },
         {
@@ -372,13 +365,6 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "Former 'Scrubs' producer convicted of sexually assaulting women he lured to his home",
-          "url": "https://www.latimes.com/california/story/2026-12-18/sex-crimes-trial-scrubs-producer-verdict",
-          "source": "California",
-          "ts": "Fri, 18 Dec 2026 19:46:33 GMT",
-          "section": ""
-        },
-        {
           "title": "U.S. Senate will investigate Witkoff and Kushner over possible personal gain from negotiations regarding Ukraine - Ukranews",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQkx5ZklWeFlkTjdqX2xpWXJMc05CX3VhVGpnSTB0SFlieTlkRlZ4NkRWYlRjVlZuOWxsR0MwQU9PMTlGMGszNVdFZElXMUpqQkJTSU9HdWVKTmlQRVd6QWdSSlJ5ZVp3bFB5Z3VYR1pfa0NpWUFyNTB6SHJFOERabV9fRER6MGdTVndwZGl0U0VSTGswOVB2b0dveGhQLS15SXkwdW8tb2MtUW56Rk1QUXZrZ0RIOUlGYzE5ZzJIekRaSDFLeTRMUkhEYWtxVU3SAdQBQVVfeXFMUFJZRlJHRkpJSi1lYzVLQzlCaVAyLVJjdXV1QnNVbnAxeVNVNkJ6Y284OVFyUkJ5a04zclF5ek9ReFMwZjBYTFNnSy1xYWdVNEhVUjl2eGF2SjlPQ1N6RmhOeGJycG9HYjl5MkREQUdhOFEzaGVwU0NzV0NIWWhmWEZFMVpvWTBVbGdQUXdob0VVWHBhQXE5ZjJSTVZYbm1adVNndWlKanQ0d3RiTUs2ckctVmpSanYxZXF6MWZXUzVuZW1CaW5STE5aWFlKQU8tSDljMUU?oc=5",
           "source": "\"\"Jared Kushner\" investigation\" - Google News",
@@ -412,24 +398,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Luigi Mangione sentencing updates: Brian Thompson’s family gives emotional impact statements - live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 18 Dec 2026 20:19:07 GMT",
-          "section": ""
-        },
-        {
           "title": "Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Fri, 18 Dec 2026 20:11:08 GMT",
+          "ts": "Fri, 18 Dec 2026 20:39:53 GMT",
           "section": ""
         },
         {
-          "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+          "title": "Luigi Mangione makes statement at sentencing - live updates",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
           "source": "US news | The Guardian",
-          "ts": "Fri, 18 Dec 2026 20:06:26 GMT",
+          "ts": "Fri, 18 Dec 2026 20:37:38 GMT",
+          "section": ""
+        },
+        {
+          "title": "DoJ charges five people in alleged scheme to sell US security clearances",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/us-security-clearance-scheme",
+          "source": "US news | The Guardian",
+          "ts": "Fri, 18 Dec 2026 20:30:41 GMT",
           "section": ""
         },
         {
@@ -543,6 +529,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Canada Supreme Court rules random traffic stops 'racial profiling'",
+          "url": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-18T20:39:00Z",
+          "section": ""
+        },
+        {
           "title": "2026 Closes with Summits, Ceasefires, and Risks",
           "url": "https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks/",
           "source": "War on the Rocks",
@@ -648,13 +641,6 @@
           "section": ""
         },
         {
-          "title": "France drops 'conjugal duty' from civil code",
-          "url": "https://www.dw.com/en/france-drops-conjugal-duty-from-civil-code/a-80263733?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-18T16:29:00Z",
-          "section": ""
-        },
-        {
           "title": "Bought in the Cradle: How the Elite Are Using Trump Accounts to Own the Next Generation",
           "url": "https://www.globalresearch.ca/how-elite-using-trump-accounts-own-next-generation/5948500",
           "source": "Global Research",
@@ -704,7 +690,7 @@
           "section": ""
         },
         {
-          "title": "Republican senator on LaNeve nomination fail: ‘Congress is tired of the Pete Hegseth Show’",
+          "title": "Republican senator on LaNeve nomination fail: ‘Congress is tired of the Pete Hegseth show’",
           "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/17/republican-senator-on-laneve-nomination-fail-congress-is-tired-of-the-pete-hegseth-show/",
           "source": "News - Army Times",
           "ts": "Thu, 17 Dec 2026 20:57:46 +0000",
@@ -778,6 +764,13 @@
     {
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
+        {
+          "title": "“Of Great Value to Israeli Hasbara”: Israel Quietly Contracts With DC Think Tank",
+          "url": "https://www.dropsitenews.com/p/memri-israeli-hasbara",
+          "source": "Drop Site News",
+          "ts": "Fri, 18 Dec 2026 20:44:19 GMT",
+          "section": ""
+        },
         {
           "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
           "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
@@ -905,13 +898,6 @@
           "section": "PARA POLITICAL INTRIGUE"
         },
         {
-          "title": "Israel Ramps Up Targeted Killings of Palestinian Police in Gaza",
-          "url": "https://www.dropsitenews.com/p/gaza-police-interior-ministry-israel-killings-security-hamas",
-          "source": "Drop Site News",
-          "ts": "Wed, 16 Dec 2026 19:30:59 GMT",
-          "section": ""
-        },
-        {
           "title": "Report: Defense Contractor Bankrolled Democrat US Senator",
           "url": "https://headlineusa.com/report-defense-contractor-bankrolled-democrat-us-senator/",
           "source": "Ken Silva, Author at Headline USA",
@@ -949,13 +935,6 @@
           "url": "https://mondoweiss.net/2026/12/israels-right-wing-fight-over-jewish-democracy/",
           "source": "Mondoweiss",
           "ts": "Fri, 18 Dec 2026 16:12:02 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Gaza orphan born with shrapnel wounds in his back",
-          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/gaza-orphan-born-shrapnel-wounds-his-back",
-          "source": "The Electronic Intifada",
-          "ts": "Fri, 18 Dec 2026 15:50:17 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -1001,20 +980,6 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Why the “Dancing Israelis” story won’t go away",
-          "url": "https://electronicintifada.net/content/why-dancing-israelis-story-wont-go-away/51813",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 17 Dec 2026 16:12:49 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "British billionaire Gary Lubner is suing The Electronic Intifada",
-          "url": "https://electronicintifada.net/content/british-billionaire-gary-lubner-suing-electronic-intifada/51818",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 17 Dec 2026 13:44:55 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Opinion | Yair Lapid mourns dead children. But it's a trap - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdnFVTDl2TXI3bHVzcFJlZExMT3FJcEJlUG1zcjRmNnhwamhMeDgxWnhvUVdBQ1ZwZmNkVE9NYUszQTl5dlpiZXRxVS1QNmZLX3otd2hWbXFKRzhMS21ma09pUzJmN1pzTmczVWg5dldnaGJLc2N5dk5oZXJwZWRSdjNwR3NkTlc5VmhIWWg4MGU0blZXdk93NEdHZm5Tbzk1QjlrZ054bmFDcnd1MW1qTlE4eWl4NC1sLUxRT29PLWVQeWdtVnJZSUtDNlpaY254YWxNNjVuYTlZdnZMVmw4dnM5YmJTM3F6YXVnTTRQeGVxQ1RHakFWa0M2T2RmVzhRQ2pZMTVTT21SdHZaYV9Z?oc=5",
           "source": "Gideon Levy (Haaretz)",
@@ -1022,10 +987,24 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "UK rejected Hamas appeal without reading it, court hears - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNjUxVUtXSHNxd21kZVF5dWNwZ2FvejdEX2dSVlFqZ0UwdjJFV1VNQlA2YTZNSU1JOUJocFpyRE1Ca090ZV9KSERDdlFkMlNQekx6YUZBcWI4dHIwNU9EdkJlV0tYeEdPbkZZd2xETHZtV09veTZwTHlFckZpQXFKal9qN3NmakVGUUJtazVyWk42U2h0NFlhUGc1c2I0clVLV04wZGFyV09lOEU?oc=5",
+          "source": "via Google News",
+          "ts": "Wed, 16 Dec 2026 20:16:38 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Opinion | Just don't tell Yair Lapid about Israel's apartheid - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYmpPUVZnYjVDdXN5eUQwZHpmaVlRYzE1YTZ1MElOZU9UZGNYcTFsc1pONllhcnFmT2hETDRtQk5kcnRrU0xNWlpPTks5MnJHdnI0WWdETVZxZGkxMVNpeGY2eFBUM2lLNENtaXNFMHB5U0RvVmt2MU1NNHQ0TjZqa25oZFNVa3JXMUd6US1XZnBmMkFSbVFEaXp0UmdCejJqdEw5aUt6TVlQZ2VnNmt3NFkyOUJrR3VLd2p4N293V1piX0plTkRwSXZWdnh2Vm9maURnbUpLd3o1em9zVWkxRzY4RmFheXNlY01FVXFB?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Wed, 16 Dec 2026 12:42:00 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "\"Reset\" talk ignores how EU helped Israel to make genocide respectable - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc210Tm85MC1vMGJfSGp6OGdONXJrMUFWNTNncDdCV1ZoeUptSGxBMWJQMTRQNU5aR1paMFhudy1MSXV5WkpjNGljMDdpcjhoRURkVFJXVzI2ajhNRVdaVXlkR01DQlYydDV5anc0NmJSZTlXX25LeDlhNFM3NFR2MXlNMlBMN1VmbVdFOEtHQkVIdUY0bWNITlVvOTRlVmR0SVFWLWNiYlBBS2FKQUJPVjFtQkFvZw?oc=5",
+          "source": "via Google News",
+          "ts": "Wed, 16 Dec 2026 09:48:53 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -1111,17 +1090,17 @@
           "section": ""
         },
         {
-          "title": "ICE arrests and sightings across LA County, Dec. 10-17",
-          "url": "https://lapublicpress.org/2026/12/migra-sightings-arrests-los-angeles-county-7/",
-          "source": "LA Public Press",
-          "ts": "Thu, 17 Dec 2026 23:31:19 +0000",
-          "section": ""
-        },
-        {
           "title": "Measuring Belonging with Youth in the Justice System",
           "url": "https://www.americanimmigrationcouncil.org/case-studies/measuring-belonging-youth-justice/",
           "source": "American Immigration Council",
           "ts": "Thu, 17 Dec 2026 23:02:27 +0000",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "Meet the Chicago Artisans Folding Cultural Traditions Into Their Work",
+          "url": "https://borderlessmag.org/2026/12/17/meet-the-chicago-artisans-folding-cultural-traditions-into-their-work/",
+          "source": "Borderless Magazine NFP",
+          "ts": "Thu, 17 Dec 2026 16:00:40 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         },
         {
@@ -1150,6 +1129,13 @@
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeS1xdVFNejlKOXk2LXVrOG5ac05qaGVPUmxJZk1raW5zUzRTWFpqTGNqSnRGVUh4aENiUUxzcVljbzZfbzJMelgzd05QX1R1TFBLQ0dQcENZVVFMVncyMXA0N1ZjZm54dW5leE1MT2VXUW9jazFjVTJ2NnJMRXl2WUl4R19SRmhaUE9DbXAwbXBvdVpEMHBrWXRHLTJHcll4VWdMU3I1X0taTE5xZXE1SEVDdkU?oc=5",
           "source": "National Immigration Project",
           "ts": "Tue, 15 Dec 2026 17:48:20 GMT",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "Borderless Magazine’s Top Visuals of 2026",
+          "url": "https://borderlessmag.org/2026/12/15/borderless-magazines-top-visuals-of-2026/",
+          "source": "Borderless Magazine NFP",
+          "ts": "Tue, 15 Dec 2026 17:47:06 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         }
       ]
