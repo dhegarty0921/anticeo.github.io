@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:04:02.123527Z",
+  "generated_at": "2026-12-18T16:18:08.701232Z",
   "lead_date": "2026-12-18",
   "headline": {
     "title": "Somalia urges UAE to reverse appointment of representative in breakaway Somaliland",
@@ -140,13 +140,6 @@
           "url": "https://www.propublica.org/article/dan-patrick-texas-higher-education",
           "source": "ProPublica",
           "ts": "Fri, 18 Dec 2026 11:00:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "Nine died in California’s deadliest avalanche. Questions grow about fateful trek",
-          "url": "https://www.latimes.com/california/story/2026-12-18/nine-died-in-californias-deadliest-avalanche-questions-grow-about-fateful-trek",
-          "source": "California",
-          "ts": "Fri, 18 Dec 2026 11:00:00 GMT",
           "section": ""
         },
         {
@@ -391,10 +384,17 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Fri, 18 Dec 2026 16:06:42 GMT",
+          "section": ""
+        },
+        {
           "title": "Luigi Mangione to be sentenced over killing of UnitedHealthcare CEO Brian Thompson – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
           "source": "US news | The Guardian",
-          "ts": "Fri, 18 Dec 2026 15:54:19 GMT",
+          "ts": "Fri, 18 Dec 2026 16:02:53 GMT",
           "section": ""
         },
         {
@@ -402,13 +402,6 @@
           "url": "https://www.vox.com/advice/514284/christmas-non-religious-celebrations",
           "source": "Vox",
           "ts": "2026-12-18T10:50:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 18 Dec 2026 15:47:08 GMT",
           "section": ""
         },
         {
@@ -557,8 +550,8 @@
           "section": ""
         },
         {
-          "title": "Berlin Christmas market terror attack ten years on: Lessons learned",
-          "url": "https://www.dw.com/en/berlin-christmas-market-terror-attack-ten-years-on-lessons-learned/a-80261988?maca=en-rss-en-all-1573-rdf",
+          "title": "Berlin Christmas market terror attack 10 years on: Lessons learned",
+          "url": "https://www.dw.com/en/berlin-christmas-market-terror-attack-10-years-on-lessons-learned/a-80261988?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-18T14:59:00Z",
           "section": ""
@@ -1053,6 +1046,13 @@
           "source": "Documented",
           "ts": "Fri, 18 Dec 2026 12:00:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "'We know how to resist': Inside a Coachella Valley Guadalupe celebration shadowed by ICE",
+          "url": "https://www.latimes.com/california/story/2026-12-18/virgin-of-guadalupe-pilgrimage-coachella-valley",
+          "source": "California",
+          "ts": "Fri, 18 Dec 2026 11:00:00 GMT",
+          "section": ""
         },
         {
           "title": "Immigration News Today: Net Immigration Negative for the First time Since 1930",
