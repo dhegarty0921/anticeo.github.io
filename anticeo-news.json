@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:46:54.048537Z",
+  "generated_at": "2026-12-18T00:07:59.555701Z",
   "lead_date": "2026-12-17",
   "headline": {
     "title": "India: Delhi wakes to first fog of winter as cold grips north India",
@@ -13,7 +13,14 @@
           "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
           "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "ts": "Thu, 17 Dec 2026 23:45:51 GMT",
+          "ts": "Thu, 17 Dec 2026 23:57:19 GMT",
+          "section": ""
+        },
+        {
+          "title": "Fed up with delays, judge tells L.A. County to resolve Sheriff’s Department records dispute",
+          "url": "https://www.latimes.com/california/story/2026-12-17/la-county-sheriffs-department-civilian-oversight-commission-subpoenas-case",
+          "source": "California",
+          "ts": "Thu, 17 Dec 2026 23:44:36 GMT",
           "section": ""
         },
         {
@@ -199,13 +206,6 @@
           "section": ""
         },
         {
-          "title": "Southern California storm could bring showers, mountain snow and power outages",
-          "url": "https://www.latimes.com/california/story/2026-12-17/storm-could-ice-mountain-roads-knock-out-power-in-southern-california",
-          "source": "California",
-          "ts": "Thu, 17 Dec 2026 18:36:33 GMT",
-          "section": ""
-        },
-        {
           "title": "What \"Let the Record Show\" Reveals About How the Long Fight to Protect Voting Rights Continues Today",
           "url": "https://www.aclu.org/news/voting-rights/what-let-the-record-show-reveals-about-how-the-long-fight-to-protect-voting-rights-continues-today",
           "source": "Posts | American Civil Liberties Union",
@@ -386,13 +386,6 @@
           "section": ""
         },
         {
-          "title": "US Senate to probe Witkoff and Kushner over foreign ties - UkrMedia News",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIem9MOEV2SHV6dldMU0lMY0liS2REbDE4UmZiYTlyUko4TzVCTFphQjJNeUdQbUhiRHNJWDQ2OURkY3N4T3QxOXQ0Yl9XNlNSYXVvVUZYdWVvelJNLTY5RVlOSEhPMTRSVURGSXdTa0lCS2ZYaUhYNw?oc=5",
-          "source": "\"\"Jared Kushner\" investigation\" - Google News",
-          "ts": "Thu, 17 Dec 2026 11:55:15 GMT",
-          "section": ""
-        },
-        {
           "title": "Epstein Files Transparency Act II: the President's decision and the Justice Department's response: 17 Dec 2026",
           "url": "https://publictrusttracker.org/case/pwr-026-epstein-files-transparency-act-ii-the-presidents-decision/",
           "source": "Public Trust Tracker",
@@ -412,24 +405,31 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "LaGuardia traffic controllers not fired for leaving early on night of deadly crash, union says",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/laguardia-crash-air-traffic-controllers",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 17 Dec 2026 23:38:32 GMT",
+          "title": "Howard Lutnick’s very bad day on the Hill",
+          "url": "https://www.vox.com/the-logoff-newsletter-trump/514839/howard-lutnick-nvidia-testimony-senate",
+          "source": "Vox",
+          "ts": "2026-12-17T19:00:00-05:00",
           "section": ""
         },
         {
-          "title": "Trump once again becomes his own worst enemy with inexplicable Epstein veto",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
+          "title": "Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees",
           "source": "US news | The Guardian",
-          "ts": "Thu, 17 Dec 2026 23:11:40 GMT",
+          "ts": "Thu, 17 Dec 2026 23:48:50 GMT",
           "section": ""
         },
         {
           "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Thu, 17 Dec 2026 23:06:26 GMT",
+          "ts": "Thu, 17 Dec 2026 23:43:01 GMT",
+          "section": ""
+        },
+        {
+          "title": "LaGuardia traffic controllers not fired for leaving early on night of deadly crash, union says",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/laguardia-crash-air-traffic-controllers",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 17 Dec 2026 23:38:32 GMT",
           "section": ""
         },
         {
@@ -493,13 +493,6 @@
           "url": "https://www.nationalreview.com/article/why-are-blue-states-leaving-education-dollars-on-the-table-secretary-mcmahon-blames-the-teachers",
           "source": "National Review",
           "ts": "Thu, 17 Dec 2026 16:00:10 +0000",
-          "section": ""
-        },
-        {
-          "title": "Gerrymandering is everywhere. Michigan found a way out.",
-          "url": "https://www.vox.com/videos/514728/gerrymandering-is-everywhere-michigan-found-a-way-out",
-          "source": "Vox",
-          "ts": "2026-12-17T10:20:00-05:00",
           "section": ""
         },
         {
@@ -1109,6 +1102,13 @@
           "source": "Borderless Magazine NFP",
           "ts": "Tue, 15 Dec 2026 17:47:06 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "Private equity may scoop up the world's top ice cream maker - Axios",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGtOM0NGREZtUlBMRjZEaW5GdkgwcFBGc0U4NGJCbDRNQ0F0d2tsNFhyaUJEQXFzaW5xTFZsMXpLZzNFbmtGb1Nqbmh3Nmc0ZUtiV20tMkhrdjNYWnoyMHJGNDFqR3VlZHRWZEwxbzFMZHF3cWtyQUhvN2UtUUIwMg?oc=5",
+          "source": "Ben Cohen (Ben & Jerry's)",
+          "ts": "Tue, 15 Dec 2026 13:16:23 GMT",
+          "section": ""
         },
         {
           "title": "New Report Shows Immigrants in Mahoning Valley Region Paid $118.5 Million in Taxes, Held $317.3 Million in Spending Power in 2024",
