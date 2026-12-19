@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:32:28.196771Z",
+  "generated_at": "2026-12-19T12:47:03.882116Z",
   "lead_date": "2026-12-19",
   "headline": {
     "title": "We Made It This Far. Let’s Celebrate.",
@@ -398,6 +398,13 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "A surprisingly simple way to stop the AI race",
+          "url": "https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia",
+          "source": "Vox",
+          "ts": "2026-12-19T07:40:00-05:00",
+          "section": ""
+        },
+        {
           "title": "Why are people smuggling eels?",
           "url": "https://www.vox.com/podcasts/515004/eel-smuggling-endangered-japanese-european-freshwater",
           "source": "Vox",
@@ -440,16 +447,16 @@
           "section": ""
         },
         {
-          "title": "The unanswered questions in Nolan Wells’s tragic death",
-          "url": "https://www.vox.com/podcasts/514559/nolan-wells-mississippi-death-media-coverage",
-          "source": "Vox",
+          "title": "The Faraway Islands Still Fighting for International Law",
+          "url": "https://www.theatlantic.com/international/2026/12/chagos-islands-trump-britain/689843/?utm_source=feed",
+          "source": "The Atlantic",
           "ts": "2026-12-19T07:00:00-05:00",
           "section": ""
         },
         {
-          "title": "The Faraway Islands Still Fighting for International Law",
-          "url": "https://www.theatlantic.com/international/2026/12/chagos-islands-trump-britain/689843/?utm_source=feed",
-          "source": "The Atlantic",
+          "title": "The unanswered questions in Nolan Wells’s tragic death",
+          "url": "https://www.vox.com/podcasts/514559/nolan-wells-mississippi-death-media-coverage",
+          "source": "Vox",
           "ts": "2026-12-19T07:00:00-05:00",
           "section": ""
         },
@@ -479,13 +486,6 @@
           "url": "https://religionnews.com/2026/12/18/at-turning-point-conference-leaders-waffle-between-spiritual-despair-and-defiance/",
           "source": "RNS",
           "ts": "Sat, 19 Dec 2026 00:57:48 +0000",
-          "section": ""
-        },
-        {
-          "title": "Why Trump is racing to approve his DC projects",
-          "url": "https://www.vox.com/the-logoff-newsletter-trump/515136/trump-dc-projects-national-capital-planning-commission",
-          "source": "Vox",
-          "ts": "2026-12-18T19:20:00-05:00",
           "section": ""
         },
         {
@@ -529,6 +529,20 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+          "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-19T12:34:00Z",
+          "section": ""
+        },
+        {
+          "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
+          "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 19 Dec 2026 12:27:30 +0000",
+          "section": ""
+        },
+        {
           "title": "France braces for fresh cost-of-living protests before Christmas",
           "url": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -536,24 +550,17 @@
           "section": ""
         },
         {
+          "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 19 Dec 2026 12:10:09 +0000",
+          "section": ""
+        },
+        {
           "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
           "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 19 Dec 2026 11:55:53 +0000",
-          "section": ""
-        },
-        {
-          "title": "Why is the world fighting over AI chips?",
-          "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 19 Dec 2026 11:30:48 +0000",
-          "section": ""
-        },
-        {
-          "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 19 Dec 2026 11:20:58 +0000",
           "section": ""
         },
         {
@@ -568,13 +575,6 @@
           "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls/",
           "source": "Naval News",
           "ts": "Sat, 19 Dec 2026 09:43:43 +0000",
-          "section": ""
-        },
-        {
-          "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
-          "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-19T09:22:00Z",
           "section": ""
         },
         {
@@ -910,6 +910,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Miliband: UK will keep sanctions against Israeli settlements",
+          "url": "https://www.middleeastmonitor.com/20261219-miliband-uk-will-keep-sanctions-against-israeli-settlements/",
+          "source": "Middle East Monitor",
+          "ts": "Sat, 19 Dec 2026 12:44:52 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Israeli attacks kill Palestinian mother, daughter, injure 4 others in Gaza",
           "url": "https://www.middleeastmonitor.com/20261219-israeli-attacks-kill-palestinian-mother-daughter-injure-4-others-in-gaza/",
           "source": "Middle East Monitor",
@@ -966,6 +973,13 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "Why the “Dancing Israelis” story won’t go away - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb19OQ3ZsNU1hWWxDV2dfaVkxd3BfM1BudGhqWGhYOEhXSmluMEtVcmFKZC13QXE1UXFFRDUtNjlESlBEVWJiNFdPdnBsb05QV1RSdDZQOVJSdFNSUVVXckU3Sjk4bDhVRDRGOG9IZWN5SV9pWkEtdWU4X0EtZFNkSkRQMjZkd2MyOEVxVw?oc=5",
+          "source": "via Google News",
+          "ts": "Thu, 17 Dec 2026 17:48:26 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "British billionaire Gary Lubner is suing The Electronic Intifada - The Electronic Intifada",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFVPX3p0SUpwVWtVQWZsdWpnM19EQS1SblZ5WlJiblhGSndnU1k2c0JtUFBuUHZVckZMaVJpNTBBOUlFQW91M3RBR0JxbDQwRnpxTFA1dmhFMUJkOUs3SGU1aFo3aXpidGZ2dnl2VEZibzExTWNPaEtZUDZyN1lDb0tzX0U2cDJkd2JSTEdjNU9hb25YWGp3MVBGZ3BhbEJ3Vmdidw?oc=5",
           "source": "via Google News",
@@ -987,24 +1001,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Mexico calls on new Israeli government to bring peace to Gaza",
-          "url": "https://www.middleeastmonitor.com/20261216-mexico-calls-on-new-israeli-government-to-bring-peace-to-gaza/",
-          "source": "Middle East Monitor",
-          "ts": "Wed, 16 Dec 2026 15:48:43 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Iranian Ballistic Missiles ‘Annihilate’ US Drone Comms Centre As Ansarallah Capture Taiz Positions",
           "url": "https://www.mintpressnews.com/iranian-ballistic-missiles-annihilate-us-drone-comms-centre-as-ansarallah-capture-taiz-positions/291353/",
           "source": "MintPress News",
           "ts": "Tue, 15 Dec 2026 20:26:18 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Always primed for the next catastrophe - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEZ6MzBEUm9CZ1BtSk9kRG9OTTZjNW9yQTdlckxsWEZyMGFuczlLVXB5b2RySWhMRG1VSXpEY3VVenhwOWVlWnVkWFRobGczRjU1VzlvMzAwYlZITXRnSzlMTzBGQ2NYV2J0T2lPWXMyNHc3QTVDSjZZU3RlZXBmdQ?oc=5",
-          "source": "via Google News",
-          "ts": "Tue, 15 Dec 2026 17:48:37 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
