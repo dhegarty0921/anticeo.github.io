@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:32:27.633138Z",
+  "generated_at": "2026-12-19T21:47:32.236405Z",
   "lead_date": "2026-12-19",
   "headline": {
     "title": "We Made It This Far. Let’s Celebrate.",
@@ -9,6 +9,13 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Vance Is Jeered During Speech at Conservative Conference",
+          "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sat, 19 Dec 2026 21:31:05 +0000",
+          "section": ""
+        },
         {
           "title": "Strictly Come Dancing 2026 winner revealed after nail-biting three-way tie in the final",
           "url": "https://www.thepinknews.com/2026/12/19/tabby-stoecker-strictly-2026/",
@@ -126,13 +133,6 @@
           "url": "https://www.propublica.org/article/border-patrol-agente-charles-exum-marimar-martinez-chicago",
           "source": "ProPublica",
           "ts": "Sat, 19 Dec 2026 10:05:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
-          "url": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sat, 19 Dec 2026 10:01:52 +0000",
           "section": ""
         },
         {
@@ -550,6 +550,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Chile suspends Anglo American copper mine after pollution spill",
+          "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-19T21:30:00Z",
+          "section": ""
+        },
+        {
           "title": "Three survivors rescued after US boat strike in Pacific",
           "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -589,13 +596,6 @@
           "url": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-19T18:57:00Z",
-          "section": ""
-        },
-        {
-          "title": "France: Hundreds arrested in cost-of-living protests before Christmas",
-          "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-19T18:44:00Z",
           "section": ""
         },
         {
@@ -931,17 +931,17 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "IDF claims cuffed detainee attacked soldiers before being shot dead. But how? - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRDBmUzhLNm9iemdLTF9DczN2Y25uMWZNOWNsVTVxVmFTeUswNUZHZjRhVUc5Tk1kN0hnMDJMaC1IU3BrS1EtLXFfNDNhUUZmNUVKdWRrRGp0dmljSmcwQmVRZGFJeFNYX3JJcmhrQjNQczFRd2ZmQjJtVVg2X0FwX1RWWWtlTWRVQ3daYzdvdEhOUHZsNzZ3eEh2dXl3cUpNWHpHa0ZneWN4eXVHclRIWERaOV8wRF9qekptZmtPVVM3Z0lpYnZlZldvUFVuTEhodE51RXYwSENtVTlzRTU1aUdwX0JDRFZabGtGVVMwWGhDRWtHeFhHMVpXUG1hZVV3ZlBxNUlQSjBHS3NXaE5qTk1ta2RLelRTbkJHX0RmWFVzVEJWNExjaW5Fenc?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Sat, 19 Dec 2026 14:00:00 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
           "title": "Book Review: How Jewish thinkers came to reject Israel’s colonial project",
           "url": "https://mondoweiss.net/2026/12/book-review-how-jewish-thinkers-came-to-reject-israels-colonial-project/",
           "source": "Mondoweiss",
           "ts": "Sat, 19 Dec 2026 14:00:00 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "IDF claims cuffed detainee attacked soldiers before being shot dead. But how? - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRDBmUzhLNm9iemdLTF9DczN2Y25uMWZNOWNsVTVxVmFTeUswNUZHZjRhVUc5Tk1kN0hnMDJMaC1IU3BrS1EtLXFfNDNhUUZmNUVKdWRrRGp0dmljSmcwQmVRZGFJeFNYX3JJcmhrQjNQczFRd2ZmQjJtVVg2X0FwX1RWWWtlTWRVQ3daYzdvdEhOUHZsNzZ3eEh2dXl3cUpNWHpHa0ZneWN4eXVHclRIWERaOV8wRF9qekptZmtPVVM3Z0lpYnZlZldvUFVuTEhodE51RXYwSENtVTlzRTU1aUdwX0JDRFZabGtGVVMwWGhDRWtHeFhHMVpXUG1hZVV3ZlBxNUlQSjBHS3NXaE5qTk1ta2RLelRTbkJHX0RmWFVzVEJWNExjaW5Fenc?oc=5",
+          "source": "Gideon Levy (Haaretz)",
+          "ts": "Sat, 19 Dec 2026 14:00:00 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
