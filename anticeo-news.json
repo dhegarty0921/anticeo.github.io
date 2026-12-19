@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:19:28.641183Z",
+  "generated_at": "2026-12-19T12:32:28.196771Z",
   "lead_date": "2026-12-19",
   "headline": {
     "title": "We Made It This Far. Let’s Celebrate.",
@@ -10,15 +10,29 @@
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
-          "title": "A private lunch and covert eavesdropping: Inside the legal battle over the LAX people mover",
-          "url": "https://www.latimes.com/california/story/2026-12-19/private-lunch-covert-eavesdropping-inside-legal-battle-over-lax-people-mover",
-          "source": "California",
-          "ts": "Sat, 19 Dec 2026 11:00:00 GMT",
+          "title": "Wind and Solar Could Be a Lifeline for This Rural Indiana County",
+          "url": "https://www.motherjones.com/politics/2026/12/solar-wind-ordinance-moratorium-newton-county-morocco-indiana-regulations/",
+          "source": "Mother Jones",
+          "ts": "Sat, 19 Dec 2026 12:30:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "New York's Crackdown on Amazon Could Be Seismic",
+          "url": "https://www.realclearpolitics.com/markets/links/new-yorks-crackdown-on-amazon-could-be-seismic-2026-12-19",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Sat, 19 Dec 2026 06:18:18 -0600",
           "section": ""
         },
         {
           "title": "Gangs, Wi-Fi jamming, GPS: A new breed of burglary ring targeting L.A.'s rich, police say",
           "url": "https://www.latimes.com/california/story/2026-12-19/gangs-wi-fi-jamming-gps-new-breed-of-burglary-ring-targeting-l-a-s-rich-police-say",
+          "source": "California",
+          "ts": "Sat, 19 Dec 2026 11:00:00 GMT",
+          "section": ""
+        },
+        {
+          "title": "A private lunch and covert eavesdropping: Inside the legal battle over the LAX people mover",
+          "url": "https://www.latimes.com/california/story/2026-12-19/private-lunch-covert-eavesdropping-inside-legal-battle-over-lax-people-mover",
           "source": "California",
           "ts": "Sat, 19 Dec 2026 11:00:00 GMT",
           "section": ""
@@ -234,20 +248,6 @@
           "section": ""
         },
         {
-          "title": "Did Vance Bait the Right Into Calling Him Socialist?",
-          "url": "https://www.realclearpolitics.com/executive/links/did-vance-bait-the-right-into-calling-him-socialist-2026-12-18",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Fri, 18 Dec 2026 08:13:30 -0600",
-          "section": ""
-        },
-        {
-          "title": "Civilians Can Now Pack Heat in National Park Visitor Centers, Agency Announces",
-          "url": "https://www.motherjones.com/politics/2026/12/national-parks-guns-restrictions-rules-loosened-trump-administration/",
-          "source": "Mother Jones",
-          "ts": "Fri, 18 Dec 2026 12:30:00 +0000",
-          "section": ""
-        },
-        {
           "title": "How Operation Metro Surge Arrests Changed the Lives of U.S. Citizens",
           "url": "https://www.themarshallproject.org/2026/12/18/metro-surge-minnesota-citizens-immigration",
           "source": "The Marshall Project",
@@ -398,6 +398,13 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Why are people smuggling eels?",
+          "url": "https://www.vox.com/podcasts/515004/eel-smuggling-endangered-japanese-european-freshwater",
+          "source": "Vox",
+          "ts": "2026-12-19T07:30:00-05:00",
+          "section": ""
+        },
+        {
           "title": "A year after ICE killings in Minneapolis shocked the US, justice remains elusive",
           "url": "https://www.theguardian.com/us-news/2026/dec/19/ice-raids-minneapolis-justice",
           "source": "US news | The Guardian",
@@ -426,16 +433,16 @@
           "section": ""
         },
         {
-          "title": "The unanswered questions in Nolan Wells’s tragic death",
-          "url": "https://www.vox.com/podcasts/514559/nolan-wells-mississippi-death-media-coverage",
-          "source": "Vox",
+          "title": "A Succession Crisis at the UN",
+          "url": "https://www.theatlantic.com/international/2026/12/united-nations-secretary-general/689856/?utm_source=feed",
+          "source": "The Atlantic",
           "ts": "2026-12-19T07:00:00-05:00",
           "section": ""
         },
         {
-          "title": "A Succession Crisis at the UN",
-          "url": "https://www.theatlantic.com/international/2026/12/united-nations-secretary-general/689856/?utm_source=feed",
-          "source": "The Atlantic",
+          "title": "The unanswered questions in Nolan Wells’s tragic death",
+          "url": "https://www.vox.com/podcasts/514559/nolan-wells-mississippi-death-media-coverage",
+          "source": "Vox",
           "ts": "2026-12-19T07:00:00-05:00",
           "section": ""
         },
@@ -482,13 +489,6 @@
           "section": ""
         },
         {
-          "title": "Does Marco Rubio want to be president of the US — or Cuba?",
-          "url": "https://www.vox.com/today-explained-newsletter/514927/marco-rubio-2028-campaign-cuba-ambitions",
-          "source": "Vox",
-          "ts": "2026-12-18T18:25:00-05:00",
-          "section": ""
-        },
-        {
           "title": "How World Meditation Day brings a deeper meaning to Christmas",
           "url": "https://religionnews.com/2026/12/18/how-world-meditation-day-brings-a-deeper-meaning-to-christmas/",
           "source": "RNS",
@@ -528,6 +528,13 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "France braces for fresh cost-of-living protests before Christmas",
+          "url": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-19T12:16:00Z",
+          "section": ""
+        },
         {
           "title": "Mourinho rules out Endrick exit from Real Madrid amid game time concerns",
           "url": "https://www.aljazeera.com/sports/2026/12/19/endrick-real-madrid-transfer-january-jose-mourinho-la-liga-football?traffic_source=rss",
@@ -575,13 +582,6 @@
           "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-leonardo-italian-navy-ags-sigint-ship/",
           "source": "Naval News",
           "ts": "Sat, 19 Dec 2026 09:00:22 +0000",
-          "section": ""
-        },
-        {
-          "title": "China 'Dune' premiere canceled amid rumored costume furore",
-          "url": "https://www.dw.com/en/china-dune-premiere-canceled-amid-rumored-costume-furore/a-80265577?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-19T08:53:00Z",
           "section": ""
         },
         {
@@ -910,6 +910,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Israeli attacks kill Palestinian mother, daughter, injure 4 others in Gaza",
+          "url": "https://www.middleeastmonitor.com/20261219-israeli-attacks-kill-palestinian-mother-daughter-injure-4-others-in-gaza/",
+          "source": "Middle East Monitor",
+          "ts": "Sat, 19 Dec 2026 12:25:03 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "London, New York and other cities lead global action against the execution of Palestinian prisoners",
           "url": "https://www.middleeastmonitor.com/20261219-london-new-york-and-other-cities-lead-global-action-against-the-execution-of-palestinian-prisoners/",
           "source": "Middle East Monitor",
@@ -984,13 +991,6 @@
           "url": "https://www.middleeastmonitor.com/20261216-mexico-calls-on-new-israeli-government-to-bring-peace-to-gaza/",
           "source": "Middle East Monitor",
           "ts": "Wed, 16 Dec 2026 15:48:43 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Iran threatens offensive operations if US continues naval blockade",
-          "url": "https://www.middleeastmonitor.com/20261216-iran-threatens-offensive-operations-if-us-continues-naval-blockade/",
-          "source": "Middle East Monitor",
-          "ts": "Wed, 16 Dec 2026 15:34:39 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
