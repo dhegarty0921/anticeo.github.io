@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:17:15.356106Z",
+  "generated_at": "2026-12-19T17:32:25.782591Z",
   "lead_date": "2026-12-19",
   "headline": {
     "title": "We Made It This Far. Let’s Celebrate.",
@@ -405,6 +405,13 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "The Republicans Breaking From Trump",
+          "url": "https://www.theatlantic.com/national/2026/12/republicans-breaking-with-trump-washington-week/689880/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-19T11:58:48-05:00",
+          "section": ""
+        },
+        {
           "title": "A Distant Cluster of Galaxies",
           "url": "https://www.theatlantic.com/photography/2026/12/day-19-2026-space-telescope-advent-calendar-distant-cluster-galaxies/689742/?utm_source=feed",
           "source": "The Atlantic",
@@ -451,13 +458,6 @@
           "url": "https://www.theatlantic.com/ideas/2026/12/maha-moms-vaccines-wellness/689612/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-19T08:16:27-05:00",
-          "section": ""
-        },
-        {
-          "title": "The Holiday Bash Is in Trouble",
-          "url": "https://www.theatlantic.com/family/2026/12/holiday-party-survey-yougov/689870/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-19T08:00:00-05:00",
           "section": ""
         },
         {
@@ -910,6 +910,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Deadly Israeli attack on UN peacekeepers in Syria sets ‘dangerous precedent’: Foreign minister",
+          "url": "https://www.middleeastmonitor.com/20261219-deadly-israeli-attack-on-un-peacekeepers-in-syria-sets-dangerous-precedent-foreign-minister/",
+          "source": "Middle East Monitor",
+          "ts": "Sat, 19 Dec 2026 17:26:37 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "UNIFIL outlines tasks for 2027 withdrawal from Lebanon",
           "url": "https://www.middleeastmonitor.com/20261219-unifil-outlines-tasks-for-2027-withdrawal-from-lebanon/",
           "source": "Middle East Monitor",
@@ -921,13 +928,6 @@
           "url": "https://www.middleeastmonitor.com/20261219-lebanons-amal-movement-rejects-un-resolution-on-unifil-withdrawal/",
           "source": "Middle East Monitor",
           "ts": "Sat, 19 Dec 2026 16:12:33 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Israel arrests 16 Palestinians in occupied West Bank amid military reinforcements",
-          "url": "https://www.middleeastmonitor.com/20261219-israel-arrests-16-palestinians-in-occupied-west-bank-amid-military-reinforcements/",
-          "source": "Middle East Monitor",
-          "ts": "Sat, 19 Dec 2026 15:56:57 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -1006,13 +1006,6 @@
           "source": "MintPress News",
           "ts": "Tue, 15 Dec 2026 20:26:18 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Which Members of Congress Rely Most on AIPAC Money?",
-          "url": "https://readsludge.com/2026/12/15/which-members-of-congress-rely-most-on-aipac-money/",
-          "source": "Sludge",
-          "ts": "Tue, 15 Dec 2026 17:19:11 GMT",
-          "section": ""
         }
       ]
     },
