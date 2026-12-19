@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:32:11.913555Z",
+  "generated_at": "2026-12-19T13:47:06.447561Z",
   "lead_date": "2026-12-19",
   "headline": {
     "title": "We Made It This Far. Let’s Celebrate.",
@@ -13,7 +13,7 @@
           "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
           "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Sat, 19 Dec 2026 13:27:09 +0000",
+          "ts": "Sat, 19 Dec 2026 13:31:33 +0000",
           "section": ""
         },
         {
@@ -129,6 +129,13 @@
           "section": ""
         },
         {
+          "title": "SoCal police officer tracked his ex with Flock cameras for two years, prosecutors say",
+          "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+          "source": "California",
+          "ts": "Sat, 19 Dec 2026 06:14:01 GMT",
+          "section": ""
+        },
+        {
           "title": "House Report Fingers CIA in JFK Coverup, by Kevin Barrett",
           "url": "https://www.unz.com/kbarrett/house-report-fingers-cia-in-jfk-coverup/",
           "source": "The Unz Review:",
@@ -192,6 +199,20 @@
           "section": ""
         },
         {
+          "title": "House Watchdog Found Allegations Against Omar on Her Finances “Not Substantial”",
+          "url": "https://truthout.org/articles/house-watchdog-found-allegations-against-omar-on-her-finances-not-substantial/",
+          "source": "Truthout",
+          "ts": "Fri, 18 Dec 2026 19:30:14 +0000",
+          "section": ""
+        },
+        {
+          "title": "Inglewood City Council is starting to splinter after years of lock-step votes",
+          "url": "https://thelalocal.org/government/inglewood-city-council-votes-agreement-james-butts-alex-padilla/",
+          "source": "LA Local",
+          "ts": "Fri, 18 Dec 2026 19:09:26 +0000",
+          "section": ""
+        },
+        {
           "title": "MAGA’s Mask",
           "url": "https://inthesetimes.com/article/maga-mask-neofascism-trump-midterms-strasserism-blue-wave",
           "source": "In These Times",
@@ -217,6 +238,13 @@
           "url": "https://theappeal.org/tear-gas-fired-by-police-causes-long-term-reproductive-health-harms-victims-say/",
           "source": "The Appeal",
           "ts": "Fri, 18 Dec 2026 16:37:48 +0000",
+          "section": ""
+        },
+        {
+          "title": "In January, Medicaid Work Rules Will Pose Major Threat to Coverage",
+          "url": "https://www.truthdig.com/articles/in-january-medicaid-work-rules-will-pose-major-threat-to-coverage/?utm_source=rss&utm_medium=rss&utm_campaign=in-january-medicaid-work-rules-will-pose-major-threat-to-coverage",
+          "source": "Truthdig",
+          "ts": "Fri, 18 Dec 2026 16:23:36 +0000",
           "section": ""
         },
         {
@@ -287,6 +315,13 @@
           "url": "https://newsroom.ucla.edu/in-the-news/ucla-dean-kari-nadeau-named-advisor-to-los-angeles-mayor-and-more-ucla-media",
           "source": "UCLA",
           "ts": "Fri, 18 Dec 2026 00:35:00 GMT",
+          "section": ""
+        },
+        {
+          "title": "Northeast LA’s Read Books reopens in Cypress Park after six months of displacement",
+          "url": "https://lapublicpress.org/2026/12/la-read-books-reopen-rent-gentrification-northeast/",
+          "source": "LA Public Press",
+          "ts": "Fri, 18 Dec 2026 00:30:00 +0000",
           "section": ""
         },
         {
@@ -529,17 +564,24 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Jansen’s IPL exit left Punjab Kings ‘in the lurch’, says coach Ponting",
-          "url": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss",
+          "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+          "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 19 Dec 2026 12:58:43 +0000",
+          "ts": "Sat, 19 Dec 2026 13:33:31 +0000",
           "section": ""
         },
         {
-          "title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-          "url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
+          "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+          "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 19 Dec 2026 12:35:33 +0000",
+          "ts": "Sat, 19 Dec 2026 13:29:43 +0000",
+          "section": ""
+        },
+        {
+          "title": "France deploys police nationwide ahead of cost-of-living protests",
+          "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 19 Dec 2026 13:26:57 +0000",
           "section": ""
         },
         {
@@ -547,13 +589,6 @@
           "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-19T12:34:00Z",
-          "section": ""
-        },
-        {
-          "title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-          "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 19 Dec 2026 12:27:30 +0000",
           "section": ""
         },
         {
@@ -910,6 +945,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "US notifies Congress of proposed $7B arms sale to Israel: Report",
+          "url": "https://www.middleeastmonitor.com/20261219-us-notifies-congress-of-proposed-7b-arms-sale-to-israel-report/",
+          "source": "Middle East Monitor",
+          "ts": "Sat, 19 Dec 2026 13:45:37 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "UN Security Council condemns Israeli strike that killed 4 Nepali peacekeepers in Syria’s Golan Heights",
           "url": "https://www.middleeastmonitor.com/20261219-un-security-council-condemns-israeli-strike-that-killed-4-nepali-peacekeepers-in-syrias-golan-heights/",
           "source": "Middle East Monitor",
@@ -921,13 +963,6 @@
           "url": "https://www.middleeastmonitor.com/20261219-miliband-uk-will-keep-sanctions-against-israeli-settlements/",
           "source": "Middle East Monitor",
           "ts": "Sat, 19 Dec 2026 12:44:52 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Israeli attacks kill Palestinian mother, daughter, injure 4 others in Gaza",
-          "url": "https://www.middleeastmonitor.com/20261219-israeli-attacks-kill-palestinian-mother-daughter-injure-4-others-in-gaza/",
-          "source": "Middle East Monitor",
-          "ts": "Sat, 19 Dec 2026 12:25:03 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -1076,24 +1111,10 @@
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         },
         {
-          "title": "Meet the Chicago Artisans Folding Cultural Traditions Into Their Work",
-          "url": "https://borderlessmag.org/2026/12/17/meet-the-chicago-artisans-folding-cultural-traditions-into-their-work/",
-          "source": "Borderless Magazine NFP",
-          "ts": "Thu, 17 Dec 2026 16:00:40 +0000",
-          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
           "title": "Federal Court Blocks Trump Rule that Would Fast-Track Deportations",
           "url": "https://www.americanimmigrationcouncil.org/press-release/federal-court-blocks-trump-rule-that-would-fast-track-deportations/",
           "source": "American Immigration Council",
           "ts": "Thu, 17 Dec 2026 01:11:07 +0000",
-          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "New ICE Facility Opens in Louisiana to Detain Families and Children - National Immigration Project",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1Q0RzJ3ZWlTZy03NTNUMHhrR09YX0R0Z0lIUmVnWjJVbDNXWWFOU21meV85aFFwQmU2SjhmZ2xuZmxrcDc3N2xrU1NXR2VFVlBLN0RVV055WFFNd0M1RC1fRTFYZDZ4d2xnTjB4QndMNmk2T2hMdGdiS0VtSVVheDFCdDVVT3pJU2VLM1V6VlRLQkhlYTVjMzBuMDU3WHRwNUE?oc=5",
-          "source": "National Immigration Project",
-          "ts": "Wed, 16 Dec 2026 21:28:18 GMT",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         },
         {
@@ -1102,20 +1123,6 @@
           "source": "Ben Cohen (Ben & Jerry's)",
           "ts": "Wed, 16 Dec 2026 03:16:53 GMT",
           "section": ""
-        },
-        {
-          "title": "Practice Alert: Attorney General Decision in Matter of F-B-, 30 I&N Dec. 324 (A.G. 2026), Overrules Cruz-Valdez and Coronado Acevedo - National Immigration Project",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeS1xdVFNejlKOXk2LXVrOG5ac05qaGVPUmxJZk1raW5zUzRTWFpqTGNqSnRGVUh4aENiUUxzcVljbzZfbzJMelgzd05QX1R1TFBLQ0dQcENZVVFMVncyMXA0N1ZjZm54dW5leE1MT2VXUW9jazFjVTJ2NnJMRXl2WUl4R19SRmhaUE9DbXAwbXBvdVpEMHBrWXRHLTJHcll4VWdMU3I1X0taTE5xZXE1SEVDdkU?oc=5",
-          "source": "National Immigration Project",
-          "ts": "Tue, 15 Dec 2026 17:48:20 GMT",
-          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
-        },
-        {
-          "title": "Borderless Magazine’s Top Visuals of 2026",
-          "url": "https://borderlessmag.org/2026/12/15/borderless-magazines-top-visuals-of-2026/",
-          "source": "Borderless Magazine NFP",
-          "ts": "Tue, 15 Dec 2026 17:47:06 +0000",
-          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         }
       ]
     }
