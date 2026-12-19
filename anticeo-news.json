@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:03:20.548784Z",
+  "generated_at": "2026-12-19T11:17:36.312679Z",
   "lead_date": "2026-12-19",
   "headline": {
     "title": "We Made It This Far. Let’s Celebrate.",
@@ -9,6 +9,20 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "A private lunch and covert eavesdropping: Inside the legal battle over the LAX people mover",
+          "url": "https://www.latimes.com/california/story/2026-12-19/private-lunch-covert-eavesdropping-inside-legal-battle-over-lax-people-mover",
+          "source": "California",
+          "ts": "Sat, 19 Dec 2026 11:00:00 GMT",
+          "section": ""
+        },
+        {
+          "title": "Gangs, Wi-Fi jamming, GPS: A new breed of burglary ring targeting L.A.'s rich, police say",
+          "url": "https://www.latimes.com/california/story/2026-12-19/gangs-wi-fi-jamming-gps-new-breed-of-burglary-ring-targeting-l-a-s-rich-police-say",
+          "source": "California",
+          "ts": "Sat, 19 Dec 2026 11:00:00 GMT",
+          "section": ""
+        },
         {
           "title": "Cambridge chancellor denies misconduct towards students after university investigation",
           "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
@@ -80,24 +94,10 @@
           "section": ""
         },
         {
-          "title": "SoCal police officer tracked his ex with Flock cameras for two years, prosecutors say",
-          "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-          "source": "California",
-          "ts": "Sat, 19 Dec 2026 06:14:01 GMT",
-          "section": ""
-        },
-        {
           "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
           "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sat, 19 Dec 2026 05:26:16 +0000",
-          "section": ""
-        },
-        {
-          "title": "FAA lifts partial ground stop at LAX after reported radar issue",
-          "url": "https://www.latimes.com/california/story/2026-12-18/faa-lifts-partial-ground-stop-at-lax-after-reported-radar-issue",
-          "source": "California",
-          "ts": "Sat, 19 Dec 2026 04:29:36 GMT",
           "section": ""
         },
         {
@@ -398,6 +398,20 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 19 Dec 2026 11:00:34 GMT",
+          "section": ""
+        },
+        {
+          "title": "The Chief of Staff’s Operator in Chief",
+          "url": "https://www.theatlantic.com/politics/2026/12/katie-miller-powerful-republican-woman/689864/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-19T06:00:00-05:00",
+          "section": ""
+        },
+        {
           "title": "The GOP’s Looming Trump Problem in 2028",
           "url": "https://www.nationalreview.com/article/the-gop-s-looming-trump-problem-in-2028",
           "source": "National Review",
@@ -440,13 +454,6 @@
           "section": ""
         },
         {
-          "title": "Nicaraguan poet Madeline Mendieta Sevilla reportedly detained by ICE",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/nicaraguan-poet-madeline-mendieta-sevilla-detained-ice",
-          "source": "US news | The Guardian",
-          "ts": "Sat, 19 Dec 2026 00:26:18 GMT",
-          "section": ""
-        },
-        {
           "title": "Why Trump is racing to approve his DC projects",
           "url": "https://www.vox.com/the-logoff-newsletter-trump/515136/trump-dc-projects-national-capital-planning-commission",
           "source": "Vox",
@@ -479,13 +486,6 @@
           "url": "https://www.theatlantic.com/culture/2026/12/ai-clark-gable-king-of-hollywood/689859/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-18T14:20:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "The Profound Unlikability of Tech Leaders",
-          "url": "https://www.theatlantic.com/technology/2026/12/ai-leaders-need-a-spokesperson/689833/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-18T14:06:00-05:00",
           "section": ""
         },
         {
@@ -529,6 +529,20 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Proposed $7bn US weapons deal for Israel: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 19 Dec 2026 11:03:33 +0000",
+          "section": ""
+        },
+        {
+          "title": "India’s food safety crisis: A growing threat to public health",
+          "url": "https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 19 Dec 2026 11:00:00 +0000",
+          "section": ""
+        },
+        {
           "title": "Germany news: Berlin marks 10 years since Christmas market attack",
           "url": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -540,13 +554,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 19 Dec 2026 10:35:14 +0000",
-          "section": ""
-        },
-        {
-          "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-          "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 19 Dec 2026 10:17:20 +0000",
           "section": ""
         },
         {
@@ -568,13 +575,6 @@
           "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-leonardo-italian-navy-ags-sigint-ship/",
           "source": "Naval News",
           "ts": "Sat, 19 Dec 2026 09:00:22 +0000",
-          "section": ""
-        },
-        {
-          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 19 Dec 2026 08:55:02 +0000",
           "section": ""
         },
         {
