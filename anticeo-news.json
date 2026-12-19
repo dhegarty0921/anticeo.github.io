@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:17:37.092865Z",
+  "generated_at": "2026-12-19T13:32:11.913555Z",
   "lead_date": "2026-12-19",
   "headline": {
     "title": "We Made It This Far. Let’s Celebrate.",
@@ -10,10 +10,31 @@
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
+          "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+          "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sat, 19 Dec 2026 13:27:09 +0000",
+          "section": ""
+        },
+        {
+          "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
+          "url": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sat, 19 Dec 2026 13:19:20 +0000",
+          "section": ""
+        },
+        {
           "title": "Thomas, Alito: Most Independent Justices of Modern Era",
           "url": "https://www.realclearpolitics.com/supreme-court/links/thomas-alito-most-independent-justices-of-modern-era-2026-12-19",
           "source": "RealClearPolitics - Homepage",
-          "ts": "Sat, 19 Dec 2026 07:12:23 -0600",
+          "ts": "Sat, 19 Dec 2026 07:14:08 -0600",
+          "section": ""
+        },
+        {
+          "title": "Epstein Files: Who Are They Protecting?",
+          "url": "https://www.realclearpolitics.com/foreign-policy-national-security/links/epstein-files-who-are-they-protecting-2026-12-19",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Sat, 19 Dec 2026 07:13:57 -0600",
           "section": ""
         },
         {
@@ -21,20 +42,6 @@
           "url": "https://www.realclearpolitics.com/congress/links/an-appetite-for-bipartisanship-2026-12-19",
           "source": "RealClearPolitics - Homepage",
           "ts": "Sat, 19 Dec 2026 07:12:23 -0600",
-          "section": ""
-        },
-        {
-          "title": "Funeral for Jacky Liang Doubles as Call to Action",
-          "url": "https://www.realclearpolitics.com/crime/links/funeral-for-jacky-liang-doubles-as-call-to-action-2026-12-19",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Sat, 19 Dec 2026 07:12:22 -0600",
-          "section": ""
-        },
-        {
-          "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
-          "url": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sat, 19 Dec 2026 13:09:00 +0000",
           "section": ""
         },
         {
@@ -84,13 +91,6 @@
           "url": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sat, 19 Dec 2026 10:01:52 +0000",
-          "section": ""
-        },
-        {
-          "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-          "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sat, 19 Dec 2026 10:00:59 +0000",
           "section": ""
         },
         {
@@ -398,10 +398,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Do the Anti-Vax Influencers Feel Bad Now?",
+          "url": "https://www.theatlantic.com/ideas/2026/12/maha-moms-vaccines-wellness/689612/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-19T08:16:27-05:00",
+          "section": ""
+        },
+        {
           "title": "What the Iowa lead detonation reveals about misinformation and trust in the Trump age",
           "url": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
           "source": "US news | The Guardian",
           "ts": "Sat, 19 Dec 2026 13:00:36 GMT",
+          "section": ""
+        },
+        {
+          "title": "The Holiday Bash Is in Trouble",
+          "url": "https://www.theatlantic.com/family/2026/12/holiday-party-survey-yougov/689870/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-19T08:00:00-05:00",
           "section": ""
         },
         {
@@ -435,20 +449,6 @@
         {
           "title": "What the Most Popular Film in America Misses About Christmas",
           "url": "https://www.theatlantic.com/culture/2026/12/zero-ad-movie-christmas/689869/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-19T07:00:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "A Succession Crisis at the UN",
-          "url": "https://www.theatlantic.com/international/2026/12/united-nations-secretary-general/689856/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-19T07:00:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "The Faraway Islands Still Fighting for International Law",
-          "url": "https://www.theatlantic.com/international/2026/12/chagos-islands-trump-britain/689843/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-19T07:00:00-05:00",
           "section": ""
@@ -910,6 +910,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "UN Security Council condemns Israeli strike that killed 4 Nepali peacekeepers in Syria’s Golan Heights",
+          "url": "https://www.middleeastmonitor.com/20261219-un-security-council-condemns-israeli-strike-that-killed-4-nepali-peacekeepers-in-syrias-golan-heights/",
+          "source": "Middle East Monitor",
+          "ts": "Sat, 19 Dec 2026 13:21:25 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Miliband: UK will keep sanctions against Israeli settlements",
           "url": "https://www.middleeastmonitor.com/20261219-miliband-uk-will-keep-sanctions-against-israeli-settlements/",
           "source": "Middle East Monitor",
@@ -921,13 +928,6 @@
           "url": "https://www.middleeastmonitor.com/20261219-israeli-attacks-kill-palestinian-mother-daughter-injure-4-others-in-gaza/",
           "source": "Middle East Monitor",
           "ts": "Sat, 19 Dec 2026 12:25:03 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "London, New York and other cities lead global action against the execution of Palestinian prisoners",
-          "url": "https://www.middleeastmonitor.com/20261219-london-new-york-and-other-cities-lead-global-action-against-the-execution-of-palestinian-prisoners/",
-          "source": "Middle East Monitor",
-          "ts": "Sat, 19 Dec 2026 12:03:42 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
