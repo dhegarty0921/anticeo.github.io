@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:32:24.407302Z",
+  "generated_at": "2026-12-19T14:47:18.923564Z",
   "lead_date": "2026-12-19",
   "headline": {
     "title": "We Made It This Far. Let’s Celebrate.",
@@ -9,6 +9,13 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Surging airport parking prices leave customers paying more, pondering alternatives",
+          "url": "https://www.latimes.com/california/newsletter/2026-12-19/surging-airport-parking-prices-leave-customers-pondering-alternatives",
+          "source": "California",
+          "ts": "Sat, 19 Dec 2026 14:30:00 GMT",
+          "section": ""
+        },
         {
           "title": "Trump Wants to Prosecute Children as Adults. Here’s Why States Must Refuse.",
           "url": "https://truthout.org/articles/trump-wants-to-prosecute-children-as-adults-heres-why-states-must-refuse/",
@@ -63,13 +70,6 @@
           "url": "https://www.motherjones.com/politics/2026/12/solar-wind-ordinance-moratorium-newton-county-morocco-indiana-regulations/",
           "source": "Mother Jones",
           "ts": "Sat, 19 Dec 2026 12:30:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "Gangs, Wi-Fi jamming, GPS: A new breed of burglary ring targeting L.A.'s rich, police say",
-          "url": "https://www.latimes.com/california/story/2026-12-19/gangs-wi-fi-jamming-gps-new-breed-of-burglary-ring-targeting-l-a-s-rich-police-say",
-          "source": "California",
-          "ts": "Sat, 19 Dec 2026 11:00:00 GMT",
           "section": ""
         },
         {
@@ -143,13 +143,6 @@
           "section": ""
         },
         {
-          "title": "SoCal police officer tracked his ex with Flock cameras for two years, prosecutors say",
-          "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-          "source": "California",
-          "ts": "Sat, 19 Dec 2026 06:14:01 GMT",
-          "section": ""
-        },
-        {
           "title": "House Report Fingers CIA in JFK Coverup, by Kevin Barrett",
           "url": "https://www.unz.com/kbarrett/house-report-fingers-cia-in-jfk-coverup/",
           "source": "The Unz Review:",
@@ -185,17 +178,17 @@
           "section": ""
         },
         {
-          "title": "Manzanar National Historic Site takes you into a painful part of America’s past",
-          "url": "https://thelalocal.org/california/manzanar-national-historic-site-the-national-park-that-takes-you-into-a-painful-part-of-americas-past/",
-          "source": "LA Local",
-          "ts": "Fri, 18 Dec 2026 21:17:53 +0000",
-          "section": ""
-        },
-        {
           "title": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
           "url": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting",
           "source": "ProPublica",
           "ts": "Fri, 18 Dec 2026 20:50:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "Nigeria:  Prevent Election Violence, Protect Rights",
+          "url": "https://www.hrw.org/news/2026/12/18/nigeria-prevent-election-violence-protect-rights",
+          "source": "Human Rights Watch News",
+          "ts": "Fri, 18 Dec 2026 14:35:00 -0500",
           "section": ""
         },
         {
@@ -224,6 +217,13 @@
           "url": "https://theappeal.org/tear-gas-fired-by-police-causes-long-term-reproductive-health-harms-victims-say/",
           "source": "The Appeal",
           "ts": "Fri, 18 Dec 2026 16:37:48 +0000",
+          "section": ""
+        },
+        {
+          "title": "Russia: Human Rights Lawyers and Activists Face Grave Charges",
+          "url": "https://www.hrw.org/news/2026/12/18/russia-human-rights-lawyers-and-activists-face-grave-charges",
+          "source": "Human Rights Watch News",
+          "ts": "Fri, 18 Dec 2026 11:06:24 -0500",
           "section": ""
         },
         {
@@ -287,13 +287,6 @@
           "url": "https://newsroom.ucla.edu/in-the-news/ucla-dean-kari-nadeau-named-advisor-to-los-angeles-mayor-and-more-ucla-media",
           "source": "UCLA",
           "ts": "Fri, 18 Dec 2026 00:35:00 GMT",
-          "section": ""
-        },
-        {
-          "title": "Northeast LA’s Read Books reopens in Cypress Park after six months of displacement",
-          "url": "https://lapublicpress.org/2026/12/la-read-books-reopen-rent-gentrification-northeast/",
-          "source": "LA Public Press",
-          "ts": "Fri, 18 Dec 2026 00:30:00 +0000",
           "section": ""
         },
         {
@@ -536,6 +529,27 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Queer Artists Are Rejecting Israel’s Pinkwashing — and Facing Backlash",
+          "url": "https://truthout.org/articles/queer-artists-are-rejecting-israels-pinkwashing-and-facing-backlash/",
+          "source": "Truthout",
+          "ts": "Sat, 19 Dec 2026 14:36:37 +0000",
+          "section": ""
+        },
+        {
+          "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 19 Dec 2026 14:30:00 +0000",
+          "section": ""
+        },
+        {
+          "title": "Mahjong revival: Why young Americans are trading phones for tiles",
+          "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 19 Dec 2026 14:28:08 +0000",
+          "section": ""
+        },
+        {
           "title": "Canada Names Second Joint Support Ship, Future HMCS Preserver",
           "url": "https://www.navalnews.com/naval-news/2026/12/canada-names-second-jss-future-hmcs-preserver/",
           "source": "Naval News",
@@ -547,20 +561,6 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 19 Dec 2026 14:07:34 +0000",
-          "section": ""
-        },
-        {
-          "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 19 Dec 2026 13:41:45 +0000",
-          "section": ""
-        },
-        {
-          "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-          "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 19 Dec 2026 13:33:31 +0000",
           "section": ""
         },
         {
@@ -652,6 +652,13 @@
           "url": "https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks/",
           "source": "War on the Rocks",
           "ts": "Fri, 18 Dec 2026 20:15:51 +0000",
+          "section": ""
+        },
+        {
+          "title": "Uganda’s Military Detains Another Opposition Leader",
+          "url": "https://www.hrw.org/news/2026/12/18/ugandas-military-detains-another-opposition-leader",
+          "source": "Human Rights Watch News",
+          "ts": "Fri, 18 Dec 2026 15:09:08 -0500",
           "section": ""
         },
         {
@@ -821,13 +828,6 @@
           "section": ""
         },
         {
-          "title": "Epstein Survivors Sue DOJ, Dem Lawmaker Demands AG Blanche Release More Files",
-          "url": "https://truthout.org/articles/epstein-survivors-sue-doj-dem-lawmaker-demands-ag-blanche-release-more-files/",
-          "source": "Truthout",
-          "ts": "Fri, 18 Dec 2026 20:04:13 +0000",
-          "section": ""
-        },
-        {
           "title": "Hegseth Orders Military Officers to Invoke God in Their Oaths — Even If They Don’t Believe in One",
           "url": "https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/",
           "source": "The Intercept",
@@ -903,6 +903,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "US moves to deport thousands of Somali refugees without permanent residency",
+          "url": "https://www.middleeastmonitor.com/20261219-us-moves-to-deport-thousands-of-somali-refugees-without-permanent-residency/",
+          "source": "Middle East Monitor",
+          "ts": "Sat, 19 Dec 2026 14:36:35 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Podcast by Jasim Al-Azzawi with Phyllis Bennis: Israel’s New PM, Gaza & War With Iran",
           "url": "https://www.middleeastmonitor.com/20261219-podcast-by-jasim-al-azzawi-with-phyllis-bennis-israels-new-pm-gaza-war-with-iran/",
           "source": "Middle East Monitor",
@@ -914,13 +921,6 @@
           "url": "https://www.middleeastmonitor.com/20261219-sudan-asks-fifa-for-automatic-qualification-to-2030-world-cup/",
           "source": "Middle East Monitor",
           "ts": "Sat, 19 Dec 2026 14:14:17 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "US notifies Congress of proposed $7B arms sale to Israel: Report",
-          "url": "https://www.middleeastmonitor.com/20261219-us-notifies-congress-of-proposed-7b-arms-sale-to-israel-report/",
-          "source": "Middle East Monitor",
-          "ts": "Sat, 19 Dec 2026 13:45:37 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
