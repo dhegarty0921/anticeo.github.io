@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:17:12.707105Z",
+  "generated_at": "2026-12-19T10:32:41.486962Z",
   "lead_date": "2026-12-19",
   "headline": {
     "title": "We Made It This Far. Let’s Celebrate.",
@@ -9,6 +9,20 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+          "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sat, 19 Dec 2026 10:25:40 GMT",
+          "section": ""
+        },
+        {
+          "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sat, 19 Dec 2026 10:21:20 GMT",
+          "section": ""
+        },
         {
           "title": "“No vamos a perder ninguna pelea”: en la mente del agente de la Patrulla Fronteriza que disparó a una mujer de Chicago",
           "url": "https://www.propublica.org/article/border-patrol-agente-charles-exum-marimar-martinez-chicago",
@@ -87,20 +101,6 @@
           "section": ""
         },
         {
-          "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
-          "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Sat, 19 Dec 2026 04:28:08 GMT",
-          "section": ""
-        },
-        {
-          "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-          "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Sat, 19 Dec 2026 03:02:12 GMT",
-          "section": ""
-        },
-        {
           "title": "What to read and watch over the holiday break",
           "url": "https://lapublicpress.org/2026/12/la-read-watch-book-movie-holiday-list/",
           "source": "LA Public Press",
@@ -150,10 +150,10 @@
           "section": ""
         },
         {
-          "title": "Nigeria:  Prevent Election Violence, Protect Rights",
-          "url": "https://www.hrw.org/news/2026/12/18/nigeria-prevent-election-violence-protect-rights",
-          "source": "Human Rights Watch News",
-          "ts": "Fri, 18 Dec 2026 14:35:00 -0500",
+          "title": "Inglewood City Council is starting to splinter after years of lock-step votes",
+          "url": "https://thelalocal.org/government/inglewood-city-council-votes-agreement-james-butts-alex-padilla/",
+          "source": "LA Local",
+          "ts": "Fri, 18 Dec 2026 19:09:26 +0000",
           "section": ""
         },
         {
@@ -182,13 +182,6 @@
           "url": "https://theappeal.org/tear-gas-fired-by-police-causes-long-term-reproductive-health-harms-victims-say/",
           "source": "The Appeal",
           "ts": "Fri, 18 Dec 2026 16:37:48 +0000",
-          "section": ""
-        },
-        {
-          "title": "Russia: Human Rights Lawyers and Activists Face Grave Charges",
-          "url": "https://www.hrw.org/news/2026/12/18/russia-human-rights-lawyers-and-activists-face-grave-charges",
-          "source": "Human Rights Watch News",
-          "ts": "Fri, 18 Dec 2026 11:06:24 -0500",
           "section": ""
         },
         {
@@ -283,6 +276,13 @@
           "section": ""
         },
         {
+          "title": "Northeast LA’s Read Books reopens in Cypress Park after six months of displacement",
+          "url": "https://lapublicpress.org/2026/12/la-read-books-reopen-rent-gentrification-northeast/",
+          "source": "LA Public Press",
+          "ts": "Fri, 18 Dec 2026 00:30:00 +0000",
+          "section": ""
+        },
+        {
           "title": "The Plot to Destroy Cuba Must Be Stopped",
           "url": "https://www.currentaffairs.org/news/the-plot-to-destroy-cuba-must-be-stopped",
           "source": "blog",
@@ -371,6 +371,13 @@
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
+        {
+          "title": "Huntington Park council member accused of corruption faces wrath at her swearing-in",
+          "url": "https://www.latimes.com/california/story/2026-12-18/huntington-park-graciela-ortiz-sworn-in-pool-protest",
+          "source": "California",
+          "ts": "Sat, 19 Dec 2026 00:03:01 GMT",
+          "section": ""
+        },
         {
           "title": "Attempted removal of Fed Governor Lisa Cook: 18 Dec 2026",
           "url": "https://publictrusttracker.org/case/pwr-009-attempted-removal-of-fed-governor-lisa-cook/",
@@ -638,13 +645,6 @@
           "url": "https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks/",
           "source": "War on the Rocks",
           "ts": "Fri, 18 Dec 2026 20:15:51 +0000",
-          "section": ""
-        },
-        {
-          "title": "Uganda’s Military Detains Another Opposition Leader",
-          "url": "https://www.hrw.org/news/2026/12/18/ugandas-military-detains-another-opposition-leader",
-          "source": "Human Rights Watch News",
-          "ts": "Fri, 18 Dec 2026 15:09:08 -0500",
           "section": ""
         },
         {
@@ -1012,6 +1012,13 @@
           "url": "https://www.mintpressnews.com/iranian-ballistic-missiles-annihilate-us-drone-comms-centre-as-ansarallah-capture-taiz-positions/291353/",
           "source": "MintPress News",
           "ts": "Tue, 15 Dec 2026 20:26:18 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Always primed for the next catastrophe - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEZ6MzBEUm9CZ1BtSk9kRG9OTTZjNW9yQTdlckxsWEZyMGFuczlLVXB5b2RySWhMRG1VSXpEY3VVenhwOWVlWnVkWFRobGczRjU1VzlvMzAwYlZITXRnSzlMTzBGQ2NYV2J0T2lPWXMyNHc3QTVDSjZZU3RlZXBmdQ?oc=5",
+          "source": "via Google News",
+          "ts": "Tue, 15 Dec 2026 17:48:37 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
