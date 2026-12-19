@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:47:22.574883Z",
+  "generated_at": "2026-12-19T12:04:08.573859Z",
   "lead_date": "2026-12-19",
   "headline": {
     "title": "We Made It This Far. Let’s Celebrate.",
@@ -94,13 +94,6 @@
           "section": ""
         },
         {
-          "title": "SoCal police officer tracked his ex with Flock cameras for two years, prosecutors say",
-          "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
-          "source": "California",
-          "ts": "Sat, 19 Dec 2026 06:14:01 GMT",
-          "section": ""
-        },
-        {
           "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
           "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
           "source": "NYT > U.S. > Politics",
@@ -168,13 +161,6 @@
           "url": "https://www.hrw.org/news/2026/12/18/nigeria-prevent-election-violence-protect-rights",
           "source": "Human Rights Watch News",
           "ts": "Fri, 18 Dec 2026 14:35:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "Inglewood City Council is starting to splinter after years of lock-step votes",
-          "url": "https://thelalocal.org/government/inglewood-city-council-votes-agreement-james-butts-alex-padilla/",
-          "source": "LA Local",
-          "ts": "Fri, 18 Dec 2026 19:09:26 +0000",
           "section": ""
         },
         {
@@ -304,13 +290,6 @@
           "section": ""
         },
         {
-          "title": "Northeast LA’s Read Books reopens in Cypress Park after six months of displacement",
-          "url": "https://lapublicpress.org/2026/12/la-read-books-reopen-rent-gentrification-northeast/",
-          "source": "LA Public Press",
-          "ts": "Fri, 18 Dec 2026 00:30:00 +0000",
-          "section": ""
-        },
-        {
           "title": "The Plot to Destroy Cuba Must Be Stopped",
           "url": "https://www.currentaffairs.org/news/the-plot-to-destroy-cuba-must-be-stopped",
           "source": "blog",
@@ -419,10 +398,31 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Thomas Massie on the Trump ‘mafia’, the Epstein files and the future of the Republican party",
-          "url": "https://www.theguardian.com/us-news/2026/dec/19/thomas-massie-republicans-epstein",
+          "title": "A year after ICE killings in Minneapolis shocked the US, justice remains elusive",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/ice-raids-minneapolis-justice",
           "source": "US news | The Guardian",
-          "ts": "Sat, 19 Dec 2026 11:00:34 GMT",
+          "ts": "Sat, 19 Dec 2026 12:00:39 GMT",
+          "section": ""
+        },
+        {
+          "title": "‘Psychological torture’: the vulnerable, legal immigrants pulled into Trump’s chaotic third-country deportations",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/lgbtq-immigrant-third-country-deportations",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 19 Dec 2026 12:00:39 GMT",
+          "section": ""
+        },
+        {
+          "title": "I was once a celebrity makeup artist. Then I spent 224 days in New York City homeless shelters",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/makeup-artist-homelessness",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 19 Dec 2026 12:00:37 GMT",
+          "section": ""
+        },
+        {
+          "title": "The unanswered questions in Nolan Wells’s tragic death",
+          "url": "https://www.vox.com/podcasts/514559/nolan-wells-mississippi-death-media-coverage",
+          "source": "Vox",
+          "ts": "2026-12-19T07:00:00-05:00",
           "section": ""
         },
         {
@@ -454,24 +454,10 @@
           "section": ""
         },
         {
-          "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Sat, 19 Dec 2026 02:55:44 GMT",
-          "section": ""
-        },
-        {
           "title": "At Turning Point conference, leaders waffle between spiritual despair and defiance",
           "url": "https://religionnews.com/2026/12/18/at-turning-point-conference-leaders-waffle-between-spiritual-despair-and-defiance/",
           "source": "RNS",
           "ts": "Sat, 19 Dec 2026 00:57:48 +0000",
-          "section": ""
-        },
-        {
-          "title": "‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
-          "source": "US news | The Guardian",
-          "ts": "Sat, 19 Dec 2026 00:42:54 GMT",
           "section": ""
         },
         {
@@ -514,13 +500,6 @@
           "url": "https://religionnews.com/2026/12/18/one-of-germanys-christmas-markets-is-playing-ai-music-to-skirt-licensing-fees-this-year/",
           "source": "RNS",
           "ts": "Fri, 18 Dec 2026 17:41:23 +0000",
-          "section": ""
-        },
-        {
-          "title": "3 ways to make Christmas feel more authentic that will cost you literally zero dollars",
-          "url": "https://www.vox.com/advice/514284/christmas-non-religious-celebrations",
-          "source": "Vox",
-          "ts": "2026-12-18T10:50:00-05:00",
           "section": ""
         },
         {
@@ -931,6 +910,13 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "London, New York and other cities lead global action against the execution of Palestinian prisoners",
+          "url": "https://www.middleeastmonitor.com/20261219-london-new-york-and-other-cities-lead-global-action-against-the-execution-of-palestinian-prisoners/",
+          "source": "Middle East Monitor",
+          "ts": "Sat, 19 Dec 2026 12:03:42 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Weekly Rally for Peace: Redondo Beach - CODEPINK - Women for Peace",
           "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1JckVnYVRSXzdqMm5JN09Vcjk2dlU2elgybzFRdk90MzZRU19PMzRCZV9CRTh0eG13d0VCcjZISWNUNEFKWlE?oc=5",
           "source": "CODEPINK",
@@ -1012,13 +998,6 @@
           "url": "https://www.middleeastmonitor.com/20261216-iran-threatens-offensive-operations-if-us-continues-naval-blockade/",
           "source": "Middle East Monitor",
           "ts": "Wed, 16 Dec 2026 15:34:39 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Is the Iran war accelerating the end of the oil age?",
-          "url": "https://www.middleeastmonitor.com/20261216-is-the-iran-war-accelerating-the-end-of-the-oil-age/",
-          "source": "Middle East Monitor",
-          "ts": "Wed, 16 Dec 2026 15:31:24 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
