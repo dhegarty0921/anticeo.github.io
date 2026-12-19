@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:47:06.447561Z",
+  "generated_at": "2026-12-19T14:03:28.539696Z",
   "lead_date": "2026-12-19",
   "headline": {
     "title": "We Made It This Far. Let’s Celebrate.",
@@ -9,6 +9,13 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "8 LA rooftops where you can enjoy great views, delicious bites and tasty drinks",
+          "url": "https://thelalocal.org/art-and-culture/food/best-rooftop-bars-restaurants-los-angeles-county/",
+          "source": "LA Local",
+          "ts": "Sat, 19 Dec 2026 14:00:00 +0000",
+          "section": ""
+        },
         {
           "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
           "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
@@ -52,15 +59,15 @@
           "section": ""
         },
         {
-          "title": "Gangs, Wi-Fi jamming, GPS: A new breed of burglary ring targeting L.A.'s rich, police say",
-          "url": "https://www.latimes.com/california/story/2026-12-19/gangs-wi-fi-jamming-gps-new-breed-of-burglary-ring-targeting-l-a-s-rich-police-say",
+          "title": "A private lunch and covert eavesdropping: Inside the legal battle over the LAX people mover",
+          "url": "https://www.latimes.com/california/story/2026-12-19/private-lunch-covert-eavesdropping-inside-legal-battle-over-lax-people-mover",
           "source": "California",
           "ts": "Sat, 19 Dec 2026 11:00:00 GMT",
           "section": ""
         },
         {
-          "title": "A private lunch and covert eavesdropping: Inside the legal battle over the LAX people mover",
-          "url": "https://www.latimes.com/california/story/2026-12-19/private-lunch-covert-eavesdropping-inside-legal-battle-over-lax-people-mover",
+          "title": "Gangs, Wi-Fi jamming, GPS: A new breed of burglary ring targeting L.A.'s rich, police say",
+          "url": "https://www.latimes.com/california/story/2026-12-19/gangs-wi-fi-jamming-gps-new-breed-of-burglary-ring-targeting-l-a-s-rich-police-say",
           "source": "California",
           "ts": "Sat, 19 Dec 2026 11:00:00 GMT",
           "section": ""
@@ -136,13 +143,6 @@
           "section": ""
         },
         {
-          "title": "House Report Fingers CIA in JFK Coverup, by Kevin Barrett",
-          "url": "https://www.unz.com/kbarrett/house-report-fingers-cia-in-jfk-coverup/",
-          "source": "The Unz Review:",
-          "ts": "Sat, 19 Dec 2026 05:00:35 +0000",
-          "section": ""
-        },
-        {
           "title": "What to read and watch over the holiday break",
           "url": "https://lapublicpress.org/2026/12/la-read-watch-book-movie-holiday-list/",
           "source": "LA Public Press",
@@ -154,6 +154,27 @@
           "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Fri, 18 Dec 2026 23:54:54 GMT",
+          "section": ""
+        },
+        {
+          "title": "Special forces soldier convicted of wire fraud in betting on Maduro raid, acquitted on other charges",
+          "url": "https://www.washingtontimes.com/news/2026/dec/18/special-forces-soldier-convicted-wire-fraud-betting-maduro-raid/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 18 Dec 2026 18:14:56 -0500",
+          "section": ""
+        },
+        {
+          "title": "'Emily in Paris' star Lily Collins pulls out of D.C. event for show after Vance invitation",
+          "url": "https://www.washingtontimes.com/news/2026/dec/18/emily-paris-star-lily-collins-pulls-dc-event-show-vance-invitation/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 18 Dec 2026 17:18:42 -0500",
+          "section": ""
+        },
+        {
+          "title": "Trump plans to meet with North Korea's Kim Jong-un in coming year",
+          "url": "https://www.washingtontimes.com/news/2026/dec/18/trump-plans-meet-north-koreas-kim-jong-un-coming-year/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 18 Dec 2026 17:10:31 -0500",
           "section": ""
         },
         {
@@ -199,20 +220,6 @@
           "section": ""
         },
         {
-          "title": "House Watchdog Found Allegations Against Omar on Her Finances “Not Substantial”",
-          "url": "https://truthout.org/articles/house-watchdog-found-allegations-against-omar-on-her-finances-not-substantial/",
-          "source": "Truthout",
-          "ts": "Fri, 18 Dec 2026 19:30:14 +0000",
-          "section": ""
-        },
-        {
-          "title": "Inglewood City Council is starting to splinter after years of lock-step votes",
-          "url": "https://thelalocal.org/government/inglewood-city-council-votes-agreement-james-butts-alex-padilla/",
-          "source": "LA Local",
-          "ts": "Fri, 18 Dec 2026 19:09:26 +0000",
-          "section": ""
-        },
-        {
           "title": "MAGA’s Mask",
           "url": "https://inthesetimes.com/article/maga-mask-neofascism-trump-midterms-strasserism-blue-wave",
           "source": "In These Times",
@@ -238,13 +245,6 @@
           "url": "https://theappeal.org/tear-gas-fired-by-police-causes-long-term-reproductive-health-harms-victims-say/",
           "source": "The Appeal",
           "ts": "Fri, 18 Dec 2026 16:37:48 +0000",
-          "section": ""
-        },
-        {
-          "title": "In January, Medicaid Work Rules Will Pose Major Threat to Coverage",
-          "url": "https://www.truthdig.com/articles/in-january-medicaid-work-rules-will-pose-major-threat-to-coverage/?utm_source=rss&utm_medium=rss&utm_campaign=in-january-medicaid-work-rules-will-pose-major-threat-to-coverage",
-          "source": "Truthdig",
-          "ts": "Fri, 18 Dec 2026 16:23:36 +0000",
           "section": ""
         },
         {
@@ -287,20 +287,6 @@
           "url": "https://www.themarshallproject.org/2026/12/18/federal-prison-sexual-abuse-women-profiles",
           "source": "The Marshall Project",
           "ts": "Fri, 18 Dec 2026 05:00:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "What Does the University of Maryland Survey of American Jews Tell Us?, by Kevin MacDonald",
-          "url": "https://www.unz.com/article/what-does-the-university-of-maryland-survey-of-american-jews-tell-us/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 18 Dec 2026 05:10:45 +0000",
-          "section": ""
-        },
-        {
-          "title": "'White Guilt' (2026), by Anastasia Katz",
-          "url": "https://www.unz.com/article/white-guilt-2026/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 18 Dec 2026 05:00:54 +0000",
           "section": ""
         },
         {
@@ -564,6 +550,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 19 Dec 2026 13:41:45 +0000",
+          "section": ""
+        },
+        {
           "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
           "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -575,13 +568,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 19 Dec 2026 13:29:43 +0000",
-          "section": ""
-        },
-        {
-          "title": "France deploys police nationwide ahead of cost-of-living protests",
-          "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 19 Dec 2026 13:26:57 +0000",
           "section": ""
         },
         {
@@ -793,13 +779,6 @@
           "source": "via Google News",
           "ts": "Tue, 15 Dec 2026 18:54:22 GMT",
           "section": ""
-        },
-        {
-          "title": "NEW: 25 Years of the War on Terror–Precedents and Legacies",
-          "url": "https://www.merip.org/2026/12/new-25-years-of-the-war-on-terror-precedents-and-legacies/",
-          "source": "Middle East Research and Information Project",
-          "ts": "Tue, 15 Dec 2026 13:55:35 GMT",
-          "section": ""
         }
       ]
     },
@@ -973,6 +952,13 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "Genocide gets a liberal mask",
+          "url": "https://electronicintifada.net/blogs/maureen-clare-murphy/genocide-gets-liberal-mask",
+          "source": "The Electronic Intifada",
+          "ts": "Fri, 18 Dec 2026 22:00:35 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "What I saw at Fort Hood shooter Nidal Hasan’s hidden trial",
           "url": "https://thegrayzone.com/2026/12/18/fort-hood-shooter-nidal-hasans-hidden-trial/",
           "source": "The Grayzone",
@@ -994,10 +980,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Opinion | The dangers of comparing Gaza to a Nazi concentration camp - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUWZiRXluak5vbzV0VWtabXZ3OEZ0QXMwZnh3a05YZFVVYXB6MUJHZmZwem5SZ2J1MGFsR1NDclEzY3JPRzdJRzZmTGhERGRGZXZ1M1gtNk5OcXRHWV9XY2pTcFBsYS1EWC1zU3NjVVhaUnVsWVNRc1VDejFWNnM0TDhEcFVicEkzbXo1SlVXbW9BVi1PXzFMYzdCSkp1cDJVdUtyT3hmcUNtLXJaSXFPdWJNemlFYnFrek1IVl9HeGpqcEZPUFFwemN6QTRZdVkyUXl4Nm5YczBXdXM1TXFGNDU4VkZ6U3NrMWFsV3RJa21KQWlXdThVLUxn?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Thu, 17 Dec 2026 21:09:00 GMT",
+          "title": "Gaza orphan born with shrapnel wounds in his back",
+          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/gaza-orphan-born-shrapnel-wounds-his-back",
+          "source": "The Electronic Intifada",
+          "ts": "Fri, 18 Dec 2026 15:50:17 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -1008,31 +994,10 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
-          "title": "Why the “Dancing Israelis” story won’t go away - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb19OQ3ZsNU1hWWxDV2dfaVkxd3BfM1BudGhqWGhYOEhXSmluMEtVcmFKZC13QXE1UXFFRDUtNjlESlBEVWJiNFdPdnBsb05QV1RSdDZQOVJSdFNSUVVXckU3Sjk4bDhVRDRGOG9IZWN5SV9pWkEtdWU4X0EtZFNkSkRQMjZkd2MyOEVxVw?oc=5",
-          "source": "via Google News",
-          "ts": "Thu, 17 Dec 2026 17:48:26 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "British billionaire Gary Lubner is suing The Electronic Intifada - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFVPX3p0SUpwVWtVQWZsdWpnM19EQS1SblZ5WlJiblhGSndnU1k2c0JtUFBuUHZVckZMaVJpNTBBOUlFQW91M3RBR0JxbDQwRnpxTFA1dmhFMUJkOUs3SGU1aFo3aXpidGZ2dnl2VEZibzExTWNPaEtZUDZyN1lDb0tzX0U2cDJkd2JSTEdjNU9hb25YWGp3MVBGZ3BhbEJ3Vmdidw?oc=5",
-          "source": "via Google News",
-          "ts": "Thu, 17 Dec 2026 16:02:03 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Opinion | Yair Lapid mourns dead children. But it's a trap - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdnFVTDl2TXI3bHVzcFJlZExMT3FJcEJlUG1zcjRmNnhwamhMeDgxWnhvUVdBQ1ZwZmNkVE9NYUszQTl5dlpiZXRxVS1QNmZLX3otd2hWbXFKRzhMS21ma09pUzJmN1pzTmczVWg5dldnaGJLc2N5dk5oZXJwZWRSdjNwR3NkTlc5VmhIWWg4MGU0blZXdk93NEdHZm5Tbzk1QjlrZ054bmFDcnd1MW1qTlE4eWl4NC1sLUxRT29PLWVQeWdtVnJZSUtDNlpaY254YWxNNjVuYTlZdnZMVmw4dnM5YmJTM3F6YXVnTTRQeGVxQ1RHakFWa0M2T2RmVzhRQ2pZMTVTT21SdHZaYV9Z?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Wed, 16 Dec 2026 23:05:00 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "UK rejected Hamas appeal without reading it, court hears - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNjUxVUtXSHNxd21kZVF5dWNwZ2FvejdEX2dSVlFqZ0UwdjJFV1VNQlA2YTZNSU1JOUJocFpyRE1Ca090ZV9KSERDdlFkMlNQekx6YUZBcWI4dHIwNU9EdkJlV0tYeEdPbkZZd2xETHZtV09veTZwTHlFckZpQXFKal9qN3NmakVGUUJtazVyWk42U2h0NFlhUGc1c2I0clVLV04wZGFyV09lOEU?oc=5",
-          "source": "via Google News",
-          "ts": "Wed, 16 Dec 2026 20:16:38 GMT",
+          "title": "Why the “Dancing Israelis” story won’t go away",
+          "url": "https://electronicintifada.net/content/why-dancing-israelis-story-wont-go-away/51813",
+          "source": "The Electronic Intifada",
+          "ts": "Thu, 17 Dec 2026 16:12:49 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -1111,10 +1076,24 @@
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         },
         {
+          "title": "Meet the Chicago Artisans Folding Cultural Traditions Into Their Work",
+          "url": "https://borderlessmag.org/2026/12/17/meet-the-chicago-artisans-folding-cultural-traditions-into-their-work/",
+          "source": "Borderless Magazine NFP",
+          "ts": "Thu, 17 Dec 2026 16:00:40 +0000",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
           "title": "Federal Court Blocks Trump Rule that Would Fast-Track Deportations",
           "url": "https://www.americanimmigrationcouncil.org/press-release/federal-court-blocks-trump-rule-that-would-fast-track-deportations/",
           "source": "American Immigration Council",
           "ts": "Thu, 17 Dec 2026 01:11:07 +0000",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "New ICE Facility Opens in Louisiana to Detain Families and Children - National Immigration Project",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1Q0RzJ3ZWlTZy03NTNUMHhrR09YX0R0Z0lIUmVnWjJVbDNXWWFOU21meV85aFFwQmU2SjhmZ2xuZmxrcDc3N2xrU1NXR2VFVlBLN0RVV055WFFNd0M1RC1fRTFYZDZ4d2xnTjB4QndMNmk2T2hMdGdiS0VtSVVheDFCdDVVT3pJU2VLM1V6VlRLQkhlYTVjMzBuMDU3WHRwNUE?oc=5",
+          "source": "National Immigration Project",
+          "ts": "Wed, 16 Dec 2026 21:28:18 GMT",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         },
         {
@@ -1123,6 +1102,20 @@
           "source": "Ben Cohen (Ben & Jerry's)",
           "ts": "Wed, 16 Dec 2026 03:16:53 GMT",
           "section": ""
+        },
+        {
+          "title": "Practice Alert: Attorney General Decision in Matter of F-B-, 30 I&N Dec. 324 (A.G. 2026), Overrules Cruz-Valdez and Coronado Acevedo - National Immigration Project",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeS1xdVFNejlKOXk2LXVrOG5ac05qaGVPUmxJZk1raW5zUzRTWFpqTGNqSnRGVUh4aENiUUxzcVljbzZfbzJMelgzd05QX1R1TFBLQ0dQcENZVVFMVncyMXA0N1ZjZm54dW5leE1MT2VXUW9jazFjVTJ2NnJMRXl2WUl4R19SRmhaUE9DbXAwbXBvdVpEMHBrWXRHLTJHcll4VWdMU3I1X0taTE5xZXE1SEVDdkU?oc=5",
+          "source": "National Immigration Project",
+          "ts": "Tue, 15 Dec 2026 17:48:20 GMT",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
+        },
+        {
+          "title": "Borderless Magazine’s Top Visuals of 2026",
+          "url": "https://borderlessmag.org/2026/12/15/borderless-magazines-top-visuals-of-2026/",
+          "source": "Borderless Magazine NFP",
+          "ts": "Tue, 15 Dec 2026 17:47:06 +0000",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"
         }
       ]
     }
