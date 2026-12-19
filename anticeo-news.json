@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:32:24.057444Z",
+  "generated_at": "2026-12-19T11:47:22.574883Z",
   "lead_date": "2026-12-19",
   "headline": {
     "title": "We Made It This Far. Let’s Celebrate.",
@@ -105,6 +105,13 @@
           "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sat, 19 Dec 2026 05:26:16 +0000",
+          "section": ""
+        },
+        {
+          "title": "House Report Fingers CIA in JFK Coverup, by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/house-report-fingers-cia-in-jfk-coverup/",
+          "source": "The Unz Review:",
+          "ts": "Sat, 19 Dec 2026 05:00:35 +0000",
           "section": ""
         },
         {
@@ -543,6 +550,13 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Why is the world fighting over AI chips?",
+          "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 19 Dec 2026 11:30:48 +0000",
+          "section": ""
+        },
+        {
           "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -554,13 +568,6 @@
           "url": "https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 19 Dec 2026 11:17:13 +0000",
-          "section": ""
-        },
-        {
-          "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 19 Dec 2026 11:08:04 +0000",
           "section": ""
         },
         {
@@ -715,13 +722,6 @@
           "url": "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/",
           "source": "War on the Rocks",
           "ts": "Fri, 18 Dec 2026 08:30:12 +0000",
-          "section": ""
-        },
-        {
-          "title": "US Helps Saudis Resume Atrocities In Yemen, and Other Notes, by Caitlin Johnstone",
-          "url": "https://www.unz.com/cjohnstone/us-helps-saudis-resume-atrocities-in-yemen-and-other-notes/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 18 Dec 2026 05:00:41 +0000",
           "section": ""
         },
         {
@@ -980,10 +980,24 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "British billionaire Gary Lubner is suing The Electronic Intifada - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFVPX3p0SUpwVWtVQWZsdWpnM19EQS1SblZ5WlJiblhGSndnU1k2c0JtUFBuUHZVckZMaVJpNTBBOUlFQW91M3RBR0JxbDQwRnpxTFA1dmhFMUJkOUs3SGU1aFo3aXpidGZ2dnl2VEZibzExTWNPaEtZUDZyN1lDb0tzX0U2cDJkd2JSTEdjNU9hb25YWGp3MVBGZ3BhbEJ3Vmdidw?oc=5",
+          "source": "via Google News",
+          "ts": "Thu, 17 Dec 2026 16:02:03 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Opinion | Yair Lapid mourns dead children. But it's a trap - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdnFVTDl2TXI3bHVzcFJlZExMT3FJcEJlUG1zcjRmNnhwamhMeDgxWnhvUVdBQ1ZwZmNkVE9NYUszQTl5dlpiZXRxVS1QNmZLX3otd2hWbXFKRzhMS21ma09pUzJmN1pzTmczVWg5dldnaGJLc2N5dk5oZXJwZWRSdjNwR3NkTlc5VmhIWWg4MGU0blZXdk93NEdHZm5Tbzk1QjlrZ054bmFDcnd1MW1qTlE4eWl4NC1sLUxRT29PLWVQeWdtVnJZSUtDNlpaY254YWxNNjVuYTlZdnZMVmw4dnM5YmJTM3F6YXVnTTRQeGVxQ1RHakFWa0M2T2RmVzhRQ2pZMTVTT21SdHZaYV9Z?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Wed, 16 Dec 2026 23:05:00 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "UK rejected Hamas appeal without reading it, court hears - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNjUxVUtXSHNxd21kZVF5dWNwZ2FvejdEX2dSVlFqZ0UwdjJFV1VNQlA2YTZNSU1JOUJocFpyRE1Ca090ZV9KSERDdlFkMlNQekx6YUZBcWI4dHIwNU9EdkJlV0tYeEdPbkZZd2xETHZtV09veTZwTHlFckZpQXFKal9qN3NmakVGUUJtazVyWk42U2h0NFlhUGc1c2I0clVLV04wZGFyV09lOEU?oc=5",
+          "source": "via Google News",
+          "ts": "Wed, 16 Dec 2026 20:16:38 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
@@ -1012,6 +1026,13 @@
           "url": "https://www.mintpressnews.com/iranian-ballistic-missiles-annihilate-us-drone-comms-centre-as-ansarallah-capture-taiz-positions/291353/",
           "source": "MintPress News",
           "ts": "Tue, 15 Dec 2026 20:26:18 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
+          "title": "Always primed for the next catastrophe - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEZ6MzBEUm9CZ1BtSk9kRG9OTTZjNW9yQTdlckxsWEZyMGFuczlLVXB5b2RySWhMRG1VSXpEY3VVenhwOWVlWnVkWFRobGczRjU1VzlvMzAwYlZITXRnSzlMTzBGQ2NYV2J0T2lPWXMyNHc3QTVDSjZZU3RlZXBmdQ?oc=5",
+          "source": "via Google News",
+          "ts": "Tue, 15 Dec 2026 17:48:37 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
