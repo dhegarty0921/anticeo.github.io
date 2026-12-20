@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:32:37.931358Z",
+  "generated_at": "2026-12-20T17:47:41.324261Z",
   "lead_date": "2026-12-20",
   "headline": {
     "title": "Thanos, Ultron And 30 More Marvel Villains: What Happened To Them?",
@@ -325,13 +325,6 @@
           "section": ""
         },
         {
-          "title": "Somali Media Reports US Special Operations Raid in Northeastern Somalia",
-          "url": "https://news.antiwar.com/2026/12/17/somalia-media-reports-us-special-operations-raid-in-northeastern-somalia/?utm_source=rss&utm_medium=rss&utm_campaign=somalia-media-reports-us-special-operations-raid-in-northeastern-somalia",
-          "source": "News From Antiwar.com",
-          "ts": "Thu, 17 Dec 2026 22:18:27 +0000",
-          "section": ""
-        },
-        {
           "title": "‘Smuggling Happens’: Lutnick Throws Up Hands as Senators Grill Him on Nvidia Fiasco",
           "url": "https://www.rollingstone.com/politics/politics-news/howard-lutnick-senate-hearing-nvidia-scandal-1235678462/",
           "source": "Politics News",
@@ -405,6 +398,13 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
+          "source": "US news | The Guardian",
+          "ts": "Sun, 20 Dec 2026 17:23:26 GMT",
+          "section": ""
+        },
+        {
           "title": "Shadows",
           "url": "https://www.theatlantic.com/books/2026/12/poem-ellen-bass-shadows/689820/?utm_source=feed",
           "source": "The Atlantic",
@@ -437,13 +437,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
           "source": "US news | The Guardian",
           "ts": "Sun, 20 Dec 2026 15:33:41 GMT",
-          "section": ""
-        },
-        {
-          "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-          "source": "US news | The Guardian",
-          "ts": "Sun, 20 Dec 2026 14:09:17 GMT",
           "section": ""
         },
         {
@@ -535,6 +528,13 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Israeli Forces Kill 17 Palestinians in Gaza Over Three Days",
+          "url": "https://news.antiwar.com/2026/12/20/israeli-forces-kill-17-palestinians-in-gaza-over-three-days/?utm_source=rss&utm_medium=rss&utm_campaign=israeli-forces-kill-17-palestinians-in-gaza-over-three-days",
+          "source": "News From Antiwar.com",
+          "ts": "Sun, 20 Dec 2026 17:43:58 +0000",
+          "section": ""
+        },
         {
           "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
           "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
