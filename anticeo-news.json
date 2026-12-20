@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:18:23.232514Z",
+  "generated_at": "2026-12-20T13:33:04.834944Z",
   "lead_date": "2026-12-20",
   "headline": {
     "title": "Thanos, Ultron And 30 More Marvel Villains: What Happened To Them?",
@@ -192,13 +192,6 @@
           "section": ""
         },
         {
-          "title": "What to read and watch over the holiday break",
-          "url": "https://lapublicpress.org/2026/12/la-read-watch-book-movie-holiday-list/",
-          "source": "LA Public Press",
-          "ts": "Sat, 19 Dec 2026 00:11:46 +0000",
-          "section": ""
-        },
-        {
           "title": "How LA is turning El Niño into a water resource — and more UCLA media",
           "url": "https://newsroom.ucla.edu/in-the-news/la-turning-el-nino-into-water-resource-more-ucla-media",
           "source": "UCLA",
@@ -269,13 +262,6 @@
           "section": ""
         },
         {
-          "title": "LA weather forecast: El Niño, king tides, and flooding",
-          "url": "https://lapublicpress.org/2026/12/la-weather-forecast-el-nino-king-tides-and-flooding/",
-          "source": "LA Public Press",
-          "ts": "Fri, 18 Dec 2026 16:00:00 +0000",
-          "section": ""
-        },
-        {
           "title": "Rest in Power Ken Paff, a Giant of the Union Reform Movement",
           "url": "https://inthesetimes.com/article/ken-paff-labor-union-teamsters",
           "source": "In These Times",
@@ -287,6 +273,13 @@
           "url": "https://www.themarshallproject.org/2026/12/18/metro-surge-minnesota-citizens-immigration",
           "source": "The Marshall Project",
           "ts": "Fri, 18 Dec 2026 07:00:00 -0500",
+          "section": ""
+        },
+        {
+          "title": "‘Why Won’t Anyone Do Anything?’ For These Women in Prison, Rape Came With Their Sentence",
+          "url": "https://www.themarshallproject.org/2026/12/18/federal-prison-sexual-abuse-women-profiles",
+          "source": "The Marshall Project",
+          "ts": "Fri, 18 Dec 2026 05:00:00 -0500",
           "section": ""
         },
         {
@@ -308,6 +301,13 @@
           "url": "https://www.currentaffairs.org/news/the-plot-to-destroy-cuba-must-be-stopped",
           "source": "blog",
           "ts": "Thu, 17 Dec 2026 23:08:32 GMT",
+          "section": ""
+        },
+        {
+          "title": "UCLA co-leads research behind Mayor Raman’s day-one tree directive",
+          "url": "https://newsroom.ucla.edu/releases/nithya-raman-tree-planting-directive-shadela",
+          "source": "UCLA",
+          "ts": "Thu, 17 Dec 2026 22:47:00 GMT",
           "section": ""
         },
         {
@@ -412,10 +412,31 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "How did a doctor banned from practicing medicine in Canada get board certified in Florida?",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+          "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
           "source": "US news | The Guardian",
-          "ts": "Sun, 20 Dec 2026 13:00:06 GMT",
+          "ts": "Sun, 20 Dec 2026 13:10:23 GMT",
+          "section": ""
+        },
+        {
+          "title": "Researchers say ban on lesser-known psychedelics could hamper rollout of new medical treatments",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/dea-psychedelics-schedule-i-medical-research",
+          "source": "US news | The Guardian",
+          "ts": "Sun, 20 Dec 2026 13:00:08 GMT",
+          "section": ""
+        },
+        {
+          "title": "Mamdani helped Jacky Jia Cai Liang’s family get emergency visas. For others, it’s not so simple",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/us-emergency-visas-families",
+          "source": "US news | The Guardian",
+          "ts": "Sun, 20 Dec 2026 13:00:08 GMT",
+          "section": ""
+        },
+        {
+          "title": "Six Unconventional December Traditions",
+          "url": "https://www.theatlantic.com/newsletters/2026/12/six-unconventional-december-traditions-holiday-season/689879/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-20T08:00:00-05:00",
           "section": ""
         },
         {
@@ -426,17 +447,10 @@
           "section": ""
         },
         {
-          "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
-          "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
-          "source": "US news | The Guardian",
-          "ts": "Sun, 20 Dec 2026 12:00:11 GMT",
-          "section": ""
-        },
-        {
-          "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
-          "source": "US news | The Guardian",
-          "ts": "Sun, 20 Dec 2026 12:00:10 GMT",
+          "title": "Water’s Greatest Pitchman",
+          "url": "https://www.theatlantic.com/science/2026/12/cloud-seeding-utah-rainmaker/689803/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-20T08:00:00-05:00",
           "section": ""
         },
         {
@@ -486,20 +500,6 @@
           "url": "https://religionnews.com/2026/12/19/stop-anti-muslim-hate-a-rallying-cry-with-haris-tarin-of-the-muslim-public-affairs-council/",
           "source": "RNS",
           "ts": "Sat, 19 Dec 2026 23:08:29 +0000",
-          "section": ""
-        },
-        {
-          "title": "The Dangers of the Anti-Aging Obsession",
-          "url": "https://www.theatlantic.com/newsletters/2026/12/anti-aging-obsession-america/689881/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-19T12:43:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "The Republicans Breaking From Trump",
-          "url": "https://www.theatlantic.com/national/2026/12/republicans-breaking-with-trump-washington-week/689880/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-19T11:58:48-05:00",
           "section": ""
         },
         {
