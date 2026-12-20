@@ -226,10 +226,15 @@ def build_feed(news):
                 continue
             items.append((section.get("title") or "News", item))
 
-    items.sort(
+    # Curated direct pages are permanent and must not be pushed out of the
+    # RSS feed by the 50-story news cap.
+    direct_items = [pair for pair in items if pair[1].get("direct")]
+    news_items = [pair for pair in items if not pair[1].get("direct")]
+    news_items.sort(
         key=lambda pair: (parse_date(pair[1].get("ts")) or datetime.datetime.min.replace(tzinfo=datetime.timezone.utc)).timestamp(),
         reverse=True,
     )
+    items = direct_items + news_items[:50]
 
     atom_namespace = "http://www.w3.org/2005/Atom"
     ET.register_namespace("atom", atom_namespace)
@@ -247,7 +252,7 @@ def build_feed(news):
         "type": "application/rss+xml",
     })
 
-    for section_title, item in items[:50]:
+    for section_title, item in items:
         entry = ET.SubElement(channel, "item")
         ET.SubElement(entry, "title").text = clean_text(item.get("title"))
         ET.SubElement(entry, "link").text = valid_http_url(item.get("url"))
@@ -262,7 +267,7 @@ def build_feed(news):
     tree = ET.ElementTree(rss)
     ET.indent(tree, space="  ")
     tree.write(FEED_PATH, encoding="utf-8", xml_declaration=True)
-    return min(len(items), 50)
+    return len(items)
 
 
 def build_sitemap(news):
