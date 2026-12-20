@@ -5,7 +5,7 @@
     <link>https://anticeo.com/</link>
     <description>A continuously updated index of accountability journalism, politics, culture, and power, linking directly to original reporting.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:18:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:32:33 GMT</lastBuildDate>
     <generator>ANTICEO</generator>
     <atom:link href="https://anticeo.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -22,6 +22,14 @@
       <guid isPermaLink="true">https://jmail.world/jshred</guid>
       <category>JSHRED</category>
       <description>Via JShred. Read the original story from the publisher.</description>
+    </item>
+    <item>
+      <title>Loneliness can hit hard around the holidays, especially for LA’s older adults</title>
+      <link>https://thelalocal.org/art-and-culture/food/community/older-adults-holiday-loneliness/</link>
+      <guid isPermaLink="true">https://thelalocal.org/art-and-culture/food/community/older-adults-holiday-loneliness/</guid>
+      <pubDate>Sun, 20 Dec 2026 23:30:00 GMT</pubDate>
+      <category>CHUDS VS SHITLIBS</category>
+      <description>Via LA Local. Read the original story from the publisher.</description>
     </item>
     <item>
       <title>JD Vance Heckled at Turning Point Conference</title>
@@ -414,14 +422,6 @@
       <pubDate>Sun, 20 Dec 2026 14:45:27 GMT</pubDate>
       <category>MILITARY INDUSTRIAL COMPLEX</category>
       <description>Via Moon of Alabama. Read the original story from the publisher.</description>
-    </item>
-    <item>
-      <title>Los Angeles bars and restaurants are struggling. DTLA's Bar Jackalope hopes to buck that trend</title>
-      <link>https://www.latimes.com/california/newsletter/2026-12-20/downtown-las-bar-jackalope-hopes-to-find-success-amid-closures</link>
-      <guid isPermaLink="true">https://www.latimes.com/california/newsletter/2026-12-20/downtown-las-bar-jackalope-hopes-to-find-success-amid-closures</guid>
-      <pubDate>Sun, 20 Dec 2026 14:30:00 GMT</pubDate>
-      <category>CHUDS VS SHITLIBS</category>
-      <description>Via California. Read the original story from the publisher.</description>
     </item>
   </channel>
 </rss>
