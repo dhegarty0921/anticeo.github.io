@@ -94,10 +94,15 @@ feeds:
   - https://publictrusttracker.org/feed.xml # Public Trust Tracker — corruption/ethics case developments (Atom; pinned)
   - https://news.google.com/rss/search?q=site:cdc.gov%20overdose%20deaths&hl=en-US&gl=US&ceid=US:en # CDC overdose/fentanyl data reports (Google News mirror; pinned)
 
-# Direct-link resources without RSS feeds. These remain undated and are not
-# labeled as new stories by the site renderer.
+# Direct-link pages without RSS feeds. Optional publication dates are
+# preserved; undated resources are not labeled as new stories.
 pages:
   - url: https://jmail.world/jshred
     title: "JShred | The shredded papers of Little St. James"
     source: JShred
     section: JSHRED
+  - url: https://www.laprogressive.com/racism/open-white-supremacy-in-ukraine
+    title: "Open White Supremacy in Ukraine"
+    source: LA Progressive
+    section: MILITARY INDUSTRIAL COMPLEX
+    published: 2023-01-09

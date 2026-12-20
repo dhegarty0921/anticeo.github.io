@@ -80,8 +80,8 @@ SOURCE_LABEL = {
     "https://publictrusttracker.org/feed.xml": "Public Trust Tracker",
 }
 
-# Direct-link resources without RSS feeds. An empty timestamp keeps these
-# permanent links from being presented as newly published stories.
+# Direct-link pages without RSS feeds. Empty timestamps keep permanent
+# resources undated; supplied publication dates are preserved.
 for page in src.get("pages", []):
     url = str(page.get("url") or "").strip()
     title = str(page.get("title") or "").strip()
@@ -91,7 +91,7 @@ for page in src.get("pages", []):
         "title": title,
         "url": url,
         "source": str(page.get("source") or "").strip(),
-        "ts": "",
+        "ts": str(page.get("published") or "").strip(),
         "section": str(page.get("section") or "").strip(),
         "direct": True,
     }])

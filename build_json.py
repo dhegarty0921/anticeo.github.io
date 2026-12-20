@@ -211,7 +211,7 @@ if NDJSON.exists():
             "title": rec.get("title") or "",
             "url": u,
             "source": rec.get("source") or h or "",
-            "ts": "" if rec.get("direct") else (rec.get("ts") or _nowz()),
+            "ts": (rec.get("ts") or "") if rec.get("direct") else (rec.get("ts") or _nowz()),
             "section": rec.get("section") or "",
             "direct": bool(rec.get("direct")),
         })
@@ -219,11 +219,12 @@ if NDJSON.exists():
 # ---------- Dedupe, classify, cap ----------
 items = dedupe_by_url(items)
 
-# Drop items past their shelf life: feeds re-list the same top stories for
-# days, which made the page look frozen. Unparseable ts -> keep (treat as new).
+# Drop news past its shelf life: feeds re-list the same top stories for days,
+# which made the page look frozen. Direct pages are permanent curated links;
+# unparseable timestamps are also kept.
 cutoff = _now() - datetime.timedelta(days=max_age_days)
 items = [it for it in items
-         if (t := parse_ts(it.get("ts"))) is None or t >= cutoff]
+         if it.get("direct") or (t := parse_ts(it.get("ts"))) is None or t >= cutoff]
 
 def _ts_key(it):
     if it.get("direct"):
