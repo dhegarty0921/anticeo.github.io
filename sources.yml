@@ -93,3 +93,11 @@ feeds:
   - https://www.justsecurity.org/feed/ # Just Security (unpinned: natsec stories keep their sections, corruption pieces route here by keyword)
   - https://publictrusttracker.org/feed.xml # Public Trust Tracker — corruption/ethics case developments (Atom; pinned)
   - https://news.google.com/rss/search?q=site:cdc.gov%20overdose%20deaths&hl=en-US&gl=US&ceid=US:en # CDC overdose/fentanyl data reports (Google News mirror; pinned)
+
+# Direct-link resources without RSS feeds. These remain undated and are not
+# labeled as new stories by the site renderer.
+pages:
+  - url: https://jmail.world/jshred
+    title: "JShred | The shredded papers of Little St. James"
+    source: JShred
+    section: JSHRED

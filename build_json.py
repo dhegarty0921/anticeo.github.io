@@ -102,6 +102,9 @@ def cap_per_domain_global(sections, max_per: int):
 # so its specific keywords beat the generic "israel"/"iran" hits in MILITARY
 # INDUSTRIAL COMPLEX, but it still RENDERS at the bottom of the page.
 RULES = [
+    {"title":"JSHRED",
+     "domains":[],
+     "any":["jshred","shredded papers","little st. james"]},
     {"title":"YOU LIVE IN A SHITHOLE COUNTRY",
      "domains":[],
      "any":[
@@ -175,7 +178,7 @@ RULES = [
 ]
 ORDER = ["CHUDS VS SHITLIBS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MILITARY INDUSTRIAL COMPLEX",
          "PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE FALSE FLAG LIES",
-         "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION"]
+         "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION","JSHRED"]
 
 def classify(title: str, url: str) -> str:
     t = (title or "").lower()
@@ -208,8 +211,9 @@ if NDJSON.exists():
             "title": rec.get("title") or "",
             "url": u,
             "source": rec.get("source") or h or "",
-            "ts": rec.get("ts") or _nowz(),
+            "ts": "" if rec.get("direct") else (rec.get("ts") or _nowz()),
             "section": rec.get("section") or "",
+            "direct": bool(rec.get("direct")),
         })
 
 # ---------- Dedupe, classify, cap ----------
@@ -222,6 +226,8 @@ items = [it for it in items
          if (t := parse_ts(it.get("ts"))) is None or t >= cutoff]
 
 def _ts_key(it):
+    if it.get("direct"):
+        return 0  # permanent resources never become the daily lead
     t = parse_ts(it.get("ts"))
     return t.timestamp() if t else _now().timestamp() + 86400  # unparseable last
 

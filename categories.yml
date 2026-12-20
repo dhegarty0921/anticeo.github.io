@@ -143,3 +143,9 @@ categories:
       - tom homan
       - greg bovino
       - masked agents
+  - key: JSHRED
+    max_items: 10
+    any:
+      - jshred
+      - shredded papers
+      - little st. james

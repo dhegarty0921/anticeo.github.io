@@ -80,6 +80,22 @@ SOURCE_LABEL = {
     "https://publictrusttracker.org/feed.xml": "Public Trust Tracker",
 }
 
+# Direct-link resources without RSS feeds. An empty timestamp keeps these
+# permanent links from being presented as newly published stories.
+for page in src.get("pages", []):
+    url = str(page.get("url") or "").strip()
+    title = str(page.get("title") or "").strip()
+    if not url or not title:
+        continue
+    per_feed.append([{
+        "title": title,
+        "url": url,
+        "source": str(page.get("source") or "").strip(),
+        "ts": "",
+        "section": str(page.get("section") or "").strip(),
+        "direct": True,
+    }])
+
 for url in src.get("feeds", []):
     # A single feed dropping the connection mid-body (chunked IncompleteRead)
     # used to kill the whole run — log it and keep crawling the rest.
