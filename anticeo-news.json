@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:03:26.786113Z",
+  "generated_at": "2026-12-20T16:23:33.600418Z",
   "lead_date": "2026-12-20",
   "headline": {
     "title": "Thanos, Ultron And 30 More Marvel Villains: What Happened To Them?",
@@ -9,6 +9,13 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Briefings against King over Lords plan must stop, says No 10",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sun, 20 Dec 2026 16:20:24 GMT",
+          "section": ""
+        },
         {
           "title": "Sarah Huckabee Sanders Says MAGA Isn't Dead",
           "url": "https://www.realclearpolitics.com/republican-party/links/sarah-huckabee-sanders-says-maga-isnt-dead-2026-12-20",
@@ -98,13 +105,6 @@
           "url": "https://www.motherjones.com/politics/2026/12/happiness-wellbeing-wealth-income-economic-growth-gdp-research-environment-climate/",
           "source": "Mother Jones",
           "ts": "Sun, 20 Dec 2026 13:00:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "Briefings against King over Lords plan must stop, says No 10",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Sun, 20 Dec 2026 11:56:22 GMT",
           "section": ""
         },
         {
@@ -412,6 +412,20 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "The Dangerous Game of Debt Jenga",
+          "url": "https://www.theatlantic.com/ideas/2026/12/us-national-debt-deficit/689871/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-20T11:15:19-05:00",
+          "section": ""
+        },
+        {
+          "title": "Trump says US report on election fraud and foreign interference submitted",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+          "source": "US news | The Guardian",
+          "ts": "Sun, 20 Dec 2026 16:10:12 GMT",
+          "section": ""
+        },
+        {
           "title": "A Deadly Attack in Serbia Fits a Pattern",
           "url": "https://www.theatlantic.com/international/2026/12/serbia-attack-russian-sabotage/689882/?utm_source=feed",
           "source": "The Atlantic",
@@ -433,13 +447,6 @@
           "section": ""
         },
         {
-          "title": "The man who brought down El Chapo: ‘We’re never going to arrest our way out of the drug problem’",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/el-chapo-us-drug-war-eric-balliet",
-          "source": "US news | The Guardian",
-          "ts": "Sun, 20 Dec 2026 14:00:09 GMT",
-          "section": ""
-        },
-        {
           "title": "What Next for American Conservatism?",
           "url": "https://www.theatlantic.com/podcasts/2026/12/what-next-conservatism/689799/?utm_source=feed",
           "source": "The Atlantic",
@@ -450,13 +457,6 @@
           "title": "Should some topics be off-limits to keep a relationship happy?",
           "url": "https://www.vox.com/advice/514954/how-to-argue-better-politics-marriage-relationships",
           "source": "Vox",
-          "ts": "2026-12-20T08:00:00-05:00",
-          "section": ""
-        },
-        {
-          "title": "Six Unconventional December Traditions",
-          "url": "https://www.theatlantic.com/newsletters/2026/12/six-unconventional-december-traditions-holiday-season/689879/?utm_source=feed",
-          "source": "The Atlantic",
           "ts": "2026-12-20T08:00:00-05:00",
           "section": ""
         },
@@ -543,10 +543,24 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "US Senate scraps Trump’s Colombia ambassador pick, stalls Saudi nomination",
-          "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss",
+          "title": "Fourth infant dies from severe cold in Gaza",
+          "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 20 Dec 2026 15:40:39 +0000",
+          "ts": "Sun, 20 Dec 2026 16:02:09 +0000",
+          "section": ""
+        },
+        {
+          "title": "Hidden In Plain Sight | True Crime Reports",
+          "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 20 Dec 2026 15:58:26 +0000",
+          "section": ""
+        },
+        {
+          "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 20 Dec 2026 15:57:23 +0000",
           "section": ""
         },
         {
@@ -554,20 +568,6 @@
           "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-20T15:40:00Z",
-          "section": ""
-        },
-        {
-          "title": "England beat South Africa by 218 runs in first Test to take 1-0 series lead",
-          "url": "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 20 Dec 2026 15:38:12 +0000",
-          "section": ""
-        },
-        {
-          "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-          "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 20 Dec 2026 15:29:28 +0000",
           "section": ""
         },
         {
@@ -772,6 +772,13 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "Congress Forces Release of Secret FISA Court Opinion on Domestic Spying Abuses",
+          "url": "https://theintercept.com/2026/12/20/fisa-surveillance-court-opinion/",
+          "source": "The Intercept",
+          "ts": "Sun, 20 Dec 2026 16:11:46 +0000",
+          "section": ""
+        },
+        {
           "title": "Terrorist’s Gun Supplier, Let Off Under Biden w/ a Warning, Sentenced to Prison",
           "url": "https://headlineusa.com/terrorists-gun-supplier-let-off-under-biden-w-a-warning-sentenced-to-prison/",
           "source": "Ken Silva, Author at Headline USA",
@@ -804,13 +811,6 @@
           "url": "https://www.dropsitenews.com/p/cuba-united-states-el-salvador-prisoners-mass-graves-raoni-metuktire",
           "source": "Drop Site News",
           "ts": "Sat, 19 Dec 2026 14:02:11 GMT",
-          "section": ""
-        },
-        {
-          "title": "From AI to Imperial Decline, Infrastructure Tells the Story",
-          "url": "https://theintercept.com/2026/12/19/us-infrastructure-outages-ai-decline/",
-          "source": "The Intercept",
-          "ts": "Sat, 19 Dec 2026 11:00:00 +0000",
           "section": ""
         },
         {
@@ -917,6 +917,13 @@
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
+          "title": "Lebanon is paying for the sins of others, again",
+          "url": "https://mondoweiss.net/2026/12/lebanon-is-paying-for-the-sins-of-others-again/",
+          "source": "Mondoweiss",
+          "ts": "Sun, 20 Dec 2026 15:00:00 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
+        },
+        {
           "title": "Israeli attacks kill 5 Palestinians, injure others in Gaza despite ceasefire",
           "url": "https://www.middleeastmonitor.com/20261220-israeli-attacks-kill-5-palestinians-injure-others-in-gaza-despite-ceasefire/",
           "source": "Middle East Monitor",
@@ -963,13 +970,6 @@
           "url": "https://thegrayzone.com/2026/12/18/fort-hood-shooter-nidal-hasans-hidden-trial/",
           "source": "The Grayzone",
           "ts": "Fri, 18 Dec 2026 19:06:33 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
-        },
-        {
-          "title": "Netanyahu’s fall was made in America",
-          "url": "https://mondoweiss.net/2026/12/netanyahus-fall-was-made-in-america/",
-          "source": "Mondoweiss",
-          "ts": "Fri, 18 Dec 2026 16:43:16 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES"
         },
         {
