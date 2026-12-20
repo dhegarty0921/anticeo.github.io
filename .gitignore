@@ -3,3 +3,4 @@
 cron.log
 .venv/
 scraper_out.ndjson
+__pycache__/

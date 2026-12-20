@@ -162,10 +162,13 @@ function renderSections(sections, referenceDate) {
 }
 
 async function loadHeadlines() {
-  elements.loading.hidden = false;
+  const hasStaticHeadlines = elements.newsGrid.children.length > 0 && !elements.newsGrid.hidden;
   elements.error.hidden = true;
-  elements.newsGrid.hidden = true;
-  elements.lead.hidden = true;
+  if (!hasStaticHeadlines) {
+    elements.loading.hidden = false;
+    elements.newsGrid.hidden = true;
+    elements.lead.hidden = true;
+  }
 
   try {
     const response = await fetch('./anticeo-news.json', { cache: 'no-store' });
@@ -180,8 +183,12 @@ async function loadHeadlines() {
     elements.storyCount.textContent = `${leadCount + sectionCount} headlines${generatedAt ? ` / Updated ${updatedFormatter.format(generatedAt)}` : ''}`;
     elements.loading.hidden = true;
   } catch (error) {
-    console.error('Unable to load ANTICEO headlines:', error);
     elements.loading.hidden = true;
+    if (hasStaticHeadlines) {
+      console.warn('Using the static ANTICEO headlines because the live feed could not be refreshed.', error);
+      return;
+    }
+    console.error('Unable to load ANTICEO headlines:', error);
     elements.newsGrid.hidden = true;
     elements.lead.hidden = true;
     elements.storyCount.textContent = 'Headlines unavailable';

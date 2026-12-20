@@ -5,9 +5,15 @@ on:
     branches: ["main"]
     paths:
       - 'index.html'
+      - 'about.html'
       - 'main.js'
       - 'favicon.svg'
+      - 'og-image.png'
       - 'anticeo-news.json'
+      - 'feed.xml'
+      - 'sitemap.xml'
+      - 'robots.txt'
+      - 'build_site.py'
       - 'CNAME'
       - '.nojekyll'
       - '.github/workflows/pages.yml'

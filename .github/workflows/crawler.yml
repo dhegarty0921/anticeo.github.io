@@ -37,11 +37,14 @@ jobs:
       - name: Build news JSON
         run: python3 build_json.py
 
+      - name: Build static page and discovery feeds
+        run: python3 build_site.py
+
       - name: Commit updated news
         run: |
           git config user.name "ANTICEO Bot"
           git config user.email "bot@users.noreply.github.com"
-          git add anticeo-news.json
+          git add anticeo-news.json index.html feed.xml sitemap.xml
           git diff --cached --quiet || git commit -m "update: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           # Retry push: GitHub occasionally answers transient 5xx on push,
           # which used to kill the whole cycle including the site deploy.
@@ -49,13 +52,16 @@ jobs:
             # Clear any conflicted rebase left over from a previous attempt
             git rebase --abort 2>/dev/null || true
             if ! git pull --rebase origin main; then
-              # Overlapping scheduled runs both regenerate anticeo-news.json,
-              # so the rebase conflicts in that file every time. It is rebuilt
-              # wholesale each crawl — keep our freshly generated version.
+              # Overlapping scheduled runs regenerate the same derived files.
+              # They are rebuilt wholesale each crawl — keep our fresh versions.
               # (During a rebase, --theirs = our commit being replayed.)
               if [ -f .git/MERGE_MSG ] || git status --porcelain | grep -q '^UU'; then
-                git checkout --theirs anticeo-news.json
-                git add anticeo-news.json
+                for file in anticeo-news.json index.html feed.xml sitemap.xml; do
+                  if git ls-files -u -- "$file" | grep -q .; then
+                    git checkout --theirs -- "$file"
+                    git add "$file"
+                  fi
+                done
                 GIT_EDITOR=true git rebase --continue || git rebase --skip
               else
                 echo "pull failed for a non-conflict reason on attempt $i"
