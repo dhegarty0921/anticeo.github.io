@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:23:33.600418Z",
+  "generated_at": "2026-12-20T16:35:54.475045Z",
   "lead_date": "2026-12-20",
   "headline": {
     "title": "Thanos, Ultron And 30 More Marvel Villains: What Happened To Them?",
@@ -10,10 +10,17 @@
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
-          "title": "Briefings against King over Lords plan must stop, says No 10",
-          "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Sun, 20 Dec 2026 16:20:24 GMT",
+          "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sun, 20 Dec 2026 16:23:06 +0000",
+          "section": ""
+        },
+        {
+          "title": "Senators Ban Sexual Relationships With Their Employees",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sun, 20 Dec 2026 16:21:34 +0000",
           "section": ""
         },
         {
@@ -49,13 +56,6 @@
           "url": "https://www.rollingstone.com/politics/politics-news/trump-polling-numbers-cratering-midterms-1235679915/",
           "source": "Politics News",
           "ts": "Sun, 20 Dec 2026 15:00:00 +0000",
-          "section": ""
-        },
-        {
-          "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
-          "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sun, 20 Dec 2026 14:30:56 +0000",
           "section": ""
         },
         {
@@ -112,13 +112,6 @@
           "url": "https://www.latimes.com/california/story/2026-12-20/lapd-chief-jim-mcdonnell-officer-shooting-incident-data",
           "source": "California",
           "ts": "Sun, 20 Dec 2026 11:00:00 GMT",
-          "section": ""
-        },
-        {
-          "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
-          "url": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sun, 20 Dec 2026 10:01:24 +0000",
           "section": ""
         },
         {
@@ -224,6 +217,13 @@
           "url": "https://www.currentaffairs.org/news/how-we-fight-the-fascists-and-save-a-living-world",
           "source": "blog",
           "ts": "Fri, 18 Dec 2026 21:53:03 GMT",
+          "section": ""
+        },
+        {
+          "title": "'A narcissistic spoiled kid' - Brian Thompson's tearful family address Mangione in court",
+          "url": "https://www.bbc.co.uk/news/articles/cqd010ej0977o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Fri, 18 Dec 2026 21:40:14 GMT",
           "section": ""
         },
         {
@@ -371,13 +371,6 @@
           "url": "https://www.merip.org/2026/12/the-merip-podcast-episode-34-in-the-archive-with-sharon-rose/",
           "source": "Middle East Research and Information Project",
           "ts": "Thu, 17 Dec 2026 14:00:00 GMT",
-          "section": ""
-        },
-        {
-          "title": "Through the Lens of Liberty: Looking Back at the ACLU’s 2026 Year in Photos",
-          "url": "https://www.aclu.org/news/civil-liberties/through-the-lens-of-liberty-looking-back-at-the-aclus-2026-year-in-photos",
-          "source": "Posts | American Civil Liberties Union",
-          "ts": "Wed, 16 Dec 2026 16:26:32 +0000",
           "section": ""
         }
       ]
