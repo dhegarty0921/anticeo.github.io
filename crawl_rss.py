@@ -58,6 +58,8 @@ SECTION_HINT = {
     "https://immigrationimpact.com/feed/": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
     "https://news.google.com/rss/search?q=site:nipnlg.org&hl=en-US&gl=US&ceid=US:en": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
     "https://www.aclu.org/publications/feed": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
+    # Police oversight/accountability reporting pinned to the same section.
+    "https://filmthepolicela.com/feed/": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
     # YOU LIVE IN A SHITHOLE COUNTRY: social-decay/corruption feeds pinned wholesale.
     "https://endhomelessness.org/feed/": "YOU LIVE IN A SHITHOLE COUNTRY",
     "https://publictrusttracker.org/feed.xml": "YOU LIVE IN A SHITHOLE COUNTRY",
