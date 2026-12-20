@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:47:37.263440Z",
+  "generated_at": "2026-12-20T07:03:41.090389Z",
   "lead_date": "2026-12-19",
   "headline": {
     "title": "We Made It This Far. Let’s Celebrate.",
@@ -9,6 +9,13 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+          "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sun, 20 Dec 2026 06:51:42 +0000",
+          "section": ""
+        },
         {
           "title": "JD Vance Is Jeered During Speech at Conservative Conference",
           "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
@@ -21,6 +28,13 @@
           "url": "https://www.latimes.com/california/story/2026-12-19/fema-unlocks-1b-for-2028-olympics-safety-still-shy-of-la-ask",
           "source": "California",
           "ts": "Sun, 20 Dec 2026 04:51:37 GMT",
+          "section": ""
+        },
+        {
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sun, 20 Dec 2026 04:15:07 GMT",
           "section": ""
         },
         {
@@ -122,17 +136,17 @@
           "section": ""
         },
         {
+          "title": "Major UN Report Warns Land Degradation Is Threat to Food and Political Security",
+          "url": "https://truthout.org/articles/major-un-report-warns-land-degradation-is-threat-to-food-and-political-security/",
+          "source": "Truthout",
+          "ts": "Sat, 19 Dec 2026 17:33:12 +0000",
+          "section": ""
+        },
+        {
           "title": "Secret Arrests Have Been Rare in the U.S. — Until Now",
           "url": "https://www.themarshallproject.org/2026/12/19/ice-public-police-jail-arrest",
           "source": "The Marshall Project",
           "ts": "Sat, 19 Dec 2026 12:00:00 -0500",
-          "section": ""
-        },
-        {
-          "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
-          "url": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sat, 19 Dec 2026 15:34:18 +0000",
           "section": ""
         },
         {
@@ -196,13 +210,6 @@
           "url": "https://lapublicpress.org/2026/12/la-read-watch-book-movie-holiday-list/",
           "source": "LA Public Press",
           "ts": "Sat, 19 Dec 2026 00:11:46 +0000",
-          "section": ""
-        },
-        {
-          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Fri, 18 Dec 2026 23:54:54 GMT",
           "section": ""
         },
         {
@@ -440,6 +447,13 @@
           "source": "\"\"Jared Kushner\" investigation\" - Google News",
           "ts": "Thu, 17 Dec 2026 17:24:07 GMT",
           "section": ""
+        },
+        {
+          "title": "US Senate to investigate whether Witkoff and Kushner profit from diplomatic ties - UkrMedia News",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIem9MOEV2SHV6dldMU0lMY0liS2REbDE4UmZiYTlyUko4TzVCTFphQjJNeUdQbUhiRHNJWDQ2OURkY3N4T3QxOXQ0Yl9XNlNSYXVvVUZYdWVvelJNLTY5RVlOSEhPMTRSVURGSXdTa0lCS2ZYaUhYNw?oc=5",
+          "source": "\"\"Jared Kushner\" investigation\" - Google News",
+          "ts": "Thu, 17 Dec 2026 11:55:15 GMT",
+          "section": ""
         }
       ]
     },
@@ -578,31 +592,31 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Raphinha brace helps 10-man Barcelona beat Sociedad and go 11 points clear",
+          "url": "https://www.aljazeera.com/sports/2026/12/20/raphinha-goals-barcelona-real-sociedad-la-liga-gerard-martin-red-card?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 20 Dec 2026 06:59:54 +0000",
+          "section": ""
+        },
+        {
+          "title": "Africa is not poor, but much of its wealth goes uncounted",
+          "url": "https://www.aljazeera.com/opinions/2026/12/20/africa-is-not-poor-but-much-of-its-wealth-goes-uncounted?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 20 Dec 2026 06:58:01 +0000",
+          "section": ""
+        },
+        {
+          "title": "Mexico’s Zapatistas join march for the country’s disappeared",
+          "url": "https://www.aljazeera.com/news/2026/12/20/mexicos-zapatistas-join-march-for-the-countrys-disappeared?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 20 Dec 2026 06:57:25 +0000",
+          "section": ""
+        },
+        {
           "title": "India news: Army divers join rescue efforts at coal mine",
           "url": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-20T06:45:00Z",
-          "section": ""
-        },
-        {
-          "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
-          "url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 20 Dec 2026 05:44:55 +0000",
-          "section": ""
-        },
-        {
-          "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
-          "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 20 Dec 2026 05:17:46 +0000",
-          "section": ""
-        },
-        {
-          "title": "US strike on alleged drug boat in Caribbean kills four",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 20 Dec 2026 04:32:33 +0000",
           "section": ""
         },
         {
@@ -618,20 +632,6 @@
           "source": "Deutsche Welle",
           "ts": "2026-12-20T00:26:00Z",
           "section": ""
-        },
-        {
-          "title": "Who’s really Behind Alleged “Russian’ Sabotage” Attacks across NATO-occupied Europe?",
-          "url": "https://www.globalresearch.ca/whos-really-behind-alleged-russian-sabotage-attacks-across-nato-occupied-europe/5948763",
-          "source": "Global Research",
-          "ts": "Sat, 19 Dec 2026 22:21:35 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
-        },
-        {
-          "title": "President Putin’s tactical Nukes Warning – Threatening or just Stating the Facts?",
-          "url": "https://www.globalresearch.ca/president-putins-tactical-nukes-warning-threatening-or-just-stating-the-facts/5948761",
-          "source": "Global Research",
-          "ts": "Sat, 19 Dec 2026 22:18:22 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "A warning from tomorrow",
@@ -709,13 +709,6 @@
           "source": "Human Rights Watch News",
           "ts": "Fri, 18 Dec 2026 15:09:08 -0500",
           "section": ""
-        },
-        {
-          "title": "Regime de Kiev persegue ex-porta-voz de Zelensky",
-          "url": "https://www.globalresearch.ca/regime-de-kiev-persegue-ex-porta-voz-de-zelensky/5948748",
-          "source": "Global Research",
-          "ts": "Fri, 18 Dec 2026 20:09:01 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX"
         },
         {
           "title": "Air Force officer explains decision to become a conscientious objector amid Iran war",
@@ -882,27 +875,6 @@
           "source": "Deeplinks",
           "ts": "Thu, 17 Dec 2026 21:52:28 +0000",
           "section": ""
-        },
-        {
-          "title": "Is She on Drugs? US Judge Sanctioned for Absolutely Outrageous Behavior",
-          "url": "https://headlineusa.com/is-she-on-drugs-us-judge-sanctioned-for-absolutely-outrageous-behavior/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Thu, 17 Dec 2026 19:58:04 +0000",
-          "section": "PARA POLITICAL INTRIGUE"
-        },
-        {
-          "title": "Michelle Obama Says She and Her Daughters Received Advice on Sex Toys",
-          "url": "https://headlineusa.com/michelle-obama-says-she-and-her-daughters-received-advice-on-sex-toys/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Thu, 17 Dec 2026 15:14:49 +0000",
-          "section": "PARA POLITICAL INTRIGUE"
-        },
-        {
-          "title": "Report: Defense Contractor Bankrolled Democrat US Senator",
-          "url": "https://headlineusa.com/report-defense-contractor-bankrolled-democrat-us-senator/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Wed, 16 Dec 2026 14:14:23 +0000",
-          "section": "PARA POLITICAL INTRIGUE"
         }
       ]
     },
