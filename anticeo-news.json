@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:18:25.613690Z",
+  "generated_at": "2026-12-21T11:32:43.624058Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -30,6 +30,14 @@
           "url": "https://www.propublica.org/article/private-school-state-regulations-database",
           "source": "ProPublica",
           "ts": "Mon, 21 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "California's storms supercharged by 'off the charts' ocean temperatures",
+          "url": "https://www.latimes.com/california/story/2026-12-21/californias-storms-supercharged-by-off-charts-ocean-temperatures",
+          "source": "California",
+          "ts": "Mon, 21 Dec 2026 11:00:00 GMT",
           "section": "",
           "direct": false
         },
@@ -362,6 +370,14 @@
           "direct": false
         },
         {
+          "title": "How Operation Metro Surge Arrests Changed the Lives of U.S. Citizens",
+          "url": "https://www.themarshallproject.org/2026/12/18/metro-surge-minnesota-citizens-immigration",
+          "source": "The Marshall Project",
+          "ts": "Fri, 18 Dec 2026 07:00:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "UCLA dean Kari Nadeau named advisor to Los Angeles mayor — and more UCLA media",
           "url": "https://newsroom.ucla.edu/in-the-news/ucla-dean-kari-nadeau-named-advisor-to-los-angeles-mayor-and-more-ucla-media",
           "source": "UCLA",
@@ -374,6 +390,14 @@
           "url": "https://www.currentaffairs.org/news/the-plot-to-destroy-cuba-must-be-stopped",
           "source": "blog",
           "ts": "Thu, 17 Dec 2026 23:08:32 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "UCLA co-leads research behind Mayor Raman’s day-one tree directive",
+          "url": "https://newsroom.ucla.edu/releases/nithya-raman-tree-planting-directive-shadela",
+          "source": "UCLA",
+          "ts": "Thu, 17 Dec 2026 22:47:00 GMT",
           "section": "",
           "direct": false
         },
@@ -443,6 +467,14 @@
           "url": "https://publictrusttracker.org/case/inv-070-east-potomac-golf-course-park-fee-money-and-a-court-inquiry/",
           "source": "Public Trust Tracker",
           "ts": "2026-12-18T00:00:00Z",
+          "section": "YOU LIVE IN A SHITHOLE COUNTRY",
+          "direct": false
+        },
+        {
+          "title": "U.S. Life Expectancy Marks Another Record High as Drug Overdose Deaths Fall in 2025 - Centers for Disease Control and Prevention | CDC (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85S0haLW42MzVHdGZCY21YZEFyVy1LcGJqSV9yYlhJUGh6OXlXbUw2YXZiSkwzQzVmbVZQcm12VDRQWkkwN1FEM0tzQkh0SVRNS1BpWmdUQmE1bzh5VnR0aUR4YjM4S3hj?oc=5",
+          "source": "CDC Overdose Data",
+          "ts": "Thu, 17 Dec 2026 17:30:07 GMT",
           "section": "YOU LIVE IN A SHITHOLE COUNTRY",
           "direct": false
         }
@@ -609,6 +641,22 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "AfD's Alice Weidel maintains questionable China contacts — report",
+          "url": "https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-21T11:27:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Toxic toys: Why Christmas gifts can seriously harm your children",
+          "url": "https://www.dw.com/en/toxic-toys-why-christmas-gifts-can-seriously-harm-your-children/a-75098504?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-21T11:20:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
           "url": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -673,14 +721,6 @@
           "direct": false
         },
         {
-          "title": "Over 120 migrants found on Thai island in human trafficking probe",
-          "url": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-21T09:00:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "An Assessment of the U.S. Army’s New Warfighting Blueprint",
           "url": "https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint/",
           "source": "War on the Rocks",
@@ -694,14 +734,6 @@
           "source": "Global Research",
           "ts": "Mon, 21 Dec 2026 08:10:32 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
-          "title": "India news: Opposition demands debate on SIR in Parliament",
-          "url": "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-21T07:38:00Z",
-          "section": "",
           "direct": false
         },
         {
@@ -1019,30 +1051,6 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
-          "title": "Destabiliser-in-chief: Netanyahu’s intifada against Eisenkot",
-          "url": "https://www.middleeastmonitor.com/20261221-destabiliser-in-chief-netanyahus-intifada-against-eisenkot/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 21 Dec 2026 10:36:01 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Fidan warns of renewed war with Iran, stresses need to end bloodshed in Palestine",
-          "url": "https://www.middleeastmonitor.com/20261221-fidan-warns-of-renewed-war-with-iran-stresses-need-to-end-bloodshed-in-palestine/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 21 Dec 2026 10:28:48 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Jerusalem Governorate: 560 new settlement units deepen isolation of al-Walaja village",
-          "url": "https://www.middleeastmonitor.com/20261221-jerusalem-governorate-560-new-settlement-units-deepen-isolation-of-al-walaja-village/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 21 Dec 2026 10:21:24 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
           "title": "Iran Fires 11 Missiles At US Navy As Civil War Looms In Iraq & Lebanon",
           "url": "https://www.mintpressnews.com/iran-fires-11-missiles-at-us-navy-as-civil-war-looms-in-iraq-lebanon/291358/",
           "source": "MintPress News",
@@ -1116,14 +1124,6 @@
           "url": "https://www.themarshallproject.org/2026/12/21/border-federal-courts-migrants-crimes-entry",
           "source": "The Marshall Project",
           "ts": "Mon, 21 Dec 2026 06:00:00 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "In San Diego, a Catholic bishop calls his flock to stand by immigrants",
-          "url": "https://www.latimes.com/california/story/2026-12-21/bishop-michael-pham-san-diego-immigrant-rights",
-          "source": "California",
-          "ts": "Mon, 21 Dec 2026 11:00:00 GMT",
           "section": "",
           "direct": false
         },
