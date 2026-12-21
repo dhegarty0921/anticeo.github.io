@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:03:48.941916Z",
+  "generated_at": "2026-12-21T20:17:20.534455Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Google Engineers Are Taking On AI at Work",
+          "url": "https://www.motherjones.com/politics/2026/12/google-gemini-ai-code-alphabet-union-schools-organizing/",
+          "source": "Mother Jones",
+          "ts": "Mon, 21 Dec 2026 20:07:41 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "JPMorganChase and LA28 prepare small businesses for Olympic opportunity",
           "url": "https://thelalocal.org/business-development/la-sentinel-jpmorganchase-la28-olympics-business-readiness-workshop/",
@@ -210,14 +218,6 @@
           "direct": false
         },
         {
-          "title": "A New Crop of Novels Tackles the Legacy of #MeToo",
-          "url": "https://www.motherjones.com/politics/2026/12/metoo-novels-the-radiance-the-adjunct-famous-men/",
-          "source": "Mother Jones",
-          "ts": "Mon, 21 Dec 2026 12:30:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "We Compiled the Private School Regulations of Every State",
           "url": "https://www.propublica.org/article/private-school-state-regulations-database",
           "source": "ProPublica",
@@ -412,6 +412,30 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Muslim groups oppose confirmation of Cissie Graham Lynch as religious freedom ambassador",
+          "url": "https://religionnews.com/2026/12/21/muslim-groups-oppose-confirmation-of-cissie-graham-lynch-as-religious-freedom-ambassador/",
+          "source": "RNS",
+          "ts": "Mon, 21 Dec 2026 20:09:32 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "New Jersey shooting death toll rises to four after grandmother dies in hospital",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/nj-stafford-shooting-death-toll",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 21 Dec 2026 20:01:44 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Satisfied",
+          "url": "https://www.theatlantic.com/books/2026/12/jack-livings-satisfied-short-story/689886/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-21T15:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
           "source": "US news | The Guardian",
@@ -492,30 +516,6 @@
           "direct": false
         },
         {
-          "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
-          "url": "https://religionnews.com/2026/12/21/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks/",
-          "source": "RNS",
-          "ts": "Mon, 21 Dec 2026 18:00:59 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Cultural Pushback of 2026",
-          "url": "https://www.theatlantic.com/podcasts/2026/12/radio-atlantic-cultural-pushback-2026/689801/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-21T13:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "‘Looksmaxxing’ influencer Clavicular pleads not guilty to rape charges for second time",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/clavicular-pleads-not-guilty-charges",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 17:43:46 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The Chaos in Phoenix",
           "url": "https://www.nationalreview.com/article/the-chaos-in-phoenix",
           "source": "National Review",
@@ -576,6 +576,22 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+          "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 21 Dec 2026 20:00:50 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Germany: Resistance is mounting against the far-right AfD's measures",
+          "url": "https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-21T20:00:00Z",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Ukraine Has Kamikaze Drones With Warheads Designed Specifically To Sever The Kerch Bridge",
           "url": "https://www.twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
@@ -645,14 +661,6 @@
           "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Mon, 21 Dec 2026 18:41:17 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-          "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 21 Dec 2026 18:26:21 +0000",
           "section": "",
           "direct": false
         },
@@ -729,14 +737,6 @@
           "direct": false
         },
         {
-          "title": "Why Asia continues to struggle with deadly mining accidents",
-          "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-21T13:44:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Pentagon embraces generative AI but results remain unclear, review says",
           "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
           "source": "News - Army Times",
@@ -793,6 +793,14 @@
           "direct": false
         },
         {
+          "title": "US Military 'Hiding among the Clutter': How Media Was Played in the Fog of War against Iran - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQVdZeFd4bWc1NUY2dG1IMGN0Sm5lZlFGVl9Bb3VHRm1PZVRwWm9fTDl4algwZXdWbnBGOVhoV2FxQVg0VVh5NVp0TDU1aDZ5YnJxRTBXYnhPQXVURGphYy1mdVE5M21RbVNSbnRucnkyUnl5OVZRRlctRlAycFU5c1JFMGFiWGctaDFMSGk1X2VqTVRNaHF5eEpvdkI5Z2hfU1Q4a3p4YWUyQVdhZy03dUZZM2swc2h1LXlOel9QWGV4dw?oc=5",
+          "source": "via Google News",
+          "ts": "Sun, 20 Dec 2026 05:10:22 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "A warning from tomorrow",
           "url": "https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/",
           "source": "Defense One - All Content",
@@ -805,14 +813,6 @@
           "url": "https://www.defenseone.com/policy/2026/12/lawmakers-pentagon-arms-makers-limbo/417911/",
           "source": "Defense One - All Content",
           "ts": "Fri, 18 Dec 2026 20:48:54 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Yemen Strikes Saudi Oil Refineries, Power Plants after Raids Kill 35 Children - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOVpxZDM5ZW5VNEw5QlZWT3VKampvZ1EyU09ueGJfRTRmd1RrTEFJRDZEalNLQkY1WUhHT3JYdGdURm5WSGpCbW8xam5hQzBydzRKTkZQbXQ4ZlM2QkVpQXVBY1BVWklhVXFJSXdqdVlneFpGekExU1A1SUNUblNQMVZxcmRnaUUwNmhwWFFWZUJwekVjckQxYmZyWEdIWElrS2FYN3JvZlBXb2NmMzJfRmFn?oc=5",
-          "source": "via Google News",
-          "ts": "Fri, 18 Dec 2026 23:51:49 GMT",
           "section": "",
           "direct": false
         },
@@ -1019,26 +1019,26 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "UN says over 19M face severe hunger in Sudan",
+          "url": "https://www.middleeastmonitor.com/20261221-un-says-over-19m-face-severe-hunger-in-sudan/",
+          "source": "Middle East Monitor",
+          "ts": "Mon, 21 Dec 2026 20:11:10 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "US forces carried out Iraq strike around time vehicle fire in Dhi Qar killed 4: Report",
+          "url": "https://www.middleeastmonitor.com/20261221-us-forces-carried-out-iraq-strike-around-time-vehicle-fire-in-dhi-qar-killed-4-report/",
+          "source": "Middle East Monitor",
+          "ts": "Mon, 21 Dec 2026 20:03:55 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "New Israeli premier, Board of Peace discuss Gaza disarmament, implementation of Trump’s plan",
           "url": "https://www.middleeastmonitor.com/20261221-new-israeli-premier-board-of-peace-discuss-gaza-disarmament-implementation-of-trumps-plan/",
           "source": "Middle East Monitor",
           "ts": "Mon, 21 Dec 2026 19:50:46 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Israel kills 55 Gazans in first 10 days of Eisenkot government",
-          "url": "https://www.middleeastmonitor.com/20261221-israel-kills-55-gazans-in-first-10-days-of-eisenkot-government/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 21 Dec 2026 19:29:33 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Israel receives over 3,700 tons of munitions, military equipment",
-          "url": "https://www.middleeastmonitor.com/20261221-israel-receives-over-3700-tons-of-munitions-military-equipment/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 21 Dec 2026 19:06:13 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1079,6 +1079,14 @@
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYmp0QllmQXNKbmhhWVdHektGaEJMbTdGeXc1MG1nbVVZUjJOWEtFU2RLWHpTVHVqTFJTSkVkemJfTnBwQndCZ3dZbnZyaU9VM1dMbXhwbDdoZ01ONTMwbnIzdzNtNXM1MVJySEpJczRKRE1TVDMzcHVxbjZiMjlGNzJJZFFMTklJX0V3RUF6dWYySFhGS3Q1YjhOQWY4dmFCeWtaOE9QMnVMcWttcm9RQXFkMnhuTl9QaW9YXy1CRUVDWnZrZzNCSlNJaElzVFYySUJ3VUlTZjBfZ1RDeXZkcTRFdEh5bi1oTHBRUTZYTXgzMUQzZWc?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Sun, 20 Dec 2026 10:17:00 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "IDF claims cuffed detainee attacked soldiers before being shot dead. But how? - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRDBmUzhLNm9iemdLTF9DczN2Y25uMWZNOWNsVTVxVmFTeUswNUZHZjRhVUc5Tk1kN0hnMDJMaC1IU3BrS1EtLXFfNDNhUUZmNUVKdWRrRGp0dmljSmcwQmVRZGFJeFNYX3JJcmhrQjNQczFRd2ZmQjJtVVg2X0FwX1RWWWtlTWRVQ3daYzdvdEhOUHZsNzZ3eEh2dXl3cUpNWHpHa0ZneWN4eXVHclRIWERaOV8wRF9qekptZmtPVVM3Z0lpYnZlZldvUFVuTEhodE51RXYwSENtVTlzRTU1aUdwX0JDRFZabGtGVVMwWGhDRWtHeFhHMVpXUG1hZVV3ZlBxNUlQSjBHS3NXaE5qTk1ta2RLelRTbkJHX0RmWFVzVEJWNExjaW5Fenc?oc=5",
+          "source": "Gideon Levy (Haaretz)",
+          "ts": "Sat, 19 Dec 2026 14:00:00 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
