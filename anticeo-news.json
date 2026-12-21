@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:18:05.541045Z",
+  "generated_at": "2026-12-21T14:32:48.174963Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -9,6 +9,38 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "How rival street gangs joined forces to target L.A.’s wealthiest homes",
+          "url": "https://www.latimes.com/california/newsletter/2026-12-21/los-angeles-gangs-target-wealthy-homes",
+          "source": "California",
+          "ts": "Mon, 21 Dec 2026 14:30:00 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Mon, 21 Dec 2026 14:29:03 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Mon, 21 Dec 2026 14:27:41 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Gilded Age star Blake Ritson on his character’s bisexuality and lavender marriage",
+          "url": "https://www.thepinknews.com/2026/12/21/the-gilded-age-star-blake-ritson-on-his-characters-bisexuality-and-lavender-marriage/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Mon, 21 Dec 2026 14:24:02 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Tom’s One Hour Photo keeps the art of the glamour portrait alive in Koreatown",
           "url": "https://thelalocal.org/neighborhoods/koreatown/glamour-photos-koreatown-toms-one-hour-december-2026/",
@@ -74,14 +106,6 @@
           "direct": false
         },
         {
-          "title": "PM vows to take action after anonymous briefings against the King",
-          "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Mon, 21 Dec 2026 12:58:47 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "NY Times Misrepresents Pro- And Anti-Democracy Protests",
           "url": "https://www.moonofalabama.org/2026/12/ny-times-misrepresents-pro-and-anti-democracy-protests.html",
           "source": "Moon of Alabama",
@@ -114,22 +138,6 @@
           "direct": false
         },
         {
-          "title": "Palisades' Santa Ynez Reservoir refilled after years of repairs",
-          "url": "https://www.latimes.com/california/story/2026-12-21/palisades-santa-ynez-reservoir-refilled-after-years-of-repairs",
-          "source": "California",
-          "ts": "Mon, 21 Dec 2026 12:00:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Andrew Scott’s gay drama Elsinore pulled from cinemas amid awards buzz",
-          "url": "https://www.thepinknews.com/2026/12/21/andrew-scott-gay-drama-elsinore-cinemas-amid-buzz/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Mon, 21 Dec 2026 11:42:26 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The Web of Influence Revealed in the Epstein Files",
           "url": "https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-network-revealed-files.html",
           "source": "NYT > U.S. > Politics",
@@ -150,14 +158,6 @@
           "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/21/why-access-to-emergency-vet-care-is-a-growing-concern-for-pet-owners/",
           "source": "Canary",
           "ts": "Mon, 21 Dec 2026 10:45:47 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "How a Singing Shark Canceled by the Kennedy Center Resurfaced",
-          "url": "https://www.nytimes.com/2026/12/21/theater/finn-musical-kennedy-center-atlantic-theater.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Mon, 21 Dec 2026 10:02:02 +0000",
           "section": "",
           "direct": false
         },
@@ -444,6 +444,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "AI Is Not Inevitable",
+          "url": "https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-21T09:08:36-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
           "source": "US news | The Guardian",
@@ -548,14 +556,6 @@
           "direct": false
         },
         {
-          "title": "Nearly Everything Trump Touched This Year Failed",
-          "url": "https://www.theatlantic.com/politics/2026/12/trump-iran-failures/689865/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-21T05:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Carols, Bibles, meditation: How some Hindu temples honor Jesus for Christmas",
           "url": "https://religionnews.com/2026/12/21/carols-bibles-meditation-how-some-hindu-temples-honor-jesus-for-christmas/",
           "source": "RNS",
@@ -601,6 +601,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Football match in Benin halted after swarm of bees invades pitch",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 21 Dec 2026 14:01:14 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Kraken Opens First U.S. Manufacturing Facility for USV Production",
           "url": "https://www.navalnews.com/naval-news/2026/12/kraken-technology-group-usv-manufacturing-facility-florida/",
           "source": "Naval News",
@@ -645,14 +653,6 @@
           "url": "https://www.dw.com/en/germany-handball-silver-pride-and-structural-problems/a-80270441?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-21T13:22:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "‘Israel no longer gets a blank cheque’: Eisenkot to meet Trump in Florida",
-          "url": "https://www.aljazeera.com/news/2026/12/21/israel-no-longer-gets-a-blank-cheque-eisenkot-to-meet-trump-in-florida?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 21 Dec 2026 13:13:56 +0000",
           "section": "",
           "direct": false
         },
@@ -870,6 +870,14 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "Chinese Intelligence Agents Took Control of The Intercept’s Tip Line",
+          "url": "https://www.dropsitenews.com/p/interecept-signal-tips-china-breach",
+          "source": "Drop Site News",
+          "ts": "Mon, 21 Dec 2026 14:17:32 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The Possibility of Surrender: Why Rubio’s End State for the ICC Would be so Damaging",
           "url": "https://www.justsecurity.org/179229/rubios-end-state-icc-damaging/?utm_source=rss&utm_medium=rss&utm_campaign=rubios-end-state-icc-damaging",
           "source": "Just Security",
@@ -982,14 +990,6 @@
           "direct": false
         },
         {
-          "title": "Cuba calls U.S. policy \"criminally aggressive\"; Salvadoran government buried bodies of prisoners in mass graves; Raoni Metuktire, Indigenous leader in Brazil, dies at 94",
-          "url": "https://www.dropsitenews.com/p/cuba-united-states-el-salvador-prisoners-mass-graves-raoni-metuktire",
-          "source": "Drop Site News",
-          "ts": "Sat, 19 Dec 2026 14:02:11 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
           "url": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
           "source": "Deeplinks",
@@ -1019,6 +1019,14 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Lieberman orders plan to curtail Palestinian Authority’s military capabilities",
+          "url": "https://www.middleeastmonitor.com/20261221-lieberman-orders-plan-to-curtail-palestinian-authoritys-military-capabilities/",
+          "source": "Middle East Monitor",
+          "ts": "Mon, 21 Dec 2026 14:30:53 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "Hamas rejects selective implementation of Gaza ceasefire agreement, calls for full compliance",
           "url": "https://www.middleeastmonitor.com/20261221-hamas-rejects-selective-implementation-of-gaza-ceasefire-agreement-calls-for-full-compliance/",
           "source": "Middle East Monitor",
@@ -1031,14 +1039,6 @@
           "url": "https://www.middleeastmonitor.com/20261221-7-palestinians-killed-in-fresh-israeli-attacks-on-gaza-including-5-year-old-child/",
           "source": "Middle East Monitor",
           "ts": "Mon, 21 Dec 2026 12:34:51 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Destabiliser-in-chief: Netanyahu’s intifada against Eisenkot",
-          "url": "https://www.middleeastmonitor.com/20261221-destabiliser-in-chief-netanyahus-intifada-against-eisenkot/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 21 Dec 2026 10:36:01 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
