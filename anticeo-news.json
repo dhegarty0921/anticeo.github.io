@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:03:24.878156Z",
+  "generated_at": "2026-12-21T22:17:36.025324Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -9,6 +9,22 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Congress Sends College Sports Bill Placing Harsh Limits on Athletes to Trump",
+          "url": "https://truthout.org/articles/congress-sends-college-sports-bill-placing-harsh-limits-on-athletes-to-trump/",
+          "source": "Truthout",
+          "ts": "Mon, 21 Dec 2026 22:16:13 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Congress Passes New Export Restrictions on A.I. Chips",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Mon, 21 Dec 2026 22:15:34 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "The Sun Also Sets",
           "url": "https://inthesetimes.com/article/spain-elections-antifascist-politics-vox-party",
@@ -22,14 +38,6 @@
           "url": "https://truthout.org/articles/republicans-stoked-islamophobia-in-texas-for-years-then-two-mosques-burned/",
           "source": "Truthout",
           "ts": "Mon, 21 Dec 2026 21:58:50 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Health Execs Anonymously Sue SC to Block Release of Documents Revealing Salaries",
-          "url": "https://truthout.org/articles/health-execs-anonymously-sue-sc-to-block-release-of-documents-revealing-salaries/",
-          "source": "Truthout",
-          "ts": "Mon, 21 Dec 2026 21:51:27 +0000",
           "section": "",
           "direct": false
         },
@@ -50,18 +58,10 @@
           "direct": false
         },
         {
-          "title": "US Congress passes AI chip export control legislation in wake of Nvidia scandal",
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Mon, 21 Dec 2026 21:43:20 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Congress Passes New Export Restrictions on A.I. Chips",
-          "url": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Mon, 21 Dec 2026 21:37:09 +0000",
           "section": "",
           "direct": false
         },
@@ -420,18 +420,26 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Eel-smuggling has become a billion-dollar industry. It’s a huge, slippery problem.",
-          "url": "https://www.vox.com/podcasts/515004/eel-smuggling-endangered-japanese-european-freshwater",
-          "source": "Vox",
-          "ts": "2026-12-21T16:45:00-05:00",
+          "title": "House unanimously passes bill to tighten export controls on advanced AI chips amid Nvidia scandal – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 21 Dec 2026 22:01:02 GMT",
           "section": "",
           "direct": false
         },
         {
-          "title": "House unanimously passes bill to tighten export controls on advanced AI chips amid Nvidia scandal – live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+          "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
           "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 21:44:21 GMT",
+          "ts": "Mon, 21 Dec 2026 21:56:24 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Eel-smuggling has become a billion-dollar industry. It’s a huge, slippery problem.",
+          "url": "https://www.vox.com/podcasts/515004/eel-smuggling-endangered-japanese-european-freshwater",
+          "source": "Vox",
+          "ts": "2026-12-21T16:45:00-05:00",
           "section": "",
           "direct": false
         },
@@ -448,14 +456,6 @@
           "url": "https://www.vox.com/videos/514854/us-military-santa-tracker-norad",
           "source": "Vox",
           "ts": "2026-12-21T16:30:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Ex-Olympian moves to sue Trump administration over reflecting pool ‘smear campaign’",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 21:27:51 GMT",
           "section": "",
           "direct": false
         },
