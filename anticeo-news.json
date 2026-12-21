@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:18:34.885958Z",
+  "generated_at": "2026-12-21T10:32:42.493243Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -10,7 +10,23 @@
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
-          "title": "Young Conservatives See a ‘Betrayal’ by Trump That Was Costly in the Midterms",
+          "title": "Kraków court orders registry to recognise Spanish birth certificate listing two mothers",
+          "url": "https://www.thepinknews.com/2026/12/21/poland-birth-certificate-krakow/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Mon, 21 Dec 2026 10:23:16 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Female darts player Beau Greaves blocked from women’s competition after huge win",
+          "url": "https://www.thepinknews.com/2026/12/21/beau-greaves-top-64-rule-darts/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Mon, 21 Dec 2026 10:15:20 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Young Conservatives at Turning Point Conference See a ‘Betrayal’ by Trump",
           "url": "https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Mon, 21 Dec 2026 10:03:17 +0000",
@@ -46,22 +62,6 @@
           "url": "https://www.thepinknews.com/2026/12/21/gay-weatherman-tomasz-schafernaker-signs-off-bbc-after-25-years/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Mon, 21 Dec 2026 09:51:21 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "28 Behind-The-Scenes Facts About National Lampoon’s Christmas Vacation",
-          "url": "https://www.thepinknews.com/2026/12/21/christmas-vacation-behind-the-scenes/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Mon, 21 Dec 2026 09:32:55 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "29 Unusual Christmas Foods From Around The World",
-          "url": "https://www.thepinknews.com/2026/12/21/traditional-christmas-foods-worldwide/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Mon, 21 Dec 2026 09:17:36 +0000",
           "section": "",
           "direct": false
         },
@@ -460,6 +460,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Nearly Everything Trump Touched This Year Failed",
+          "url": "https://www.theatlantic.com/politics/2026/12/trump-iran-failures/689865/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-21T05:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
           "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
           "source": "US news | The Guardian",
@@ -504,14 +512,6 @@
           "url": "https://www.theatlantic.com/books/2026/12/poem-ellen-bass-shadows/689820/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-20T12:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "A Stellar Breeding Ground",
-          "url": "https://www.theatlantic.com/photography/2026/12/day-20-2026-space-telescope-advent-calendar-stellar-breeding-ground/689743/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-20T11:40:00-05:00",
           "section": "",
           "direct": false
         },
@@ -609,14 +609,6 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Egypt’s iconic singer Mohamed Mounir dies aged 72",
-          "url": "https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 21 Dec 2026 10:09:12 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
           "url": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -654,6 +646,14 @@
           "source": "Global Research",
           "ts": "Mon, 21 Dec 2026 09:24:25 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
+          "title": "Arsenal leave Man United bottom of the table for Christmas – key takeaways",
+          "url": "https://www.aljazeera.com/sports/2026/12/21/manchester-united-relegation-christmas-arsenal-fernandes-pochettino?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 21 Dec 2026 09:11:46 +0000",
+          "section": "",
           "direct": false
         },
         {
@@ -1019,26 +1019,26 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Fidan warns of renewed war with Iran, stresses need to end bloodshed in Palestine",
+          "url": "https://www.middleeastmonitor.com/20261221-fidan-warns-of-renewed-war-with-iran-stresses-need-to-end-bloodshed-in-palestine/",
+          "source": "Middle East Monitor",
+          "ts": "Mon, 21 Dec 2026 10:28:48 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "Jerusalem Governorate: 560 new settlement units deepen isolation of al-Walaja village",
+          "url": "https://www.middleeastmonitor.com/20261221-jerusalem-governorate-560-new-settlement-units-deepen-isolation-of-al-walaja-village/",
+          "source": "Middle East Monitor",
+          "ts": "Mon, 21 Dec 2026 10:21:24 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "Nvidia, Israel’s Sheba Medical Centre to establish AI health research centre",
           "url": "https://www.middleeastmonitor.com/20261221-nvidia-israels-sheba-medical-centre-to-establish-ai-health-research-centre/",
           "source": "Middle East Monitor",
           "ts": "Mon, 21 Dec 2026 10:10:47 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "French FM tells Lapid: We have no intention of continuing sanctions against Israel",
-          "url": "https://www.middleeastmonitor.com/20261221-french-fm-tells-lapid-we-have-no-intention-of-continuing-sanctions-against-israel/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 21 Dec 2026 09:54:18 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Lieberman gives Hamas 3 months to disarm, links Gaza reconstruction to move",
-          "url": "https://www.middleeastmonitor.com/20261221-lieberman-gives-hamas-3-months-to-disarm-links-gaza-reconstruction-to-move/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 21 Dec 2026 09:34:56 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1112,6 +1112,14 @@
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
         {
+          "title": "The Throughline: The Change Speeding Up Trump’s Deportation Machine",
+          "url": "https://documentedny.com/2026/12/21/the-throughline-logistical-change-trump-deportation-machine-immigration-courts/",
+          "source": "Documented",
+          "ts": "Mon, 21 Dec 2026 10:30:00 +0000",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
+          "direct": false
+        },
+        {
           "title": "Trump Escalates Mass Delegalization by Targeting Somalia Refugees",
           "url": "https://www.americanimmigrationcouncil.org/press-release/trump-somalia-refugee-deportations/",
           "source": "American Immigration Council",
@@ -1154,14 +1162,6 @@
         {
           "title": "How to Help the Families of ICE Detainees Over the Holidays",
           "url": "https://documentedny.com/2026/12/18/ice-family-donate-holidays/",
-          "source": "Documented",
-          "ts": "Fri, 18 Dec 2026 12:00:00 +0000",
-          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
-          "direct": false
-        },
-        {
-          "title": "如何在纽约市成为持证美甲师",
-          "url": "https://documentedny.com/2026/12/18/chinese-language-nail-school-nyc-financial-aid/",
           "source": "Documented",
           "ts": "Fri, 18 Dec 2026 12:00:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
