@@ -5,7 +5,7 @@
     <link>https://anticeo.com/</link>
     <description>A continuously updated index of accountability journalism, politics, culture, and power, linking directly to original reporting.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:17:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:32:49 GMT</lastBuildDate>
     <generator>ANTICEO</generator>
     <atom:link href="https://anticeo.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -22,6 +22,14 @@
       <guid isPermaLink="true">https://jmail.world/jshred</guid>
       <category>JSHRED</category>
       <description>Via JShred. Read the original story from the publisher.</description>
+    </item>
+    <item>
+      <title>US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live</title>
+      <link>https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates</link>
+      <guid isPermaLink="true">https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates</guid>
+      <pubDate>Mon, 21 Dec 2026 23:20:18 GMT</pubDate>
+      <category>CULTURE WAR</category>
+      <description>Via US news | The Guardian. Read the original story from the publisher.</description>
     </item>
     <item>
       <title>AI guardrails, please</title>
@@ -46,14 +54,6 @@
       <pubDate>Mon, 21 Dec 2026 22:52:24 GMT</pubDate>
       <category>CHUDS VS SHITLIBS</category>
       <description>Via BBC News. Read the original story from the publisher.</description>
-    </item>
-    <item>
-      <title>US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live</title>
-      <link>https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates</link>
-      <guid isPermaLink="true">https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates</guid>
-      <pubDate>Mon, 21 Dec 2026 22:51:19 GMT</pubDate>
-      <category>CULTURE WAR</category>
-      <description>Via US news | The Guardian. Read the original story from the publisher.</description>
     </item>
     <item>
       <title>California sues DraftKings for allegedly running illegal sports betting platform</title>
