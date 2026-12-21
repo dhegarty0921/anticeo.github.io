@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:09:02.743132Z",
+  "generated_at": "2026-12-21T00:40:31.132900Z",
   "lead_date": "2026-12-20",
   "headline": {
     "title": "Thanos, Ultron And 30 More Marvel Villains: What Happened To Them?",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "CHP officer struck and killed by car in East Bay Area: 'Devastating and profound loss'",
+          "url": "https://www.latimes.com/california/story/2026-12-20/chp-officer-struck-killed-by-car-in-east-bay-driver-arrested",
+          "source": "California",
+          "ts": "Mon, 21 Dec 2026 00:19:48 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Senate Passes FISA Section 702 Extension, Fails To Advance NDAA",
           "url": "https://news.antiwar.com/2026/12/20/senate-passes-fisa-section-702-extension-fails-to-advance-ndaa/?utm_source=rss&utm_medium=rss&utm_campaign=senate-passes-fisa-section-702-extension-fails-to-advance-ndaa",
@@ -102,14 +110,6 @@
           "url": "https://www.realclearpolitics.com/presidential/links/expect-another-unhinged-special-counsel-2026-12-20",
           "source": "RealClearPolitics - Homepage",
           "ts": "Sun, 20 Dec 2026 14:19:09 -0600",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Gilbert Padilla, co-founder of the United Farm Workers, dies at 98",
-          "url": "https://www.latimes.com/california/story/2026-12-20/gilbert-padilla-dead",
-          "source": "California",
-          "ts": "Sun, 20 Dec 2026 20:11:40 GMT",
           "section": "",
           "direct": false
         },
@@ -378,6 +378,14 @@
           "direct": false
         },
         {
+          "title": "UCLA co-leads research behind Mayor Raman’s day-one tree directive",
+          "url": "https://newsroom.ucla.edu/releases/nithya-raman-tree-planting-directive-shadela",
+          "source": "UCLA",
+          "ts": "Thu, 17 Dec 2026 22:47:00 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "‘Smuggling Happens’: Lutnick Throws Up Hands as Senators Grill Him on Nvidia Fiasco",
           "url": "https://www.rollingstone.com/politics/politics-news/howard-lutnick-senate-hearing-nvidia-scandal-1235678462/",
           "source": "Politics News",
@@ -452,6 +460,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 21 Dec 2026 00:19:42 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
           "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
           "source": "US news | The Guardian",
@@ -472,14 +488,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
           "source": "US news | The Guardian",
           "ts": "Sun, 20 Dec 2026 19:52:11 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
-          "url": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
-          "source": "US news | The Guardian",
-          "ts": "Sun, 20 Dec 2026 17:23:26 GMT",
           "section": "",
           "direct": false
         },
@@ -601,26 +609,34 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 20 Dec 2026 23:32:15 +0000",
+          "title": "Gunmen kill several in shooting as Colombia sees surge in violence",
+          "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-21T00:21:00Z",
           "section": "",
           "direct": false
         },
         {
-          "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
-          "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+          "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+          "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 20 Dec 2026 23:31:06 +0000",
+          "ts": "Mon, 21 Dec 2026 00:10:26 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
-          "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+          "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 20 Dec 2026 22:28:58 +0000",
+          "ts": "Mon, 21 Dec 2026 00:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Students narrowly escape university fire in Hama, Syria",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 20 Dec 2026 23:46:22 +0000",
           "section": "",
           "direct": false
         },
@@ -645,14 +661,6 @@
           "url": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-20T19:05:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-          "url": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-20T19:04:00Z",
           "section": "",
           "direct": false
         },
@@ -1172,14 +1180,6 @@
           "url": "https://www.americanimmigrationcouncil.org/case-studies/measuring-belonging-youth-justice/",
           "source": "American Immigration Council",
           "ts": "Thu, 17 Dec 2026 23:02:27 +0000",
-          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
-          "direct": false
-        },
-        {
-          "title": "Meet the Chicago Artisans Folding Cultural Traditions Into Their Work",
-          "url": "https://borderlessmag.org/2026/12/17/meet-the-chicago-artisans-folding-cultural-traditions-into-their-work/",
-          "source": "Borderless Magazine NFP",
-          "ts": "Thu, 17 Dec 2026 16:00:40 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
           "direct": false
         },
