@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:03:58.623779Z",
+  "generated_at": "2026-12-21T18:18:58.605889Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -428,10 +428,26 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "’Tis the season to remember the costs of war",
+          "url": "https://religionnews.com/2026/12/21/tis-the-season-to-remember-the-human-cost-of-war/",
+          "source": "RNS",
+          "ts": "Mon, 21 Dec 2026 18:14:37 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
           "url": "https://religionnews.com/2026/12/21/hezbollah-supporters-rally-in-beirut-in-biggest-anti-government-protest-in-weeks/",
           "source": "RNS",
           "ts": "Mon, 21 Dec 2026 18:00:59 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Cultural Pushback of 2026",
+          "url": "https://www.theatlantic.com/podcasts/2026/12/radio-atlantic-cultural-pushback-2026/689801/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-21T13:00:00-05:00",
           "section": "",
           "direct": false
         },
@@ -444,23 +460,23 @@
           "direct": false
         },
         {
-          "title": "Trump won’t get rid of buffer that blocks new oil and gas drilling around historic Chaco park",
-          "url": "https://religionnews.com/2026/12/21/trump-wont-get-rid-of-buffer-that-blocks-new-oil-and-gas-drilling-around-historic-chaco-park/",
-          "source": "RNS",
-          "ts": "Mon, 21 Dec 2026 17:55:50 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 17:49:47 GMT",
+          "ts": "Mon, 21 Dec 2026 17:55:43 GMT",
           "section": "",
           "direct": false
         },
         {
-          "title": "‘Looksmaxxing’ influencer Clavicular pleads not guilty to rape charges for the second time",
+          "title": "Hundreds of thousands lose power in Pacific north-west amid heavy rain and snow",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 21 Dec 2026 17:50:23 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "‘Looksmaxxing’ influencer Clavicular pleads not guilty to rape charges for second time",
           "url": "https://www.theguardian.com/us-news/2026/dec/21/clavicular-pleads-not-guilty-charges",
           "source": "US news | The Guardian",
           "ts": "Mon, 21 Dec 2026 17:43:46 GMT",
@@ -472,14 +488,6 @@
           "url": "https://www.theatlantic.com/photography/2026/12/day-21-2026-space-telescope-advent-calendar-lion-nebula/689744/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-21T11:37:16-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Woman, 62, arrested over newborn found dead in Virginia dumpster in 1987",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/woman-arrested-dead-newborn-cold-case",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 16:16:07 GMT",
           "section": "",
           "direct": false
         },
@@ -512,14 +520,6 @@
           "url": "https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-21T09:08:36-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Scariest Thing About an AI Bank Hack",
-          "url": "https://www.theatlantic.com/economy/2026/12/ai-hacking-bank-run/689857/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-21T07:30:00-05:00",
           "section": "",
           "direct": false
         },
@@ -584,6 +584,14 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "B-21 Raider A “Medium-Range Bomber” According To Ex-Secretary Of Air Force Frank Kendall",
+          "url": "https://www.twz.com/air/b-21-raider-a-medium-range-bomber-according-to-ex-secretary-of-air-force-frank-kendall",
+          "source": "TWZ",
+          "ts": "Mon, 21 Dec 2026 13:15:01 -0500",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Sudan gold mine collapse kills at least 30 people",
           "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
@@ -773,14 +781,6 @@
           "url": "https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
           "source": "TWZ",
           "ts": "Sat, 19 Dec 2026 13:04:16 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat?",
-          "url": "https://www.twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
-          "source": "TWZ",
-          "ts": "Fri, 18 Dec 2026 21:00:03 -0500",
           "section": "",
           "direct": false
         },
@@ -1011,6 +1011,14 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Egyptian president urges Israel to honor Gaza ceasefire plan, allow aid delivery",
+          "url": "https://www.middleeastmonitor.com/20261221-egyptian-president-urges-israel-to-honor-gaza-ceasefire-plan-allow-aid-delivery/",
+          "source": "Middle East Monitor",
+          "ts": "Mon, 21 Dec 2026 18:12:29 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "Germany urges Netanyahu ‘to accept’ Israel’s election outcome",
           "url": "https://www.middleeastmonitor.com/20261221-germany-urges-netanyahu-to-accept-israels-election-outcome/",
           "source": "Middle East Monitor",
@@ -1023,14 +1031,6 @@
           "url": "https://www.middleeastmonitor.com/20261221-israel-names-1st-ambassador-to-morocco-in-reciprocal-appointments/",
           "source": "Middle East Monitor",
           "ts": "Mon, 21 Dec 2026 17:46:37 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Renowned Egyptian singer Mohamed Mounir dies at 72",
-          "url": "https://www.middleeastmonitor.com/20261221-renowned-egyptian-singer-mohamed-mounir-dies-at-72/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 21 Dec 2026 17:40:20 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
