@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:35:07.704598Z",
+  "generated_at": "2026-12-21T08:47:24.698135Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -61,7 +61,7 @@
           "title": "American Pravda: Welcome to Pottersville, by Ron Unz",
           "url": "https://www.unz.com/runz/american-pravda-welcome-to-pottersville/",
           "source": "The Unz Review:",
-          "ts": "Mon, 21 Dec 2026 05:00:31 +0000",
+          "ts": "Mon, 21 Dec 2026 05:10:31 +0000",
           "section": "",
           "direct": false
         },
@@ -453,14 +453,6 @@
           "ts": "2026-12-18T00:00:00Z",
           "section": "YOU LIVE IN A SHITHOLE COUNTRY",
           "direct": false
-        },
-        {
-          "title": "U.S. Life Expectancy Marks Another Record High as Drug Overdose Deaths Fall in 2025 - Centers for Disease Control and Prevention | CDC (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85S0haLW42MzVHdGZCY21YZEFyVy1LcGJqSV9yYlhJUGh6OXlXbUw2YXZiSkwzQzVmbVZQcm12VDRQWkkwN1FEM0tzQkh0SVRNS1BpWmdUQmE1bzh5VnR0aUR4YjM4S3hj?oc=5",
-          "source": "CDC Overdose Data",
-          "ts": "Thu, 17 Dec 2026 17:30:07 GMT",
-          "section": "YOU LIVE IN A SHITHOLE COUNTRY",
-          "direct": false
         }
       ]
     },
@@ -625,26 +617,34 @@
           "direct": false
         },
         {
+          "title": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+          "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 21 Dec 2026 08:28:59 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 21 Dec 2026 08:24:17 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Four Tribal Women of Madhya Pradesh in India Sow Hope and Prosperity in Their Fields",
+          "url": "https://www.asia-pacificresearch.com/four-tribal-women-india-sow-hope-prosperity-fields/5633801",
+          "source": "Global Research",
+          "ts": "Mon, 21 Dec 2026 08:10:32 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
           "title": "Iran’s security establishment is taking over rationing and losing cover",
           "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Mon, 21 Dec 2026 08:03:43 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "China confirms three MERS cases to WHO",
-          "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 21 Dec 2026 07:58:16 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "How Israel turned Jordan’s water scarcity into political dependency",
-          "url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 21 Dec 2026 07:58:14 +0000",
           "section": "",
           "direct": false
         },
@@ -701,14 +701,6 @@
           "url": "https://www.globalresearch.ca/otan-ensaiou-ataque-a-kaliningrado/5948759",
           "source": "Global Research",
           "ts": "Sun, 20 Dec 2026 18:21:06 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
-          "title": "A censura prospera na França",
-          "url": "https://www.globalresearch.ca/a-censura-prospera-na-franca/5948753",
-          "source": "Global Research",
-          "ts": "Sun, 20 Dec 2026 18:16:37 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false
         },
