@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:47:24.698135Z",
+  "generated_at": "2026-12-21T09:05:02.352075Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "14 Christmas Horror Films For Anyone Who’s Had Enough Of Cosy",
+          "url": "https://www.thepinknews.com/2026/12/21/christmas-horror-films/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Mon, 21 Dec 2026 08:47:01 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "25 Christmas Toy Crazes Of The ’90s",
           "url": "https://www.thepinknews.com/2026/12/21/1990s-christmas-toy-crazes/",
@@ -22,14 +30,6 @@
           "url": "https://www.thepinknews.com/2026/12/21/christmas-movie-moms/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Mon, 21 Dec 2026 08:16:29 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
-          "url": "https://www.thepinknews.com/2026/12/21/christmas-songs-missed-number-one/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Mon, 21 Dec 2026 08:01:11 +0000",
           "section": "",
           "direct": false
         },
@@ -609,6 +609,30 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?",
+          "url": "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/",
+          "source": "War on the Rocks",
+          "ts": "Mon, 21 Dec 2026 09:00:07 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Over 120 migrants found on Thai island in human trafficking probe",
+          "url": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-21T09:00:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+          "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 21 Dec 2026 08:37:50 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "An Assessment of the U.S. Army’s New Warfighting Blueprint",
           "url": "https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint/",
           "source": "War on the Rocks",
@@ -641,14 +665,6 @@
           "direct": false
         },
         {
-          "title": "Iran’s security establishment is taking over rationing and losing cover",
-          "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 21 Dec 2026 08:03:43 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "India news: Opposition demands debate on SIR in Parliament",
           "url": "https://www.dw.com/en/india-news-opposition-demands-debate-on-sir-in-parliament/live-80268914?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -677,14 +693,6 @@
           "url": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-21T06:02:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "AI wedding bells set off alarm bells at OpenAI",
-          "url": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-21T05:40:00Z",
           "section": "",
           "direct": false
         },
@@ -837,14 +845,6 @@
           "url": "https://www.youtube.com/watch?v=igkuS_mEFDw",
           "source": "Quincy Institute for Responsible Statecraft",
           "ts": "Fri, 18 Dec 2026 13:54:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "North Korea’s Emerging Drone-Enabled Way of War",
-          "url": "https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/",
-          "source": "War on the Rocks",
-          "ts": "Fri, 18 Dec 2026 08:30:12 +0000",
           "section": "",
           "direct": false
         },
