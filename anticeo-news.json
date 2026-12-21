@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:07:12.854028Z",
+  "generated_at": "2026-12-21T06:32:06.145026Z",
   "lead_date": "2026-12-20",
   "headline": {
     "title": "Thanos, Ultron And 30 More Marvel Villains: What Happened To Them?",
@@ -26,6 +26,14 @@
           "direct": false
         },
         {
+          "title": "American Pravda: Welcome to Pottersville, by Ron Unz",
+          "url": "https://www.unz.com/runz/american-pravda-welcome-to-pottersville/",
+          "source": "The Unz Review:",
+          "ts": "Mon, 21 Dec 2026 05:00:31 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains",
           "url": "https://www.hrw.org/news/2026/12/21/sudan-arbitrary-detentions-of-civilians-in-nuba-mountains",
           "source": "Human Rights Watch News",
@@ -46,14 +54,6 @@
           "url": "https://news.antiwar.com/2026/12/20/us-executes-seven-people-in-three-days-of-boat-strikes/?utm_source=rss&utm_medium=rss&utm_campaign=us-executes-seven-people-in-three-days-of-boat-strikes",
           "source": "News From Antiwar.com",
           "ts": "Mon, 21 Dec 2026 01:30:06 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Cuba's leadership warns against possible U.S. military action as tensions rise",
-          "url": "https://www.washingtontimes.com/news/2026/dec/20/cuba-prepares-possible-us-military-action/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sun, 20 Dec 2026 20:23:10 -0500",
           "section": "",
           "direct": false
         },
@@ -90,26 +90,10 @@
           "direct": false
         },
         {
-          "title": "Spencer Pratt blames GOP's 'old guard' for midterm losses during Turning Point conference",
-          "url": "https://www.washingtontimes.com/news/2026/dec/20/spencer-pratt-blames-gops-old-guard-midterm-losses-turning-point/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sun, 20 Dec 2026 17:51:03 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "JD Vance Heckled at Turning Point Conference",
           "url": "https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sun, 20 Dec 2026 22:50:19 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "House speaker explains vote to override Trump veto on Epstein files",
-          "url": "https://www.washingtontimes.com/news/2026/dec/20/house-speaker-explains-vote-override-trump-veto-epstein-files/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sun, 20 Dec 2026 17:08:09 -0500",
           "section": "",
           "direct": false
         },
@@ -230,6 +214,22 @@
           "url": "https://www.motherjones.com/politics/2026/12/happiness-wellbeing-wealth-income-economic-growth-gdp-research-environment-climate/",
           "source": "Mother Jones",
           "ts": "Sun, 20 Dec 2026 13:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Kingdom of Diminishing Returns, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/the-kingdom-of-diminishing-returns/",
+          "source": "The Unz Review:",
+          "ts": "Sun, 20 Dec 2026 05:00:55 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Let’s All Report Ourselves for Antisemitism, by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/lets-all-report-ourselves-for-antisemitism/",
+          "source": "The Unz Review:",
+          "ts": "Sun, 20 Dec 2026 05:00:53 +0000",
           "section": "",
           "direct": false
         },
@@ -641,6 +641,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+          "url": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-21T06:02:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "AI wedding bells set off alarm bells at OpenAI",
           "url": "https://www.dw.com/en/ai-wedding-bells-set-off-alarm-bells-at-openai/a-80268728?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -677,14 +685,6 @@
           "url": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-21T00:21:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Serbia to seek international help over arms factory blast",
-          "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-20T21:28:00Z",
           "section": "",
           "direct": false
         },
@@ -1083,26 +1083,10 @@
           "direct": false
         },
         {
-          "title": "Democrats in US spin Israeli crimes as “reset”",
-          "url": "https://electronicintifada.net/blogs/michael-f-brown/democrats-us-spin-israeli-crimes-reset",
-          "source": "The Electronic Intifada",
-          "ts": "Sat, 19 Dec 2026 19:19:49 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
           "title": "Book Review: How Jewish thinkers came to reject Israel’s colonial project",
           "url": "https://mondoweiss.net/2026/12/book-review-how-jewish-thinkers-came-to-reject-israels-colonial-project/",
           "source": "Mondoweiss",
           "ts": "Sat, 19 Dec 2026 14:00:00 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Genocide gets a liberal mask",
-          "url": "https://electronicintifada.net/blogs/maureen-clare-murphy/genocide-gets-liberal-mask",
-          "source": "The Electronic Intifada",
-          "ts": "Fri, 18 Dec 2026 22:00:35 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1115,18 +1099,18 @@
           "direct": false
         },
         {
-          "title": "Gaza orphan born with shrapnel wounds in his back",
-          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/gaza-orphan-born-shrapnel-wounds-his-back",
-          "source": "The Electronic Intifada",
-          "ts": "Fri, 18 Dec 2026 15:50:17 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
           "title": "Opinion | The dangers of comparing Gaza to a Nazi concentration camp - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUWZiRXluak5vbzV0VWtabXZ3OEZ0QXMwZnh3a05YZFVVYXB6MUJHZmZwem5SZ2J1MGFsR1NDclEzY3JPRzdJRzZmTGhERGRGZXZ1M1gtNk5OcXRHWV9XY2pTcFBsYS1EWC1zU3NjVVhaUnVsWVNRc1VDejFWNnM0TDhEcFVicEkzbXo1SlVXbW9BVi1PXzFMYzdCSkp1cDJVdUtyT3hmcUNtLXJaSXFPdWJNemlFYnFrek1IVl9HeGpqcEZPUFFwemN6QTRZdVkyUXl4Nm5YczBXdXM1TXFGNDU4VkZ6U3NrMWFsV3RJa21KQWlXdThVLUxn?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Thu, 17 Dec 2026 21:09:00 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "British billionaire Gary Lubner is suing The Electronic Intifada - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFVPX3p0SUpwVWtVQWZsdWpnM19EQS1SblZ5WlJiblhGSndnU1k2c0JtUFBuUHZVckZMaVJpNTBBOUlFQW91M3RBR0JxbDQwRnpxTFA1dmhFMUJkOUs3SGU1aFo3aXpidGZ2dnl2VEZibzExTWNPaEtZUDZyN1lDb0tzX0U2cDJkd2JSTEdjNU9hb25YWGp3MVBGZ3BhbEJ3Vmdidw?oc=5",
+          "source": "via Google News",
+          "ts": "Thu, 17 Dec 2026 16:02:03 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         }
@@ -1196,6 +1180,14 @@
           "url": "https://www.americanimmigrationcouncil.org/case-studies/measuring-belonging-youth-justice/",
           "source": "American Immigration Council",
           "ts": "Thu, 17 Dec 2026 23:02:27 +0000",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
+          "direct": false
+        },
+        {
+          "title": "Meet the Chicago Artisans Folding Cultural Traditions Into Their Work",
+          "url": "https://borderlessmag.org/2026/12/17/meet-the-chicago-artisans-folding-cultural-traditions-into-their-work/",
+          "source": "Borderless Magazine NFP",
+          "ts": "Thu, 17 Dec 2026 16:00:40 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
           "direct": false
         }
