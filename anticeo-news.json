@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:03:55.082658Z",
+  "generated_at": "2026-12-21T14:18:05.541045Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -14,6 +14,14 @@
           "url": "https://thelalocal.org/neighborhoods/koreatown/glamour-photos-koreatown-toms-one-hour-december-2026/",
           "source": "LA Local",
           "ts": "Mon, 21 Dec 2026 14:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Lots to grouse about, but overall we have it pretty good",
+          "url": "https://www.latimes.com/california/newsletter/2026-12-21/skelton-monday-politics-newsletter",
+          "source": "California",
+          "ts": "Mon, 21 Dec 2026 14:00:00 GMT",
           "section": "",
           "direct": false
         },
@@ -138,22 +146,6 @@
           "direct": false
         },
         {
-          "title": "California's storms supercharged by 'off the charts' ocean temperatures",
-          "url": "https://www.latimes.com/california/story/2026-12-21/californias-storms-supercharged-by-off-charts-ocean-temperatures",
-          "source": "California",
-          "ts": "Mon, 21 Dec 2026 11:00:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Deaths reported at government-run coyote breeding farm involved in 'inhumane' scientific study",
-          "url": "https://www.washingtontimes.com/news/2026/dec/21/deaths-reported-government-run-coyote-breeding-farm-involved-inhumane/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Mon, 21 Dec 2026 05:51:28 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Why Access to Emergency Vet Care Is a Growing Concern for Pet Owners",
           "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/21/why-access-to-emergency-vet-care-is-a-growing-concern-for-pet-owners/",
           "source": "Canary",
@@ -178,6 +170,22 @@
           "direct": false
         },
         {
+          "title": "American Pravda: Welcome to Pottersville, by Ron Unz",
+          "url": "https://www.unz.com/runz/american-pravda-welcome-to-pottersville/",
+          "source": "The Unz Review:",
+          "ts": "Mon, 21 Dec 2026 05:10:31 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "A Critical Examination of Chapters Three and Four of Guyenot’s New Book, by Jonas E. Alexis",
+          "url": "https://www.unz.com/article/a-critical-examination-of-chapters-three-and-four-of-guyenots-new-book/",
+          "source": "The Unz Review:",
+          "ts": "Mon, 21 Dec 2026 05:05:48 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains",
           "url": "https://www.hrw.org/news/2026/12/21/sudan-arbitrary-detentions-of-civilians-in-nuba-mountains",
           "source": "Human Rights Watch News",
@@ -190,14 +198,6 @@
           "url": "https://news.antiwar.com/2026/12/20/us-executes-seven-people-in-three-days-of-boat-strikes/?utm_source=rss&utm_medium=rss&utm_campaign=us-executes-seven-people-in-three-days-of-boat-strikes",
           "source": "News From Antiwar.com",
           "ts": "Mon, 21 Dec 2026 01:30:06 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Cuba's leadership warns against possible U.S. military action as tensions rise",
-          "url": "https://www.washingtontimes.com/news/2026/dec/20/cuba-prepares-possible-us-military-action/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sun, 20 Dec 2026 20:23:10 -0500",
           "section": "",
           "direct": false
         },
@@ -226,14 +226,6 @@
           "direct": false
         },
         {
-          "title": "Spencer Pratt blames GOP's 'old guard' for midterm losses during Turning Point conference",
-          "url": "https://www.washingtontimes.com/news/2026/dec/20/spencer-pratt-blames-gops-old-guard-midterm-losses-turning-point/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sun, 20 Dec 2026 17:51:03 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "It’s Hard to Believe Timothée Chalamet Actually Cares About AI Guardrails",
           "url": "https://www.motherjones.com/politics/2026/12/its-hard-to-believe-timothee-chalamet-actually-cares-about-ai-guardrails/",
           "source": "Mother Jones",
@@ -246,14 +238,6 @@
           "url": "https://www.rollingstone.com/politics/politics-news/trump-polling-numbers-cratering-midterms-1235679915/",
           "source": "Politics News",
           "ts": "Sun, 20 Dec 2026 15:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Alps by the ocean: Inside the Swiss Winter Village taking over the Santa Monica Pier",
-          "url": "https://thelalocal.org/art-and-culture/food/swiss-winter-village-santa-monica-pier-guide/",
-          "source": "LA Local",
-          "ts": "Sun, 20 Dec 2026 14:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -378,14 +362,6 @@
           "direct": false
         },
         {
-          "title": "How Operation Metro Surge Arrests Changed the Lives of U.S. Citizens",
-          "url": "https://www.themarshallproject.org/2026/12/18/metro-surge-minnesota-citizens-immigration",
-          "source": "The Marshall Project",
-          "ts": "Fri, 18 Dec 2026 07:00:00 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "UCLA dean Kari Nadeau named advisor to Los Angeles mayor — and more UCLA media",
           "url": "https://newsroom.ucla.edu/in-the-news/ucla-dean-kari-nadeau-named-advisor-to-los-angeles-mayor-and-more-ucla-media",
           "source": "UCLA",
@@ -394,26 +370,10 @@
           "direct": false
         },
         {
-          "title": "Northeast LA’s Read Books reopens in Cypress Park after six months of displacement",
-          "url": "https://lapublicpress.org/2026/12/la-read-books-reopen-rent-gentrification-northeast/",
-          "source": "LA Public Press",
-          "ts": "Fri, 18 Dec 2026 00:30:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The Plot to Destroy Cuba Must Be Stopped",
           "url": "https://www.currentaffairs.org/news/the-plot-to-destroy-cuba-must-be-stopped",
           "source": "blog",
           "ts": "Thu, 17 Dec 2026 23:08:32 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "UCLA co-leads research behind Mayor Raman’s day-one tree directive",
-          "url": "https://newsroom.ucla.edu/releases/nithya-raman-tree-planting-directive-shadela",
-          "source": "UCLA",
-          "ts": "Thu, 17 Dec 2026 22:47:00 GMT",
           "section": "",
           "direct": false
         },
@@ -484,6 +444,22 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 21 Dec 2026 14:00:31 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "New York governor Kathy Hochul endorses AOC in US Senate race",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 21 Dec 2026 13:57:40 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Seattle to restart Capitol Hill park sweeps as advocates warn it’s worsening a trans refugee crisis",
           "url": "https://www.thepinknews.com/2026/12/21/cal-anderson-sweeps-2026/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -496,22 +472,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/21/portland-tatas-for-toys-christmas-donations",
           "source": "US news | The Guardian",
           "ts": "Mon, 21 Dec 2026 13:44:09 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Murder suspect who fled police custody at Georgia hospital found after manhunt",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/georgia-murder-suspect-found",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 13:42:51 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 13:38:09 GMT",
           "section": "",
           "direct": false
         },
@@ -641,8 +601,16 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Why deadly mining accidents persist across Asia",
-          "url": "https://www.dw.com/en/why-deadly-mining-accidents-persist-across-asia/a-80270270?maca=en-rss-en-all-1573-rdf",
+          "title": "Kraken Opens First U.S. Manufacturing Facility for USV Production",
+          "url": "https://www.navalnews.com/naval-news/2026/12/kraken-technology-group-usv-manufacturing-facility-florida/",
+          "source": "Naval News",
+          "ts": "Mon, 21 Dec 2026 13:45:22 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Why Asia continues to struggle with deadly mining accidents",
+          "url": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-21T13:44:00Z",
           "section": "",
@@ -705,6 +673,14 @@
           "direct": false
         },
         {
+          "title": "Finland Orders ATMOS Self-Propelled Guns for Coastal Defence",
+          "url": "https://www.navalnews.com/naval-news/2026/12/finland-atmos-155mm-coastal-artillery/",
+          "source": "Naval News",
+          "ts": "Mon, 21 Dec 2026 09:29:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "2026: The Year of the Storm",
           "url": "https://corbettreport.substack.com/p/2026-the-year-of-the-storm",
           "source": "Global Research",
@@ -734,6 +710,22 @@
           "source": "Global Research",
           "ts": "Mon, 21 Dec 2026 08:10:32 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
+          "title": "Gaining Time at Sea: HAVELSAN’s Approach to Surface Naval Command and Control",
+          "url": "https://www.navalnews.com/naval-news/2026/12/gaining-time-at-sea-havelsans-approach-to-surface-naval-command-and-control/",
+          "source": "Naval News",
+          "ts": "Mon, 21 Dec 2026 07:21:57 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Ideological Pillar Underpinning Europe’s War Clamour Collapses, by Alastair Crooke",
+          "url": "https://www.unz.com/acrooke/the-ideological-pillar-underpinning-europes-war-clamour-collapses/",
+          "source": "The Unz Review:",
+          "ts": "Mon, 21 Dec 2026 05:00:59 +0000",
+          "section": "",
           "direct": false
         },
         {
@@ -878,6 +870,22 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "The Possibility of Surrender: Why Rubio’s End State for the ICC Would be so Damaging",
+          "url": "https://www.justsecurity.org/179229/rubios-end-state-icc-damaging/?utm_source=rss&utm_medium=rss&utm_campaign=rubios-end-state-icc-damaging",
+          "source": "Just Security",
+          "ts": "Mon, 21 Dec 2026 14:14:27 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "How Russia Is Recruiting Ukrainian Children to Conduct Attacks in Its War",
+          "url": "https://www.justsecurity.org/179864/russia-recruiting-ukrainian-children-conduct-attacks-war/?utm_source=rss&utm_medium=rss&utm_campaign=russia-recruiting-ukrainian-children-conduct-attacks-war",
+          "source": "Just Security",
+          "ts": "Mon, 21 Dec 2026 14:04:30 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Ex-FBI Informant Starting a New National Militia",
           "url": "https://headlineusa.com/ex-fbi-informant-starting-a-new-national-militia/",
           "source": "Ken Silva, Author at Headline USA",
@@ -890,14 +898,6 @@
           "url": "https://www.justsecurity.org/179236/icc-negotiations-crossroads/?utm_source=rss&utm_medium=rss&utm_campaign=icc-negotiations-crossroads",
           "source": "Just Security",
           "ts": "Mon, 21 Dec 2026 13:49:36 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Early Edition: December 21, 2026",
-          "url": "https://www.justsecurity.org/180050/early-edition-december-21-2026/?utm_source=rss&utm_medium=rss&utm_campaign=early-edition-december-21-2026",
-          "source": "Just Security",
-          "ts": "Mon, 21 Dec 2026 13:31:42 +0000",
           "section": "",
           "direct": false
         },
@@ -930,14 +930,6 @@
           "url": "https://theintercept.com/2026/12/20/trump-abortions-eeoc-matt-zandi-vote/",
           "source": "The Intercept",
           "ts": "Sun, 20 Dec 2026 18:02:37 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "No Conceivable Legal Basis: White House Targeting of Somali Refugees",
-          "url": "https://www.justsecurity.org/179988/rubio-somali-mass-deportation-law/?utm_source=rss&utm_medium=rss&utm_campaign=rubio-somali-mass-deportation-law",
-          "source": "Just Security",
-          "ts": "Sun, 20 Dec 2026 17:06:05 +0000",
           "section": "",
           "direct": false
         },
@@ -1083,26 +1075,10 @@
           "direct": false
         },
         {
-          "title": "Democrats in US spin Israeli crimes as “reset”",
-          "url": "https://electronicintifada.net/blogs/michael-f-brown/democrats-us-spin-israeli-crimes-reset",
-          "source": "The Electronic Intifada",
-          "ts": "Sat, 19 Dec 2026 19:19:49 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
           "title": "Book Review: How Jewish thinkers came to reject Israel’s colonial project",
           "url": "https://mondoweiss.net/2026/12/book-review-how-jewish-thinkers-came-to-reject-israels-colonial-project/",
           "source": "Mondoweiss",
           "ts": "Sat, 19 Dec 2026 14:00:00 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Genocide gets a liberal mask",
-          "url": "https://electronicintifada.net/blogs/maureen-clare-murphy/genocide-gets-liberal-mask",
-          "source": "The Electronic Intifada",
-          "ts": "Fri, 18 Dec 2026 22:00:35 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1115,18 +1091,18 @@
           "direct": false
         },
         {
-          "title": "Gaza orphan born with shrapnel wounds in his back",
-          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/gaza-orphan-born-shrapnel-wounds-his-back",
-          "source": "The Electronic Intifada",
-          "ts": "Fri, 18 Dec 2026 15:50:17 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
           "title": "Opinion | The dangers of comparing Gaza to a Nazi concentration camp - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUWZiRXluak5vbzV0VWtabXZ3OEZ0QXMwZnh3a05YZFVVYXB6MUJHZmZwem5SZ2J1MGFsR1NDclEzY3JPRzdJRzZmTGhERGRGZXZ1M1gtNk5OcXRHWV9XY2pTcFBsYS1EWC1zU3NjVVhaUnVsWVNRc1VDejFWNnM0TDhEcFVicEkzbXo1SlVXbW9BVi1PXzFMYzdCSkp1cDJVdUtyT3hmcUNtLXJaSXFPdWJNemlFYnFrek1IVl9HeGpqcEZPUFFwemN6QTRZdVkyUXl4Nm5YczBXdXM1TXFGNDU4VkZ6U3NrMWFsV3RJa21KQWlXdThVLUxn?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Thu, 17 Dec 2026 21:09:00 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "British billionaire Gary Lubner is suing The Electronic Intifada - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFVPX3p0SUpwVWtVQWZsdWpnM19EQS1SblZ5WlJiblhGSndnU1k2c0JtUFBuUHZVckZMaVJpNTBBOUlFQW91M3RBR0JxbDQwRnpxTFA1dmhFMUJkOUs3SGU1aFo3aXpidGZ2dnl2VEZibzExTWNPaEtZUDZyN1lDb0tzX0U2cDJkd2JSTEdjNU9hb25YWGp3MVBGZ3BhbEJ3Vmdidw?oc=5",
+          "source": "via Google News",
+          "ts": "Thu, 17 Dec 2026 16:02:03 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         }
@@ -1196,6 +1172,14 @@
           "url": "https://www.americanimmigrationcouncil.org/case-studies/measuring-belonging-youth-justice/",
           "source": "American Immigration Council",
           "ts": "Thu, 17 Dec 2026 23:02:27 +0000",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
+          "direct": false
+        },
+        {
+          "title": "Meet the Chicago Artisans Folding Cultural Traditions Into Their Work",
+          "url": "https://borderlessmag.org/2026/12/17/meet-the-chicago-artisans-folding-cultural-traditions-into-their-work/",
+          "source": "Borderless Magazine NFP",
+          "ts": "Thu, 17 Dec 2026 16:00:40 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
           "direct": false
         }
