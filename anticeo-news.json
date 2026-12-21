@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:32:48.174963Z",
+  "generated_at": "2026-12-21T14:47:27.939802Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Mon, 21 Dec 2026 14:33:30 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "How rival street gangs joined forces to target L.A.’s wealthiest homes",
           "url": "https://www.latimes.com/california/newsletter/2026-12-21/los-angeles-gangs-target-wealthy-homes",
@@ -22,14 +30,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Mon, 21 Dec 2026 14:29:03 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota",
-          "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Mon, 21 Dec 2026 14:27:41 +0000",
           "section": "",
           "direct": false
         },
@@ -378,6 +378,14 @@
           "direct": false
         },
         {
+          "title": "UCLA co-leads research behind Mayor Raman’s day-one tree directive",
+          "url": "https://newsroom.ucla.edu/releases/nithya-raman-tree-planting-directive-shadela",
+          "source": "UCLA",
+          "ts": "Thu, 17 Dec 2026 22:47:00 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "‘Smuggling Happens’: Lutnick Throws Up Hands as Senators Grill Him on Nvidia Fiasco",
           "url": "https://www.rollingstone.com/politics/politics-news/howard-lutnick-senate-hearing-nvidia-scandal-1235678462/",
           "source": "Politics News",
@@ -601,11 +609,43 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+          "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 21 Dec 2026 14:34:22 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "European Military Build-Up In Ukraine: France and Germany Are Planning “Military Roles in Ukraine”. The Coming Siege of Zaporozhye",
+          "url": "https://www.globalresearch.ca/russian-forces-press-zaporozhye-france-germany-planning-military-roles-ukraine/5948857",
+          "source": "Global Research",
+          "ts": "Mon, 21 Dec 2026 14:34:11 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
+          "title": "Leidos to Supply More Than 40 Sea Dart UUVs to US Navy",
+          "url": "https://www.navalnews.com/naval-news/2026/12/leidos-sea-dart-uuv-production-us-navy/",
+          "source": "Naval News",
+          "ts": "Mon, 21 Dec 2026 14:32:36 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Football match in Benin halted after swarm of bees invades pitch",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Mon, 21 Dec 2026 14:01:14 +0000",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "Ukraine Might Finally Withdraw From Donbass Next Year for These Five Reasons",
+          "url": "https://korybko.substack.com/p/ukraine-might-finally-compromise",
+          "source": "Global Research",
+          "ts": "Mon, 21 Dec 2026 13:56:56 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false
         },
         {
@@ -637,14 +677,6 @@
           "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-21T13:36:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
-          "url": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 21 Dec 2026 13:24:24 +0000",
           "section": "",
           "direct": false
         },
@@ -681,14 +713,6 @@
           "direct": false
         },
         {
-          "title": "2026: The Year of the Storm",
-          "url": "https://corbettreport.substack.com/p/2026-the-year-of-the-storm",
-          "source": "Global Research",
-          "ts": "Mon, 21 Dec 2026 09:24:25 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
           "title": "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?",
           "url": "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/",
           "source": "War on the Rocks",
@@ -701,22 +725,6 @@
           "url": "https://warontherocks.com/an-assessment-of-the-u-s-armys-new-warfighting-blueprint/",
           "source": "War on the Rocks",
           "ts": "Mon, 21 Dec 2026 08:30:36 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Four Tribal Women of Madhya Pradesh in India Sow Hope and Prosperity in Their Fields",
-          "url": "https://www.asia-pacificresearch.com/four-tribal-women-india-sow-hope-prosperity-fields/5633801",
-          "source": "Global Research",
-          "ts": "Mon, 21 Dec 2026 08:10:32 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
-          "title": "Gaining Time at Sea: HAVELSAN’s Approach to Surface Naval Command and Control",
-          "url": "https://www.navalnews.com/naval-news/2026/12/gaining-time-at-sea-havelsans-approach-to-surface-naval-command-and-control/",
-          "source": "Naval News",
-          "ts": "Mon, 21 Dec 2026 07:21:57 +0000",
           "section": "",
           "direct": false
         },
@@ -1019,26 +1027,26 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
-          "title": "Lieberman orders plan to curtail Palestinian Authority’s military capabilities",
-          "url": "https://www.middleeastmonitor.com/20261221-lieberman-orders-plan-to-curtail-palestinian-authoritys-military-capabilities/",
+          "title": "Over 150 security personnel injured since Hezbollah-linked protests began: Lebanon PM",
+          "url": "https://www.middleeastmonitor.com/20261221-over-150-security-personnel-injured-since-hezbollah-linked-protests-began-lebanon-pm/",
           "source": "Middle East Monitor",
-          "ts": "Mon, 21 Dec 2026 14:30:53 +0000",
+          "ts": "Mon, 21 Dec 2026 14:43:56 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
         {
-          "title": "Hamas rejects selective implementation of Gaza ceasefire agreement, calls for full compliance",
-          "url": "https://www.middleeastmonitor.com/20261221-hamas-rejects-selective-implementation-of-gaza-ceasefire-agreement-calls-for-full-compliance/",
+          "title": "French President Macron to visit Lebanon for talks with top officials",
+          "url": "https://www.middleeastmonitor.com/20261221-french-president-macron-to-visit-lebanon-for-talks-with-top-officials/",
           "source": "Middle East Monitor",
-          "ts": "Mon, 21 Dec 2026 12:56:50 +0000",
+          "ts": "Mon, 21 Dec 2026 14:40:12 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
         {
-          "title": "7 Palestinians killed in fresh Israeli attacks on Gaza, including 5-year-old child",
-          "url": "https://www.middleeastmonitor.com/20261221-7-palestinians-killed-in-fresh-israeli-attacks-on-gaza-including-5-year-old-child/",
+          "title": "Infant dies from extreme cold in Gaza, bringing winter child death toll to four",
+          "url": "https://www.middleeastmonitor.com/20261221-infant-dies-from-extreme-cold-in-gaza-bringing-winter-child-death-toll-to-four/",
           "source": "Middle East Monitor",
-          "ts": "Mon, 21 Dec 2026 12:34:51 +0000",
+          "ts": "Mon, 21 Dec 2026 14:35:45 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1095,6 +1103,14 @@
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUWZiRXluak5vbzV0VWtabXZ3OEZ0QXMwZnh3a05YZFVVYXB6MUJHZmZwem5SZ2J1MGFsR1NDclEzY3JPRzdJRzZmTGhERGRGZXZ1M1gtNk5OcXRHWV9XY2pTcFBsYS1EWC1zU3NjVVhaUnVsWVNRc1VDejFWNnM0TDhEcFVicEkzbXo1SlVXbW9BVi1PXzFMYzdCSkp1cDJVdUtyT3hmcUNtLXJaSXFPdWJNemlFYnFrek1IVl9HeGpqcEZPUFFwemN6QTRZdVkyUXl4Nm5YczBXdXM1TXFGNDU4VkZ6U3NrMWFsV3RJa21KQWlXdThVLUxn?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Thu, 17 Dec 2026 21:09:00 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "Why the “Dancing Israelis” story won’t go away - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb19OQ3ZsNU1hWWxDV2dfaVkxd3BfM1BudGhqWGhYOEhXSmluMEtVcmFKZC13QXE1UXFFRDUtNjlESlBEVWJiNFdPdnBsb05QV1RSdDZQOVJSdFNSUVVXckU3Sjk4bDhVRDRGOG9IZWN5SV9pWkEtdWU4X0EtZFNkSkRQMjZkd2MyOEVxVw?oc=5",
+          "source": "via Google News",
+          "ts": "Thu, 17 Dec 2026 17:48:26 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
