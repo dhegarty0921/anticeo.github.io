@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:03:39.300533Z",
+  "generated_at": "2026-12-21T15:17:19.411333Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -9,6 +9,22 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "What to watch on New Year’s Eve, including a very gay BBC pop show",
+          "url": "https://www.thepinknews.com/2026/12/21/what-to-watch-on-new-years-eve-including-a-very-gay-bbc-pop-show/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Mon, 21 Dec 2026 15:12:28 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Mon, 21 Dec 2026 15:11:18 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota",
           "url": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
@@ -90,14 +106,6 @@
           "direct": false
         },
         {
-          "title": "Young Conservatives at Turning Point Conference See a ‘Betrayal’ by Trump",
-          "url": "https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Mon, 21 Dec 2026 13:11:47 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
           "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -126,14 +134,6 @@
           "url": "https://www.motherjones.com/politics/2026/12/metoo-novels-the-radiance-the-adjunct-famous-men/",
           "source": "Mother Jones",
           "ts": "Mon, 21 Dec 2026 12:30:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Fox News targets Trail Blazers Pride Night charity partner over LGBTQ+ youth services",
-          "url": "https://www.thepinknews.com/2026/12/21/trail-blazers-pride-night-backlash-2026/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Mon, 21 Dec 2026 12:12:42 +0000",
           "section": "",
           "direct": false
         },
@@ -436,10 +436,10 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Why you should lightly spam your friends with links",
-          "url": "https://www.vox.com/life/514744/send-your-friends-links",
-          "source": "Vox",
-          "ts": "2026-12-21T10:00:00-05:00",
+          "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 21 Dec 2026 14:54:25 GMT",
           "section": "",
           "direct": false
         },
@@ -447,7 +447,7 @@
           "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 14:47:42 GMT",
+          "ts": "Mon, 21 Dec 2026 14:52:22 GMT",
           "section": "",
           "direct": false
         },
@@ -468,18 +468,18 @@
           "direct": false
         },
         {
-          "title": "New York governor Kathy Hochul endorses AOC in US Senate race",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 13:57:40 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Seattle to restart Capitol Hill park sweeps as advocates warn it’s worsening a trans refugee crisis",
           "url": "https://www.thepinknews.com/2026/12/21/cal-anderson-sweeps-2026/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Mon, 21 Dec 2026 13:48:20 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Who are your link friends?",
+          "url": "https://www.vox.com/life/514744/send-your-friends-links",
+          "source": "Vox",
+          "ts": "2026-12-21T08:00:00-05:00",
           "section": "",
           "direct": false
         },
@@ -593,6 +593,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "UK man receiving life sentence for drugging, raping his wife",
+          "url": "https://www.dw.com/en/uk-man-receiving-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-21T15:10:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
           "url": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -661,14 +669,6 @@
           "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-21T13:36:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Germany handball: Silver, pride, and structural problems",
-          "url": "https://www.dw.com/en/germany-handball-silver-pride-and-structural-problems/a-80270441?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-21T13:22:00Z",
           "section": "",
           "direct": false
         },
