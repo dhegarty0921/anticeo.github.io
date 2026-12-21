@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:32:44.673449Z",
+  "generated_at": "2026-12-21T22:47:30.178910Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -10,10 +10,26 @@
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
+          "title": "Trump Administration Threatens to Dismantle Safeguards for Trans Incarcerated Women",
+          "url": "https://www.aclu.org/news/lgbtq-rights/trump-administration-threatens-to-dismantle-safeguards-for-trans-incarcerated-women",
+          "source": "Posts | American Civil Liberties Union",
+          "ts": "Mon, 21 Dec 2026 22:32:43 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Mon, 21 Dec 2026 22:31:20 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Mon, 21 Dec 2026 22:29:02 +0000",
           "section": "",
           "direct": false
         },
@@ -206,14 +222,6 @@
           "url": "https://inthesetimes.com/article/big-idea-price-controls-government-regulation-inflation-midterms",
           "source": "In These Times",
           "ts": "Mon, 21 Dec 2026 10:30:00 -0600",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Black Candidates in Mississippi Vie for a District Gerrymandered Out of Existence",
-          "url": "https://www.nytimes.com/2026/12/21/us/politics/mississippi-special-election-black-candidates.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Mon, 21 Dec 2026 16:22:35 +0000",
           "section": "",
           "direct": false
         },
@@ -420,10 +428,18 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "House unanimously passes bill to tighten export controls on advanced AI chips amid Nvidia scandal – live",
+          "title": "California sues DraftKings for allegedly running illegal sports betting platform",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 21 Dec 2026 22:34:24 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "‘We must keep advanced technology out of the hands of our adversaries’: US lawmakers mark AI bill’s passage as Trump’s support uncertain – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 22:20:06 GMT",
+          "ts": "Mon, 21 Dec 2026 22:22:45 GMT",
           "section": "",
           "direct": false
         },
@@ -436,10 +452,10 @@
           "direct": false
         },
         {
-          "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 21:34:35 GMT",
+          "title": "Eel-smuggling has become a billion-dollar industry. It’s a huge, slippery problem.",
+          "url": "https://www.vox.com/podcasts/515004/eel-smuggling-endangered-japanese-european-freshwater",
+          "source": "Vox",
+          "ts": "2026-12-21T16:45:00-05:00",
           "section": "",
           "direct": false
         },
@@ -528,14 +544,6 @@
           "url": "https://www.nationalreview.com/article/the-chaos-in-phoenix",
           "source": "National Review",
           "ts": "Mon, 21 Dec 2026 15:58:51 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Why you should lightly spam your friends with links",
-          "url": "https://www.vox.com/life/514744/send-your-friends-links",
-          "source": "Vox",
-          "ts": "2026-12-21T10:00:00-05:00",
           "section": "",
           "direct": false
         },
