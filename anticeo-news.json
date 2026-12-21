@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:22:38.071787Z",
+  "generated_at": "2026-12-21T12:36:12.777288Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -9,6 +9,46 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Georgia Regulators Are Beginning to Push Back on the Data Center Boom",
+          "url": "https://www.motherjones.com/environment/2026/12/georgia-public-utility-commission-regulators-data-center-vote-moratorium-governor-pushback/",
+          "source": "Mother Jones",
+          "ts": "Mon, 21 Dec 2026 12:30:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "A New Crop of Novels Tackles the Legacy of #MeToo",
+          "url": "https://www.motherjones.com/politics/2026/12/metoo-novels-the-radiance-the-adjunct-famous-men/",
+          "source": "Mother Jones",
+          "ts": "Mon, 21 Dec 2026 12:30:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Republican Populism After Trump",
+          "url": "https://www.realclearpolitics.com/republican-party/links/republican-populism-after-trump-2026-12-21",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Mon, 21 Dec 2026 06:21:24 -0600",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Who Granted AI Billionaires the Right to Play God?",
+          "url": "https://www.realclearpolitics.com/technology/links/who-granted-ai-billionaires-the-right-to-play-god-2026-12-21",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Mon, 21 Dec 2026 06:21:22 -0600",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Young Americans Are Right to Be Frustrated",
+          "url": "https://www.realclearpolitics.com/markets/links/young-americans-are-right-to-be-frustrated-2026-12-21",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Mon, 21 Dec 2026 06:21:20 -0600",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Fox News targets Trail Blazers Pride Night charity partner over LGBTQ+ youth services",
           "url": "https://www.thepinknews.com/2026/12/21/trail-blazers-pride-night-backlash-2026/",
@@ -186,42 +226,10 @@
           "direct": false
         },
         {
-          "title": "JD Vance Can’t Even Captivate Young Conservatives Anymore",
-          "url": "https://www.motherjones.com/politics/2026/12/jd-vance-boos-turning-point-usa-trump-republican-midterms-mcentee/",
-          "source": "Mother Jones",
-          "ts": "Sun, 20 Dec 2026 18:37:41 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Sarah Huckabee Sanders Says MAGA Isn't Dead",
-          "url": "https://www.realclearpolitics.com/republican-party/links/sarah-huckabee-sanders-says-maga-isnt-dead-2026-12-20",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Sun, 20 Dec 2026 09:37:32 -0600",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Trump Says He’s More Popular Than Ever. New Polling Says the Opposite",
           "url": "https://www.rollingstone.com/politics/politics-news/trump-polling-numbers-cratering-midterms-1235679915/",
           "source": "Politics News",
           "ts": "Sun, 20 Dec 2026 15:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Mamdani & Hochul Offer Lip Service to Jacky Liang",
-          "url": "https://www.realclearpolitics.com/crime/links/mamdani-hochul-offer-lip-service-to-jacky-liang-2026-12-20",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Sun, 20 Dec 2026 08:22:51 -0600",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Internet Failed as a Social Technology",
-          "url": "https://www.realclearpolitics.com/technology/links/the-internet-failed-as-a-social-technology-2026-12-20",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Sun, 20 Dec 2026 08:08:07 -0600",
           "section": "",
           "direct": false
         },
@@ -238,14 +246,6 @@
           "url": "https://www.moonofalabama.org/2026/12/the-moa-week-in-review-ot-2026-283.html",
           "source": "Moon of Alabama",
           "ts": "Sun, 20 Dec 2026 13:00:47 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "What Really Makes People Happy? These Swiss Researchers Think They Know.",
-          "url": "https://www.motherjones.com/politics/2026/12/happiness-wellbeing-wealth-income-economic-growth-gdp-research-environment-climate/",
-          "source": "Mother Jones",
-          "ts": "Sun, 20 Dec 2026 13:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -460,6 +460,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "The 21st-Century Bank Run",
+          "url": "https://www.theatlantic.com/economy/2026/12/ai-hacking-bank-run/689857/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-21T07:30:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Mike Johnson warns of ‘harmful lawfare’ after overriding Trump’s Epstein veto | First Thing",
           "url": "https://www.theguardian.com/us-news/2026/dec/21/first-thing-mike-johnson-overriding-trump-epstein-veto",
           "source": "US news | The Guardian",
@@ -556,14 +564,6 @@
           "direct": false
         },
         {
-          "title": "Something Has Timothée Chalamet Feeling Less Smug About Ballet",
-          "url": "https://www.theatlantic.com/culture/2026/12/something-has-timothee-chalamet-feeling-less-smug-about-ballet/689883/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-20T15:06:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Should some topics be off-limits to keep a relationship happy?",
           "url": "https://www.vox.com/advice/514954/how-to-argue-better-politics-marriage-relationships",
           "source": "Vox",
@@ -609,10 +609,34 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Thousands rally, one killed: Hezbollah protests in Lebanon raise alarm",
-          "url": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm?traffic_source=rss",
+          "title": "Mohamed Mounir, star Egyptian singer, dies at 72",
+          "url": "https://www.dw.com/en/mohamed-mounir-star-egyptian-singer-dies-at-72/a-80269566?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-21T12:19:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Philippine’s president picks ex-comedian Vicente ‌Sotto as VP",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/philippines-president-picks-ex-comedian-vicente-sotto-as-vp?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 21 Dec 2026 11:59:08 +0000",
+          "ts": "Mon, 21 Dec 2026 12:13:02 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "North Korea’s growing nuclear and missile arsenal, visualised",
+          "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 21 Dec 2026 12:12:28 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "‘Door to Gaza is open’: French FM calls on Israel to lift blockade",
+          "url": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 21 Dec 2026 12:12:28 +0000",
           "section": "",
           "direct": false
         },
@@ -625,34 +649,10 @@
           "direct": false
         },
         {
-          "title": "Manchester United fans watch their team sink to 90-year low",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 21 Dec 2026 11:43:14 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
-          "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 21 Dec 2026 11:34:23 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "AfD's Alice Weidel maintains questionable China contacts — report",
           "url": "https://www.dw.com/en/afd-s-alice-weidel-maintains-questionable-china-contacts-report/a-80269751?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-21T11:27:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Toxic toys: Why Christmas gifts can seriously harm your children",
-          "url": "https://www.dw.com/en/toxic-toys-why-christmas-gifts-can-seriously-harm-your-children/a-75098504?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-21T11:20:00Z",
           "section": "",
           "direct": false
         },
@@ -1027,6 +1027,14 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "7 Palestinians killed in fresh Israeli attacks on Gaza, including 5-year-old child",
+          "url": "https://www.middleeastmonitor.com/20261221-7-palestinians-killed-in-fresh-israeli-attacks-on-gaza-including-5-year-old-child/",
+          "source": "Middle East Monitor",
+          "ts": "Mon, 21 Dec 2026 12:34:51 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "Destabiliser-in-chief: Netanyahu’s intifada against Eisenkot",
           "url": "https://www.middleeastmonitor.com/20261221-destabiliser-in-chief-netanyahus-intifada-against-eisenkot/",
           "source": "Middle East Monitor",
@@ -1039,14 +1047,6 @@
           "url": "https://www.middleeastmonitor.com/20261221-fidan-warns-of-renewed-war-with-iran-stresses-need-to-end-bloodshed-in-palestine/",
           "source": "Middle East Monitor",
           "ts": "Mon, 21 Dec 2026 10:28:48 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Jerusalem Governorate: 560 new settlement units deepen isolation of al-Walaja village",
-          "url": "https://www.middleeastmonitor.com/20261221-jerusalem-governorate-560-new-settlement-units-deepen-isolation-of-al-walaja-village/",
-          "source": "Middle East Monitor",
-          "ts": "Mon, 21 Dec 2026 10:21:24 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1103,6 +1103,14 @@
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUWZiRXluak5vbzV0VWtabXZ3OEZ0QXMwZnh3a05YZFVVYXB6MUJHZmZwem5SZ2J1MGFsR1NDclEzY3JPRzdJRzZmTGhERGRGZXZ1M1gtNk5OcXRHWV9XY2pTcFBsYS1EWC1zU3NjVVhaUnVsWVNRc1VDejFWNnM0TDhEcFVicEkzbXo1SlVXbW9BVi1PXzFMYzdCSkp1cDJVdUtyT3hmcUNtLXJaSXFPdWJNemlFYnFrek1IVl9HeGpqcEZPUFFwemN6QTRZdVkyUXl4Nm5YczBXdXM1TXFGNDU4VkZ6U3NrMWFsV3RJa21KQWlXdThVLUxn?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Thu, 17 Dec 2026 21:09:00 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "Why the “Dancing Israelis” story won’t go away - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb19OQ3ZsNU1hWWxDV2dfaVkxd3BfM1BudGhqWGhYOEhXSmluMEtVcmFKZC13QXE1UXFFRDUtNjlESlBEVWJiNFdPdnBsb05QV1RSdDZQOVJSdFNSUVVXckU3Sjk4bDhVRDRGOG9IZWN5SV9pWkEtdWU4X0EtZFNkSkRQMjZkd2MyOEVxVw?oc=5",
+          "source": "via Google News",
+          "ts": "Thu, 17 Dec 2026 17:48:26 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
