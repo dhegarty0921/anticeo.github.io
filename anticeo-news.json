@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:03:48.877428Z",
+  "generated_at": "2026-12-21T23:17:35.919921Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -106,6 +106,14 @@
           "direct": false
         },
         {
+          "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Mon, 21 Dec 2026 20:46:23 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Former L.A. Mayor Bass lands a new job as co-chair of consulting firm Actum",
           "url": "https://www.latimes.com/california/story/2026-12-21/former-la-mayor-bass-lands-new-job-as-co-chair-of-consulting-firm-actum",
           "source": "California",
@@ -198,14 +206,6 @@
           "url": "https://thelalocal.org/sports/the-la-sentinels-student-athlete-of-the-week-juju-watkins/",
           "source": "LA Local",
           "ts": "Mon, 21 Dec 2026 17:13:29 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
-          "url": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Mon, 21 Dec 2026 17:07:34 GMT",
           "section": "",
           "direct": false
         },
@@ -392,14 +392,6 @@
           "ts": "Fri, 18 Dec 2026 00:35:00 GMT",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "The Plot to Destroy Cuba Must Be Stopped",
-          "url": "https://www.currentaffairs.org/news/the-plot-to-destroy-cuba-must-be-stopped",
-          "source": "blog",
-          "ts": "Thu, 17 Dec 2026 23:08:32 GMT",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -428,10 +420,18 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "AI guardrails, please",
+          "url": "https://www.vox.com/today-explained-newsletter/515222/ai-guardrails-timothee-chalamet-snl",
+          "source": "Vox",
+          "ts": "2026-12-21T18:03:53-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 22:49:05 GMT",
+          "ts": "Mon, 21 Dec 2026 22:51:19 GMT",
           "section": "",
           "direct": false
         },
@@ -520,14 +520,6 @@
           "url": "https://www.christianitytoday.com/2026/12/rubio-ice-dhs-deportation-refugees-world-relief/",
           "source": "Christianity Today",
           "ts": "Mon, 21 Dec 2026 19:06:44 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Why Trump’s failed prosecutions could haunt the Justice Department for years",
-          "url": "https://www.vox.com/policy/515266/donald-trump-james-comey-contempt-justice-department",
-          "source": "Vox",
-          "ts": "2026-12-21T13:45:00-05:00",
           "section": "",
           "direct": false
         },
