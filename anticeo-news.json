@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:17:19.411333Z",
+  "generated_at": "2026-12-21T15:32:45.883450Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -9,6 +9,30 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Winter welcome: Cold storm brings rain, wind, snow to Southern California",
+          "url": "https://www.latimes.com/california/story/2026-12-21/cold-storm-southern-california",
+          "source": "California",
+          "ts": "Mon, 21 Dec 2026 15:24:48 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Mon, 21 Dec 2026 15:23:05 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Wonderful British Art of Being a Little Outrageous",
+          "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/21/the-wonderful-british-art-of-being-a-little-outrageous/",
+          "source": "Canary",
+          "ts": "Mon, 21 Dec 2026 15:21:01 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "What to watch on New Year’s Eve, including a very gay BBC pop show",
           "url": "https://www.thepinknews.com/2026/12/21/what-to-watch-on-new-years-eve-including-a-very-gay-bbc-pop-show/",
@@ -66,14 +90,6 @@
           "direct": false
         },
         {
-          "title": "Lawsuit challenges Trump renaming of Lake Ontario to Lake America",
-          "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Mon, 21 Dec 2026 14:29:03 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The Gilded Age star Blake Ritson on his character’s bisexuality and lavender marriage",
           "url": "https://www.thepinknews.com/2026/12/21/the-gilded-age-star-blake-ritson-on-his-characters-bisexuality-and-lavender-marriage/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -86,14 +102,6 @@
           "url": "https://thelalocal.org/neighborhoods/koreatown/glamour-photos-koreatown-toms-one-hour-december-2026/",
           "source": "LA Local",
           "ts": "Mon, 21 Dec 2026 14:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Lots to grouse about, but overall we have it pretty good",
-          "url": "https://www.latimes.com/california/newsletter/2026-12-21/skelton-monday-politics-newsletter",
-          "source": "California",
-          "ts": "Mon, 21 Dec 2026 14:00:00 GMT",
           "section": "",
           "direct": false
         },
@@ -436,10 +444,18 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 14:54:25 GMT",
+          "title": "Watch The Word brings the Bible to life: read, hear and watch Scripture, word for word",
+          "url": "https://religionnews.com/2026/12/21/watch-the-word-brings-the-bible-to-life-read-hear-and-watch-scripture-word-for-word/",
+          "source": "RNS",
+          "ts": "Mon, 21 Dec 2026 15:29:44 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Tamzin Outhwaite’s trans son confirms romance with Katherine Ryan’s daughter",
+          "url": "https://www.thepinknews.com/2026/12/21/tamzin-outhwaite-flo-katherine-ryan-violet/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Mon, 21 Dec 2026 15:16:57 +0000",
           "section": "",
           "direct": false
         },
@@ -447,7 +463,23 @@
           "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 14:52:22 GMT",
+          "ts": "Mon, 21 Dec 2026 15:13:42 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Why you should lightly spam your friends with links",
+          "url": "https://www.vox.com/life/514744/send-your-friends-links",
+          "source": "Vox",
+          "ts": "2026-12-21T10:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 21 Dec 2026 14:54:25 GMT",
           "section": "",
           "direct": false
         },
@@ -460,26 +492,10 @@
           "direct": false
         },
         {
-          "title": "AI Is Not Inevitable",
+          "title": "How Real AI Pushback Might Begin",
           "url": "https://www.theatlantic.com/culture/2026/12/2026-the-year-of-ai-inevitablism/689884/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-21T09:08:36-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Seattle to restart Capitol Hill park sweeps as advocates warn it’s worsening a trans refugee crisis",
-          "url": "https://www.thepinknews.com/2026/12/21/cal-anderson-sweeps-2026/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Mon, 21 Dec 2026 13:48:20 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Who are your link friends?",
-          "url": "https://www.vox.com/life/514744/send-your-friends-links",
-          "source": "Vox",
-          "ts": "2026-12-21T08:00:00-05:00",
           "section": "",
           "direct": false
         },
@@ -500,7 +516,7 @@
           "direct": false
         },
         {
-          "title": "Soy milk is a steal in Europe. Why is it so expensive in America?",
+          "title": "I tried to figure out why soy milk is so expensive. It nearly broke me.",
           "url": "https://www.vox.com/future-perfect/514943/soy-milk-dairy-prices-netherlands",
           "source": "Vox",
           "ts": "2026-12-21T06:30:00-05:00",
@@ -564,14 +580,6 @@
           "direct": false
         },
         {
-          "title": "Stop Anti-Muslim Hate – A Rallying Cry with Haris Tarin of the Muslim Public Affairs Council",
-          "url": "https://religionnews.com/2026/12/19/stop-anti-muslim-hate-a-rallying-cry-with-haris-tarin-of-the-muslim-public-affairs-council/",
-          "source": "RNS",
-          "ts": "Sat, 19 Dec 2026 23:08:29 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Use of Bible Apps Surges in Africa",
           "url": "https://www.christianitytoday.com/2026/12/use-of-bible-apps-surges-in-parts-of-africa/",
           "source": "Christianity Today",
@@ -593,8 +601,16 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "UK man receiving life sentence for drugging, raping his wife",
-          "url": "https://www.dw.com/en/uk-man-receiving-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
+          "title": "Marcurius Wins $28M Award to Build Production USVs for USSOCOM",
+          "url": "https://www.navalnews.com/naval-news/2026/12/marcurius-usvs-28m-ussocom-apfit-award/",
+          "source": "Naval News",
+          "ts": "Mon, 21 Dec 2026 15:20:02 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "UK man gets life sentence for drugging, raping his wife",
+          "url": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-21T15:10:00Z",
           "section": "",
@@ -686,14 +702,6 @@
           "source": "Global Research",
           "ts": "Mon, 21 Dec 2026 09:42:19 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
-          "title": "Finland Orders ATMOS Self-Propelled Guns for Coastal Defence",
-          "url": "https://www.navalnews.com/naval-news/2026/12/finland-atmos-155mm-coastal-artillery/",
-          "source": "Naval News",
-          "ts": "Mon, 21 Dec 2026 09:29:00 +0000",
-          "section": "",
           "direct": false
         },
         {
