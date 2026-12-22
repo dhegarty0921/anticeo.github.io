@@ -84,6 +84,7 @@ feeds:
   - https://feeds.bbci.co.uk/news/rss.xml
   - https://www.npr.org/rss/rss.php?id=1001
   - https://www.thecanary.co/feed/
+  - https://breakthroughnews.org/feed/ # BreakThrough News (independent politics and international reporting)
 
  # --- YOU LIVE IN A SHITHOLE COUNTRY (corruption: federal/state/local govt, Trump family, Kushner) ---
   - https://readsludge.com/rss/ # Sludge (investigative journalism on money in politics; FARA/foreign lobbying, corporate corruption — pinned)

@@ -78,6 +78,7 @@ SOURCE_LABEL = {
     "https://news.google.com/rss/search?q=site:codepink.org&hl=en-US&gl=US&ceid=US:en": "CODEPINK",
     "https://news.google.com/rss/search?q=site:cdc.gov%20overdose%20deaths&hl=en-US&gl=US&ceid=US:en": "CDC Overdose Data",
     "https://publictrusttracker.org/feed.xml": "Public Trust Tracker",
+    "https://breakthroughnews.org/feed/": "BreakThrough News",
 }
 
 # Direct-link pages without RSS feeds. Empty timestamps keep permanent
