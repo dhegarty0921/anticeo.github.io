@@ -23,6 +23,16 @@ FALLBACKS = {
     # Cloudflare-fronted; GitHub Actions IPs usually get a challenge page.
     "https://www.palestinechronicle.com/feed/":
         "https://news.google.com/rss/search?q=site:palestinechronicle.com&hl=en-US&gl=US&ceid=US:en",
+    # Direct feeds can return 403, an empty document, or no entries depending
+    # on the requesting IP. Keep current mirrors ready for each failure mode.
+    "https://venezuelanalysis.com/feed/":
+        "https://news.google.com/rss/search?q=site:venezuelanalysis.com&hl=en-US&gl=US&ceid=US:en",
+    "https://www.rollingstone.com/politics/politics-news/feed/":
+        "https://news.google.com/rss/search?q=site:rollingstone.com&hl=en-US&gl=US&ceid=US:en",
+    "https://www.972mag.com/feed/":
+        "https://news.google.com/rss/search?q=site:972mag.com&hl=en-US&gl=US&ceid=US:en",
+    "https://endhomelessness.org/feed/":
+        "https://news.google.com/rss/search?q=site:endhomelessness.org&hl=en-US&gl=US&ceid=US:en",
 }
 # Per-feed section override: every item from a listed feed lands in the given
 # section, regardless of title keywords or domain classification in build_json.py.
@@ -79,6 +89,10 @@ SOURCE_LABEL = {
     "https://news.google.com/rss/search?q=site:cdc.gov%20overdose%20deaths&hl=en-US&gl=US&ceid=US:en": "CDC Overdose Data",
     "https://publictrusttracker.org/feed.xml": "Public Trust Tracker",
     "https://breakthroughnews.org/feed/": "BreakThrough News",
+    "https://venezuelanalysis.com/feed/": "Venezuelanalysis",
+    "https://www.rollingstone.com/politics/politics-news/feed/": "Rolling Stone",
+    "https://www.972mag.com/feed/": "+972 Magazine",
+    "https://endhomelessness.org/feed/": "National Alliance to End Homelessness",
 }
 
 # Direct-link pages without RSS feeds. Empty timestamps keep permanent

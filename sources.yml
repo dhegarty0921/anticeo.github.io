@@ -1,7 +1,7 @@
 feeds:
  # --- CHUDS VS SHITLIBS (US politics/general) ---
   - https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml
-  - https://www.npr.org/rss/rss.php?id=1014 # NPR Politics
+  - https://feeds.npr.org/1014/rss.xml # NPR Politics
   - https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml
   - https://www.washingtontimes.com/rss/headlines/news/politics/
   - https://www.realclearpolitics.com/index.xml
@@ -82,7 +82,7 @@ feeds:
   - https://truthout.org/feed/ # Truthout (progressive wire; replaces The Forward)
   - https://www.merip.org/feed
   - https://feeds.bbci.co.uk/news/rss.xml
-  - https://www.npr.org/rss/rss.php?id=1001
+  - https://feeds.npr.org/1001/rss.xml
   - https://www.thecanary.co/feed/
   - https://breakthroughnews.org/feed/ # BreakThrough News (independent politics and international reporting)
 
@@ -91,7 +91,6 @@ feeds:
   - https://news.google.com/rss/search?q=%22Jared%20Kushner%22%20investigation&hl=en-US&gl=US&ceid=US:en # Kushner accountability beat (Google News mirror; keyword-routed)
   - https://news.google.com/rss/search?q=%22Trump%20Organization%22%20fraud&hl=en-US&gl=US&ceid=US:en # Trump Organization legal/fraud beat (Google News mirror; keyword-routed)
   - https://endhomelessness.org/feed/ # National Alliance to End Homelessness (pinned)
-  - https://www.justsecurity.org/feed/ # Just Security (unpinned: natsec stories keep their sections, corruption pieces route here by keyword)
   - https://publictrusttracker.org/feed.xml # Public Trust Tracker — corruption/ethics case developments (Atom; pinned)
   - https://news.google.com/rss/search?q=site:cdc.gov%20overdose%20deaths&hl=en-US&gl=US&ceid=US:en # CDC overdose/fentanyl data reports (Google News mirror; pinned)
 
