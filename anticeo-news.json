@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:47:50.593945Z",
+  "generated_at": "2026-12-22T23:52:41.127555Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -444,14 +444,6 @@
           "direct": false
         },
         {
-          "title": "Trump meets with Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 22 Dec 2026 23:25:30 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Alvin Plantinga, philosopher who defended belief in God, dies at 94",
           "url": "https://religionnews.com/2026/12/22/alvin-platinga-philosoher-calvin-notredame-obit/",
           "source": "RNS",
@@ -464,14 +456,6 @@
           "url": "https://religionnews.com/2026/12/22/a-vatican-nativity-inspired-by-hindu-art-seen-by-some-as-blasphemous/",
           "source": "RNS",
           "ts": "Tue, 22 Dec 2026 22:17:23 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Netanyahu’s Violent Gamble",
-          "url": "https://www.theatlantic.com/international/2026/12/netanyahu-israel-eisenkot-protest/689929/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-22T16:30:46-05:00",
           "section": "",
           "direct": false
         },
@@ -585,14 +569,6 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 22 Dec 2026 22:55:17 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
           "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -605,14 +581,6 @@
           "url": "https://www.twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force",
           "source": "TWZ",
           "ts": "Tue, 22 Dec 2026 17:34:51 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "US: Trump meets new Israeli PM Eisenkot for first time",
-          "url": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-22T22:22:00Z",
           "section": "",
           "direct": false
         },
@@ -1032,11 +1000,43 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Trump meets with Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 22 Dec 2026 23:25:30 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 22 Dec 2026 22:55:17 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Read. Reflect. Resist. Holiday Reading Recommendations - CODEPINK - Women for Peace",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HV1ZWTVBLRTctRUszYVBjcEU1U0FQaWh0Zk9mX1RTTTBWRDFmYjctT3AwUVNfQkJ2eDNDck5kSkl0SUFZcUFxbHZidGFCUG9BblVPUzhB?oc=5",
           "source": "CODEPINK",
           "ts": "Tue, 22 Dec 2026 22:53:08 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "US: Trump meets new Israeli PM Eisenkot for first time",
+          "url": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-22T22:22:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Netanyahu’s Violent Gamble",
+          "url": "https://www.theatlantic.com/international/2026/12/netanyahu-israel-eisenkot-protest/689929/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-22T16:30:46-05:00",
+          "section": "",
           "direct": false
         },
         {
