@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:18:00.843290Z",
+  "generated_at": "2026-12-22T10:32:45.131129Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -170,14 +170,6 @@
           "direct": false
         },
         {
-          "title": "‘Looksmaxxing’ streamer Clavicular pleads not guilty to rape charges involving 17-year-old",
-          "url": "https://www.thepinknews.com/2026/12/21/clavicular-rape-case-2026/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Mon, 21 Dec 2026 21:04:36 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Google Engineers Are Taking On AI at Work",
           "url": "https://www.motherjones.com/politics/2026/12/google-gemini-ai-code-alphabet-union-schools-organizing/",
           "source": "Mother Jones",
@@ -306,14 +298,6 @@
           "direct": false
         },
         {
-          "title": "How a Politically Connected Alaska Company Shaped a Law Boosting Telecom Subsidies by 65%",
-          "url": "https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools",
-          "source": "ProPublica",
-          "ts": "Mon, 21 Dec 2026 10:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "American Pravda: Welcome to Pottersville, by Ron Unz",
           "url": "https://www.unz.com/runz/american-pravda-welcome-to-pottersville/",
           "source": "The Unz Review:",
@@ -418,6 +402,14 @@
     {
       "title": "CULTURE WAR",
       "items": [
+        {
+          "title": "Britney Spears tells fans to ‘leave Justin alone’ and she ‘shouldn’t have shared’ abortion details",
+          "url": "https://www.thepinknews.com/2026/12/22/britney-spears-memoir-2026/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Tue, 22 Dec 2026 10:15:02 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Pancit, prayers, a bit of Tagalog: How Filipino Americans keep a Christmas tradition alive",
           "url": "https://religionnews.com/2026/12/22/pancit-prayers-a-bit-of-tagalog-how-filipino-americans-keep-a-christmas-tradition-alive/",
@@ -567,6 +559,14 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Watch: Pete Hegseth Bet on “Maximum Lethality.” Hundreds of Civilians Have Died in U.S. Military Strikes.",
+          "url": "https://www.propublica.org/article/hegseth-civilian-casualties-chmr-program-explained",
+          "source": "ProPublica",
+          "ts": "Tue, 22 Dec 2026 10:30:00 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
           "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
@@ -845,6 +845,14 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "Sailors Suffer Amid Navy Mental Health Crisis",
+          "url": "https://theintercept.com/2026/12/22/navy-mental-health-suicides-carriers/",
+          "source": "The Intercept",
+          "ts": "Tue, 22 Dec 2026 10:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "In This Challenge, We All Win",
           "url": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
           "source": "Deeplinks",
@@ -941,14 +949,6 @@
           "direct": false
         },
         {
-          "title": "Trump Pick Who Refused to Say if Women Could Be Fired for Abortions Won’t Get Vote",
-          "url": "https://theintercept.com/2026/12/20/trump-abortions-eeoc-matt-zandi-vote/",
-          "source": "The Intercept",
-          "ts": "Sun, 20 Dec 2026 18:02:37 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Ansarallah Takes Strategic Mountain, USA To Restart MQ-9, Iran Increases Attacks On Tankers",
           "url": "https://www.dropsitenews.com/p/ansarallah-takes-strategic-mountain",
           "source": "Drop Site News",
@@ -994,26 +994,26 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Gold Mine Collapse Kills 43, Injures 47 in Eastern Sudan",
+          "url": "https://www.middleeastmonitor.com/20261222-gold-mine-collapse-kills-43-injures-47-in-eastern-sudan/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 22 Dec 2026 10:30:28 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "Hamas demands apology from French foreign minister over misleading statements on Gaza blockade",
+          "url": "https://www.middleeastmonitor.com/20261222-hamas-demands-apology-from-french-foreign-minister-over-misleading-statements-on-gaza-blockade/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 22 Dec 2026 10:24:16 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "El-Sisi feeds on debt rollovers",
           "url": "https://www.middleeastmonitor.com/20261222-el-sisi-feeds-on-debt-rollovers/",
           "source": "Middle East Monitor",
           "ts": "Tue, 22 Dec 2026 09:57:19 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Report documents 19 racist attacks against Arab citizens amid escalating right-wing incitement in Israel",
-          "url": "https://www.middleeastmonitor.com/20261222-report-documents-19-racist-attacks-against-arab-citizens-amid-escalating-right-wing-incitement-in-israel/",
-          "source": "Middle East Monitor",
-          "ts": "Tue, 22 Dec 2026 09:54:48 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Iran threatens ‘painful revenge’ against enemies over assassinations",
-          "url": "https://www.middleeastmonitor.com/20261222-iran-threatens-painful-revenge-against-enemies-over-assassinations/",
-          "source": "Middle East Monitor",
-          "ts": "Tue, 22 Dec 2026 09:20:14 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
