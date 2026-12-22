@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:32:27.048416Z",
+  "generated_at": "2026-12-22T11:47:01.785498Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -13,7 +13,31 @@
           "title": "Sixth man jailed for sexual abuse of Joanne Young",
           "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "ts": "Tue, 22 Dec 2026 11:20:18 GMT",
+          "ts": "Tue, 22 Dec 2026 11:43:52 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Tue, 22 Dec 2026 11:42:30 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Gay basketballer Daniel Arcos says gold dress at Olympic gala sparked death threats",
+          "url": "https://www.thepinknews.com/2026/12/22/chile-basketball-daniel-arcos-olympic-gala-gold-gown/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Tue, 22 Dec 2026 11:39:34 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Congress Restricts Chips To China – Which Will Hit Back",
+          "url": "https://www.moonofalabama.org/2026/12/congress-restricts-chips-to-china-which-will-hit-back.html",
+          "source": "Moon of Alabama",
+          "ts": "Tue, 22 Dec 2026 11:35:14 +0000",
           "section": "",
           "direct": false
         },
@@ -66,14 +90,6 @@
           "direct": false
         },
         {
-          "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
-          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Tue, 22 Dec 2026 10:46:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "TOWIE’s Demi Sims makes it official with Love Island star girlfriend Gabby McCarthy",
           "url": "https://www.thepinknews.com/2026/12/22/towie-demi-sims-tiktok-proposal-girlfriend-gabby-mccarthy-love-island/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -110,6 +126,14 @@
           "url": "https://www.propublica.org/article/post-conviction-legal-delays-philadelphia-pennsylvania-impact",
           "source": "ProPublica",
           "ts": "Tue, 22 Dec 2026 10:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Is the Moroccan Kingdom a “Prisoner of Zenda”?, by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/is-the-moroccan-kingdom-a-prisoner-of-zenda/",
+          "source": "The Unz Review:",
+          "ts": "Tue, 22 Dec 2026 05:00:27 +0000",
           "section": "",
           "direct": false
         },
@@ -483,14 +507,6 @@
           "direct": false
         },
         {
-          "title": "Britney Spears tells fans to ‘leave Justin alone’ and she ‘shouldn’t have shared’ abortion details",
-          "url": "https://www.thepinknews.com/2026/12/22/britney-spears-memoir-2026/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Tue, 22 Dec 2026 10:15:02 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Pancit, prayers, a bit of Tagalog: How Filipino Americans keep a Christmas tradition alive",
           "url": "https://religionnews.com/2026/12/22/pancit-prayers-a-bit-of-tagalog-how-filipino-americans-keep-a-christmas-tradition-alive/",
           "source": "RNS",
@@ -760,14 +776,6 @@
           "direct": false
         },
         {
-          "title": "The Ideological Pillar Underpinning Europe’s War Clamour Collapses, by Alastair Crooke",
-          "url": "https://www.unz.com/acrooke/the-ideological-pillar-underpinning-europes-war-clamour-collapses/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 21 Dec 2026 05:00:59 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Senate sends Trump bill to extend contentious foreign surveillance program through June",
           "url": "https://www.defenseone.com/policy/2026/12/senate-sends-trump-bill-extend-contentious-foreign-surveillance-program-through-june/417945/",
           "source": "Defense One - All Content",
@@ -796,14 +804,6 @@
           "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-285.html",
           "source": "Moon of Alabama",
           "ts": "Sun, 20 Dec 2026 14:45:52 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Ukraine Open Thread 2026-284",
-          "url": "https://www.moonofalabama.org/2026/12/ukraine-open-thread-2026-284.html",
-          "source": "Moon of Alabama",
-          "ts": "Sun, 20 Dec 2026 14:45:27 +0000",
           "section": "",
           "direct": false
         },
