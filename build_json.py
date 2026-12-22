@@ -169,7 +169,8 @@ RULES = [
             "masked agents","masked officer","masked officers"]},
     {"title":"SETTLER COLONIAL STATE FALSE FLAG LIES",
      "domains":[],
-     "any":["netanyahu","ben-gvir","ben gvir","bengvir","gvir","itamar",
+     "keyword_first":True,
+     "any":["netanyahu","eisenkot","ben-gvir","ben gvir","bengvir","gvir","itamar",
             "aipac","adl","anti-defamation league",
             "threatens iran","threatened iran","threatens war on iran",
             "strike on iran","strikes on iran","attacked iran","attack iran",
@@ -198,7 +199,7 @@ ORDER = ["CHUDS VS SHITLIBS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MIL
 def classify_priority(title: str):
     t = (title or "").lower()
     # Highly specific topic rules beat broad domain defaults and feed-level
-    # section hints: every regional story belongs in the regional section.
+    # section hints, keeping regional and settler-colonial stories correctly routed.
     for r in RULES:
         if not r.get("keyword_first"):
             continue
