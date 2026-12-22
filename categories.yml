@@ -76,10 +76,54 @@ categories:
       - cuba
       - cuban
       - havana
-      - marco rubio
-      - rubio
-      - gusano
-      - narco rubio
+      - venezuela
+      - venezuelan
+      - caracas
+      - latin america
+      - latin american
+      - latam
+      - south america
+      - south american
+      - central america
+      - central american
+      - caribbean
+      - mexico
+      - mexican
+      - brazil
+      - brazilian
+      - argentina
+      - argentine
+      - bolivia
+      - bolivian
+      - chile
+      - chilean
+      - colombia
+      - colombian
+      - ecuador
+      - ecuadorian
+      - peru
+      - peruvian
+      - uruguay
+      - uruguayan
+      - paraguay
+      - paraguayan
+      - nicaragua
+      - nicaraguan
+      - honduras
+      - honduran
+      - guatemala
+      - guatemalan
+      - el salvador
+      - salvadoran
+      - costa rica
+      - costa rican
+      - panama
+      - panamanian
+      - dominican republic
+      - haiti
+      - haitian
+      - puerto rico
+      - puerto rican
   - key: PARA POLITICAL INTRIGUE
     max_items: 40
     any:

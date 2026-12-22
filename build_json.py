@@ -108,7 +108,18 @@ RULES = [
     {"title":"CUBA BLOCKADE - GUSANO NARCO RUBIO",
      "domains":[],
      "keyword_first":True,
-     "any":["cuba","cuban","havana","marco rubio","rubio","gusano","narco rubio"]},
+     # Rubio is intentionally not a standalone keyword: a Rubio story enters
+     # this section only when it also mentions Cuba or another regional topic.
+     "any":["cuba","cuban","havana","venezuela","venezuelan","caracas",
+            "latin america","latin american","latam","south america","south american",
+            "central america","central american","caribbean",
+            "mexico","mexican","brazil","brazilian","argentina","argentine",
+            "bolivia","bolivian","chile","chilean","colombia","colombian",
+            "ecuador","ecuadorian","peru","peruvian","uruguay","uruguayan",
+            "paraguay","paraguayan","nicaragua","nicaraguan","honduras","honduran",
+            "guatemala","guatemalan","el salvador","salvadoran","costa rica","costa rican",
+            "panama","panamanian","dominican republic","haiti","haitian",
+            "puerto rico","puerto rican"]},
     {"title":"YOU LIVE IN A SHITHOLE COUNTRY",
      "domains":[],
      "any":[
