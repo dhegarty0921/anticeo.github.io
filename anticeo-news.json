@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:48:44.530025Z",
+  "generated_at": "2026-12-22T07:03:58.949155Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -13,7 +13,7 @@
           "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "ts": "Tue, 22 Dec 2026 06:38:41 GMT",
+          "ts": "Tue, 22 Dec 2026 06:54:51 GMT",
           "section": "",
           "direct": false
         },
@@ -406,14 +406,6 @@
           "url": "https://lapublicpress.org/2026/12/la-weather-forecast-el-nino-king-tides-and-flooding/",
           "source": "LA Public Press",
           "ts": "Fri, 18 Dec 2026 16:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "How Operation Metro Surge Arrests Changed the Lives of U.S. Citizens",
-          "url": "https://www.themarshallproject.org/2026/12/18/metro-surge-minnesota-citizens-immigration",
-          "source": "The Marshall Project",
-          "ts": "Fri, 18 Dec 2026 07:00:00 -0500",
           "section": "",
           "direct": false
         }
@@ -853,6 +845,22 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "GTA 6 Achievement Xbox Bans Demonstrate Masnick’s Impossibility Theorem Yet Again",
+          "url": "https://www.techdirt.com/2026/12/21/gta-6-achievement-xbox-bans-demonstrate-masnicks-impossibility-theorem-yet-again/",
+          "source": "Techdirt",
+          "ts": "Tue, 22 Dec 2026 03:55:54 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Altruists Should Have Been Called The Maltruists",
+          "url": "https://www.techdirt.com/2026/12/21/the-altruists-should-have-been-called-the-maltruists/",
+          "source": "Techdirt",
+          "ts": "Mon, 21 Dec 2026 21:16:11 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "You Can’t Root Out Waste by Neutering the Watchdog",
           "url": "https://www.justsecurity.org/179889/cant-root-out-waste-neutering-watchdog/?utm_source=rss&utm_medium=rss&utm_campaign=cant-root-out-waste-neutering-watchdog",
           "source": "Just Security",
@@ -881,6 +889,14 @@
           "url": "https://www.justsecurity.org/180144/gaza-ceasefire-aid-new-congress/?utm_source=rss&utm_medium=rss&utm_campaign=gaza-ceasefire-aid-new-congress",
           "source": "Just Security",
           "ts": "Mon, 21 Dec 2026 19:29:05 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump’s TikTok Settlement Has A Second Scandal Buried In The Fine Print: A Get-Out-Of-Jail-Free Card For Child Privacy Violations",
+          "url": "https://www.techdirt.com/2026/12/21/trumps-tiktok-settlement-has-a-second-scandal-buried-in-the-fine-print-a-get-out-of-jail-free-card-for-child-privacy-violations/",
+          "source": "Techdirt",
+          "ts": "Mon, 21 Dec 2026 19:12:59 +0000",
           "section": "",
           "direct": false
         },
@@ -1078,6 +1094,14 @@
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
+        {
+          "title": "Practice Advisory Matter of Mendez Maldonado - National Immigration Project",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHNMSkJIcHJBX2E1T2FTaEVTWEpicHd0Y0Fkb3I2UTlTazVLSEEzeW11cXg1cXIwZ2hQN0VJbU5JcGxiLUpjZDh4UThIc1o2SVRHZk5DM0loS0cyRHJQLUw4NU5kRk5nV240ei1ST0xwOHpFSkcyME5mTVVVMDJEMA?oc=5",
+          "source": "National Immigration Project",
+          "ts": "Mon, 21 Dec 2026 20:57:54 GMT",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
+          "direct": false
+        },
         {
           "title": "ICE Is Imposing a Deportation Dragnet on San Francisco Bay Area Streets",
           "url": "https://www.motherjones.com/politics/2026/12/ice-deportation-traffic-stops-license-plate-scanners-san-francisco-bay-area-arrests-emojis/",
