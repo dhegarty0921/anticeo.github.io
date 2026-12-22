@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T07:47:20.965880Z",
-  "lead_date": "2026-12-21",
+  "generated_at": "2026-12-22T08:04:55.629270Z",
+  "lead_date": "2026-12-22",
   "headline": {
-    "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
-    "url": "https://www.thepinknews.com/2026/12/21/christmas-songs-missed-number-one/"
+    "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
+    "url": "https://www.middleeastmonitor.com/20261222-sudanese-official-any-serious-truce-must-include-rsf-withdrawal-from-cities/"
   },
   "sections": [
     {
@@ -419,6 +419,22 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Pancit, prayers, a bit of Tagalog: How Filipino Americans keep a Christmas tradition alive",
+          "url": "https://religionnews.com/2026/12/22/pancit-prayers-a-bit-of-tagalog-how-filipino-americans-keep-a-christmas-tradition-alive/",
+          "source": "RNS",
+          "ts": "Tue, 22 Dec 2026 08:00:52 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Clergy brought Christmas gifts to Louisiana’s ICE family facility. Then a sheriff’s deputy showed up.",
+          "url": "https://religionnews.com/2026/12/22/clergy-brought-christmas-gifts-to-louisianas-ice-family-facility-then-a-sheriffs-deputy-showed-up/",
+          "source": "RNS",
+          "ts": "Tue, 22 Dec 2026 08:00:37 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
           "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
           "source": "US news | The Guardian",
@@ -499,14 +515,6 @@
           "direct": false
         },
         {
-          "title": "Muslim groups oppose confirmation of Cissie Graham Lynch as religious freedom ambassador",
-          "url": "https://religionnews.com/2026/12/21/muslim-groups-oppose-confirmation-of-cissie-graham-lynch-as-religious-freedom-ambassador/",
-          "source": "RNS",
-          "ts": "Mon, 21 Dec 2026 20:09:32 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Satisfied",
           "url": "https://www.theatlantic.com/books/2026/12/jack-livings-satisfied-short-story/689886/?utm_source=feed",
           "source": "The Atlantic",
@@ -519,14 +527,6 @@
           "url": "https://www.theatlantic.com/ideas/2026/12/nvidia-lutnick-huang-security-clearances/689895/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-21T14:24:33-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Pope Leo begins to put his own imprint on the College of Cardinals",
-          "url": "https://religionnews.com/2026/12/21/pope-leo-begins-to-put-his-own-imprint-on-the-college-of-cardinals/",
-          "source": "RNS",
-          "ts": "Mon, 21 Dec 2026 19:14:35 +0000",
           "section": "",
           "direct": false
         },
@@ -760,6 +760,14 @@
           "direct": false
         },
         {
+          "title": "Senate leaves Trump’s pick for national cyber director unconfirmed",
+          "url": "https://www.defenseone.com/technology/2026/12/senate-leaves-trumps-pick-national-cyber-director-unconfirmed/417944/",
+          "source": "Defense One - All Content",
+          "ts": "Sun, 20 Dec 2026 13:35:08 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Mearsheimer Shows Realism and Morality Are Not Incompatible",
           "url": "https://quincyinst.org/2026/12/20/mearsheimer-shows-realism-and-morality-are-not-incompatible/",
           "source": "Quincy Institute for Responsible Statecraft",
@@ -804,14 +812,6 @@
           "url": "https://www.defenseone.com/policy/2026/12/lawmakers-pentagon-arms-makers-limbo/417911/",
           "source": "Defense One - All Content",
           "ts": "Fri, 18 Dec 2026 20:48:54 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Army’s divers are putting underwater robots to work",
-          "url": "https://www.defenseone.com/technology/2026/12/armys-divers-are-putting-underwater-robots-work/417910/",
-          "source": "Defense One - All Content",
-          "ts": "Fri, 18 Dec 2026 18:22:24 -0500",
           "section": "",
           "direct": false
         },
@@ -994,26 +994,26 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
+          "url": "https://www.middleeastmonitor.com/20261222-sudanese-official-any-serious-truce-must-include-rsf-withdrawal-from-cities/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 22 Dec 2026 08:04:12 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "US strategic oil reserves fall to lowest level in 44 years",
+          "url": "https://www.middleeastmonitor.com/20261222-us-strategic-oil-reserves-fall-to-lowest-level-in-44-years/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 22 Dec 2026 07:56:14 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "Maariv: Trump to test Eisenkot over security deals with Syria, Lebanon",
           "url": "https://www.middleeastmonitor.com/20261222-maariv-trump-to-test-eisenkot-over-security-deals-with-syria-lebanon/",
           "source": "Middle East Monitor",
           "ts": "Tue, 22 Dec 2026 07:45:41 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Palestinian Authority condemns US ambassador’s settlement remarks, warns of consequences",
-          "url": "https://www.middleeastmonitor.com/20261222-palestinian-authority-condemns-us-ambassadors-settlement-remarks-warns-of-consequences/",
-          "source": "Middle East Monitor",
-          "ts": "Tue, 22 Dec 2026 07:33:47 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Libya overthrew Gaddafi, but not his system of power",
-          "url": "https://www.middleeastmonitor.com/20261222-libya-overthrew-gaddafi-but-not-his-system-of-power/",
-          "source": "Middle East Monitor",
-          "ts": "Tue, 22 Dec 2026 07:26:01 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
