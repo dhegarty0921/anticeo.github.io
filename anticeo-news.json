@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:03:53.470479Z",
+  "generated_at": "2026-12-22T15:19:24.350355Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "In the Redistricting Fight, Republicans and Democrats Play a Game of Chicken",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/redistricting-democrats-republicans-cold-war.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Tue, 22 Dec 2026 15:09:26 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Rylan Clark pokes fun at older boyfriend with cheeky birthday post",
           "url": "https://www.thepinknews.com/2026/12/22/rylan-clark-boyfriend-kennedy-bates-birthday/",
@@ -158,14 +166,6 @@
           "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Tue, 22 Dec 2026 10:02:40 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Thousands of Legal Immigrants Are Losing U.S. Health Insurance",
-          "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Tue, 22 Dec 2026 10:01:24 +0000",
           "section": "",
           "direct": false
         },
@@ -435,10 +435,50 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "New study examines how many Latter-day Saints are leaving the church and why",
+          "url": "https://religionnews.com/2026/12/22/new-study-examines-how-many-latter-day-saints-are-leaving-the-church-and-why/",
+          "source": "RNS",
+          "ts": "Tue, 22 Dec 2026 15:11:03 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Tue, 22 Dec 2026 14:42:53 GMT",
+          "ts": "Tue, 22 Dec 2026 15:01:22 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "An Ode to Piglet",
+          "url": "https://www.theatlantic.com/books/2026/12/winnie-the-pooh-100th-anniversary-piglet-bravery/689868/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-22T10:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Never-Ending Hum of Dread",
+          "url": "https://www.theatlantic.com/technology/2026/12/cyberattacks-and-cyberstress/689905/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-22T09:57:10-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+          "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 22 Dec 2026 14:55:11 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "‘Mr SantaCon’ accused of $1.4m fraud expected to plead guilty on tax charge",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/santacon-stefan-pildes-tax-guilty-plea",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 22 Dec 2026 14:53:40 GMT",
           "section": "",
           "direct": false
         },
@@ -447,38 +487,6 @@
           "url": "https://www.theatlantic.com/books/2026/12/kenji-miyazawa-night-galactic-railroad-children/689890/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-22T09:30:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "All the Cars You’ll Never Get to Drive",
-          "url": "https://www.theatlantic.com/technology/2026/12/chinese-car-ban/689900/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-22T09:29:31-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 22 Dec 2026 14:18:33 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/ice-detention-seatac-airport-release",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 22 Dec 2026 14:00:41 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "How Bill Belichick Blew Up His Life",
-          "url": "https://www.theatlantic.com/culture/2026/12/bill-belichick-unc-football-jordon-hudson/689819/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-22T09:00:00-05:00",
           "section": "",
           "direct": false
         },
@@ -559,14 +567,6 @@
           "url": "https://religionnews.com/2026/12/22/pancit-prayers-a-bit-of-tagalog-how-filipino-americans-keep-a-christmas-tradition-alive/",
           "source": "RNS",
           "ts": "Tue, 22 Dec 2026 08:00:52 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Clergy brought Christmas gifts to Louisiana’s ICE family facility. Then a sheriff’s deputy showed up.",
-          "url": "https://religionnews.com/2026/12/22/clergy-brought-christmas-gifts-to-louisianas-ice-family-facility-then-a-sheriffs-deputy-showed-up/",
-          "source": "RNS",
-          "ts": "Tue, 22 Dec 2026 08:00:37 +0000",
           "section": "",
           "direct": false
         },
@@ -1002,6 +1002,14 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Iraq vows to prevent attacks on neighbors, defend its sovereignty",
+          "url": "https://www.middleeastmonitor.com/20261222-iraq-vows-to-prevent-attacks-on-neighbors-defend-its-sovereignty/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 22 Dec 2026 15:07:53 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "Thousands of Palestinian detainees suffer from scabies in Israeli prisons: Rights group",
           "url": "https://www.middleeastmonitor.com/20261222-thousands-of-palestinian-detainees-suffer-from-scabies-in-israeli-prisons-rights-group/",
           "source": "Middle East Monitor",
@@ -1014,14 +1022,6 @@
           "url": "https://www.middleeastmonitor.com/20261222-where-did-you-get-this-the-battle-al-zaidi-can-win/",
           "source": "Middle East Monitor",
           "ts": "Tue, 22 Dec 2026 15:00:02 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Belgium urges humanitarian access to Gaza, halt to occupiers’ expansion in talks with Israel",
-          "url": "https://www.middleeastmonitor.com/20261222-belgium-urges-humanitarian-access-to-gaza-halt-to-occupiers-expansion-in-talks-with-israel/",
-          "source": "Middle East Monitor",
-          "ts": "Tue, 22 Dec 2026 14:36:46 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
