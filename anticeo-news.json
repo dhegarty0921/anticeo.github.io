@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:47:47.818075Z",
+  "generated_at": "2026-12-22T21:03:20.474815Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -162,14 +162,6 @@
           "direct": false
         },
         {
-          "title": "Sen. Reed wants Hegseth to testify in January when Dems take over Congress",
-          "url": "https://www.washingtontimes.com/news/2026/dec/22/sen-jack-reed-wants-pete-hegseth-testify-january-dems-take-congress/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 22 Dec 2026 13:13:00 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Attacking the Messenger in DR Congo",
           "url": "https://www.hrw.org/news/2026/12/22/attacking-the-messenger-in-dr-congo",
           "source": "Human Rights Watch News",
@@ -198,22 +190,6 @@
           "url": "https://www.rollingstone.com/politics/politics-news/trump-red-cross-headquarters-1235681660/",
           "source": "Politics News",
           "ts": "Tue, 22 Dec 2026 17:06:12 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Slotkin bill would have high court justices serve 18 years or until they turn 75",
-          "url": "https://www.washingtontimes.com/news/2026/dec/22/elissa-slotkin-bill-would-high-court-justices-serve-18-years-turn-75/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 22 Dec 2026 12:05:57 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Social Security's retirement fund now projected to run dry in June 2032, new forecast warns",
-          "url": "https://www.washingtontimes.com/news/2026/dec/22/penn-wharton-projects-reduced-social-security-benefits-funds-dry-2032/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 22 Dec 2026 11:25:30 -0500",
           "section": "",
           "direct": false
         },
@@ -278,6 +254,30 @@
           "url": "https://www.themarshallproject.org/2026/12/22/2026-criminal-justice-visuals",
           "source": "The Marshall Project",
           "ts": "Tue, 22 Dec 2026 06:00:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Dubai Discovers Gravity, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/dubai-discovers-gravity/",
+          "source": "The Unz Review:",
+          "ts": "Tue, 22 Dec 2026 05:00:55 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Is the Moroccan Kingdom a “Prisoner of Zenda”?, by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/is-the-moroccan-kingdom-a-prisoner-of-zenda/",
+          "source": "The Unz Review:",
+          "ts": "Tue, 22 Dec 2026 05:00:27 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Americans Lost Their Freedom In 1913, by Paul Craig Roberts",
+          "url": "https://www.unz.com/proberts/americans-lost-their-freedom-in-1913/",
+          "source": "The Unz Review:",
+          "ts": "Tue, 22 Dec 2026 05:00:15 +0000",
           "section": "",
           "direct": false
         },
@@ -447,7 +447,7 @@
           "title": "‘Shameless self-dealing’: Democratic senators slam Trump’s move to take over Red Cross headquarters",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Tue, 22 Dec 2026 20:34:28 GMT",
+          "ts": "Tue, 22 Dec 2026 20:44:47 GMT",
           "section": "",
           "direct": false
         },
@@ -625,6 +625,14 @@
           "direct": false
         },
         {
+          "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 22 Dec 2026 20:27:52 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -645,14 +653,6 @@
           "url": "https://news.antiwar.com/2026/12/22/us-carrying-out-military-exercises-near-cuba-as-it-ramps-up-threats-of-war/?utm_source=rss&utm_medium=rss&utm_campaign=us-carrying-out-military-exercises-near-cuba-as-it-ramps-up-threats-of-war",
           "source": "News From Antiwar.com",
           "ts": "Tue, 22 Dec 2026 19:56:04 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Can the war in Sudan widen into a regional conflict?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 22 Dec 2026 19:40:30 +0000",
           "section": "",
           "direct": false
         },
@@ -1083,26 +1083,10 @@
           "direct": false
         },
         {
-          "title": "Democrats in US spin Israeli crimes as “reset”",
-          "url": "https://electronicintifada.net/blogs/michael-f-brown/democrats-us-spin-israeli-crimes-reset",
-          "source": "The Electronic Intifada",
-          "ts": "Sat, 19 Dec 2026 19:19:49 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
           "title": "IDF claims cuffed detainee attacked soldiers before being shot dead. But how? - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRDBmUzhLNm9iemdLTF9DczN2Y25uMWZNOWNsVTVxVmFTeUswNUZHZjRhVUc5Tk1kN0hnMDJMaC1IU3BrS1EtLXFfNDNhUUZmNUVKdWRrRGp0dmljSmcwQmVRZGFJeFNYX3JJcmhrQjNQczFRd2ZmQjJtVVg2X0FwX1RWWWtlTWRVQ3daYzdvdEhOUHZsNzZ3eEh2dXl3cUpNWHpHa0ZneWN4eXVHclRIWERaOV8wRF9qekptZmtPVVM3Z0lpYnZlZldvUFVuTEhodE51RXYwSENtVTlzRTU1aUdwX0JDRFZabGtGVVMwWGhDRWtHeFhHMVpXUG1hZVV3ZlBxNUlQSjBHS3NXaE5qTk1ta2RLelRTbkJHX0RmWFVzVEJWNExjaW5Fenc?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Sat, 19 Dec 2026 14:00:00 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Genocide gets a liberal mask",
-          "url": "https://electronicintifada.net/blogs/maureen-clare-murphy/genocide-gets-liberal-mask",
-          "source": "The Electronic Intifada",
-          "ts": "Fri, 18 Dec 2026 22:00:35 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         }
