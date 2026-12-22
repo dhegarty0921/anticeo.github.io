@@ -122,6 +122,12 @@
       font: 700 10px/1.4 "Courier New", Courier, monospace;
       letter-spacing: .05em;
     }
+    .site-actions {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
     .subscribe-button {
       display: inline-flex;
       align-items: center;
@@ -137,6 +143,8 @@
       text-transform: uppercase;
     }
     .subscribe-button:hover { background: var(--paper); color: var(--ink); text-decoration: none; }
+    .donate-button { background: var(--paper); color: var(--ink); }
+    .donate-button:hover { background: var(--ink); color: var(--paper); }
     .lead {
       padding: 24px 0 26px;
       border-bottom: 4px solid var(--rule);
@@ -300,7 +308,10 @@
       <div class="masthead-sub">
         <span>Automatically aggregated / Updated throughout the day</span>
         <span id="story-count">143 headlines / Updated Dec 22, 2026, 12:47 PM PST</span>
-        <a class="subscribe-button" href="https://eepurl.com/xf4dPZk-83" target="_blank" rel="noopener noreferrer" aria-label="Subscribe to the Anticeo weekly briefing">Subscribe ↗</a>
+        <span class="site-actions">
+          <a class="subscribe-button" href="https://eepurl.com/xf4dPZk-83" target="_blank" rel="noopener noreferrer" aria-label="Subscribe to the Anticeo weekly briefing">Subscribe ↗</a>
+          <a class="subscribe-button donate-button" href="https://ko-fi.com/anticeo" target="_blank" rel="noopener noreferrer" aria-label="Support Anticeo with a donation on Ko-fi">Donate ↗</a>
+        </span>
         <span class="visitor-counter" id="visit-count" hidden>Visits 0</span>
       </div>
     </header>
@@ -781,6 +792,7 @@
         <a href="./about.html">About &amp; Method</a>
         <a href="https://github.com/dhegarty0921/anticeo.github.io/blob/main/sources.yml" target="_blank" rel="noopener noreferrer">Sources ↗</a>
         <a href="./feed.xml" type="application/rss+xml">RSS</a>
+        <a href="https://ko-fi.com/anticeo" target="_blank" rel="noopener noreferrer">Support Anticeo ↗</a>
         <a href="https://www.iceinmyarea.org/" target="_blank" rel="noopener noreferrer">ICE In My Area ↗</a>
         <a href="https://deportationtracker.live/" target="_blank" rel="noopener noreferrer">Deportation Tracker ↗</a>
       </nav>
