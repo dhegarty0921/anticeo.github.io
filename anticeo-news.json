@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:47:17.962185Z",
+  "generated_at": "2026-12-22T09:03:58.602242Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Red Cross Wants White House Meeting Over Sale of D.C. Headquarters",
+          "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Tue, 22 Dec 2026 08:50:54 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -22,6 +30,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Tue, 22 Dec 2026 06:15:16 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Niger: Arab Community Faces Mass Expulsion",
+          "url": "https://www.hrw.org/news/2026/12/22/niger-arab-community-faces-mass-expulsion",
+          "source": "Human Rights Watch News",
+          "ts": "Tue, 22 Dec 2026 00:00:01 -0500",
           "section": "",
           "direct": false
         },
@@ -50,6 +66,38 @@
           "direct": false
         },
         {
+          "title": "Appeals court dismisses Trump administration lawsuit to block Democrat's win in Alaska Senate race",
+          "url": "https://www.washingtontimes.com/news/2026/dec/21/appeals-court-dismisses-lawsuit-block-mary-peltola-win-alaska-senate/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 21 Dec 2026 20:42:56 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
+          "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Tue, 22 Dec 2026 01:42:32 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle's airport",
+          "url": "https://www.washingtontimes.com/news/2026/dec/21/judge-orders-release-woman-arrested-ice-jet-bridge-seattles-airport/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 21 Dec 2026 20:37:10 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump plan to deport Somali refugees draws ire from refugee groups and community advocates",
+          "url": "https://www.washingtontimes.com/news/2026/dec/21/trump-plan-deport-somali-refugees-draws-ire-refugee-groups-community/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 21 Dec 2026 19:10:55 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Marine biologist 'devastated' by what El Niño has done to kelp forest off San Diego",
           "url": "https://www.latimes.com/california/story/2026-12-21/scientist-devastated-by-what-el-nino-has-done-to-socal-kelp-forest",
           "source": "California",
@@ -66,14 +114,6 @@
           "direct": false
         },
         {
-          "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
-          "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Mon, 21 Dec 2026 23:38:07 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The surprising and complicated impact of GLP-1s on our drinking habits — and more UCLA media",
           "url": "https://newsroom.ucla.edu/in-the-news/the-surprising-and-complicated-impact-of-glp-1s-on-our-drinking-habits-and-more-ucla-media",
           "source": "UCLA",
@@ -86,14 +126,6 @@
           "url": "https://www.currentaffairs.org/news/getting-them-on-the-record",
           "source": "blog",
           "ts": "Mon, 21 Dec 2026 23:34:57 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Why Canada is asking citizens to keep cash on hand",
-          "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Mon, 21 Dec 2026 23:02:47 GMT",
           "section": "",
           "direct": false
         },
@@ -162,14 +194,6 @@
           "direct": false
         },
         {
-          "title": "Former L.A. Mayor Bass lands a new job as co-chair of consulting firm Actum",
-          "url": "https://www.latimes.com/california/story/2026-12-21/former-la-mayor-bass-lands-new-job-as-co-chair-of-consulting-firm-actum",
-          "source": "California",
-          "ts": "Mon, 21 Dec 2026 20:35:29 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Google Engineers Are Taking On AI at Work",
           "url": "https://www.motherjones.com/politics/2026/12/google-gemini-ai-code-alphabet-union-schools-organizing/",
           "source": "Mother Jones",
@@ -182,6 +206,14 @@
           "url": "https://thelalocal.org/business-development/la-sentinel-jpmorganchase-la28-olympics-business-readiness-workshop/",
           "source": "LA Local",
           "ts": "Mon, 21 Dec 2026 20:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Abusive Governments Seek to Defund UN Rights Investigations",
+          "url": "https://www.hrw.org/news/2026/12/21/abusive-governments-seek-to-defund-un-rights-investigations",
+          "source": "Human Rights Watch News",
+          "ts": "Mon, 21 Dec 2026 14:52:39 -0500",
           "section": "",
           "direct": false
         },
@@ -214,14 +246,6 @@
           "url": "https://inthesetimes.com/article/big-idea-price-controls-government-regulation-inflation-midterms",
           "source": "In These Times",
           "ts": "Mon, 21 Dec 2026 10:30:00 -0600",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "5 Latina-owned beauty salons in Boyle Heights and East LA to get you holiday ready",
-          "url": "https://thelalocal.org/youth-news-team/latina-owned-beauty-salons/",
-          "source": "LA Local",
-          "ts": "Mon, 21 Dec 2026 16:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -306,18 +330,10 @@
           "direct": false
         },
         {
-          "title": "American Pravda: Welcome to Pottersville, by Ron Unz",
-          "url": "https://www.unz.com/runz/american-pravda-welcome-to-pottersville/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 21 Dec 2026 05:10:31 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "A Critical Examination of Chapters Three and Four of Guyenot’s New Book, by Jonas E. Alexis",
-          "url": "https://www.unz.com/article/a-critical-examination-of-chapters-three-and-four-of-guyenots-new-book/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 21 Dec 2026 05:05:48 +0000",
+          "title": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains",
+          "url": "https://www.hrw.org/news/2026/12/21/sudan-arbitrary-detentions-of-civilians-in-nuba-mountains",
+          "source": "Human Rights Watch News",
+          "ts": "Mon, 21 Dec 2026 00:00:00 -0500",
           "section": "",
           "direct": false
         },
@@ -576,7 +592,7 @@
           "direct": false
         },
         {
-          "title": "Iran’s IRGC says it hit US Patriot missile site at Kuwait military base",
+          "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
           "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Tue, 22 Dec 2026 08:14:20 +0000",
@@ -748,14 +764,6 @@
           "url": "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/",
           "source": "War on the Rocks",
           "ts": "Mon, 21 Dec 2026 09:00:07 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Ideological Pillar Underpinning Europe’s War Clamour Collapses, by Alastair Crooke",
-          "url": "https://www.unz.com/acrooke/the-ideological-pillar-underpinning-europes-war-clamour-collapses/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 21 Dec 2026 05:00:59 +0000",
           "section": "",
           "direct": false
         },
@@ -994,6 +1002,14 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "US approves potential $12 billion military sale to Saudi Arabia",
+          "url": "https://www.middleeastmonitor.com/20261222-us-approves-potential-12-billion-military-sale-to-saudi-arabia/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 22 Dec 2026 08:59:25 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "The myth of a blockade: How Iran can neutralize America’s maritime pressure",
           "url": "https://www.middleeastmonitor.com/20261222-the-myth-of-a-blockade-how-iran-can-neutralize-americas-maritime-pressure/",
           "source": "Middle East Monitor",
@@ -1006,14 +1022,6 @@
           "url": "https://www.middleeastmonitor.com/20261222-iran-says-it-targeted-us-patriot-missile-system-at-kuwait-air-base/",
           "source": "Middle East Monitor",
           "ts": "Tue, 22 Dec 2026 08:11:07 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
-          "url": "https://www.middleeastmonitor.com/20261222-sudanese-official-any-serious-truce-must-include-rsf-withdrawal-from-cities/",
-          "source": "Middle East Monitor",
-          "ts": "Tue, 22 Dec 2026 08:04:12 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1074,6 +1082,14 @@
           "direct": false
         },
         {
+          "title": "Democrats in US spin Israeli crimes as “reset”",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/democrats-us-spin-israeli-crimes-reset",
+          "source": "The Electronic Intifada",
+          "ts": "Sat, 19 Dec 2026 19:19:49 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "IDF claims cuffed detainee attacked soldiers before being shot dead. But how? - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRDBmUzhLNm9iemdLTF9DczN2Y25uMWZNOWNsVTVxVmFTeUswNUZHZjRhVUc5Tk1kN0hnMDJMaC1IU3BrS1EtLXFfNDNhUUZmNUVKdWRrRGp0dmljSmcwQmVRZGFJeFNYX3JJcmhrQjNQczFRd2ZmQjJtVVg2X0FwX1RWWWtlTWRVQ3daYzdvdEhOUHZsNzZ3eEh2dXl3cUpNWHpHa0ZneWN4eXVHclRIWERaOV8wRF9qekptZmtPVVM3Z0lpYnZlZldvUFVuTEhodE51RXYwSENtVTlzRTU1aUdwX0JDRFZabGtGVVMwWGhDRWtHeFhHMVpXUG1hZVV3ZlBxNUlQSjBHS3NXaE5qTk1ta2RLelRTbkJHX0RmWFVzVEJWNExjaW5Fenc?oc=5",
           "source": "Gideon Levy (Haaretz)",
@@ -1082,10 +1098,26 @@
           "direct": false
         },
         {
+          "title": "Genocide gets a liberal mask",
+          "url": "https://electronicintifada.net/blogs/maureen-clare-murphy/genocide-gets-liberal-mask",
+          "source": "The Electronic Intifada",
+          "ts": "Fri, 18 Dec 2026 22:00:35 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "What I saw at Fort Hood shooter Nidal Hasan’s hidden trial",
           "url": "https://thegrayzone.com/2026/12/18/fort-hood-shooter-nidal-hasans-hidden-trial/",
           "source": "The Grayzone",
           "ts": "Fri, 18 Dec 2026 19:06:33 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "Gaza orphan born with shrapnel wounds in his back",
+          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/gaza-orphan-born-shrapnel-wounds-his-back",
+          "source": "The Electronic Intifada",
+          "ts": "Fri, 18 Dec 2026 15:50:17 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         }
