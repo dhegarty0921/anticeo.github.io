@@ -195,17 +195,25 @@ ORDER = ["CHUDS VS SHITLIBS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MIL
          "CUBA BLOCKADE - GUSANO NARCO RUBIO","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE FALSE FLAG LIES",
          "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION","JSHRED"]
 
-def classify(title: str, url: str) -> str:
+def classify_priority(title: str):
     t = (title or "").lower()
-    h = _host(url or "")
-    # Highly specific topic rules beat broad domain defaults: an NPR story
-    # about Cuba belongs in the Cuba section, not CHUDS merely because it is NPR.
+    # Highly specific topic rules beat broad domain defaults and feed-level
+    # section hints: every regional story belongs in the regional section.
     for r in RULES:
         if not r.get("keyword_first"):
             continue
         for kw in (r.get("any") or []):
             if re.search(r"(?<!\w)" + re.escape(kw) + r"(?!\w)", t):
                 return r["title"]
+    return None
+
+
+def classify(title: str, url: str) -> str:
+    t = (title or "").lower()
+    h = _host(url or "")
+    priority = classify_priority(title)
+    if priority:
+        return priority
     for r in RULES:                 # domain next
         if h in (r.get("domains") or []):
             return r["title"]
@@ -259,7 +267,7 @@ def _ts_key(it):
 
 sections_map = {t: [] for t in ORDER}
 for it in items:
-    bucket = it.get("section") or classify(it.get("title",""), it.get("url",""))
+    bucket = classify_priority(it.get("title","")) or it.get("section") or classify(it.get("title",""), it.get("url",""))
     sections_map.setdefault(bucket, []).append(it)
 
 sections = []
