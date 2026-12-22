@@ -77,6 +77,9 @@ feeds:
   - https://www.latimes.com/california.rss # LA Times California section (ICE-surge/voter-intimidation coverage; routes by keyword)
   - https://filmthepolicela.com/feed/ # Film The Police LA (police oversight/accountability, pinned)
 
+ # --- CUBA BLOCKADE - GUSANO NARCO RUBIO ---
+  - https://news.google.com/rss/search?q=%28Cuba%20OR%20Cuban%29%20%28blockade%20OR%20embargo%20OR%20%22Marco%20Rubio%22%29&hl=en-US&gl=US&ceid=US:en # Cuba blockade/embargo and Marco Rubio coverage
+
  # --- General wires / balance (helps fill gaps & dedupe logic handles repeats) ---
   - https://truthdig.com/feed/
   - https://truthout.org/feed/ # Truthout (progressive wire; replaces The Forward)

@@ -105,6 +105,10 @@ RULES = [
     {"title":"JSHRED",
      "domains":[],
      "any":["jshred","shredded papers","little st. james"]},
+    {"title":"CUBA BLOCKADE - GUSANO NARCO RUBIO",
+     "domains":[],
+     "keyword_first":True,
+     "any":["cuba","cuban","havana","marco rubio","rubio","gusano","narco rubio"]},
     {"title":"YOU LIVE IN A SHITHOLE COUNTRY",
      "domains":[],
      "any":[
@@ -177,16 +181,26 @@ RULES = [
      "any":["cia","fbi","nsa","surveillance","whistleblower","leak","foia","spy","informant","homeland security","doj","dhs","patriot act","9/11","oklahoma city","okc bombing"]}
 ]
 ORDER = ["CHUDS VS SHITLIBS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MILITARY INDUSTRIAL COMPLEX",
-         "PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE FALSE FLAG LIES",
+         "CUBA BLOCKADE - GUSANO NARCO RUBIO","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE FALSE FLAG LIES",
          "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION","JSHRED"]
 
 def classify(title: str, url: str) -> str:
     t = (title or "").lower()
     h = _host(url or "")
-    for r in RULES:                 # domain first
+    # Highly specific topic rules beat broad domain defaults: an NPR story
+    # about Cuba belongs in the Cuba section, not CHUDS merely because it is NPR.
+    for r in RULES:
+        if not r.get("keyword_first"):
+            continue
+        for kw in (r.get("any") or []):
+            if re.search(r"(?<!\w)" + re.escape(kw) + r"(?!\w)", t):
+                return r["title"]
+    for r in RULES:                 # domain next
         if h in (r.get("domains") or []):
             return r["title"]
-    for r in RULES:                 # keyword next
+    for r in RULES:                 # remaining keywords last
+        if r.get("keyword_first"):
+            continue
         for kw in (r.get("any") or []):
             # word-boundary match so "adl" doesn't fire inside "headlines"
             if re.search(r"(?<!\w)" + re.escape(kw) + r"(?!\w)", t):

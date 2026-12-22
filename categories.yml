@@ -70,6 +70,16 @@ categories:
       - drone
       - troop
       - escalation
+  - key: CUBA BLOCKADE - GUSANO NARCO RUBIO
+    max_items: 40
+    any:
+      - cuba
+      - cuban
+      - havana
+      - marco rubio
+      - rubio
+      - gusano
+      - narco rubio
   - key: PARA POLITICAL INTRIGUE
     max_items: 40
     any:
