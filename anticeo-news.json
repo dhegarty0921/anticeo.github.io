@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:18:31.053805Z",
+  "generated_at": "2026-12-22T01:33:37.344693Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -9,6 +9,22 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Tue, 22 Dec 2026 01:26:43 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump plan to deport Somali refugees draws ire from refugee groups and community advocates",
+          "url": "https://www.washingtontimes.com/news/2026/dec/21/trump-plan-deport-somali-refugees-draws-ire-refugee-groups-community/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 21 Dec 2026 19:10:55 -0500",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Marine biologist 'devastated' by what El Niño has done to kelp forest off San Diego",
           "url": "https://www.latimes.com/california/story/2026-12-21/scientist-devastated-by-what-el-nino-has-done-to-socal-kelp-forest",
@@ -34,10 +50,10 @@
           "direct": false
         },
         {
-          "title": "Asking the Questions Congress Doesn’t Want to Answer",
-          "url": "https://www.currentaffairs.org/news/getting-them-on-the-record",
-          "source": "blog",
-          "ts": "Mon, 21 Dec 2026 23:34:57 GMT",
+          "title": "How Congress killed a bipartisan bill to stop the online proliferation of child sex abuse material",
+          "url": "https://www.washingtontimes.com/news/2026/dec/21/congress-killed-bipartisan-bill-stop-online-proliferation-child-sex/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 21 Dec 2026 18:34:08 -0500",
           "section": "",
           "direct": false
         },
@@ -54,14 +70,6 @@
           "url": "https://www.aclu.org/news/lgbtq-rights/trump-administration-threatens-to-dismantle-safeguards-for-trans-incarcerated-women",
           "source": "Posts | American Civil Liberties Union",
           "ts": "Mon, 21 Dec 2026 22:32:43 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
-          "url": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Mon, 21 Dec 2026 22:29:02 +0000",
           "section": "",
           "direct": false
         },
@@ -102,6 +110,14 @@
           "url": "https://news.antiwar.com/2026/12/21/report-trumps-board-of-peace-backs-israels-continued-strikes-in-gaza/?utm_source=rss&utm_medium=rss&utm_campaign=report-trumps-board-of-peace-backs-israels-continued-strikes-in-gaza",
           "source": "News From Antiwar.com",
           "ts": "Mon, 21 Dec 2026 21:47:28 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump administration shakes up national parks and wildlife service after deep staff cuts",
+          "url": "https://www.washingtontimes.com/news/2026/dec/21/deep-staff-cuts-trump-administration-shake-national-parks-wildlife/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 21 Dec 2026 16:47:20 -0500",
           "section": "",
           "direct": false
         },
@@ -234,6 +250,14 @@
           "direct": false
         },
         {
+          "title": "5 Latina-owned beauty salons in Boyle Heights and East LA to get you holiday ready",
+          "url": "https://thelalocal.org/youth-news-team/latina-owned-beauty-salons/",
+          "source": "LA Local",
+          "ts": "Mon, 21 Dec 2026 16:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Climate Change Country Songs",
           "url": "https://inthesetimes.com/article/climate-change-country-songs",
           "source": "In These Times",
@@ -290,22 +314,6 @@
           "direct": false
         },
         {
-          "title": "American Pravda: Welcome to Pottersville, by Ron Unz",
-          "url": "https://www.unz.com/runz/american-pravda-welcome-to-pottersville/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 21 Dec 2026 05:10:31 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "A Critical Examination of Chapters Three and Four of Guyenot’s New Book, by Jonas E. Alexis",
-          "url": "https://www.unz.com/article/a-critical-examination-of-chapters-three-and-four-of-guyenots-new-book/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 21 Dec 2026 05:05:48 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains",
           "url": "https://www.hrw.org/news/2026/12/21/sudan-arbitrary-detentions-of-civilians-in-nuba-mountains",
           "source": "Human Rights Watch News",
@@ -326,14 +334,6 @@
           "url": "https://www.rollingstone.com/politics/politics-news/trump-polling-numbers-cratering-midterms-1235679915/",
           "source": "Politics News",
           "ts": "Sun, 20 Dec 2026 15:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Cynical Capitalism of “Ebenezer”",
-          "url": "https://www.currentaffairs.org/news/the-cynical-capitalism-of-ebenezer",
-          "source": "blog",
-          "ts": "Sat, 19 Dec 2026 23:33:31 GMT",
           "section": "",
           "direct": false
         },
@@ -370,14 +370,6 @@
           "direct": false
         },
         {
-          "title": "How We Fight the Fascists and Save a Living World",
-          "url": "https://www.currentaffairs.org/news/how-we-fight-the-fascists-and-save-a-living-world",
-          "source": "blog",
-          "ts": "Fri, 18 Dec 2026 21:53:03 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Tear Gas Fired by Police Causes Long-Term Reproductive Health Harms, Victims Say",
           "url": "https://theappeal.org/tear-gas-fired-by-police-causes-long-term-reproductive-health-harms-victims-say/",
           "source": "The Appeal",
@@ -392,6 +384,14 @@
           "ts": "Fri, 18 Dec 2026 16:00:00 +0000",
           "section": "",
           "direct": false
+        },
+        {
+          "title": "How Operation Metro Surge Arrests Changed the Lives of U.S. Citizens",
+          "url": "https://www.themarshallproject.org/2026/12/18/metro-surge-minnesota-citizens-immigration",
+          "source": "The Marshall Project",
+          "ts": "Fri, 18 Dec 2026 07:00:00 -0500",
+          "section": "",
+          "direct": false
         }
       ]
     },
@@ -403,7 +403,7 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
+          "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
           "source": "US news | The Guardian",
           "ts": "Tue, 22 Dec 2026 00:59:17 GMT",
@@ -736,14 +736,6 @@
           "direct": false
         },
         {
-          "title": "The Ideological Pillar Underpinning Europe’s War Clamour Collapses, by Alastair Crooke",
-          "url": "https://www.unz.com/acrooke/the-ideological-pillar-underpinning-europes-war-clamour-collapses/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 21 Dec 2026 05:00:59 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Mearsheimer Shows Realism and Morality Are Not Incompatible",
           "url": "https://quincyinst.org/2026/12/20/mearsheimer-shows-realism-and-morality-are-not-incompatible/",
           "source": "Quincy Institute for Responsible Statecraft",
@@ -1066,10 +1058,34 @@
           "direct": false
         },
         {
+          "title": "Democrats in US spin Israeli crimes as “reset”",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/democrats-us-spin-israeli-crimes-reset",
+          "source": "The Electronic Intifada",
+          "ts": "Sat, 19 Dec 2026 19:19:49 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "Genocide gets a liberal mask",
+          "url": "https://electronicintifada.net/blogs/maureen-clare-murphy/genocide-gets-liberal-mask",
+          "source": "The Electronic Intifada",
+          "ts": "Fri, 18 Dec 2026 22:00:35 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "What I saw at Fort Hood shooter Nidal Hasan’s hidden trial",
           "url": "https://thegrayzone.com/2026/12/18/fort-hood-shooter-nidal-hasans-hidden-trial/",
           "source": "The Grayzone",
           "ts": "Fri, 18 Dec 2026 19:06:33 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "Gaza orphan born with shrapnel wounds in his back",
+          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/gaza-orphan-born-shrapnel-wounds-his-back",
+          "source": "The Electronic Intifada",
+          "ts": "Fri, 18 Dec 2026 15:50:17 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         }
