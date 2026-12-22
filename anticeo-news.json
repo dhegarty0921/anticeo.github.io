@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:47:15.736299Z",
+  "generated_at": "2026-12-22T00:07:59.353749Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Marine biologist 'devastated' by what El Niño has done to kelp forest off San Diego",
+          "url": "https://www.latimes.com/california/story/2026-12-21/scientist-devastated-by-what-el-nino-has-done-to-socal-kelp-forest",
+          "source": "California",
+          "ts": "Mon, 21 Dec 2026 23:50:03 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "RFK Jr. Pushes to Redirect Childcare Funds to “Traditional” Families",
           "url": "https://www.motherjones.com/politics/2026/12/hhs-rfk-trump-child-care-married-families-funding-support-subsidy/",
@@ -158,14 +166,6 @@
           "url": "https://www.hrw.org/news/2026/12/21/abusive-governments-seek-to-defund-un-rights-investigations",
           "source": "Human Rights Watch News",
           "ts": "Mon, 21 Dec 2026 14:52:39 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "California sues DraftKings, alleging it is operating an illegal sports gambling platform",
-          "url": "https://www.latimes.com/california/story/2026-12-21/california-sues-draftkings-alleging-it-operates-illegal-sports-gambling-platform",
-          "source": "California",
-          "ts": "Mon, 21 Dec 2026 19:42:52 GMT",
           "section": "",
           "direct": false
         },
@@ -405,28 +405,27 @@
     },
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
-      "items": [
-        {
-          "title": "Lukoil foreign-asset sale and Trump-linked buyers: 18 Dec 2026",
-          "url": "https://publictrusttracker.org/case/inv-053-lukoil-foreign-asset-sale-and-trump-linked-buyers/",
-          "source": "Public Trust Tracker",
-          "ts": "2026-12-18T00:00:00Z",
-          "section": "YOU LIVE IN A SHITHOLE COUNTRY",
-          "direct": false
-        },
-        {
-          "title": "East Potomac golf course: park-fee money and a court inquiry into government candor: 18 Dec 2026",
-          "url": "https://publictrusttracker.org/case/inv-070-east-potomac-golf-course-park-fee-money-and-a-court-inquiry/",
-          "source": "Public Trust Tracker",
-          "ts": "2026-12-18T00:00:00Z",
-          "section": "YOU LIVE IN A SHITHOLE COUNTRY",
-          "direct": false
-        }
-      ]
+      "items": []
     },
     {
       "title": "CULTURE WAR",
       "items": [
+        {
+          "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 22 Dec 2026 00:00:08 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "‘Never Vance’ chants and a rift over Israel: Four takeaways from AmFest 2026",
+          "url": "https://religionnews.com/2026/12/21/four-takeaways-from-amfest-2026/",
+          "source": "RNS",
+          "ts": "Mon, 21 Dec 2026 23:49:35 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Democrats Are Rushing to Triple the Minimum Wage",
           "url": "https://www.nationalreview.com/article/democrats-are-rushing-to-triple-the-minimum-wage",
@@ -448,14 +447,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
           "source": "US news | The Guardian",
           "ts": "Mon, 21 Dec 2026 23:33:40 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 23:20:18 GMT",
           "section": "",
           "direct": false
         },
@@ -540,14 +531,6 @@
           "direct": false
         },
         {
-          "title": "’Tis the season to remember the costs of war",
-          "url": "https://religionnews.com/2026/12/21/tis-the-season-to-remember-the-human-cost-of-war/",
-          "source": "RNS",
-          "ts": "Mon, 21 Dec 2026 18:14:37 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The Chaos in Phoenix",
           "url": "https://www.nationalreview.com/article/the-chaos-in-phoenix",
           "source": "National Review",
@@ -577,26 +560,42 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 21 Dec 2026 22:07:32 +0000",
+          "title": "Congress moves to make VA track errors in automated veterans’ claims",
+          "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/21/congress-moves-to-make-va-track-errors-in-automated-veterans-claims/",
+          "source": "News - Army Times",
+          "ts": "Tue, 22 Dec 2026 00:00:00 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-          "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 21 Dec 2026 21:55:59 +0000",
+          "title": "US: House approves restrictions on chip exports",
+          "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-21T23:49:00Z",
           "section": "",
           "direct": false
         },
         {
-          "title": "Famine threatens South Sudan as millions face worsening hunger",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+          "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+          "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 21 Dec 2026 21:41:29 +0000",
+          "ts": "Mon, 21 Dec 2026 23:43:42 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Who is Saddam Haftar, the new military commander of east Libya?",
+          "url": "https://www.aljazeera.com/news/2026/12/21/who-is-saddam-haftar-the-new-military-commander-of-east-libya?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 21 Dec 2026 23:42:12 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Iraq condemns drone strike amid suspicion of assassination",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 21 Dec 2026 23:38:01 +0000",
           "section": "",
           "direct": false
         },
@@ -637,14 +636,6 @@
           "url": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-21T20:46:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Germany: Resistance is mounting against the far-right AfD's measures",
-          "url": "https://www.dw.com/en/germany-resistance-is-mounting-against-the-far-right-afd-s-measures/a-80270065?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-21T20:00:00Z",
           "section": "",
           "direct": false
         },
@@ -741,14 +732,6 @@
           "url": "https://www.navalnews.com/naval-news/2026/12/leidos-sea-dart-uuv-production-us-navy/",
           "source": "Naval News",
           "ts": "Mon, 21 Dec 2026 14:32:36 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Pentagon embraces generative AI but results remain unclear, review says",
-          "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear/",
-          "source": "News - Army Times",
-          "ts": "Mon, 21 Dec 2026 13:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -886,7 +869,7 @@
           "direct": false
         },
         {
-          "title": "An Update on The Intercept's Secure Tipline",
+          "title": "An Update on The Intercept’s Secure Tipline",
           "url": "https://theintercept.com/2026/12/21/an-update-on-the-intercepts-secure-tipline/",
           "source": "The Intercept",
           "ts": "Mon, 21 Dec 2026 19:33:01 +0000",
