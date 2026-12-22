@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:04:57.209670Z",
+  "generated_at": "2026-12-22T02:21:54.439516Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "'Love Island' stars adopt peacock-palling turkey from Pasadena shelter",
+          "url": "https://www.latimes.com/california/story/2026-12-21/love-island-stars-adopt-peacock-palling-turkey-from-pasadena-shelter",
+          "source": "California",
+          "ts": "Tue, 22 Dec 2026 02:11:59 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
           "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -134,14 +142,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Mon, 21 Dec 2026 20:46:23 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Former L.A. Mayor Bass lands a new job as co-chair of consulting firm Actum",
-          "url": "https://www.latimes.com/california/story/2026-12-21/former-la-mayor-bass-lands-new-job-as-co-chair-of-consulting-firm-actum",
-          "source": "California",
-          "ts": "Mon, 21 Dec 2026 20:35:29 GMT",
           "section": "",
           "direct": false
         },
@@ -552,6 +552,22 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+          "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 22 Dec 2026 02:00:14 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Six-storey building collapses in Konya, Turkiye",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 22 Dec 2026 01:31:01 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Poland detains four suspected of Russia-linked arson plots",
           "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -576,25 +592,9 @@
           "direct": false
         },
         {
-          "title": "Sirens sound as Kuwait comes under Iranian attack",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 22 Dec 2026 00:20:07 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Congress moves to make VA track errors in automated veterans’ claims",
           "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/21/congress-moves-to-make-va-track-errors-in-automated-veterans-claims/",
           "source": "News - Army Times",
-          "ts": "Tue, 22 Dec 2026 00:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Tue, 22 Dec 2026 00:00:00 +0000",
           "section": "",
           "direct": false
