@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:17:27.823942Z",
+  "generated_at": "2026-12-22T11:32:27.048416Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Sixth man jailed for sexual abuse of Joanne Young",
+          "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Tue, 22 Dec 2026 11:20:18 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Cases like Joanne Young 'more common than previously thought', rape charity says",
           "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
@@ -22,14 +30,6 @@
           "url": "https://www.thepinknews.com/2026/12/22/kevin-aymoz-pride-pin-china-2026/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Tue, 22 Dec 2026 11:09:48 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Sixth man jailed for sexual abuse of Joanne Young",
-          "url": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Tue, 22 Dec 2026 11:03:09 GMT",
           "section": "",
           "direct": false
         },
@@ -411,6 +411,22 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Quiz: How would you fix America’s elections?",
+          "url": "https://www.vox.com/politics/515239/election-reform-gerrymandering-electoral-college-quiz",
+          "source": "Vox",
+          "ts": "2026-12-22T06:30:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The future of cancer treatment might be a single shot",
+          "url": "https://www.vox.com/good-medicine-newsletter/511738/cancer-vaccine-personal-treatment-mrna",
+          "source": "Vox",
+          "ts": "2026-12-22T06:18:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "US man who raised money off cancer diagnosis had no such illness, post-mortem report finds",
           "url": "https://www.theguardian.com/us-news/2026/dec/22/us-man-cancer-money-suicide",
           "source": "US news | The Guardian",
@@ -423,14 +439,6 @@
           "url": "https://www.nationalreview.com/article/in-defense-of-standards",
           "source": "National Review",
           "ts": "Tue, 22 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "JD Vance’s big booing mess, explained",
-          "url": "https://www.vox.com/politics/515324/jd-vance-booed-john-mcentee-turning-point-groypers",
-          "source": "Vox",
-          "ts": "2026-12-22T06:00:00-05:00",
           "section": "",
           "direct": false
         },
@@ -463,6 +471,14 @@
           "url": "https://www.nationalreview.com/article/the-black-conservative-pitch-works-for-everyone",
           "source": "National Review",
           "ts": "Tue, 22 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "JD Vance’s big booing mess, explained",
+          "url": "https://www.vox.com/politics/515324/jd-vance-booed-john-mcentee-turning-point-groypers",
+          "source": "Vox",
+          "ts": "2026-12-22T06:00:00-05:00",
           "section": "",
           "direct": false
         },
@@ -507,14 +523,6 @@
           "direct": false
         },
         {
-          "title": "What does refugee status mean anymore?",
-          "url": "https://www.vox.com/the-logoff-newsletter-trump/515355/trump-rubio-somali-refugees-deportation",
-          "source": "Vox",
-          "ts": "2026-12-21T19:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "‘Never Vance’ chants and a rift over Israel: Four takeaways from AmFest 2026",
           "url": "https://religionnews.com/2026/12/21/four-takeaways-from-amfest-2026/",
           "source": "RNS",
@@ -527,14 +535,6 @@
           "url": "https://www.theatlantic.com/newsletters/2026/12/nature-nostalgia-tides-southern-california-coast/689910/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-21T18:39:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "AI guardrails, please",
-          "url": "https://www.vox.com/today-explained-newsletter/515222/ai-guardrails-timothee-chalamet-snl",
-          "source": "Vox",
-          "ts": "2026-12-21T18:03:53-05:00",
           "section": "",
           "direct": false
         },
@@ -568,10 +568,26 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "India vs Sri Lanka LIVE: First T20 cricket international",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 22 Dec 2026 11:17:23 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Germany: Two arrested over plot to attack weapons factory",
           "url": "https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-22T10:55:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+          "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 22 Dec 2026 10:54:11 +0000",
           "section": "",
           "direct": false
         },
@@ -596,22 +612,6 @@
           "url": "https://www.aljazeera.com/news-analysis/2026/12/22/is-japans-410bn-defence-overhaul-aimed-at-countering-china?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Tue, 22 Dec 2026 10:24:45 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
-          "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 22 Dec 2026 10:18:30 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
-          "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 22 Dec 2026 09:56:59 +0000",
           "section": "",
           "direct": false
         },
@@ -1002,6 +1002,14 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "New geopolitical realignments in the Middle East: Can Israel and Turkiye avoid a collision course?",
+          "url": "https://www.middleeastmonitor.com/20261222-new-geopolitical-realignments-in-the-middle-east-can-israel-and-turkiye-avoid-a-collision-course/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 22 Dec 2026 11:30:12 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "Israel begins clearing Palestinian land north of Jerusalem to build military courts for Gaza detainees",
           "url": "https://www.middleeastmonitor.com/20261222-israel-begins-clearing-palestinian-land-north-of-jerusalem-to-build-military-courts-for-gaza-detainees/",
           "source": "Middle East Monitor",
@@ -1014,14 +1022,6 @@
           "url": "https://www.middleeastmonitor.com/20261222-podcast-by-jasim-al-azzawi-with-scott-uehlinger-spies-honeypots-sabotage-the-secret-war/",
           "source": "Middle East Monitor",
           "ts": "Tue, 22 Dec 2026 10:41:26 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Syria’s Druze leader Al-Hijri renews thanks to Israel, calls for “complete independence”",
-          "url": "https://www.middleeastmonitor.com/20261222-syrias-druze-leader-al-hijri-renews-thanks-to-israel-calls-for-complete-independence/",
-          "source": "Middle East Monitor",
-          "ts": "Tue, 22 Dec 2026 10:37:28 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
