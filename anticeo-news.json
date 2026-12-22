@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:03:52.166866Z",
+  "generated_at": "2026-12-22T04:18:51.915996Z",
   "lead_date": "2026-12-21",
   "headline": {
     "title": "15 Christmas Songs That Missed The UK’s Christmas No. 1 (And What Beat Them)",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Lauren Boebert Resigns from Congress Weeks Early After Midterm Loss",
+          "url": "https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Tue, 22 Dec 2026 04:02:06 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "AI Politics Comes to the Ballot Box",
           "url": "https://www.realclearpolitics.com/technology/links/ai-politics-comes-to-the-ballot-box-2026-12-21",
@@ -58,14 +66,6 @@
           "direct": false
         },
         {
-          "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
-          "url": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Tue, 22 Dec 2026 01:26:43 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Marine biologist 'devastated' by what El Niño has done to kelp forest off San Diego",
           "url": "https://www.latimes.com/california/story/2026-12-21/scientist-devastated-by-what-el-nino-has-done-to-socal-kelp-forest",
           "source": "California",
@@ -85,7 +85,7 @@
           "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
           "url": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Mon, 21 Dec 2026 23:38:06 +0000",
+          "ts": "Mon, 21 Dec 2026 23:38:07 +0000",
           "section": "",
           "direct": false
         },
@@ -411,6 +411,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 22 Dec 2026 03:55:45 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
           "source": "US news | The Guardian",
@@ -463,14 +471,6 @@
           "url": "https://www.vox.com/today-explained-newsletter/515222/ai-guardrails-timothee-chalamet-snl",
           "source": "Vox",
           "ts": "2026-12-21T18:03:53-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "California sues DraftKings for allegedly running illegal sports betting platform",
-          "url": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 21 Dec 2026 22:34:24 GMT",
           "section": "",
           "direct": false
         },
