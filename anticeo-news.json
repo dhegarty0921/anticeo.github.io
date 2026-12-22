@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:03:58.602242Z",
+  "generated_at": "2026-12-22T09:19:13.861417Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -66,34 +66,10 @@
           "direct": false
         },
         {
-          "title": "Appeals court dismisses Trump administration lawsuit to block Democrat's win in Alaska Senate race",
-          "url": "https://www.washingtontimes.com/news/2026/dec/21/appeals-court-dismisses-lawsuit-block-mary-peltola-win-alaska-senate/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Mon, 21 Dec 2026 20:42:56 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
           "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Tue, 22 Dec 2026 01:42:32 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle's airport",
-          "url": "https://www.washingtontimes.com/news/2026/dec/21/judge-orders-release-woman-arrested-ice-jet-bridge-seattles-airport/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Mon, 21 Dec 2026 20:37:10 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump plan to deport Somali refugees draws ire from refugee groups and community advocates",
-          "url": "https://www.washingtontimes.com/news/2026/dec/21/trump-plan-deport-somali-refugees-draws-ire-refugee-groups-community/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Mon, 21 Dec 2026 19:10:55 -0500",
           "section": "",
           "direct": false
         },
@@ -326,6 +302,22 @@
           "url": "https://www.propublica.org/article/alaska-telecom-gci-lawmakers-schools",
           "source": "ProPublica",
           "ts": "Mon, 21 Dec 2026 10:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "American Pravda: Welcome to Pottersville, by Ron Unz",
+          "url": "https://www.unz.com/runz/american-pravda-welcome-to-pottersville/",
+          "source": "The Unz Review:",
+          "ts": "Mon, 21 Dec 2026 05:10:31 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "A Critical Examination of Chapters Three and Four of Guyenot’s New Book, by Jonas E. Alexis",
+          "url": "https://www.unz.com/article/a-critical-examination-of-chapters-three-and-four-of-guyenots-new-book/",
+          "source": "The Unz Review:",
+          "ts": "Mon, 21 Dec 2026 05:05:48 +0000",
           "section": "",
           "direct": false
         },
@@ -584,6 +576,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "AI advances heighten cybersecurity risks for digital banking",
+          "url": "https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-22T09:04:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The German government risks losing the public on foreign policy",
           "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -629,14 +629,6 @@
           "source": "Global Research",
           "ts": "Tue, 22 Dec 2026 07:48:42 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
-          "title": "India news: New orders bar foreigners from joining protests",
-          "url": "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-22T07:08:00Z",
-          "section": "",
           "direct": false
         },
         {
@@ -764,6 +756,14 @@
           "url": "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/",
           "source": "War on the Rocks",
           "ts": "Mon, 21 Dec 2026 09:00:07 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Ideological Pillar Underpinning Europe’s War Clamour Collapses, by Alastair Crooke",
+          "url": "https://www.unz.com/acrooke/the-ideological-pillar-underpinning-europes-war-clamour-collapses/",
+          "source": "The Unz Review:",
+          "ts": "Mon, 21 Dec 2026 05:00:59 +0000",
           "section": "",
           "direct": false
         },
@@ -1018,10 +1018,10 @@
           "direct": false
         },
         {
-          "title": "Iran says it targeted US Patriot missile system at Kuwait air base",
-          "url": "https://www.middleeastmonitor.com/20261222-iran-says-it-targeted-us-patriot-missile-system-at-kuwait-air-base/",
+          "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
+          "url": "https://www.middleeastmonitor.com/20261222-sudanese-official-any-serious-truce-must-include-rsf-withdrawal-from-cities/",
           "source": "Middle East Monitor",
-          "ts": "Tue, 22 Dec 2026 08:11:07 +0000",
+          "ts": "Tue, 22 Dec 2026 08:16:12 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1082,14 +1082,6 @@
           "direct": false
         },
         {
-          "title": "Democrats in US spin Israeli crimes as “reset”",
-          "url": "https://electronicintifada.net/blogs/michael-f-brown/democrats-us-spin-israeli-crimes-reset",
-          "source": "The Electronic Intifada",
-          "ts": "Sat, 19 Dec 2026 19:19:49 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
           "title": "IDF claims cuffed detainee attacked soldiers before being shot dead. But how? - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRDBmUzhLNm9iemdLTF9DczN2Y25uMWZNOWNsVTVxVmFTeUswNUZHZjRhVUc5Tk1kN0hnMDJMaC1IU3BrS1EtLXFfNDNhUUZmNUVKdWRrRGp0dmljSmcwQmVRZGFJeFNYX3JJcmhrQjNQczFRd2ZmQjJtVVg2X0FwX1RWWWtlTWRVQ3daYzdvdEhOUHZsNzZ3eEh2dXl3cUpNWHpHa0ZneWN4eXVHclRIWERaOV8wRF9qekptZmtPVVM3Z0lpYnZlZldvUFVuTEhodE51RXYwSENtVTlzRTU1aUdwX0JDRFZabGtGVVMwWGhDRWtHeFhHMVpXUG1hZVV3ZlBxNUlQSjBHS3NXaE5qTk1ta2RLelRTbkJHX0RmWFVzVEJWNExjaW5Fenc?oc=5",
           "source": "Gideon Levy (Haaretz)",
@@ -1098,26 +1090,10 @@
           "direct": false
         },
         {
-          "title": "Genocide gets a liberal mask",
-          "url": "https://electronicintifada.net/blogs/maureen-clare-murphy/genocide-gets-liberal-mask",
-          "source": "The Electronic Intifada",
-          "ts": "Fri, 18 Dec 2026 22:00:35 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
           "title": "What I saw at Fort Hood shooter Nidal Hasan’s hidden trial",
           "url": "https://thegrayzone.com/2026/12/18/fort-hood-shooter-nidal-hasans-hidden-trial/",
           "source": "The Grayzone",
           "ts": "Fri, 18 Dec 2026 19:06:33 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Gaza orphan born with shrapnel wounds in his back",
-          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/gaza-orphan-born-shrapnel-wounds-his-back",
-          "source": "The Electronic Intifada",
-          "ts": "Fri, 18 Dec 2026 15:50:17 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         }
