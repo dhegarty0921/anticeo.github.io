@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:25:58.122049Z",
+  "generated_at": "2026-12-23T06:39:22.535063Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -22,14 +22,6 @@
           "url": "https://breakthroughnews.org/2026/12/23/2026-another-year-of-genocide-ethnic-cleansing-and-deadlock-for-palestinians/",
           "source": "BreakThrough News",
           "ts": "Wed, 23 Dec 2026 05:13:16 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
-          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Wed, 23 Dec 2026 04:51:32 GMT",
           "section": "",
           "direct": false
         },
@@ -62,6 +54,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Wed, 23 Dec 2026 02:35:21 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+          "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Wed, 23 Dec 2026 02:27:39 GMT",
           "section": "",
           "direct": false
         },
@@ -585,18 +585,18 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
-          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+          "title": "Kenya: Ebola outbreak over, says Health Ministry",
+          "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
-          "ts": "2026-12-23T06:21:00Z",
+          "ts": "2026-12-23T06:32:00Z",
           "section": "",
           "direct": false
         },
         {
-          "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
-          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 23 Dec 2026 06:07:12 +0000",
+          "title": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+          "url": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-23T06:21:00Z",
           "section": "",
           "direct": false
         },
@@ -625,10 +625,10 @@
           "direct": false
         },
         {
-          "title": "Ukraine: IMF releases $1.6 billion, warns debt remains 'unsustainable'",
-          "url": "https://www.dw.com/en/ukraine-imf-releases-1-6-billion-warns-debt-remains-unsustainable/a-80283025?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-23T04:04:00Z",
+          "title": "US says all Somali refugees must leave by February 15 or face deportation",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 23 Dec 2026 04:54:18 +0000",
           "section": "",
           "direct": false
         },
@@ -814,6 +814,14 @@
           "direct": false
         },
         {
+          "title": "Trump downplays immediate Cuba operation - Politico",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu?oc=5",
+          "source": "Latin America News",
+          "ts": "Tue, 22 Dec 2026 23:50:00 GMT",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
+          "direct": false
+        },
+        {
           "title": "The Trump Administration Might Launch Military Strikes On Cuba Soon",
           "url": "https://www.rollingstone.com/politics/politics-news/trump-administration-military-strikes-cuba-drones-rubio-1235682285/",
           "source": "Rolling Stone",
@@ -835,6 +843,14 @@
           "source": "News From Antiwar.com",
           "ts": "Tue, 22 Dec 2026 19:56:04 +0000",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
+          "source": "Latin America News",
+          "ts": "Tue, 22 Dec 2026 17:45:24 GMT",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
         {
