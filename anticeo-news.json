@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:03:37.172920Z",
+  "generated_at": "2026-12-23T22:17:03.568189Z",
   "lead_date": "2026-12-23",
   "headline": {
     "title": "‘Where the Lord is, the Nord is’: Keyboard, gadgets set soundtrack for worship",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Another Prosecution of ICE Protesters Collapses, This Time in Spokane",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/spokane-ice-protesters.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Wed, 23 Dec 2026 22:11:50 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Some New Yorkers Demand More Than Subway Cops After Jacky Liang’s Killing",
           "url": "https://www.motherjones.com/politics/2026/12/jacky-liang-jie-cai-new-york-subway-killing-police-divestment-neighborhood-vigil/",
@@ -46,14 +54,6 @@
           "url": "https://www.latimes.com/california/story/2026-12-23/major-storm-is-coming-to-socal-will-it-rain-on-rose-parade",
           "source": "California",
           "ts": "Wed, 23 Dec 2026 20:55:22 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
-          "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Wed, 23 Dec 2026 20:50:49 +0000",
           "section": "",
           "direct": false
         },
@@ -444,6 +444,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "St. Louis archdiocese settlement secures sacraments for ICE detainees",
+          "url": "https://religionnews.com/2026/12/23/st-louis-archdiocese-settlement-secures-sacraments-for-ice-detainees/",
+          "source": "RNS",
+          "ts": "Wed, 23 Dec 2026 22:14:17 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
           "source": "US news | The Guardian",
@@ -577,6 +585,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 23 Dec 2026 21:54:24 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "South Korean students protest ousting of Supreme Court chief justice",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -589,14 +605,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Wed, 23 Dec 2026 21:43:13 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Borrowing to eat: How Yemeni families are surviving on credit",
-          "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 23 Dec 2026 21:34:45 +0000",
           "section": "",
           "direct": false
         },
@@ -798,19 +806,19 @@
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
         {
+          "title": "Is Trump planning to invade Cuba? What we know - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONWJ1a19Kb2JkdElCX3FzZDNwUDFrZEFXMWJDd05vOXFmX3pEaUV4S0JaeENtcmFVdDlNQ1g2YWJGY3ppYVFRck00V0xfUXF2ZDNTRWthMm40LVdsblpBLXBvSGw5QTRwRTIzZ0xlN2lTU0V0WDFRLXVWbjhQcl9iQ3F1eVVpdTVjd3JQbkUwUGTSAZYBQVVfeXFMTWYzYjNjZ0MzNnRXOXYwQzF4RUtRZGxwR1pOQmY0cnJCcjJNdWhvdm10SWdLaHFxMFN5RU03RE9HbWVkSU41a0d6RXVSZUwxQXdsYWt6djhxeXZKMmNBMS1KZXVoVk5UQ2U3bXRSSGVnT3F2dXR1S1hmYmlGUlQ5dUZReU50SXhvakU4c0cybF9nM2JPNVZ3?oc=5",
+          "source": "Latin America News",
+          "ts": "Wed, 23 Dec 2026 21:36:55 GMT",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
+          "direct": false
+        },
+        {
           "title": "El Nino fueled mudslides kill dozens in Peru",
           "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-23T20:33:00Z",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEdYMXlKVXRsa1J0MlA5T3ZwNnhtSUFOdVNKMlVrQnNfVVkzbUt4UUF6dWs4YUFBNmFjV3huUjZwbkNGTXlTaXE4OWFFTXRZWU1QNFRHU1BNUnF4VVhicktSLUdCZnI4Q0lHRUFZVWNacTV6UFZKWnh0YUxiczVsalc5YUM5aVlfcDM1Ny1rc1RCUQ?oc=5",
-          "source": "Latin America News",
-          "ts": "Wed, 23 Dec 2026 11:00:21 GMT",
-          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
         {
@@ -1096,14 +1104,6 @@
           "direct": false
         },
         {
-          "title": "Is Israel experiencing its own Jan. 6? How religion is shaping Netanyahu’s protest movement.",
-          "url": "https://religionnews.com/2026/12/23/is-israel-experiencing-its-own-jan-6-how-religion-is-shaping-netanyahus-protest-movement/",
-          "source": "RNS",
-          "ts": "Wed, 23 Dec 2026 14:27:54 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Excavating over a century of anti-Zionist Jewish thought - +972 Magazine",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EWjI2OWZQZGVFQ0pzR0taNFMzNUd5SktJdkpOdTRva0Q0OGFYaF9FSlp4Nnh0Q3RKRHhjWFpJVzZ0ZzNUV3Z4SXpfSzJfWTBhaWdJWElqSHg5NTlkeGlidVhzako4bEJxb3oyQnlXOERoZmc?oc=5",
           "source": "+972 Magazine (via Google News)",
@@ -1148,6 +1148,14 @@
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
+        {
+          "title": "For the teen who filmed an LAUSD parent’s arrest, tracking ICE is personal",
+          "url": "https://lapublicpress.org/2026/12/teen-filmed-lausd-parents-arrest-santee-south-central/",
+          "source": "LA Public Press",
+          "ts": "Wed, 23 Dec 2026 22:04:05 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "The Unrelenting Horror of Being Trans In ICE Detention",
           "url": "https://www.motherjones.com/politics/2026/12/transgender-ice-detention-aurora-dhs-ada-arista-salinas-jail/",
