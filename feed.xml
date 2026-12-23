@@ -5,7 +5,7 @@
     <link>https://anticeo.com/</link>
     <description>A continuously updated index of accountability journalism, politics, culture, and power, linking directly to original reporting.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:32:48 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:47:12 GMT</lastBuildDate>
     <generator>ANTICEO</generator>
     <atom:link href="https://anticeo.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -22,6 +22,22 @@
       <guid isPermaLink="true">https://jmail.world/jshred</guid>
       <category>JSHRED</category>
       <description>Via JShred. Read the original story from the publisher.</description>
+    </item>
+    <item>
+      <title>Cursed Child</title>
+      <link>https://www.theatlantic.com/culture/2026/12/harry-potter-fandom-controversy/689936/?utm_source=feed</link>
+      <guid isPermaLink="true">https://www.theatlantic.com/culture/2026/12/harry-potter-fandom-controversy/689936/?utm_source=feed</guid>
+      <pubDate>Wed, 23 Dec 2026 16:38:55 GMT</pubDate>
+      <category>CULTURE WAR</category>
+      <description>Via The Atlantic. Read the original story from the publisher.</description>
+    </item>
+    <item>
+      <title>The NSA Wants to Regulate Mathematical Research That Could Reveal Encryption Weaknesses</title>
+      <link>https://www.aclu.org/news/privacy-technology/nsa-regulation-of-ai</link>
+      <guid isPermaLink="true">https://www.aclu.org/news/privacy-technology/nsa-regulation-of-ai</guid>
+      <pubDate>Wed, 23 Dec 2026 16:38:03 GMT</pubDate>
+      <category>PARA POLITICAL INTRIGUE</category>
+      <description>Via Posts | American Civil Liberties Union. Read the original story from the publisher.</description>
     </item>
     <item>
       <title>Fear and Voting in the USA</title>
@@ -392,14 +408,6 @@
       <description>Via Techdirt. Read the original story from the publisher.</description>
     </item>
     <item>
-      <title>The Shame of the Christian Right</title>
-      <link>https://www.theatlantic.com/ideas/2026/12/immigration-asylum-talarico-christianity/689887/?utm_source=feed</link>
-      <guid isPermaLink="true">https://www.theatlantic.com/ideas/2026/12/immigration-asylum-talarico-christianity/689887/?utm_source=feed</guid>
-      <pubDate>Wed, 23 Dec 2026 13:07:34 GMT</pubDate>
-      <category>CULTURE WAR</category>
-      <description>Via The Atlantic. Read the original story from the publisher.</description>
-    </item>
-    <item>
       <title>6 ways medicine changed for the better this year</title>
       <link>https://www.vox.com/future-perfect/515427/medical-breakthroughs-year-2026</link>
       <guid isPermaLink="true">https://www.vox.com/future-perfect/515427/medical-breakthroughs-year-2026</guid>
@@ -414,14 +422,6 @@
       <pubDate>Wed, 23 Dec 2026 12:13:00 GMT</pubDate>
       <category>MILITARY INDUSTRIAL COMPLEX</category>
       <description>Via Naval News. Read the original story from the publisher.</description>
-    </item>
-    <item>
-      <title>The Ten Commandments go to school, and this rabbi objects</title>
-      <link>https://religionnews.com/2026/12/23/the-ten-commandments-go-to-school-and-this-rabbi-objects/</link>
-      <guid isPermaLink="true">https://religionnews.com/2026/12/23/the-ten-commandments-go-to-school-and-this-rabbi-objects/</guid>
-      <pubDate>Wed, 23 Dec 2026 12:05:38 GMT</pubDate>
-      <category>CULTURE WAR</category>
-      <description>Via RNS. Read the original story from the publisher.</description>
     </item>
   </channel>
 </rss>

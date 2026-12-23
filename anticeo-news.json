@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:32:48.803307Z",
+  "generated_at": "2026-12-23T16:47:12.139994Z",
   "lead_date": "2026-12-23",
   "headline": {
     "title": "‘Where the Lord is, the Nord is’: Keyboard, gadgets set soundtrack for worship",
@@ -298,14 +298,6 @@
           "direct": false
         },
         {
-          "title": "Attacking the Messenger in DR Congo",
-          "url": "https://www.hrw.org/news/2026/12/22/attacking-the-messenger-in-dr-congo",
-          "source": "Human Rights Watch News",
-          "ts": "Tue, 22 Dec 2026 13:03:53 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "‘This Is Effectively Theft’: Democrats Vow to Block Trump’s Attempt to Sell Himself Red Cross Headquarters",
           "url": "https://www.rollingstone.com/politics/politics-news/trump-red-cross-headquarters-1235681660/",
           "source": "Rolling Stone",
@@ -338,26 +330,10 @@
           "direct": false
         },
         {
-          "title": "Niger: Arab Community Faces Mass Expulsion",
-          "url": "https://www.hrw.org/news/2026/12/22/niger-arab-community-faces-mass-expulsion",
-          "source": "Human Rights Watch News",
-          "ts": "Tue, 22 Dec 2026 00:00:01 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Asking the Questions Congress Doesn’t Want to Answer",
           "url": "https://www.currentaffairs.org/news/getting-them-on-the-record",
           "source": "blog",
           "ts": "Mon, 21 Dec 2026 23:34:57 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Iranian Technology Expert, Driver Killed in Suspected Assassination - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ1V6Z284emRWXzFBLURPdTNLV2h0RllObUhrblcwNzQ1NlMtbXhNODg0ODhZS1BxM3VFVUktVmRnR2Fkak9mNnI3MG9WMWhLVHhWeXgwZnFfZ01jbXFaUTNDUmtmMjdtSnE3Y295N0NVNkZLY3VKLXY1RUliZ1lraWJxd0pGY2ExSlpVc0paZzFqWldtajVodkRSZ0hYTF9xbm1FUw?oc=5",
-          "source": "via Google News",
-          "ts": "Mon, 21 Dec 2026 23:21:48 GMT",
           "section": "",
           "direct": false
         },
@@ -452,6 +428,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Cursed Child",
+          "url": "https://www.theatlantic.com/culture/2026/12/harry-potter-fandom-controversy/689936/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-23T11:38:55-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The Real Trick to Making a Memorable Blockbuster",
           "url": "https://www.theatlantic.com/culture/2026/12/dune-part-three-love-story-paul-chani/689947/?utm_source=feed",
           "source": "The Atlantic",
@@ -480,14 +464,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
           "source": "US news | The Guardian",
           "ts": "Wed, 23 Dec 2026 15:27:40 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Shame of the Christian Right",
-          "url": "https://www.theatlantic.com/ideas/2026/12/immigration-asylum-talarico-christianity/689887/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-23T08:07:34-05:00",
           "section": "",
           "direct": false
         },
@@ -793,6 +769,14 @@
           "direct": false
         },
         {
+          "title": "US Military 'Hiding among the Clutter': How Media Was Played in the Fog of War against Iran - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQVdZeFd4bWc1NUY2dG1IMGN0Sm5lZlFGVl9Bb3VHRm1PZVRwWm9fTDl4algwZXdWbnBGOVhoV2FxQVg0VVh5NVp0TDU1aDZ5YnJxRTBXYnhPQXVURGphYy1mdVE5M21RbVNSbnRucnkyUnl5OVZRRlctRlAycFU5c1JFMGFiWGctaDFMSGk1X2VqTVRNaHF5eEpvdkI5Z2hfU1Q4a3p4YWUyQVdhZy03dUZZM2swc2h1LXlOel9QWGV4dw?oc=5",
+          "source": "via Google News",
+          "ts": "Sun, 20 Dec 2026 05:10:22 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Open White Supremacy in Ukraine",
           "url": "https://www.laprogressive.com/racism/open-white-supremacy-in-ukraine",
           "source": "LA Progressive",
@@ -882,6 +866,14 @@
     {
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
+        {
+          "title": "The NSA Wants to Regulate Mathematical Research That Could Reveal Encryption Weaknesses",
+          "url": "https://www.aclu.org/news/privacy-technology/nsa-regulation-of-ai",
+          "source": "Posts | American Civil Liberties Union",
+          "ts": "Wed, 23 Dec 2026 16:38:03 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "🐱 No AI Overview, Just the Links, Please | EFFector 38.23",
           "url": "https://www.eff.org/deeplinks/2026/12/no-ai-overview-just-links-please-effector-3823",
@@ -1092,6 +1084,14 @@
           "url": "https://mondoweiss.net/2026/12/palestinian-christians-are-not-an-exception-to-palestines-reality-the-media-must-stop-treating-us-as-such/",
           "source": "Mondoweiss",
           "ts": "Mon, 21 Dec 2026 18:00:00 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "Italy and the new frontier in Europe’s crackdown on pro-Palestine speech and activism",
+          "url": "https://mondoweiss.net/2026/12/italy-and-the-new-frontier-in-europes-crackdown-on-pro-palestine-speech-and-activism/",
+          "source": "Mondoweiss",
+          "ts": "Mon, 21 Dec 2026 16:58:19 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
