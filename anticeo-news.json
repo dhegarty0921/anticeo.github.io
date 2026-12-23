@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:49:47.902373Z",
+  "generated_at": "2026-12-23T07:03:52.808426Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -102,14 +102,6 @@
           "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Tue, 22 Dec 2026 23:13:08 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "18 Surprising US State Rivalries And How They Began",
-          "url": "https://www.thepinknews.com/2026/12/22/biggest-us-state-rivalries/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Tue, 22 Dec 2026 23:12:16 +0000",
           "section": "",
           "direct": false
         },
@@ -452,6 +444,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "12 Harry Potter Stars Who Have Spoken Up For Trans People",
+          "url": "https://www.thepinknews.com/2026/12/23/harry-potter-stars-trans-rights/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Wed, 23 Dec 2026 07:00:04 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The Ultimate American Cowboy",
           "url": "https://www.theatlantic.com/culture/2026/12/clint-eastwood-appreciation/689942/?utm_source=feed",
           "source": "The Atlantic",
@@ -613,14 +613,6 @@
           "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Wed, 23 Dec 2026 06:14:47 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
-          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 23 Dec 2026 06:07:12 +0000",
           "section": "",
           "direct": false
         },
@@ -806,11 +798,11 @@
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
         {
-          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
-          "source": "Latin America News",
-          "ts": "Wed, 23 Dec 2026 01:30:12 GMT",
-          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
+          "title": "Mexican fisherman says SpaceX is hurting his catch",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 23 Dec 2026 06:43:04 +0000",
+          "section": "",
           "direct": false
         },
         {
@@ -851,6 +843,14 @@
           "source": "News From Antiwar.com",
           "ts": "Tue, 22 Dec 2026 19:56:04 +0000",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
+          "source": "Latin America News",
+          "ts": "Tue, 22 Dec 2026 17:45:24 GMT",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
         {
