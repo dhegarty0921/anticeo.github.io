@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:34:12.372140Z",
+  "generated_at": "2026-12-23T00:53:04.820482Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -18,7 +18,7 @@
           "direct": false
         },
         {
-          "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
           "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Tue, 22 Dec 2026 23:41:27 GMT",
@@ -428,6 +428,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Wave of high-profile burglaries rattles Los Angeles before holidays",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/los-angeles-high-profile-burglaries",
+          "source": "US news | The Guardian",
+          "ts": "Wed, 23 Dec 2026 00:33:10 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Trump’s Red Cross heist, briefly explained",
           "url": "https://www.vox.com/the-logoff-newsletter-trump/515379/trump-red-cross-headquarters-presidential-library-foundation",
           "source": "Vox",
@@ -440,14 +448,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers",
           "source": "US news | The Guardian",
           "ts": "Tue, 22 Dec 2026 23:42:52 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "William Kennedy, Pulitzer-winning author of Albany tales, dies aged 98",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/william-kennedy-author-death",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 22 Dec 2026 23:31:47 GMT",
           "section": "",
           "direct": false
         },
@@ -561,18 +561,26 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+          "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 23 Dec 2026 00:00:00 +0000",
+          "ts": "Wed, 23 Dec 2026 00:33:28 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 22 Dec 2026 22:36:31 +0000",
+          "ts": "Wed, 23 Dec 2026 00:18:25 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 23 Dec 2026 00:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -782,19 +790,19 @@
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
         {
+          "title": "ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine",
+          "url": "https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Wed, 23 Dec 2026 00:47:33 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Trump downplays immediate Cuba operation - Politico",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu?oc=5",
           "source": "Latin America News",
           "ts": "Tue, 22 Dec 2026 23:50:00 GMT",
           "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
-          "direct": false
-        },
-        {
-          "title": "ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine",
-          "url": "https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Tue, 22 Dec 2026 23:41:31 +0000",
-          "section": "",
           "direct": false
         },
         {
@@ -995,15 +1003,7 @@
           "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Wed, 23 Dec 2026 00:19:13 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 22 Dec 2026 22:55:17 +0000",
+          "ts": "Wed, 23 Dec 2026 00:35:03 GMT",
           "section": "",
           "direct": false
         },
