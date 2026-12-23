@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:03:28.246294Z",
+  "generated_at": "2026-12-23T21:17:33.231329Z",
   "lead_date": "2026-12-23",
   "headline": {
     "title": "‘Where the Lord is, the Nord is’: Keyboard, gadgets set soundtrack for worship",
@@ -26,7 +26,7 @@
           "direct": false
         },
         {
-          "title": "Judge Temporarily Pauses Trump Administration Effort to Deport Thousands of Somali Refugees",
+          "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
           "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Wed, 23 Dec 2026 20:50:49 +0000",
@@ -174,14 +174,6 @@
           "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Wed, 23 Dec 2026 14:08:12 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Monster of 2026: News Outlets Partnering With Prediction Markets",
-          "url": "https://www.motherjones.com/politics/2026/12/monster-of-2026-news-outlets-partnering-with-prediction-markets/",
-          "source": "Mother Jones",
-          "ts": "Wed, 23 Dec 2026 14:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -362,14 +354,6 @@
           "direct": false
         },
         {
-          "title": "Iranian Technology Expert, Driver Killed in Suspected Assassination - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ1V6Z284emRWXzFBLURPdTNLV2h0RllObUhrblcwNzQ1NlMtbXhNODg0ODhZS1BxM3VFVUktVmRnR2Fkak9mNnI3MG9WMWhLVHhWeXgwZnFfZ01jbXFaUTNDUmtmMjdtSnE3Y295N0NVNkZLY3VKLXY1RUliZ1lraWJxd0pGY2ExSlpVc0paZzFqWldtajVodkRSZ0hYTF9xbm1FUw?oc=5",
-          "source": "via Google News",
-          "ts": "Mon, 21 Dec 2026 23:21:48 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Trump Administration Threatens to Dismantle Safeguards for Trans Incarcerated Women",
           "url": "https://www.aclu.org/news/lgbtq-rights/trump-administration-threatens-to-dismantle-safeguards-for-trans-incarcerated-women",
           "source": "Posts | American Civil Liberties Union",
@@ -452,6 +436,22 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "When Companies Have Too Much Power",
+          "url": "https://www.theatlantic.com/books/2026/12/when-corporations-rule-silicon-valley-east-india-company/689956/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-23T16:05:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+          "source": "US news | The Guardian",
+          "ts": "Wed, 23 Dec 2026 20:55:41 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
           "source": "US news | The Guardian",
@@ -468,22 +468,6 @@
           "direct": false
         },
         {
-          "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 23 Dec 2026 19:33:50 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Winter storm brings tornadoes, blizzard warnings and wind alerts across US",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 23 Dec 2026 19:13:29 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "How the Son of Refugees Rose to the Top of Silicon Valley",
           "url": "https://www.theatlantic.com/podcasts/2026/12/david-frum-show-michael-moritz-auslander/689945/?utm_source=feed",
           "source": "The Atlantic",
@@ -496,14 +480,6 @@
           "url": "https://www.theatlantic.com/photography/2026/12/day-23-2026-space-telescope-advent-calendar-chaotic-planet-forming-disk/689746/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-23T12:14:31-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked.",
-          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-23T12:07:55-05:00",
           "section": "",
           "direct": false
         },
@@ -593,26 +569,26 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 23 Dec 2026 20:45:07 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+          "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 23 Dec 2026 20:42:49 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Is Iran’s influence in the Middle East waning?",
           "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Wed, 23 Dec 2026 20:29:35 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "‘Toyflation’ hits Christmas gift prices in US",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 23 Dec 2026 20:01:07 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 23 Dec 2026 19:50:40 +0000",
           "section": "",
           "direct": false
         },
@@ -793,6 +769,14 @@
           "direct": false
         },
         {
+          "title": "US Military 'Hiding among the Clutter': How Media Was Played in the Fog of War against Iran - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQVdZeFd4bWc1NUY2dG1IMGN0Sm5lZlFGVl9Bb3VHRm1PZVRwWm9fTDl4algwZXdWbnBGOVhoV2FxQVg0VVh5NVp0TDU1aDZ5YnJxRTBXYnhPQXVURGphYy1mdVE5M21RbVNSbnRucnkyUnl5OVZRRlctRlAycFU5c1JFMGFiWGctaDFMSGk1X2VqTVRNaHF5eEpvdkI5Z2hfU1Q4a3p4YWUyQVdhZy03dUZZM2swc2h1LXlOel9QWGV4dw?oc=5",
+          "source": "via Google News",
+          "ts": "Sun, 20 Dec 2026 05:10:22 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Open White Supremacy in Ukraine",
           "url": "https://www.laprogressive.com/racism/open-white-supremacy-in-ukraine",
           "source": "LA Progressive",
@@ -805,6 +789,14 @@
     {
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
+        {
+          "title": "ICE fires immigration agent who fatally shot Colombian man in Maine",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/ice-fires-agent-fatally-shot-colombian-maine",
+          "source": "US news | The Guardian",
+          "ts": "Wed, 23 Dec 2026 20:56:41 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "El Nino fueled mudslides kill dozens in Peru",
           "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
@@ -883,6 +875,22 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "Congress Hasn’t Bothered To Enact An Internet Privacy Law So SCOTUS… Just Did?",
+          "url": "https://www.techdirt.com/2026/12/23/congress-hasnt-bothered-to-enact-an-internet-privacy-law-so-scotus-just-did/",
+          "source": "Techdirt",
+          "ts": "Wed, 23 Dec 2026 21:15:24 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "DOJ Must Produce Info about FBI Informants Who Also Worked for SPLC, Judge Rules",
+          "url": "https://headlineusa.com/doj-must-produce-info-about-fbi-informants-who-also-worked-for-splc-judge-rules/",
+          "source": "Ken Silva, Author at Headline USA",
+          "ts": "Wed, 23 Dec 2026 21:14:10 +0000",
+          "section": "PARA POLITICAL INTRIGUE",
+          "direct": false
+        },
+        {
           "title": "Kathy Hochul Is on the Verge of Gutting Her Data Center Moratorium",
           "url": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/",
           "source": "The Intercept",
@@ -919,14 +927,6 @@
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-secure-internet-free-internet",
           "source": "Deeplinks",
           "ts": "Wed, 23 Dec 2026 17:50:27 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "What To Do With Our AI Rage?",
-          "url": "https://www.techdirt.com/2026/12/23/what-to-do-with-our-ai-rage/",
-          "source": "Techdirt",
-          "ts": "Wed, 23 Dec 2026 17:26:00 +0000",
           "section": "",
           "direct": false
         },
@@ -1016,14 +1016,6 @@
           "source": "Drop Site News",
           "ts": "Sun, 20 Dec 2026 17:05:35 GMT",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "Terrorist’s Gun Supplier, Let Off Under Biden w/ a Warning, Sentenced to Prison",
-          "url": "https://headlineusa.com/terrorists-gun-supplier-let-off-under-biden-w-a-warning-sentenced-to-prison/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Sun, 20 Dec 2026 15:19:22 +0000",
-          "section": "PARA POLITICAL INTRIGUE",
           "direct": false
         }
       ]
@@ -1148,6 +1140,14 @@
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
+        {
+          "title": "The Unrelenting Horror of Being Trans In ICE Detention",
+          "url": "https://www.motherjones.com/politics/2026/12/transgender-ice-detention-aurora-dhs-ada-arista-salinas-jail/",
+          "source": "Mother Jones",
+          "ts": "Wed, 23 Dec 2026 21:15:42 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "ICE’s Secret Data-Sharing Deal With TSA Leads to Spike in Airport Arrests",
           "url": "https://truthout.org/articles/ices-secret-data-sharing-deal-with-tsa-leads-to-spike-in-airport-arrests/",
