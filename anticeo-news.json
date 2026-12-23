@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:04:09.046247Z",
+  "generated_at": "2026-12-23T13:18:05.910736Z",
   "lead_date": "2026-12-23",
   "headline": {
     "title": "‘Where the Lord is, the Nord is’: Keyboard, gadgets set soundtrack for worship",
@@ -82,8 +82,8 @@
           "direct": false
         },
         {
-          "title": "Cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?",
-          "url": "https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations",
+          "title": "This California beach town is being swallowed by the ocean. Residents doubt it can be saved",
+          "url": "https://www.latimes.com/california/story/2026-12-23/residents-fear-ocean-will-swallow-this-california-beach-town",
           "source": "California",
           "ts": "Wed, 23 Dec 2026 11:00:00 GMT",
           "section": "",
@@ -106,14 +106,6 @@
           "direct": false
         },
         {
-          "title": "This California beach town is being swallowed by the ocean. Residents doubt it can be saved",
-          "url": "https://www.latimes.com/california/story/2026-12-23/residents-fear-ocean-will-swallow-this-california-beach-town",
-          "source": "California",
-          "ts": "Wed, 23 Dec 2026 11:00:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "NHS apologises to grieving man after phoning to ask how dead husband was",
           "url": "https://www.thepinknews.com/2026/12/23/nhs-lothian-apology-widower-dead-husband-call/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -122,8 +114,8 @@
           "direct": false
         },
         {
-          "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development",
+          "title": "Trump upended education in America. What can a new Congress do about it?",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
           "source": "NPR Topics: News",
           "ts": "Wed, 23 Dec 2026 05:00:00 -0500",
           "section": "",
@@ -150,6 +142,22 @@
           "url": "https://breakthroughnews.org/2026/12/23/2026-another-year-of-genocide-ethnic-cleansing-and-deadlock-for-palestinians/",
           "source": "BreakThrough News",
           "ts": "Wed, 23 Dec 2026 05:13:16 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Is the West Judeo-Christian?, by Balbuziente",
+          "url": "https://www.unz.com/article/is-the-west-judeo-christian/",
+          "source": "The Unz Review:",
+          "ts": "Wed, 23 Dec 2026 05:00:58 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Congress Hates China, and America Will Pay for It, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/congress-hates-china-and-america-will-pay-for-it/",
+          "source": "The Unz Review:",
+          "ts": "Wed, 23 Dec 2026 05:00:37 +0000",
           "section": "",
           "direct": false
         },
@@ -226,22 +234,6 @@
           "direct": false
         },
         {
-          "title": "Former Kansas mayor, who isn't a U.S. citizen and illegally voted, is pardoned by outgoing governor",
-          "url": "https://www.washingtontimes.com/news/2026/dec/22/former-kansas-mayor-who-isnt-us-citizen-illegally-voted-pardoned/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 22 Dec 2026 16:40:45 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "DHS sets Feb. 15 deadline for Somali refugees to self-deport or face formal removal",
-          "url": "https://www.washingtontimes.com/news/2026/dec/22/dhs-sets-feb-15-deadline-somali-refugees-self-deport-face-formal/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 22 Dec 2026 16:38:18 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Truthdig’s Year in ‘Global Voices’",
           "url": "https://www.truthdig.com/articles/truthdigs-year-in-global-voices/?utm_source=rss&utm_medium=rss&utm_campaign=truthdigs-year-in-global-voices",
           "source": "Truthdig",
@@ -302,6 +294,14 @@
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUl6bzF2SHBJUEYzQkdWWURWN2xOb0NPY2lqekJtdGVHVWFncG13ejk4SVB1enItTHNkLUJBMkQ1NTBGOVRBdTI0VjQtdmlUVGtuWk1VMzRCUElyVTRnbkNOUVRBaFR0RHVWTk5qeFBPZElhTWxHX3JQT2Vfa3RKeUNKdF9QTUFfdTBwWQ?oc=5",
           "source": "via Google News",
           "ts": "Tue, 22 Dec 2026 08:06:18 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Dubai Discovers Gravity, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/dubai-discovers-gravity/",
+          "source": "The Unz Review:",
+          "ts": "Tue, 22 Dec 2026 05:00:55 +0000",
           "section": "",
           "direct": false
         },
@@ -420,10 +420,18 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "The Coolest New Museum Building in America",
-          "url": "https://www.theatlantic.com/culture/2026/12/lacma-redesign-david-geffen-galleries-review/689839/?utm_source=feed",
+          "title": "Family values: Trump sons’ business dealings in Democrats’ sights in 2027",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
+          "source": "US news | The Guardian",
+          "ts": "Wed, 23 Dec 2026 13:00:32 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Even Pokémon Cards Are Gambling Now",
+          "url": "https://www.theatlantic.com/newsletters/2026/12/pokemon-cards-digital-rips-gambling/689940/?utm_source=feed",
           "source": "The Atlantic",
-          "ts": "2026-12-23T07:30:00-05:00",
+          "ts": "2026-12-23T08:00:00-05:00",
           "section": "",
           "direct": false
         },
@@ -431,6 +439,14 @@
           "title": "6 ways medicine changed for the better this year",
           "url": "https://www.vox.com/future-perfect/515427/medical-breakthroughs-year-2026",
           "source": "Vox",
+          "ts": "2026-12-23T07:30:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Coolest New Museum Building in America",
+          "url": "https://www.theatlantic.com/culture/2026/12/lacma-redesign-david-geffen-galleries-review/689839/?utm_source=feed",
+          "source": "The Atlantic",
           "ts": "2026-12-23T07:30:00-05:00",
           "section": "",
           "direct": false
@@ -452,24 +468,8 @@
           "direct": false
         },
         {
-          "title": "‘Two different worlds’: how neighboring eviction court systems in Louisiana lead to stark disparities for tenants",
-          "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/23/louisiana-two-eviction-court-systems",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 23 Dec 2026 12:00:33 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Case for Making Primary Care Free",
+          "title": "How to Make Free Health Care Make Sense",
           "url": "https://www.theatlantic.com/ideas/2026/12/case-making-primary-care-free/689916/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-23T07:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Second Second Amendment",
-          "url": "https://www.theatlantic.com/ideas/2026/12/milwaukee-shooting-gun-control/689915/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-23T07:00:00-05:00",
           "section": "",
@@ -569,6 +569,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
+          "url": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 23 Dec 2026 12:58:12 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
           "url": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -597,22 +605,6 @@
           "url": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-23T11:56:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Why sale of the US Red Cross building to Trump foundation prompted backlash",
-          "url": "https://www.aljazeera.com/news/2026/12/23/why-sale-of-the-us-red-cross-building-to-trump-foundation-prompted-backlash?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 23 Dec 2026 11:45:11 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Israeli attacks kill at least five people in Gaza",
-          "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 23 Dec 2026 10:39:05 +0000",
           "section": "",
           "direct": false
         },
@@ -790,19 +782,19 @@
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
         {
-          "title": "Why are tensions high between the US and Cuba right now? - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5",
-          "source": "Latin America News",
-          "ts": "Wed, 23 Dec 2026 12:06:23 GMT",
-          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
-          "direct": false
-        },
-        {
           "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
           "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Wed, 23 Dec 2026 11:00:21 +0000",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
+          "source": "Latin America News",
+          "ts": "Wed, 23 Dec 2026 01:30:12 GMT",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
         {
@@ -879,6 +871,14 @@
           "url": "https://theintercept.com/2026/12/23/tomdispatch-iran-war/",
           "source": "The Intercept",
           "ts": "Wed, 23 Dec 2026 12:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Flock plans to delete police search logs. Will evidence of surveillance abuses be lost?",
+          "url": "https://www.latimes.com/california/story/2026-12-23/flock-safety-license-plate-reader-police-misconduct-records",
+          "source": "California",
+          "ts": "Wed, 23 Dec 2026 11:00:00 GMT",
           "section": "",
           "direct": false
         },
@@ -1008,6 +1008,22 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Trump tells Eisenkot he would have US support in escalating operations against Hamas – US politics live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+          "source": "US news | The Guardian",
+          "ts": "Wed, 23 Dec 2026 12:58:34 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
+          "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 23 Dec 2026 12:55:20 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Hamas accuses Board of Peace of adopting Israel’s position, ignoring Gaza killings",
           "url": "https://www.middleeastmonitor.com/20261223-hamas-accuses-board-of-peace-of-adopting-israels-position-ignoring-gaza-killings/",
           "source": "Middle East Monitor",
@@ -1024,50 +1040,10 @@
           "direct": false
         },
         {
-          "title": "Trump tells Eisenkot he would have US support in escalating operations against Hamas – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 23 Dec 2026 12:30:01 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Turkey, Saudi Arabia discuss joint production in defence industries",
-          "url": "https://www.middleeastmonitor.com/20261223-turkey-saudi-arabia-discuss-joint-production-in-defence-industries/",
-          "source": "Middle East Monitor",
-          "ts": "Wed, 23 Dec 2026 11:25:08 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Envoy named Bigot snuggles up to Israel's bigots",
-          "url": "https://electronicintifada.net/blogs/david-cronin/envoy-named-bigot-snuggles-israels-bigots",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 23 Dec 2026 08:38:58 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Excavating over a century of anti-Zionist Jewish thought - +972 Magazine",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EWjI2OWZQZGVFQ0pzR0taNFMzNUd5SktJdkpOdTRva0Q0OGFYaF9FSlp4Nnh0Q3RKRHhjWFpJVzZ0ZzNUV3Z4SXpfSzJfWTBhaWdJWElqSHg5NTlkeGlidVhzako4bEJxb3oyQnlXOERoZmc?oc=5",
-          "source": "+972 Magazine (via Google News)",
-          "ts": "Wed, 23 Dec 2026 06:10:16 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
           "title": "After Meeting Eisenkot, Trump Signals Support for Expanded Israeli Military Operations in Gaza",
           "url": "https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/?utm_source=rss&utm_medium=rss&utm_campaign=after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza",
           "source": "News From Antiwar.com",
           "ts": "Wed, 23 Dec 2026 01:30:46 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Eisenkot can't sway Trump from ending Israel's military aid: 'They don't need it anymore'",
-          "url": "https://www.washingtontimes.com/news/2026/dec/22/eisenkot-cant-sway-trump-ending-us-military-aid-israel-dont-need/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 22 Dec 2026 19:26:11 -0500",
           "section": "",
           "direct": false
         },
@@ -1104,14 +1080,6 @@
           "direct": false
         },
         {
-          "title": "Italy and the new frontier in Europe’s crackdown on pro-Palestine speech and activism",
-          "url": "https://mondoweiss.net/2026/12/italy-and-the-new-frontier-in-europes-crackdown-on-pro-palestine-speech-and-activism/",
-          "source": "Mondoweiss",
-          "ts": "Mon, 21 Dec 2026 16:58:19 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
           "title": "Exclusive: Official Govt Docs Reveal State Department’s Attempts to Smear & Disappear MintPress",
           "url": "https://www.mintpressnews.com/exclusive-official-govt-docs-reveal-state-departments-attempts-to-smear-disappear-mintpress/291365/",
           "source": "MintPress News",
@@ -1136,10 +1104,10 @@
           "direct": false
         },
         {
-          "title": "Democrats in US spin Israeli crimes as “reset”",
-          "url": "https://electronicintifada.net/blogs/michael-f-brown/democrats-us-spin-israeli-crimes-reset",
-          "source": "The Electronic Intifada",
-          "ts": "Sat, 19 Dec 2026 19:19:49 +0000",
+          "title": "Democrats in US spin Israeli crimes as “reset” - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkxXTDNLdGJKejZEdHFEU3k5SWltN2xZbXRfYjdUZnNlVTV2QTBKMHBxMW9jZGxmTjB1Q3R6WjNEVzF6S3ZMbE91Q1FQRTZ0Z3M0RWhkanVQdnBiUTBZdmJjQzN6SXpQaXo1ZFJBVzZDRlk4TUtGRDlPS1RkMHViVVd5QXZhVlU2N1JPR2hlVHZZTzZlSHc?oc=5",
+          "source": "via Google News",
+          "ts": "Sat, 19 Dec 2026 20:23:37 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
