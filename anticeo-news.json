@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:47:25.918549Z",
+  "generated_at": "2026-12-23T23:03:15.717373Z",
   "lead_date": "2026-12-23",
   "headline": {
     "title": "‘Where the Lord is, the Nord is’: Keyboard, gadgets set soundtrack for worship",
@@ -9,6 +9,22 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Flock plans to delete its records in January. Organizers in Monterey Park are suing the city to preserve them.",
+          "url": "https://lapublicpress.org/2026/12/flock-license-plate-readers-delete-data-organizers-monterey-park-suing-the-city-to-preserve-records/",
+          "source": "LA Public Press",
+          "ts": "Wed, 23 Dec 2026 22:50:41 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "L.A. puts limits on police traffic 'pretext stops' blamed for racial discrimination",
+          "url": "https://www.latimes.com/california/story/2026-12-23/los-angeles-police-commission-traffic-pretext-stops",
+          "source": "California",
+          "ts": "Wed, 23 Dec 2026 22:50:01 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Why the Democrats won’t save us in 2027 w/ Brian Becker",
           "url": "https://breakthroughnews.org/2026/12/23/why-the-democrats-wont-save-us-in-2027-w-brian-becker/",
@@ -54,14 +70,6 @@
           "url": "https://www.latimes.com/california/story/2026-12-23/man-caught-on-video-attacking-woman-inside-suv-in-downtown-la",
           "source": "California",
           "ts": "Wed, 23 Dec 2026 20:58:10 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Major storm coming to Southern California. Will it rain on the Rose Parade again?",
-          "url": "https://www.latimes.com/california/story/2026-12-23/major-storm-is-coming-to-socal-will-it-rain-on-rose-parade",
-          "source": "California",
-          "ts": "Wed, 23 Dec 2026 20:55:22 GMT",
           "section": "",
           "direct": false
         },
@@ -266,14 +274,6 @@
           "direct": false
         },
         {
-          "title": "A West Adams posada brings community together",
-          "url": "https://lapublicpress.org/2026/12/west-adams-posada/",
-          "source": "LA Public Press",
-          "ts": "Wed, 23 Dec 2026 01:06:53 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "How airborne microplastics could alter clouds and the climate — and more UCLA media",
           "url": "https://newsroom.ucla.edu/in-the-news/how-airborne-microplastics-could-alter-clouds-and-the-climate-and-more-ucla-media",
           "source": "UCLA",
@@ -444,6 +444,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "US and China agree to extend trade truce for another six months",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+          "source": "US news | The Guardian",
+          "ts": "Wed, 23 Dec 2026 22:48:12 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
           "source": "US news | The Guardian",
@@ -472,14 +480,6 @@
           "url": "https://religionnews.com/2026/12/23/st-louis-archdiocese-settlement-secures-sacraments-for-ice-detainees/",
           "source": "RNS",
           "ts": "Wed, 23 Dec 2026 22:14:17 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 23 Dec 2026 21:46:48 GMT",
           "section": "",
           "direct": false
         },
@@ -605,14 +605,6 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Wed, 23 Dec 2026 21:43:40 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "International force to deploy to Gaza by February: Board of Peace official",
-          "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 23 Dec 2026 21:43:13 +0000",
           "section": "",
           "direct": false
         },
@@ -814,6 +806,14 @@
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
         {
+          "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 23 Dec 2026 22:32:54 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Is Trump planning to invade Cuba? What we know - Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONWJ1a19Kb2JkdElCX3FzZDNwUDFrZEFXMWJDd05vOXFmX3pEaUV4S0JaeENtcmFVdDlNQ1g2YWJGY3ppYVFRck00V0xfUXF2ZDNTRWthMm40LVdsblpBLXBvSGw5QTRwRTIzZ0xlN2lTU0V0WDFRLXVWbjhQcl9iQ3F1eVVpdTVjd3JQbkUwUGTSAZYBQVVfeXFMTWYzYjNjZ0MzNnRXOXYwQzF4RUtRZGxwR1pOQmY0cnJCcjJNdWhvdm10SWdLaHFxMFN5RU03RE9HbWVkSU41a0d6RXVSZUwxQXdsYWt6djhxeXZKMmNBMS1KZXVoVk5UQ2U3bXRSSGVnT3F2dXR1S1hmYmlGUlQ5dUZReU50SXhvakU4c0cybF9nM2JPNVZ3?oc=5",
           "source": "Latin America News",
@@ -833,7 +833,7 @@
           "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred - The New York Times",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEdYMXlKVXRsa1J0MlA5T3ZwNnhtSUFOdVNKMlVrQnNfVVkzbUt4UUF6dWs4YUFBNmFjV3huUjZwbkNGTXlTaXE4OWFFTXRZWU1QNFRHU1BNUnF4VVhicktSLUdCZnI4Q0lHRUFZVWNacTV6UFZKWnh0YUxiczVsalc5YUM5aVlfcDM1Ny1rc1RCUQ?oc=5",
           "source": "Latin America News",
-          "ts": "Wed, 23 Dec 2026 11:00:21 GMT",
+          "ts": "Wed, 23 Dec 2026 16:24:24 GMT",
           "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
