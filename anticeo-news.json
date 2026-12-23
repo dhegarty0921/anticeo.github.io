@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:17:15.459356Z",
+  "generated_at": "2026-12-23T11:32:49.698806Z",
   "lead_date": "2026-12-23",
   "headline": {
     "title": "‘Where the Lord is, the Nord is’: Keyboard, gadgets set soundtrack for worship",
@@ -26,8 +26,8 @@
           "direct": false
         },
         {
-          "title": "This California beach town is being swallowed by the ocean. Residents doubt it can be saved",
-          "url": "https://www.latimes.com/california/story/2026-12-23/residents-fear-ocean-will-swallow-this-california-beach-town",
+          "title": "Cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?",
+          "url": "https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations",
           "source": "California",
           "ts": "Wed, 23 Dec 2026 11:00:00 GMT",
           "section": "",
@@ -42,8 +42,8 @@
           "direct": false
         },
         {
-          "title": "Cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?",
-          "url": "https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations",
+          "title": "This California beach town is being swallowed by the ocean. Residents doubt it can be saved",
+          "url": "https://www.latimes.com/california/story/2026-12-23/residents-fear-ocean-will-swallow-this-california-beach-town",
           "source": "California",
           "ts": "Wed, 23 Dec 2026 11:00:00 GMT",
           "section": "",
@@ -66,8 +66,8 @@
           "direct": false
         },
         {
-          "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
+          "title": "Trump upended education in America. What can a new Congress do about it?",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
           "source": "NPR Topics: Politics",
           "ts": "Wed, 23 Dec 2026 05:00:00 -0500",
           "section": "",
@@ -82,8 +82,8 @@
           "direct": false
         },
         {
-          "title": "Trump upended education in America. What can a new Congress do about it?",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
+          "title": "Trump has transformed government's oversight offices. Watchdog groups sound the alarm",
+          "url": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
           "source": "NPR Topics: Politics",
           "ts": "Wed, 23 Dec 2026 05:00:00 -0500",
           "section": "",
@@ -420,6 +420,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Americans love trains. Imagine if we had good ones.",
+          "url": "https://www.vox.com/future-perfect/511810/amtrak-intercity-high-speed-rail-improvement",
+          "source": "Vox",
+          "ts": "2026-12-23T06:22:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Three Kentucky jail inmates pull children and grandmother out of burning home",
           "url": "https://www.theguardian.com/us-news/2026/dec/23/kentucky-inmates-burning-house",
           "source": "US news | The Guardian",
@@ -452,14 +460,6 @@
           "direct": false
         },
         {
-          "title": "JD Vance’s (kinda, sorta, not really) socialist vision for the AI future",
-          "url": "https://www.vox.com/politics/515516/jd-vance-ai-worker-ownership-socialism",
-          "source": "Vox",
-          "ts": "2026-12-23T06:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Christianity Today’s Top News Stories of 2026",
           "url": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
           "source": "Christianity Today",
@@ -472,6 +472,14 @@
           "url": "https://www.nationalreview.com/article/jd-vance-s-math-problem",
           "source": "National Review",
           "ts": "Wed, 23 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "JD Vance’s (kinda, sorta, not really) socialist vision for the AI future",
+          "url": "https://www.vox.com/politics/515516/jd-vance-ai-worker-ownership-socialism",
+          "source": "Vox",
+          "ts": "2026-12-23T06:00:00-05:00",
           "section": "",
           "direct": false
         },
@@ -544,14 +552,6 @@
           "url": "https://religionnews.com/2026/12/22/a-vatican-nativity-inspired-by-hindu-art-seen-by-some-as-blasphemous/",
           "source": "RNS",
           "ts": "Tue, 22 Dec 2026 22:17:23 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Did Congress just ruin college sports?",
-          "url": "https://www.vox.com/today-explained-newsletter/515378/protect-college-sports-act-football-nil",
-          "source": "Vox",
-          "ts": "2026-12-22T16:20:00-05:00",
           "section": "",
           "direct": false
         },
@@ -798,6 +798,14 @@
           "direct": false
         },
         {
+          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
+          "source": "Latin America News",
+          "ts": "Wed, 23 Dec 2026 01:30:12 GMT",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
+          "direct": false
+        },
+        {
           "title": "ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine",
           "url": "https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html",
           "source": "NYT > U.S. > Politics",
@@ -835,14 +843,6 @@
           "source": "News From Antiwar.com",
           "ts": "Tue, 22 Dec 2026 19:56:04 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
-          "source": "Latin America News",
-          "ts": "Tue, 22 Dec 2026 17:45:24 GMT",
-          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
         {
@@ -1008,18 +1008,18 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
-          "title": "Former Shin Bet chief Diskin warns Netanyahu is fuelling incitement, risking civil war in Israel",
-          "url": "https://www.middleeastmonitor.com/20261223-former-shin-bet-chief-diskin-warns-netanyahu-is-fuelling-incitement-risking-civil-war-in-israel/",
+          "title": "Turkey, Saudi Arabia discuss joint production in defence industries",
+          "url": "https://www.middleeastmonitor.com/20261223-turkey-saudi-arabia-discuss-joint-production-in-defence-industries/",
           "source": "Middle East Monitor",
-          "ts": "Wed, 23 Dec 2026 10:56:44 +0000",
+          "ts": "Wed, 23 Dec 2026 11:25:08 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
         {
-          "title": "Egyptian military congratulates Saddam Haftar on new appointment, pledges continued cooperation",
-          "url": "https://www.middleeastmonitor.com/20261223-egyptian-military-congratulates-saddam-haftar-on-new-appointment-pledges-continued-cooperation/",
+          "title": "Former Shin Bet chief Diskin warns Netanyahu is fuelling incitement, risking civil war in Israel",
+          "url": "https://www.middleeastmonitor.com/20261223-former-shin-bet-chief-diskin-warns-netanyahu-is-fuelling-incitement-risking-civil-war-in-israel/",
           "source": "Middle East Monitor",
-          "ts": "Wed, 23 Dec 2026 10:31:25 +0000",
+          "ts": "Wed, 23 Dec 2026 10:56:44 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1092,14 +1092,6 @@
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYmp0QllmQXNKbmhhWVdHektGaEJMbTdGeXc1MG1nbVVZUjJOWEtFU2RLWHpTVHVqTFJTSkVkemJfTnBwQndCZ3dZbnZyaU9VM1dMbXhwbDdoZ01ONTMwbnIzdzNtNXM1MVJySEpJczRKRE1TVDMzcHVxbjZiMjlGNzJJZFFMTklJX0V3RUF6dWYySFhGS3Q1YjhOQWY4dmFCeWtaOE9QMnVMcWttcm9RQXFkMnhuTl9QaW9YXy1CRUVDWnZrZzNCSlNJaElzVFYySUJ3VUlTZjBfZ1RDeXZkcTRFdEh5bi1oTHBRUTZYTXgzMUQzZWc?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Sun, 20 Dec 2026 10:17:00 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Democrats in US spin Israeli crimes as “reset” - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkxXTDNLdGJKejZEdHFEU3k5SWltN2xZbXRfYjdUZnNlVTV2QTBKMHBxMW9jZGxmTjB1Q3R6WjNEVzF6S3ZMbE91Q1FQRTZ0Z3M0RWhkanVQdnBiUTBZdmJjQzN6SXpQaXo1ZFJBVzZDRlk4TUtGRDlPS1RkMHViVVd5QXZhVlU2N1JPR2hlVHZZTzZlSHc?oc=5",
-          "source": "via Google News",
-          "ts": "Sat, 19 Dec 2026 20:23:37 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
