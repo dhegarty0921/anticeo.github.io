@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:32:50.189484Z",
+  "generated_at": "2026-12-23T20:47:55.960350Z",
   "lead_date": "2026-12-23",
   "headline": {
     "title": "‘Where the Lord is, the Nord is’: Keyboard, gadgets set soundtrack for worship",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "The Godfather of Palestinian Hip-Hop Has a New Story to Tell",
+          "url": "https://www.currentaffairs.org/news/the-godfather-of-palestinian-hip-hop-has-a-new-story-to-tell",
+          "source": "blog",
+          "ts": "Wed, 23 Dec 2026 20:45:18 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
           "url": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
@@ -154,7 +162,7 @@
           "direct": false
         },
         {
-          "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+          "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
           "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Wed, 23 Dec 2026 14:08:12 GMT",
@@ -408,14 +416,6 @@
           "ts": "Sun, 20 Dec 2026 15:00:00 +0000",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "The Cynical Capitalism of “Ebenezer”",
-          "url": "https://www.currentaffairs.org/news/the-cynical-capitalism-of-ebenezer",
-          "source": "blog",
-          "ts": "Sat, 19 Dec 2026 23:33:31 GMT",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -447,7 +447,7 @@
           "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
           "source": "US news | The Guardian",
-          "ts": "Wed, 23 Dec 2026 20:00:34 GMT",
+          "ts": "Wed, 23 Dec 2026 20:34:29 GMT",
           "section": "",
           "direct": false
         },
@@ -705,14 +705,6 @@
           "direct": false
         },
         {
-          "title": "Myanmar military announces Christmas ceasefire",
-          "url": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-23T15:46:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate",
           "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/",
           "source": "Naval News",
@@ -805,6 +797,14 @@
     {
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
+        {
+          "title": "El Nino fueled mudslides kill dozens in Peru",
+          "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-23T20:33:00Z",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Dozens dead in second landslide to hit Peru in a week",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
@@ -1032,18 +1032,26 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
-          "title": "Israel on the Brink of Civil War as American Jews Turn Away From Zionism | Palestine This Week",
-          "url": "https://www.middleeastmonitor.com/20261223-israel-on-the-brink-of-civil-war-as-american-jews-turn-away-from-zionism-palestine-this-week/",
-          "source": "Middle East Monitor",
-          "ts": "Wed, 23 Dec 2026 20:03:17 +0000",
+          "title": "Defector Exposes Israelis In Sudan Aiding RSF Accused Of Genocide",
+          "url": "https://www.mintpressnews.com/defector-exposes-israelis-in-sudan-aiding-rsf-accused-of-genocide/291383/",
+          "source": "MintPress News",
+          "ts": "Wed, 23 Dec 2026 20:40:19 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
         {
-          "title": "UN reports record high Israeli occupier attacks in West Bank in 2026",
-          "url": "https://www.middleeastmonitor.com/20261223-un-reports-record-high-israeli-occupier-attacks-in-west-bank-in-2026/",
+          "title": "Hind Rajab Foundation seeks probe into Israeli soldier over war crimes in Lebanon",
+          "url": "https://www.middleeastmonitor.com/20261223-hind-rajab-foundation-seeks-probe-into-israeli-soldier-over-war-crimes-in-lebanon/",
           "source": "Middle East Monitor",
-          "ts": "Wed, 23 Dec 2026 19:59:16 +0000",
+          "ts": "Wed, 23 Dec 2026 20:33:35 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "Israel on the Brink of Civil War as American Jews Turn Away From Zionism | Palestine This Week",
+          "url": "https://www.middleeastmonitor.com/20261223-israel-on-the-brink-of-civil-war-as-american-jews-turn-away-from-zionism-palestine-this-week/",
+          "source": "Middle East Monitor",
+          "ts": "Wed, 23 Dec 2026 20:03:17 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1116,14 +1124,6 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WeFM4bUdjU25MUWpRSHJua0JIcDN1cjk3WGgySnNjZkFMYXlIWHJlUmJrT1VhdkVXY1VDVEx6RDd6bXg3aU80elhSSFd2aWNreEN4QXZLUFZXRHpYcHQ2OGU1X0JyRGw1TnJVMG05ZUpqYjhqc0Z1dDgxQ2ZMdw?oc=5",
           "source": "+972 Magazine (via Google News)",
           "ts": "Tue, 22 Dec 2026 06:10:15 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Exclusive: Official Govt Docs Reveal State Department’s Attempts to Smear & Disappear MintPress",
-          "url": "https://www.mintpressnews.com/exclusive-official-govt-docs-reveal-state-departments-attempts-to-smear-disappear-mintpress/291365/",
-          "source": "MintPress News",
-          "ts": "Mon, 21 Dec 2026 16:21:15 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
