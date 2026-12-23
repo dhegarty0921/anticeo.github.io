@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:48:42.365714Z",
+  "generated_at": "2026-12-23T04:04:07.356953Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -444,7 +444,7 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Clint Eastwood’s American Myths",
+          "title": "The Ultimate American Cowboy",
           "url": "https://www.theatlantic.com/culture/2026/12/clint-eastwood-appreciation/689942/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-22T22:04:00-05:00",
@@ -577,6 +577,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+          "url": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-23T04:01:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Plane’s dicey landing in Las Vegas",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -621,14 +629,6 @@
           "url": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-22T21:59:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
-          "url": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-22T21:25:00Z",
           "section": "",
           "direct": false
         },
@@ -875,6 +875,14 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "Thanks USPTO: Florida Mortgage Firms In Legal Battle Over Completely Descriptive Trademark",
+          "url": "https://www.techdirt.com/2026/12/22/thanks-uspto-florida-mortgage-firms-in-legal-battle-over-completely-descriptive-trademark/",
+          "source": "Techdirt",
+          "ts": "Wed, 23 Dec 2026 04:01:47 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Catch Up on 2026 and Look Ahead to 2027 with Just Security Resources",
           "url": "https://www.justsecurity.org/180441/2026-2027-just-security-resources/?utm_source=rss&utm_medium=rss&utm_campaign=2026-2027-just-security-resources",
           "source": "Just Security",
@@ -919,14 +927,6 @@
           "url": "https://www.eff.org/deeplinks/2026/12/section-702-reauthorized-still-needs-warrant-requirement",
           "source": "Deeplinks",
           "ts": "Tue, 22 Dec 2026 21:32:12 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "US EV Policies Disconnect From The Rest Of The World",
-          "url": "https://www.techdirt.com/2026/12/22/us-ev-policies-disconnect-from-the-rest-of-the-world/",
-          "source": "Techdirt",
-          "ts": "Tue, 22 Dec 2026 19:27:40 +0000",
           "section": "",
           "direct": false
         },
