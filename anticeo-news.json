@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:04:09.292488Z",
+  "generated_at": "2026-12-23T03:19:11.246790Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Recycler built a 'wall of trash' on private Antelope Valley land, prosecutor says",
+          "url": "https://www.latimes.com/california/story/2026-12-22/recycler-built-wall-of-trash-on-private-antelope-valley-land-prosecutor-says",
+          "source": "California",
+          "ts": "Wed, 23 Dec 2026 03:03:59 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
           "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
@@ -22,14 +30,6 @@
           "url": "https://www.latimes.com/california/story/2026-12-22/pokemon-cards-worth-tens-of-thousands-swiped-in-socal-break-ins",
           "source": "California",
           "ts": "Wed, 23 Dec 2026 02:11:37 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Taxpayer-funded housing promised these veterans stability. They got hardship instead, lawsuit says",
-          "url": "https://www.latimes.com/california/story/2026-12-22/veterans-housing-lawsuit",
-          "source": "California",
-          "ts": "Wed, 23 Dec 2026 02:03:17 GMT",
           "section": "",
           "direct": false
         },
@@ -218,6 +218,14 @@
           "direct": false
         },
         {
+          "title": "Attacking the Messenger in DR Congo",
+          "url": "https://www.hrw.org/news/2026/12/22/attacking-the-messenger-in-dr-congo",
+          "source": "Human Rights Watch News",
+          "ts": "Tue, 22 Dec 2026 13:03:53 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "CDC releases a measles-response plan, but it's short on specifics",
           "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
           "source": "NPR Topics: News",
@@ -302,6 +310,14 @@
           "url": "https://www.unz.com/article/jd-vances-on-again-off-again-populism-is-back-on-and-americans-should-be-wary/",
           "source": "The Unz Review:",
           "ts": "Tue, 22 Dec 2026 05:00:19 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Niger: Arab Community Faces Mass Expulsion",
+          "url": "https://www.hrw.org/news/2026/12/22/niger-arab-community-faces-mass-expulsion",
+          "source": "Human Rights Watch News",
+          "ts": "Tue, 22 Dec 2026 00:00:01 -0500",
           "section": "",
           "direct": false
         },
@@ -420,6 +436,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Clint Eastwood Upended American Myths",
+          "url": "https://www.theatlantic.com/culture/2026/12/clint-eastwood-appreciation/689942/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-22T22:04:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
           "url": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
           "source": "US news | The Guardian",
@@ -484,14 +508,6 @@
           "direct": false
         },
         {
-          "title": "Why Some Veterans Are Afraid to Speak Out",
-          "url": "https://www.theatlantic.com/national-security/2026/12/veterans-free-speech-hegseth/689901/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-22T13:08:40-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "How Conservatives Think About Inequality",
           "url": "https://www.nationalreview.com/article/how-conservatives-think-about-inequality",
           "source": "National Review",
@@ -552,22 +568,6 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
-        {
-          "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-          "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 23 Dec 2026 02:55:49 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Anthropic’s safety controls insufficient to stop rogue AI, researchers say",
-          "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 23 Dec 2026 02:55:23 +0000",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "Tranche 1 Eurofighters Would Be A Potent But Painful Addition To Ukraine’s Air Force",
           "url": "https://www.twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force",
@@ -992,10 +992,26 @@
           "direct": false
         },
         {
+          "title": "Anti-Eisenkot government protests in Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 23 Dec 2026 01:48:47 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "After Meeting Eisenkot, Trump Signals Support for Expanded Israeli Military Operations in Gaza",
           "url": "https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/?utm_source=rss&utm_medium=rss&utm_campaign=after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza",
           "source": "News From Antiwar.com",
           "ts": "Wed, 23 Dec 2026 01:30:46 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 23 Dec 2026 01:20:45 +0000",
           "section": "",
           "direct": false
         },
@@ -1068,14 +1084,6 @@
           "url": "https://mondoweiss.net/2026/12/palestinian-christians-are-not-an-exception-to-palestines-reality-the-media-must-stop-treating-us-as-such/",
           "source": "Mondoweiss",
           "ts": "Mon, 21 Dec 2026 18:00:00 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Italy and the new frontier in Europe’s crackdown on pro-Palestine speech and activism",
-          "url": "https://mondoweiss.net/2026/12/italy-and-the-new-frontier-in-europes-crackdown-on-pro-palestine-speech-and-activism/",
-          "source": "Mondoweiss",
-          "ts": "Mon, 21 Dec 2026 16:58:19 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
