@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:47:20.182874Z",
+  "generated_at": "2026-12-23T03:04:09.292488Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -218,14 +218,6 @@
           "direct": false
         },
         {
-          "title": "Attacking the Messenger in DR Congo",
-          "url": "https://www.hrw.org/news/2026/12/22/attacking-the-messenger-in-dr-congo",
-          "source": "Human Rights Watch News",
-          "ts": "Tue, 22 Dec 2026 13:03:53 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "CDC releases a measles-response plan, but it's short on specifics",
           "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
           "source": "NPR Topics: News",
@@ -310,14 +302,6 @@
           "url": "https://www.unz.com/article/jd-vances-on-again-off-again-populism-is-back-on-and-americans-should-be-wary/",
           "source": "The Unz Review:",
           "ts": "Tue, 22 Dec 2026 05:00:19 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Niger: Arab Community Faces Mass Expulsion",
-          "url": "https://www.hrw.org/news/2026/12/22/niger-arab-community-faces-mass-expulsion",
-          "source": "Human Rights Watch News",
-          "ts": "Tue, 22 Dec 2026 00:00:01 -0500",
           "section": "",
           "direct": false
         },
@@ -568,6 +552,22 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+          "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 23 Dec 2026 02:55:49 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Anthropic’s safety controls insufficient to stop rogue AI, researchers say",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 23 Dec 2026 02:55:23 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Tranche 1 Eurofighters Would Be A Potent But Painful Addition To Ukraine’s Air Force",
           "url": "https://www.twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force",
@@ -992,26 +992,10 @@
           "direct": false
         },
         {
-          "title": "Anti-Eisenkot government protests in Israel",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 23 Dec 2026 01:48:47 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "After Meeting Eisenkot, Trump Signals Support for Expanded Israeli Military Operations in Gaza",
           "url": "https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/?utm_source=rss&utm_medium=rss&utm_campaign=after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza",
           "source": "News From Antiwar.com",
           "ts": "Wed, 23 Dec 2026 01:30:46 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 23 Dec 2026 01:20:45 +0000",
           "section": "",
           "direct": false
         },
@@ -1084,6 +1068,14 @@
           "url": "https://mondoweiss.net/2026/12/palestinian-christians-are-not-an-exception-to-palestines-reality-the-media-must-stop-treating-us-as-such/",
           "source": "Mondoweiss",
           "ts": "Mon, 21 Dec 2026 18:00:00 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "Italy and the new frontier in Europe’s crackdown on pro-Palestine speech and activism",
+          "url": "https://mondoweiss.net/2026/12/italy-and-the-new-frontier-in-europes-crackdown-on-pro-palestine-speech-and-activism/",
+          "source": "Mondoweiss",
+          "ts": "Mon, 21 Dec 2026 16:58:19 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
