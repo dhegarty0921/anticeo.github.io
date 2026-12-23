@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:52:41.127555Z",
+  "generated_at": "2026-12-23T00:07:51.697994Z",
   "lead_date": "2026-12-22",
   "headline": {
     "title": "Sudanese official: Any serious truce must include RSF withdrawal from cities",
@@ -436,6 +436,22 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Trump’s Red Cross heist, briefly explained",
+          "url": "https://www.vox.com/the-logoff-newsletter-trump/515379/trump-red-cross-headquarters-presidential-library-foundation",
+          "source": "Vox",
+          "ts": "2026-12-22T19:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Judge sides with Amazon, Uber and Instacart over New York City law about deactivating drivers",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 22 Dec 2026 23:42:52 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "William Kennedy, Pulitzer-winning author of Albany tales, dies aged 98",
           "url": "https://www.theguardian.com/us-news/2026/dec/22/william-kennedy-author-death",
           "source": "US news | The Guardian",
@@ -464,14 +480,6 @@
           "url": "https://www.vox.com/today-explained-newsletter/515378/protect-college-sports-act-football-nil",
           "source": "Vox",
           "ts": "2026-12-22T16:20:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "US plan to ‘erase’ a layer of public land management leads to widespread alarm",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 22 Dec 2026 21:15:51 GMT",
           "section": "",
           "direct": false
         },
@@ -512,14 +520,6 @@
           "url": "https://www.vox.com/politics/515239/election-reform-gerrymandering-electoral-college-quiz",
           "source": "Vox",
           "ts": "2026-12-22T06:30:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The future of cancer treatment might be a single shot",
-          "url": "https://www.vox.com/good-medicine-newsletter/511738/cancer-vaccine-personal-treatment-mrna",
-          "source": "Vox",
-          "ts": "2026-12-22T06:18:00-05:00",
           "section": "",
           "direct": false
         },
@@ -817,7 +817,7 @@
           "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
           "source": "Latin America News",
-          "ts": "Tue, 22 Dec 2026 21:33:56 GMT",
+          "ts": "Tue, 22 Dec 2026 21:33:57 GMT",
           "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
@@ -1000,10 +1000,10 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
-          "title": "Trump meets with Israel’s new prime minister Gadi Eisenkot at Mar-a-Lago – US politics live",
+          "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
           "source": "US news | The Guardian",
-          "ts": "Tue, 22 Dec 2026 23:25:30 GMT",
+          "ts": "Tue, 22 Dec 2026 23:47:30 GMT",
           "section": "",
           "direct": false
         },
