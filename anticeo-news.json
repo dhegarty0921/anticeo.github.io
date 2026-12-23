@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:47:27.553828Z",
+  "generated_at": "2026-12-23T22:03:37.172920Z",
   "lead_date": "2026-12-23",
   "headline": {
     "title": "‘Where the Lord is, the Nord is’: Keyboard, gadgets set soundtrack for worship",
@@ -9,6 +9,22 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Some New Yorkers Demand More Than Subway Cops After Jacky Liang’s Killing",
+          "url": "https://www.motherjones.com/politics/2026/12/jacky-liang-jie-cai-new-york-subway-killing-police-divestment-neighborhood-vigil/",
+          "source": "Mother Jones",
+          "ts": "Wed, 23 Dec 2026 21:58:53 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
+          "url": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Wed, 23 Dec 2026 21:56:41 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Florida “Blacklists” 3 More Countries for Cutting Trade With Israeli Settlements",
           "url": "https://truthout.org/articles/florida-blacklists-3-more-countries-for-cutting-trade-with-israeli-settlements/",
@@ -50,14 +66,6 @@
           "direct": false
         },
         {
-          "title": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
-          "url": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Wed, 23 Dec 2026 20:24:42 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Trump in Limbo",
           "url": "https://www.realclearpolitics.com/executive/links/trump-in-limbo-2026-12-23",
           "source": "RealClearPolitics - Homepage",
@@ -86,14 +94,6 @@
           "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Wed, 23 Dec 2026 19:16:08 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Heartland Institute Wants You to Know It Had a Very Good Year",
-          "url": "https://www.motherjones.com/environment/2026/12/heartland-institute-climate-denial-crisis-annual-conference-holiday-card/",
-          "source": "Mother Jones",
-          "ts": "Wed, 23 Dec 2026 18:20:27 +0000",
           "section": "",
           "direct": false
         },
@@ -447,7 +447,15 @@
           "title": "Federal judge temporarily blocks Trump administration’s effort to deport Somali refugees – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
           "source": "US news | The Guardian",
-          "ts": "Wed, 23 Dec 2026 21:32:02 GMT",
+          "ts": "Wed, 23 Dec 2026 21:47:37 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+          "source": "US news | The Guardian",
+          "ts": "Wed, 23 Dec 2026 21:46:48 GMT",
           "section": "",
           "direct": false
         },
@@ -790,14 +798,6 @@
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
         {
-          "title": "ICE fires immigration agent who fatally shot Colombian man in Maine",
-          "url": "https://www.theguardian.com/us-news/2026/dec/23/ice-fires-agent-fatally-shot-colombian-maine",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 23 Dec 2026 20:56:41 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "El Nino fueled mudslides kill dozens in Peru",
           "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -806,11 +806,19 @@
           "direct": false
         },
         {
-          "title": "Humanitarian Crisis in Cuba Escalates as Trump Admin Ramps Up Military Threats",
-          "url": "https://truthout.org/video/humanitarian-crisis-in-cuba-escalates-as-trump-admin-ramps-up-military-threats/",
-          "source": "Truthout",
-          "ts": "Wed, 23 Dec 2026 18:42:34 +0000",
-          "section": "",
+          "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZEdYMXlKVXRsa1J0MlA5T3ZwNnhtSUFOdVNKMlVrQnNfVVkzbUt4UUF6dWs4YUFBNmFjV3huUjZwbkNGTXlTaXE4OWFFTXRZWU1QNFRHU1BNUnF4VVhicktSLUdCZnI4Q0lHRUFZVWNacTV6UFZKWnh0YUxiczVsalc5YUM5aVlfcDM1Ny1rc1RCUQ?oc=5",
+          "source": "Latin America News",
+          "ts": "Wed, 23 Dec 2026 11:00:21 GMT",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
+          "direct": false
+        },
+        {
+          "title": "Trump downplays immediate Cuba operation - Politico",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu?oc=5",
+          "source": "Latin America News",
+          "ts": "Tue, 22 Dec 2026 23:50:00 GMT",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
         {
@@ -1008,7 +1016,15 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
-          "title": "Democratic senators call on Eisenkot to lift ban on hospital treatment for ill Palestinians",
+          "title": "After Netanyahu’s Defeat, Israeli Protesters Target Palestinians in Attacks",
+          "url": "https://truthout.org/articles/after-netanyahus-defeat-israeli-protesters-target-palestinians-in-attacks/",
+          "source": "Truthout",
+          "ts": "Wed, 23 Dec 2026 21:58:44 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Democratic senators call on Eisenkot to lift ban on medical evacuation for ill Palestinians",
           "url": "https://www.theguardian.com/us-news/2026/dec/23/democrats-eisenkot-letter",
           "source": "US news | The Guardian",
           "ts": "Wed, 23 Dec 2026 21:29:06 GMT",
