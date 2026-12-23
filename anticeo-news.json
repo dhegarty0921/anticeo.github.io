@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:03:44.182939Z",
+  "generated_at": "2026-12-23T11:17:15.459356Z",
   "lead_date": "2026-12-23",
   "headline": {
     "title": "‘Where the Lord is, the Nord is’: Keyboard, gadgets set soundtrack for worship",
@@ -26,10 +26,26 @@
           "direct": false
         },
         {
+          "title": "This California beach town is being swallowed by the ocean. Residents doubt it can be saved",
+          "url": "https://www.latimes.com/california/story/2026-12-23/residents-fear-ocean-will-swallow-this-california-beach-town",
+          "source": "California",
+          "ts": "Wed, 23 Dec 2026 11:00:00 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "News Inside Issue 24: Changing the Tune",
           "url": "https://www.themarshallproject.org/2026/12/23/news-inside-issue-24",
           "source": "The Marshall Project",
           "ts": "Wed, 23 Dec 2026 06:00:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Cameras caught 400,000 drivers speeding in L.A. County. Will motorists really pay?",
+          "url": "https://www.latimes.com/california/story/2026-12-23/la-speed-camera-citations",
+          "source": "California",
+          "ts": "Wed, 23 Dec 2026 11:00:00 GMT",
           "section": "",
           "direct": false
         },
@@ -126,22 +142,6 @@
           "url": "https://breakthroughnews.org/2026/12/23/katie-halper-slams-progressives-for-caving-to-jeffries/",
           "source": "BreakThrough News",
           "ts": "Wed, 23 Dec 2026 04:28:58 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Clint Eastwood’s complicated, colorful political history in California",
-          "url": "https://www.latimes.com/california/story/2026-12-22/clint-eastwoods-complicated-colorful-political-history-in-california",
-          "source": "California",
-          "ts": "Wed, 23 Dec 2026 04:17:58 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Recycler built a 'wall of trash' on private Antelope Valley land, prosecutor says",
-          "url": "https://www.latimes.com/california/story/2026-12-22/recycler-built-wall-of-trash-on-private-antelope-valley-land-prosecutor-says",
-          "source": "California",
-          "ts": "Wed, 23 Dec 2026 03:03:59 GMT",
           "section": "",
           "direct": false
         },
@@ -420,6 +420,30 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Three Kentucky jail inmates pull children and grandmother out of burning home",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/kentucky-inmates-burning-house",
+          "source": "US news | The Guardian",
+          "ts": "Wed, 23 Dec 2026 11:00:31 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "‘Crying and panicking’: inside an ICE facility where pandemonium hindered efforts to save a man’s life",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/jesus-molina-veya-death-georgia-ice",
+          "source": "US news | The Guardian",
+          "ts": "Wed, 23 Dec 2026 11:00:30 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+          "source": "US news | The Guardian",
+          "ts": "Wed, 23 Dec 2026 11:00:30 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The Economic Miracle of Christmas Lights",
           "url": "https://www.nationalreview.com/article/the-economic-miracle-of-christmas-lights",
           "source": "National Review",
@@ -500,22 +524,6 @@
           "direct": false
         },
         {
-          "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 23 Dec 2026 01:07:54 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "US homeland security orders Somali refugees to leave country or be deported",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 23 Dec 2026 00:55:17 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Trump’s Red Cross heist, briefly explained",
           "url": "https://www.vox.com/the-logoff-newsletter-trump/515379/trump-red-cross-headquarters-presidential-library-foundation",
           "source": "Vox",
@@ -560,6 +568,14 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Israeli attacks kill at least four people in Gaza",
+          "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 23 Dec 2026 10:39:05 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Children killed in Pakistani attack on Afghanistan, says Taliban",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/children-killed-in-pakistani-attack-on-afghanistan-says-taliban?traffic_source=rss",
@@ -1008,26 +1024,10 @@
           "direct": false
         },
         {
-          "title": "Are the US and Israel shifting strategy in the war on Iran?",
-          "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 23 Dec 2026 10:07:28 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "After Meeting Eisenkot, Trump Signals Support for Expanded Israeli Military Operations in Gaza",
           "url": "https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/?utm_source=rss&utm_medium=rss&utm_campaign=after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza",
           "source": "News From Antiwar.com",
           "ts": "Wed, 23 Dec 2026 01:30:46 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 23 Dec 2026 00:59:26 GMT",
           "section": "",
           "direct": false
         },
@@ -1092,6 +1092,14 @@
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYmp0QllmQXNKbmhhWVdHektGaEJMbTdGeXc1MG1nbVVZUjJOWEtFU2RLWHpTVHVqTFJTSkVkemJfTnBwQndCZ3dZbnZyaU9VM1dMbXhwbDdoZ01ONTMwbnIzdzNtNXM1MVJySEpJczRKRE1TVDMzcHVxbjZiMjlGNzJJZFFMTklJX0V3RUF6dWYySFhGS3Q1YjhOQWY4dmFCeWtaOE9QMnVMcWttcm9RQXFkMnhuTl9QaW9YXy1CRUVDWnZrZzNCSlNJaElzVFYySUJ3VUlTZjBfZ1RDeXZkcTRFdEh5bi1oTHBRUTZYTXgzMUQzZWc?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Sun, 20 Dec 2026 10:17:00 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "Democrats in US spin Israeli crimes as “reset” - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkxXTDNLdGJKejZEdHFEU3k5SWltN2xZbXRfYjdUZnNlVTV2QTBKMHBxMW9jZGxmTjB1Q3R6WjNEVzF6S3ZMbE91Q1FQRTZ0Z3M0RWhkanVQdnBiUTBZdmJjQzN6SXpQaXo1ZFJBVzZDRlk4TUtGRDlPS1RkMHViVVd5QXZhVlU2N1JPR2hlVHZZTzZlSHc?oc=5",
+          "source": "via Google News",
+          "ts": "Sat, 19 Dec 2026 20:23:37 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
