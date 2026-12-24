@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:04:16.863680Z",
+  "generated_at": "2026-12-24T18:19:09.135221Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -14,6 +14,14 @@
           "url": "https://www.moonofalabama.org/2026/12/happy-christmas-2.html",
           "source": "Moon of Alabama",
           "ts": "Thu, 24 Dec 2026 18:00:44 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Japan: National Plan Sidelines Safe Sport Center",
+          "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
+          "source": "Human Rights Watch News",
+          "ts": "Thu, 24 Dec 2026 12:10:00 -0500",
           "section": "",
           "direct": false
         },
@@ -170,14 +178,6 @@
           "direct": false
         },
         {
-          "title": "Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run",
-          "url": "https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 24 Dec 2026 10:01:36 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The Most Read ProPublica Stories of 2026",
           "url": "https://www.propublica.org/article/propublica-most-read-stories-2026",
           "source": "ProPublica",
@@ -314,6 +314,14 @@
           "direct": false
         },
         {
+          "title": "Attacking the Messenger in DR Congo",
+          "url": "https://www.hrw.org/news/2026/12/22/attacking-the-messenger-in-dr-congo",
+          "source": "Human Rights Watch News",
+          "ts": "Tue, 22 Dec 2026 13:03:53 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "‘This Is Effectively Theft’: Democrats Vow to Block Trump’s Attempt to Sell Himself Red Cross Headquarters",
           "url": "https://www.rollingstone.com/politics/politics-news/trump-red-cross-headquarters-1235681660/",
           "source": "Rolling Stone",
@@ -326,14 +334,6 @@
           "url": "https://www.currentaffairs.org/news/these-are-not-heartwarming-holiday-stories",
           "source": "blog",
           "ts": "Tue, 22 Dec 2026 15:29:30 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Mohammed Mounir: The Last King of Egypt (1954-2026) - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUl6bzF2SHBJUEYzQkdWWURWN2xOb0NPY2lqekJtdGVHVWFncG13ejk4SVB1enItTHNkLUJBMkQ1NTBGOVRBdTI0VjQtdmlUVGtuWk1VMzRCUElyVTRnbkNOUVRBaFR0RHVWTk5qeFBPZElhTWxHX3JQT2Vfa3RKeUNKdF9QTUFfdTBwWQ?oc=5",
-          "source": "via Google News",
-          "ts": "Tue, 22 Dec 2026 08:06:18 GMT",
           "section": "",
           "direct": false
         },
@@ -516,14 +516,6 @@
           "direct": false
         },
         {
-          "title": "How Pope Leo XIV will spend his Christmas Day at the Vatican",
-          "url": "https://religionnews.com/2026/12/24/how-pope-leo-xiv-will-spend-his-christmas-day-at-the-vatican/",
-          "source": "RNS",
-          "ts": "Thu, 24 Dec 2026 08:05:24 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Are Race Relations in the Church Getting Better or Worse?",
           "url": "https://www.christianitytoday.com/2026/12/race-relations/",
           "source": "Christianity Today",
@@ -552,6 +544,14 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Hegseth’s religious takeover of the Pentagon has a long back story",
+          "url": "https://religionnews.com/2026/12/24/putting-hegseths-religious-regime-in-context/",
+          "source": "RNS",
+          "ts": "Thu, 24 Dec 2026 18:17:40 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Bunker Talk: Keep An Eye On The Chimney Edition",
           "url": "https://www.twz.com/news-features/bunker-talk-keep-an-eye-on-the-chimney-edition",
@@ -753,6 +753,14 @@
           "direct": false
         },
         {
+          "title": "‘Defense of Existence’: Lebanese Block Roads as Israeli Warplanes Strike Bekaa - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV1g3eURnazF4aG14WDVqUFEwZnpSaVVWbnlPTG9TdnNRNTExdVJfLTBoZ3BHWWN4dzg2ejFmSFpQcUcyNHFoSThHUW9QTEtCUExEeEJFRzdVMkJOZ0ZJSWdFNVFyX1E2MnZzTzFidkYxTzAtRzk4TlBySGJMQXl6ZXJSVG0zMDBWZ1U4NDVMQ3dtZms0QW9qQ09xZjR5SHhLUWF1UlJYUUNqZXE4Q0FEUw?oc=5",
+          "source": "via Google News",
+          "ts": "Wed, 23 Dec 2026 18:03:35 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The Pentagon has dozens of new projects on its docket. Tracking their progress has often been impossible.",
           "url": "https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/",
           "source": "Defense One - All Content",
@@ -841,7 +849,7 @@
           "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution - WSJ",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmltaURia1YwMGZxZVF3Zy1ITDRwM2FybWRGRk1iNjlZUUwtenZrazVMcllMUHpfZV9NeHR4eFlQMW9NYktqZmk2OTk5UjJ2eklqMTZ1OV9SSE5Dc09QZl9hQlB2dEI3d0JnWnk4TkRib1FEdWxiYjFWVFAyTy1VbHpwZlRfVjRKNElxWjZ4VFJKYlJXQ0JCWlppbGtmZERIUXQyMnl5d0pEYTY0cmhvdE9YeE9nMFdnOXgycndGeHpvZ0ROOEE?oc=5",
           "source": "Latin America News",
-          "ts": "Thu, 24 Dec 2026 04:29:00 GMT",
+          "ts": "Thu, 24 Dec 2026 05:07:03 GMT",
           "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
@@ -1008,18 +1016,18 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
-          "title": "Bethlehem brings back Christmas cheer despite Israeli war",
-          "url": "https://www.middleeastmonitor.com/20261224-bethlehem-brings-back-christmas-cheer-despite-israeli-war/",
+          "title": "A publicity stunt does not qualify as entering Gaza",
+          "url": "https://www.middleeastmonitor.com/20261224-a-publicity-stunt-does-not-qualify-as-entering-gaza/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 24 Dec 2026 17:26:54 +0000",
+          "ts": "Thu, 24 Dec 2026 18:18:20 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
         {
-          "title": "Netanyahu’s record of crimes and violations against 8 Arab countries",
-          "url": "https://www.middleeastmonitor.com/20261224-netanyahus-record-of-crimes-and-violations-against-8-arab-countries/",
+          "title": "Bethlehem brings back Christmas cheer despite Israeli war",
+          "url": "https://www.middleeastmonitor.com/20261224-bethlehem-brings-back-christmas-cheer-despite-israeli-war/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 24 Dec 2026 16:39:55 +0000",
+          "ts": "Thu, 24 Dec 2026 17:26:54 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1116,6 +1124,14 @@
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
+        {
+          "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+          "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Thu, 24 Dec 2026 18:16:53 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "When ICE Detains a Parent, Communities Step Up to Help Their Children",
           "url": "https://documentedny.com/2026/12/24/delaney-hall-holiday-toy-drive/",
