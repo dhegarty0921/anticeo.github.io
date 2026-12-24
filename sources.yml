@@ -100,10 +100,18 @@ feeds:
 # Direct-link pages without RSS feeds. Optional publication dates are
 # preserved; undated resources are not labeled as new stories.
 pages:
+  - url: https://jmail.world/
+    title: "JMail | Jeffrey Epstein document archive"
+    source: JMail
+    section: EPSTEIN
+  - url: https://jmail.world/jshred#panel-323
+    title: "JShred | Little St. James documents — panel 323"
+    source: JShred
+    section: EPSTEIN
   - url: https://jmail.world/jshred
     title: "JShred | The shredded papers of Little St. James"
     source: JShred
-    section: JSHRED
+    section: EPSTEIN
   - url: https://www.laprogressive.com/racism/open-white-supremacy-in-ukraine
     title: "Open White Supremacy in Ukraine"
     source: LA Progressive

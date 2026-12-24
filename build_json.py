@@ -102,9 +102,10 @@ def cap_per_domain_global(sections, max_per: int):
 # so its specific keywords beat the generic "israel"/"iran" hits in MILITARY
 # INDUSTRIAL COMPLEX, but it still RENDERS at the bottom of the page.
 RULES = [
-    {"title":"JSHRED",
+    {"title":"EPSTEIN",
      "domains":[],
-     "any":["jshred","shredded papers","little st. james"]},
+     "keyword_first":True,
+     "any":["jeffrey epstein","epstein","jmail","jshred","shredded papers","little st. james"]},
     {"title":"CUBA BLOCKADE - GUSANO NARCO RUBIO",
      "domains":[],
      "keyword_first":True,
@@ -194,12 +195,12 @@ RULES = [
 ]
 ORDER = ["CHUDS VS SHITLIBS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MILITARY INDUSTRIAL COMPLEX",
          "CUBA BLOCKADE - GUSANO NARCO RUBIO","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE FALSE FLAG LIES",
-         "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION","JSHRED"]
+         "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION","EPSTEIN"]
 
 def classify_priority(title: str):
     t = (title or "").lower()
     # Highly specific topic rules beat broad domain defaults and feed-level
-    # section hints, keeping regional and settler-colonial stories correctly routed.
+    # section hints, keeping Epstein, regional, and settler-colonial stories correctly routed.
     for r in RULES:
         if not r.get("keyword_first"):
             continue

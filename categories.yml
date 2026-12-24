@@ -198,9 +198,12 @@ categories:
       - tom homan
       - greg bovino
       - masked agents
-  - key: JSHRED
+  - key: EPSTEIN
     max_items: 10
     any:
+      - jeffrey epstein
+      - epstein
+      - jmail
       - jshred
       - shredded papers
       - little st. james
