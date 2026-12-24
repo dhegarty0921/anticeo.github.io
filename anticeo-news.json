@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:03:56.823776Z",
+  "generated_at": "2026-12-24T16:18:10.683697Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -14,6 +14,22 @@
           "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
           "source": "Human Rights Watch News",
           "ts": "Thu, 24 Dec 2026 12:10:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Wishing You a Brighter 2027!",
+          "url": "https://www.truthdig.com/articles/wishing-you-a-brighter-2027/?utm_source=rss&utm_medium=rss&utm_campaign=wishing-you-a-brighter-2027",
+          "source": "Truthdig",
+          "ts": "Thu, 24 Dec 2026 16:12:04 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Populists Versus ‘Abundists’",
+          "url": "https://www.truthdig.com/articles/populists-versus-abundists/?utm_source=rss&utm_medium=rss&utm_campaign=populists-versus-abundists",
+          "source": "Truthdig",
+          "ts": "Thu, 24 Dec 2026 16:10:11 +0000",
           "section": "",
           "direct": false
         },
@@ -238,22 +254,6 @@
           "url": "https://www.propublica.org/article/california-bill-theme-park-injuries-six-flags-x2",
           "source": "ProPublica",
           "ts": "Wed, 23 Dec 2026 17:30:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Mean Streets",
-          "url": "https://www.truthdig.com/articles/mean-streets/?utm_source=rss&utm_medium=rss&utm_campaign=mean-streets",
-          "source": "Truthdig",
-          "ts": "Wed, 23 Dec 2026 17:01:37 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Crypto Wallets Used to Funnel Hundreds of Millions to Trump and His Sons",
-          "url": "https://www.truthdig.com/articles/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/?utm_source=rss&utm_medium=rss&utm_campaign=we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons",
-          "source": "Truthdig",
-          "ts": "Wed, 23 Dec 2026 16:45:13 +0000",
           "section": "",
           "direct": false
         },
@@ -561,6 +561,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Why the AfD wants to unravel the COVID debate again",
+          "url": "https://www.dw.com/en/why-the-afd-wants-to-unravel-the-covid-debate-again/a-80291573?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-24T16:05:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Meta ordered to stop selling smart glasses in the Netherlands",
           "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -605,14 +613,6 @@
           "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-24T12:56:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Why Japan's LGBTQ+ campaigners see resistance as progress",
-          "url": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-24T12:55:00Z",
           "section": "",
           "direct": false
         },
