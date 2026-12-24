@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:32:55.505809Z",
+  "generated_at": "2026-12-24T09:47:02.976999Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -50,7 +50,7 @@
           "direct": false
         },
         {
-          "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+          "title": "U.S. and China agree to extend their trade truce for 6 months",
           "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
           "source": "NPR Topics: Politics",
           "ts": "Thu, 24 Dec 2026 01:33:05 -0500",
@@ -609,7 +609,7 @@
           "direct": false
         },
         {
-          "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+          "title": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
           "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 24 Dec 2026 08:25:13 +0000",
@@ -806,14 +806,6 @@
           "direct": false
         },
         {
-          "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjBDV1pPdXRleDNGalUxcGptckJDTHVHN2RkdG4wMTJnblhiQzRSY0ZBNjlSeGZJdTM1cGdrSmYxN0R4dm1UZHpmcU9GVV9BVTBmQzJWc2ZuWnhBQ0pBYkhtS2dhMDFNOTRaX2JVRlEyZWNkZlczQ2pFdm5wVnlCaUYwaEpvbXdZYlFnLUxpdC1WekNoTUQ3aGVfaw?oc=5",
-          "source": "Latin America News",
-          "ts": "Thu, 24 Dec 2026 01:09:32 GMT",
-          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
-          "direct": false
-        },
-        {
           "title": "Venezuelan man shot by ICE in Texas released from federal custody",
           "url": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
           "source": "US news | The Guardian",
@@ -835,6 +827,14 @@
           "source": "RealClearPolitics - Homepage",
           "ts": "Wed, 23 Dec 2026 09:42:10 -0600",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump downplays immediate Cuba operation - Politico",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjJpTzJtSXRyOEQzanFHNGJBWERaY2VXUlpFdEJxb2tHbzYwVDA4ZVdVUTdkY29KZGRFa1NTNFhsRkVSUzJiUUtlSmxrYWFNc0xrTmh2ektPSmtVZjZva3FPdXFYa0hnRVlKRy1wSnBFZkJ3b2liQzFBaFdRUzdVNWFEWnZfZFR3Sk9CSjdsSC1QRFhu?oc=5",
+          "source": "Latin America News",
+          "ts": "Tue, 22 Dec 2026 23:50:00 GMT",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
         {
@@ -1048,14 +1048,6 @@
           "direct": false
         },
         {
-          "title": "'Let Me Through, I'm Jewish!' - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTENDOGdRUk1QZF9tb2dNUGl2Y2RqcndVQ0F0aU5XeVR1bXBnY1REOFFwTmhfTkU5TWR3LVJvME5GX3ZoN3BWWTJvQlFHLVRsVkFWVkNlRk1ERWFqd2ZId2JabDB0NXI1UnJ6Ylo5QVhua2x6bWdBSmVYRVphcnY4Ynh5YS1LM3pOakFrenVxNmQ3SUFWOVBiTDNycDhhbHpxYWRRTTVfTzNROGFVRWVoc0FyQjFIX2MzWjIwczFhbFVLM28tejh3TkxKQmZXV2JEUnlnT3RyU1JOVWdjMnB5UDJiSlpqUXJscnd3MzMzNXVvYUYzM21jTnNEYmtRNUFMdGtR?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Thu, 24 Dec 2026 04:01:00 GMT",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
           "title": "After Netanyahu’s Defeat, Israeli Protesters Target Palestinians in Attacks",
           "url": "https://truthout.org/articles/after-netanyahus-defeat-israeli-protesters-target-palestinians-in-attacks/",
           "source": "Truthout",
@@ -1144,10 +1136,10 @@
           "direct": false
         },
         {
-          "title": "Opinion | The pogroms have reached Israel's heartland - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYmp0QllmQXNKbmhhWVdHektGaEJMbTdGeXc1MG1nbVVZUjJOWEtFU2RLWHpTVHVqTFJTSkVkemJfTnBwQndCZ3dZbnZyaU9VM1dMbXhwbDdoZ01ONTMwbnIzdzNtNXM1MVJySEpJczRKRE1TVDMzcHVxbjZiMjlGNzJJZFFMTklJX0V3RUF6dWYySFhGS3Q1YjhOQWY4dmFCeWtaOE9QMnVMcWttcm9RQXFkMnhuTl9QaW9YXy1CRUVDWnZrZzNCSlNJaElzVFYySUJ3VUlTZjBfZ1RDeXZkcTRFdEh5bi1oTHBRUTZYTXgzMUQzZWc?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Sun, 20 Dec 2026 10:17:00 GMT",
+          "title": "Palestinian Christians are not an exception to Palestine’s reality. The media must stop treating us as such.",
+          "url": "https://mondoweiss.net/2026/12/palestinian-christians-are-not-an-exception-to-palestines-reality-the-media-must-stop-treating-us-as-such/",
+          "source": "Mondoweiss",
+          "ts": "Mon, 21 Dec 2026 18:00:00 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         }
