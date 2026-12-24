@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:47:56.018106Z",
+  "generated_at": "2026-12-24T16:03:56.823776Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -226,14 +226,6 @@
           "direct": false
         },
         {
-          "title": "Florida “Blacklists” 3 More Countries for Cutting Trade With Israeli Settlements",
-          "url": "https://truthout.org/articles/florida-blacklists-3-more-countries-for-cutting-trade-with-israeli-settlements/",
-          "source": "Truthout",
-          "ts": "Wed, 23 Dec 2026 21:19:13 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The Godfather of Palestinian Hip-Hop Has a New Story to Tell",
           "url": "https://www.currentaffairs.org/news/the-godfather-of-palestinian-hip-hop-has-a-new-story-to-tell",
           "source": "blog",
@@ -428,6 +420,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "The quaint California enclave where Clint Eastwood served as mayor",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/clint-eastwood-carmel-california-mayor",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 24 Dec 2026 15:30:27 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
           "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
           "source": "US news | The Guardian",
@@ -448,14 +448,6 @@
           "url": "https://www.theatlantic.com/ideas/2026/12/christmas-wars-james-talarico/689961/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-24T10:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 24 Dec 2026 14:32:05 GMT",
           "section": "",
           "direct": false
         },
@@ -1156,6 +1148,14 @@
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
+        {
+          "title": "Faith Leaders Across the US Led Pilgrimages in 2026 to Protest ICE",
+          "url": "https://truthout.org/articles/faith-leaders-across-the-us-led-pilgrimages-in-2026-to-protest-ice/",
+          "source": "Truthout",
+          "ts": "Thu, 24 Dec 2026 15:59:43 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "When ICE Detains a Parent, Communities Step Up to Help Their Children",
           "url": "https://documentedny.com/2026/12/24/delaney-hall-holiday-toy-drive/",
