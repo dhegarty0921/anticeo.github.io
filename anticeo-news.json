@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T08:33:17.766767Z",
+  "generated_at": "2026-12-24T08:47:22.344037Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -14,6 +14,14 @@
           "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
           "source": "Human Rights Watch News",
           "ts": "Thu, 24 Dec 2026 12:10:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Diesel falls below $5 a gallon for the first time in months",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+          "source": "NPR Topics: News",
+          "ts": "Thu, 24 Dec 2026 03:43:50 -0500",
           "section": "",
           "direct": false
         },
@@ -174,14 +182,6 @@
           "url": "https://www.propublica.org/article/california-bill-theme-park-injuries-six-flags-x2",
           "source": "ProPublica",
           "ts": "Wed, 23 Dec 2026 17:30:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-          "source": "NPR Topics: News",
-          "ts": "Wed, 23 Dec 2026 12:19:49 -0500",
           "section": "",
           "direct": false
         },
@@ -569,10 +569,34 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "India news: Dense fog descends over New Delhi",
+          "url": "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-24T08:36:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "“NUTS!” — McAuliffe’s 1944 Christmas Letter",
           "url": "https://warontherocks.com/nuts-mcauliffes-1944-christmas-letter-7/",
           "source": "War on the Rocks",
           "ts": "Thu, 24 Dec 2026 08:30:50 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "What’s an FP-7, Ukraine’s first indigenously produced ballistic missile?",
+          "url": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 24 Dec 2026 08:25:13 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Church vandalised ahead of Christmas in Syria",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 24 Dec 2026 08:22:59 +0000",
           "section": "",
           "direct": false
         },
@@ -589,22 +613,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 24 Dec 2026 08:07:24 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Arab world must tame the panther of identity",
-          "url": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 24 Dec 2026 08:04:35 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Can India challenge China’s manufacturing dominance?",
-          "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 24 Dec 2026 07:46:27 +0000",
           "section": "",
           "direct": false
         },
@@ -637,14 +645,6 @@
           "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/23/what-happens-to-troops-raises-without-a-defense-policy-bill/",
           "source": "News - Army Times",
           "ts": "Thu, 24 Dec 2026 01:18:50 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Catherine Pollard sworn in as UN's first female interim leader",
-          "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-24T00:11:00Z",
           "section": "",
           "direct": false
         },
@@ -1076,14 +1076,6 @@
           "url": "https://www.mintpressnews.com/defector-exposes-israelis-in-sudan-aiding-rsf-accused-of-genocide/291383/",
           "source": "MintPress News",
           "ts": "Wed, 23 Dec 2026 20:40:19 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Write to your Reps: Call for Dr. Hussam Abu Safiya’s release! - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuek1obENWdXg3QlNvTkpSQ1ZPRnh0YW1qMGQtRHkwVE8wbVp2VGo2YzlMUnMwV1Azcy1UVHZCWldrcDU3b3NJcTZoTQ?oc=5",
-          "source": "CODEPINK",
-          "ts": "Wed, 23 Dec 2026 19:33:37 GMT",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
