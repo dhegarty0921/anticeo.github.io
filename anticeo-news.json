@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:17:49.628377Z",
+  "generated_at": "2026-12-24T15:33:22.705183Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -21,7 +21,7 @@
           "title": "Pentagon Seeks Bigger Role for Industry in Military Cyber Operations",
           "url": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 24 Dec 2026 15:00:05 +0000",
+          "ts": "Thu, 24 Dec 2026 15:31:18 +0000",
           "section": "",
           "direct": false
         },
@@ -428,6 +428,22 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 24 Dec 2026 15:06:36 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 24 Dec 2026 15:00:27 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The Christmas Wars Are Back. Good.",
           "url": "https://www.theatlantic.com/ideas/2026/12/christmas-wars-james-talarico/689961/?utm_source=feed",
           "source": "The Atlantic",
@@ -444,26 +460,10 @@
           "direct": false
         },
         {
-          "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 24 Dec 2026 13:49:53 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Will the 120th Congress choose dignity over division? People of faith can help ensure they do.",
           "url": "https://religionnews.com/2026/12/24/will-the-120th-congress-choose-dignity-over-division-people-of-faith-can-help-ensure-they-do/",
           "source": "RNS",
           "ts": "Thu, 24 Dec 2026 13:05:21 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump administration to scrap rules around preventing methane emissions",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 24 Dec 2026 13:00:25 GMT",
           "section": "",
           "direct": false
         },
@@ -801,14 +801,6 @@
           "direct": false
         },
         {
-          "title": "Mearsheimer Shows Realism and Morality Are Not Incompatible",
-          "url": "https://quincyinst.org/2026/12/20/mearsheimer-shows-realism-and-morality-are-not-incompatible/",
-          "source": "Quincy Institute for Responsible Statecraft",
-          "ts": "Sun, 20 Dec 2026 15:31:35 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Open White Supremacy in Ukraine",
           "url": "https://www.laprogressive.com/racism/open-white-supremacy-in-ukraine",
           "source": "LA Progressive",
@@ -1048,18 +1040,18 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
-          "title": "Sudan claims 2 drones from Ethiopia fired 7 missiles at military, civilian sites",
-          "url": "https://www.middleeastmonitor.com/20261224-sudan-claims-2-drones-from-ethiopia-fired-7-missiles-at-military-civilian-sites/",
+          "title": "Trump and Eisenkot: a meeting of mutual need",
+          "url": "https://www.middleeastmonitor.com/20261224-trump-and-eisenkot-a-meeting-of-mutual-need/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 24 Dec 2026 15:01:30 +0000",
+          "ts": "Thu, 24 Dec 2026 15:31:24 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
         {
-          "title": "Turkiye, Iraq sign ‘historic’ accord to advance Development Road Project",
-          "url": "https://www.middleeastmonitor.com/20261224-turkiye-iraq-sign-historic-accord-to-advance-development-road-project/",
+          "title": "US senators urge Israeli premier to lift Gaza medical evacuation ban",
+          "url": "https://www.middleeastmonitor.com/20261224-us-senators-urge-israeli-premier-to-lift-gaza-medical-evacuation-ban/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 24 Dec 2026 14:53:49 +0000",
+          "ts": "Thu, 24 Dec 2026 15:20:59 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
