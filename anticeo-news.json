@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:32:47.790791Z",
+  "generated_at": "2026-12-24T14:47:36.346525Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -14,6 +14,22 @@
           "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
           "source": "Human Rights Watch News",
           "ts": "Thu, 24 Dec 2026 12:10:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "source": "NPR Topics: News",
+          "ts": "Thu, 24 Dec 2026 09:40:34 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "U.S. Catholics are having a moment. These SoCal residents tell the story best",
+          "url": "https://www.latimes.com/california/newsletter/2026-12-24/catholic-life-under-trump-in-southern-california",
+          "source": "California",
+          "ts": "Thu, 24 Dec 2026 14:30:00 GMT",
           "section": "",
           "direct": false
         },
@@ -90,14 +106,6 @@
           "direct": false
         },
         {
-          "title": "Muslims, Sikhs, Jains and more: Incoming Democrats raise religious diversity in U.S. politics",
-          "url": "https://www.washingtontimes.com/news/2026/dec/24/muslims-sikhs-jains-incoming-democrats-raise-religious-diversity-us/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Thu, 24 Dec 2026 07:02:12 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "5 Christmas Light Trails That Transform Landmarks After Dark",
           "url": "https://www.thepinknews.com/2026/12/24/christmas-gardens-day-night/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -110,14 +118,6 @@
           "url": "https://www.thepinknews.com/2026/12/24/christmas-movie-casting/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Thu, 24 Dec 2026 11:45:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "DOJ cites 'How the Grinch Stole Christmas' in blasting federal judge who blocked refugee revocations",
-          "url": "https://www.washingtontimes.com/news/2026/dec/24/doj-cites-grinch-stole-christmas-blasting-federal-judge-who-blocked/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Thu, 24 Dec 2026 06:40:32 -0500",
           "section": "",
           "direct": false
         },
@@ -138,24 +138,8 @@
           "direct": false
         },
         {
-          "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-          "source": "NPR Topics: News",
-          "ts": "Thu, 24 Dec 2026 06:13:06 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Veterinarian says Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
           "url": "https://www.latimes.com/california/story/2026-12-24/veterinarian-claims-coverup-in-police-dog-death-is-awarded-6-million",
-          "source": "California",
-          "ts": "Thu, 24 Dec 2026 11:00:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Pair of hikers plummet 200 feet on SoCal's highest mountain; 20-year-old is killed",
-          "url": "https://www.latimes.com/california/story/2026-12-24/one-hiker-dies-as-he-friend-plummet-200-feet-on-socal-mountain",
           "source": "California",
           "ts": "Thu, 24 Dec 2026 11:00:00 GMT",
           "section": "",
@@ -198,6 +182,22 @@
           "url": "https://www.propublica.org/article/propublica-most-read-stories-2026",
           "source": "ProPublica",
           "ts": "Thu, 24 Dec 2026 10:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Greatest Gift of All, by Paul Craig Roberts",
+          "url": "https://www.unz.com/proberts/the-greatest-gift-of-all-6/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 24 Dec 2026 05:00:34 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Enjoy the Cheap Diesel While It Lasts, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/enjoy-the-cheap-diesel-while-it-lasts/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 24 Dec 2026 05:00:28 +0000",
           "section": "",
           "direct": false
         },
@@ -436,6 +436,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 24 Dec 2026 14:32:05 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
           "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
           "source": "US news | The Guardian",
@@ -488,14 +496,6 @@
           "url": "https://www.theatlantic.com/podcasts/2026/12/hallmark-christmas-juggernaut/689932/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-24T08:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Christmas on the bayou: the book that puts a Cajun twist on a festive classic",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/cajun-night-before-christmas-book",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 24 Dec 2026 12:00:25 GMT",
           "section": "",
           "direct": false
         },
@@ -673,6 +673,30 @@
           "direct": false
         },
         {
+          "title": "This Week’s Most Popular Articles",
+          "url": "https://www.globalresearch.ca/this-weeks-most-popular-articles-235/5949106",
+          "source": "Global Research",
+          "ts": "Thu, 24 Dec 2026 07:17:46 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
+          "title": "Genocidal \"Israel\" Doomed by Long-Term Trends, by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/genocidal-israel-doomed-by-long-term-trends/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 24 Dec 2026 05:00:18 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "US Economic Warfare Directed Against Europe and Russia: Through the Ukraine War",
+          "url": "https://www.globalresearch.ca/us-economic-warfare-directed-against-europe-russia-ukraine-war/5949096",
+          "source": "Global Research",
+          "ts": "Thu, 24 Dec 2026 04:00:29 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
           "title": "What happens to troops’ raises without a defense policy bill?",
           "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/23/what-happens-to-troops-raises-without-a-defense-policy-bill/",
           "source": "News - Army Times",
@@ -737,6 +761,14 @@
           "direct": false
         },
         {
+          "title": "Let’s Bring the Christmas Cheer and Never Repeat the Lockdown Fear!",
+          "url": "https://www.globalresearch.ca/lets-bring-christmas-cheer-never-repeat-lockdown-fear/5948547",
+          "source": "Global Research",
+          "ts": "Wed, 23 Dec 2026 17:03:35 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
           "title": "Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate",
           "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/",
           "source": "Naval News",
@@ -798,10 +830,10 @@
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
         {
-          "title": "Cuba on edge as rumors of potential U.S. military action rattle island - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+          "title": "Hillary Clinton: ‘I think they’re going to move on Cuba’ - The Hill",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeWZDZGxzbm42R0NUc3lXVWhTaHVaYTl3UkJ3T1RRbEJwSmUxRlNsMFhEazBkeS10UkVGOGhjbXZCMGtBdENEWFBDaDNBQXpKczFacUt1ZUhzT2tsUDljV215ajZIOGlISWhuS1EyeTFPUFl0RGJud3BrdHp4RHVJSVppM3dKTkXSAYwBQVVfeXFMT19EM2NfaDNza3VpWnM1Sm1malBkd1l1UUJCMU5hMmZMejIzWmdJLUZpSkNndnl4YU9rcHpGU3hOTmZpUjQxTkZNc3lUaTFfajJibTgwZ3U0bWpUblJjOVJzVzZVRjNEQkZybm1rWlVnVWVrM09XM2xqbjdzWVBrcXBTNkJrRXdkTUdvSUI?oc=5",
           "source": "Latin America News",
-          "ts": "Thu, 24 Dec 2026 13:40:29 GMT",
+          "ts": "Thu, 24 Dec 2026 14:12:00 GMT",
           "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
@@ -838,14 +870,6 @@
           "direct": false
         },
         {
-          "title": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released",
-          "url": "https://www.washingtontimes.com/news/2026/dec/23/venezuelan-man-who-shot-ice-officer-texas-later-pleaded-guilty/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Wed, 23 Dec 2026 17:21:35 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The Trump Administration Might Launch Military Strikes On Cuba Soon",
           "url": "https://www.rollingstone.com/politics/politics-news/trump-administration-military-strikes-cuba-drones-rubio-1235682285/",
           "source": "Rolling Stone",
@@ -859,6 +883,14 @@
           "source": "News From Antiwar.com",
           "ts": "Tue, 22 Dec 2026 19:56:04 +0000",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "Report: ‘Terrorist’ Control of Venezuelan Gold Mines Hampering U.S. Investment",
+          "url": "https://headlineusa.com/report-terrorist-control-of-venezuelan-gold-mines-hampering-u-s-investment/",
+          "source": "Ken Silva, Author at Headline USA",
+          "ts": "Mon, 21 Dec 2026 15:00:42 +0000",
+          "section": "PARA POLITICAL INTRIGUE",
           "direct": false
         },
         {
@@ -912,6 +944,14 @@
           "source": "Techdirt",
           "ts": "Wed, 23 Dec 2026 21:15:24 +0000",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "DOJ Must Produce Info about FBI Informants Who Also Worked for SPLC, Judge Rules",
+          "url": "https://headlineusa.com/doj-must-produce-info-about-fbi-informants-who-also-worked-for-splc-judge-rules/",
+          "source": "Ken Silva, Author at Headline USA",
+          "ts": "Wed, 23 Dec 2026 21:14:10 +0000",
+          "section": "PARA POLITICAL INTRIGUE",
           "direct": false
         },
         {
@@ -995,6 +1035,14 @@
           "direct": false
         },
         {
+          "title": "Ex-FBI Informant Starting a New National Militia",
+          "url": "https://headlineusa.com/ex-fbi-informant-starting-a-new-national-militia/",
+          "source": "Ken Silva, Author at Headline USA",
+          "ts": "Mon, 21 Dec 2026 13:52:59 +0000",
+          "section": "PARA POLITICAL INTRIGUE",
+          "direct": false
+        },
+        {
           "title": "Ansarallah Takes Strategic Mountain, USA To Restart MQ-9, Iran Increases Attacks On Tankers",
           "url": "https://www.dropsitenews.com/p/ansarallah-takes-strategic-mountain",
           "source": "Drop Site News",
@@ -1008,26 +1056,18 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
-          "title": "Israel orders seizure of 53 cryptocurrency wallets holding over $6M",
-          "url": "https://www.middleeastmonitor.com/20261224-israel-orders-seizure-of-53-cryptocurrency-wallets-holding-over-6m/",
+          "title": "Winter storms, cold kill 22 Palestinians in Gaza as flooding threatens 400,000 more",
+          "url": "https://www.middleeastmonitor.com/20261224-winter-storms-cold-kill-22-palestinians-in-gaza-as-flooding-threatens-400000-more/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 24 Dec 2026 14:24:52 +0000",
+          "ts": "Thu, 24 Dec 2026 14:43:59 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
         {
-          "title": "Gulf money should join Indonesia’s China-led battery boom, on its own terms",
-          "url": "https://www.middleeastmonitor.com/20261224-gulf-money-should-join-indonesias-china-led-battery-boom-on-its-own-terms/",
+          "title": "Israel plans new settlement city in occupied West Bank: Report",
+          "url": "https://www.middleeastmonitor.com/20261224-israel-plans-new-settlement-city-in-occupied-west-bank-report/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 24 Dec 2026 13:51:43 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Hegseth denies claims of wife’s financial ties to Israeli billionaire",
-          "url": "https://www.middleeastmonitor.com/20261224-hegseth-denies-claims-of-wifes-financial-ties-to-israeli-billionaire/",
-          "source": "Middle East Monitor",
-          "ts": "Thu, 24 Dec 2026 13:30:09 +0000",
+          "ts": "Thu, 24 Dec 2026 14:33:14 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1104,22 +1144,6 @@
           "direct": false
         },
         {
-          "title": "Major victory against Israel lobby attack on California public schools",
-          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/major-victory-against-israel-lobby-attack-california-public-schools",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 23 Dec 2026 16:36:21 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Envoy named Bigot snuggles up to Israel's bigots",
-          "url": "https://electronicintifada.net/blogs/david-cronin/envoy-named-bigot-snuggles-israels-bigots",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 23 Dec 2026 08:38:58 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
           "title": "Excavating over a century of anti-Zionist Jewish thought - +972 Magazine",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EWjI2OWZQZGVFQ0pzR0taNFMzNUd5SktJdkpOdTRva0Q0OGFYaF9FSlp4Nnh0Q3RKRHhjWFpJVzZ0ZzNUV3Z4SXpfSzJfWTBhaWdJWElqSHg5NTlkeGlidVhzako4bEJxb3oyQnlXOERoZmc?oc=5",
           "source": "+972 Magazine (via Google News)",
@@ -1133,22 +1157,6 @@
           "source": "News From Antiwar.com",
           "ts": "Wed, 23 Dec 2026 01:30:46 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "Israeli strikes on South Lebanon’s water threaten local farmers’ livelihoods",
-          "url": "https://mondoweiss.net/2026/12/israeli-strikes-on-south-lebanons-water-threaten-local-farmers-livelihoods/",
-          "source": "Mondoweiss",
-          "ts": "Tue, 22 Dec 2026 20:04:01 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Collapsing buildings or flooded tents pose impossible choice",
-          "url": "https://electronicintifada.net/content/collapsing-buildings-or-flooded-tents-pose-impossible-choice/51812",
-          "source": "The Electronic Intifada",
-          "ts": "Tue, 22 Dec 2026 11:39:55 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
         {
