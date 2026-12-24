@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:03:53.459227Z",
+  "generated_at": "2026-12-24T15:17:49.628377Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -428,6 +428,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "The Christmas Wars Are Back. Good.",
+          "url": "https://www.theatlantic.com/ideas/2026/12/christmas-wars-james-talarico/689961/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-24T10:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
           "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
           "source": "US news | The Guardian",
@@ -460,14 +468,6 @@
           "direct": false
         },
         {
-          "title": "Trump’s Time Tax",
-          "url": "https://www.theatlantic.com/ideas/2026/12/red-cross-building-deal/689962/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-24T08:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Advent, explained",
           "url": "https://www.vox.com/culture/21805198/advent-explained-wreath-calendar-season-nazi-christmas-catholic",
           "source": "Vox",
@@ -476,16 +476,16 @@
           "direct": false
         },
         {
-          "title": "Seriously, Buy a Road Atlas",
-          "url": "https://www.theatlantic.com/technology/2026/12/road-atlas-return/689960/?utm_source=feed",
+          "title": "Trump’s Time Tax",
+          "url": "https://www.theatlantic.com/ideas/2026/12/red-cross-building-deal/689962/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-24T08:00:00-05:00",
           "section": "",
           "direct": false
         },
         {
-          "title": "The Hallmark Christmas Juggernaut",
-          "url": "https://www.theatlantic.com/podcasts/2026/12/hallmark-christmas-juggernaut/689932/?utm_source=feed",
+          "title": "Seriously, Buy a Road Atlas",
+          "url": "https://www.theatlantic.com/technology/2026/12/road-atlas-return/689960/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-24T08:00:00-05:00",
           "section": "",
@@ -569,26 +569,42 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "‘Ebola hard to contain due to DRC fighting’, says Africa CDC",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/ebola-hard-to-contain-due-to-drc-fighting-says-africa-cdc?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 24 Dec 2026 14:19:26 +0000",
+          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+          "url": "https://www.dw.com/en/meta-ordered-to-stop-selling-smart-glasses-in-the-netherlands/a-80292881?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-24T15:06:00Z",
           "section": "",
           "direct": false
         },
         {
-          "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
-          "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
+          "title": "Two killed, several injured in car explosion in Syria’s Damascus",
+          "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 24 Dec 2026 13:54:46 +0000",
+          "ts": "Thu, 24 Dec 2026 15:00:34 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-          "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
+          "title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
+          "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/",
+          "source": "Defense One - All Content",
+          "ts": "Thu, 24 Dec 2026 10:00:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+          "url": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 24 Dec 2026 13:35:54 +0000",
+          "ts": "Thu, 24 Dec 2026 14:47:19 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+          "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 24 Dec 2026 14:39:19 +0000",
           "section": "",
           "direct": false
         },
@@ -605,14 +621,6 @@
           "url": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-24T12:55:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
-          "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-24T12:52:00Z",
           "section": "",
           "direct": false
         },
@@ -785,14 +793,6 @@
           "direct": false
         },
         {
-          "title": "White House tells agencies to enforce existing laws on AI",
-          "url": "https://www.defenseone.com/threats/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417971/",
-          "source": "Defense One - All Content",
-          "ts": "Tue, 22 Dec 2026 15:29:00 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Today's Headlines: Iran Attacks US Base | Gaza Apartment Bombed | 'Monitor and Intimidate' - Palestine Chronicle",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZDVXc0hsY1lrU0FGX0tOVERfWFhKTTdLa2stS3lLUXdsOVJSTlF1UVRyaTFDeUFjMUJFNU1QMVhRVXRCd05tX0FFOHU2RWFUcHBlQ2xhNHMtVWV3eGlKRWcycDhhSWI2Q0NYd0FCXzB5dGNWWDFna1ZJSWtKYkJqWS1yeEh1UkRPMFhtZFdYall2UUdZbnN4dHNuRVY0RF9NSG15amNLcW9CRThqXzlOTENlckdndWtWdnc?oc=5",
           "source": "via Google News",
@@ -825,7 +825,7 @@
           "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
           "source": "Latin America News",
-          "ts": "Thu, 24 Dec 2026 14:39:37 GMT",
+          "ts": "Thu, 24 Dec 2026 14:47:14 GMT",
           "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
