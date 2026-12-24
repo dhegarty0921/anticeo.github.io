@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:47:22.881707Z",
+  "generated_at": "2026-12-24T14:03:45.462262Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -14,6 +14,14 @@
           "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
           "source": "Human Rights Watch News",
           "ts": "Thu, 24 Dec 2026 12:10:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "How one South LA pastor’s passion brought a Christmas tree to Broadway",
+          "url": "https://thelalocal.org/neighborhoods/south-la/rev-el-williams-new-prospect-baptist-church-broadway-christmas-tree-marqueece-harris-dawson-la-city-council-district-8/",
+          "source": "LA Local",
+          "ts": "Thu, 24 Dec 2026 14:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -266,14 +274,6 @@
           "direct": false
         },
         {
-          "title": "Koreatown’s self-serve ramen scene hits the spot for around $10",
-          "url": "https://thelalocal.org/youth-news-team/instant-ramen-koreatown-budget-friendly-hits-the-spot-december-2026/",
-          "source": "LA Local",
-          "ts": "Wed, 23 Dec 2026 16:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "News Inside Issue 24: Changing the Tune",
           "url": "https://www.themarshallproject.org/2026/12/23/news-inside-issue-24",
           "source": "The Marshall Project",
@@ -436,6 +436,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Trump signs sweeping farm bill into law as Snap cuts delayed",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 24 Dec 2026 13:49:53 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Will the 120th Congress choose dignity over division? People of faith can help ensure they do.",
           "url": "https://religionnews.com/2026/12/24/will-the-120th-congress-choose-dignity-over-division-people-of-faith-can-help-ensure-they-do/",
           "source": "RNS",
@@ -488,14 +496,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/24/cajun-night-before-christmas-book",
           "source": "US news | The Guardian",
           "ts": "Thu, 24 Dec 2026 12:00:25 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 24 Dec 2026 12:00:22 GMT",
           "section": "",
           "direct": false
         },
@@ -577,18 +577,26 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
+          "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+          "url": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 24 Dec 2026 13:24:29 +0000",
+          "ts": "Thu, 24 Dec 2026 13:54:46 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Huge fire rips through hundreds of homes in Cape Town",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
+          "title": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+          "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 24 Dec 2026 13:18:14 +0000",
+          "ts": "Thu, 24 Dec 2026 13:35:54 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 24 Dec 2026 13:24:29 +0000",
           "section": "",
           "direct": false
         },
@@ -1048,27 +1056,19 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
+          "title": "Gulf money should join Indonesia’s China-led battery boom, on its own terms",
+          "url": "https://www.middleeastmonitor.com/20261224-gulf-money-should-join-indonesias-china-led-battery-boom-on-its-own-terms/",
+          "source": "Middle East Monitor",
+          "ts": "Thu, 24 Dec 2026 13:51:43 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "Hegseth denies claims of wife’s financial ties to Israeli billionaire",
           "url": "https://www.middleeastmonitor.com/20261224-hegseth-denies-claims-of-wifes-financial-ties-to-israeli-billionaire/",
           "source": "Middle East Monitor",
           "ts": "Thu, 24 Dec 2026 13:30:09 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "Israeli army detains 16 Palestinians, including girl, elderly woman, in occupied West Bank",
-          "url": "https://www.middleeastmonitor.com/20261224-israeli-army-detains-16-palestinians-including-girl-elderly-woman-in-occupied-west-bank/",
-          "source": "Middle East Monitor",
-          "ts": "Thu, 24 Dec 2026 13:07:25 +0000",
-          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-          "direct": false
-        },
-        {
-          "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-          "url": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 24 Dec 2026 13:00:19 +0000",
-          "section": "",
           "direct": false
         },
         {
