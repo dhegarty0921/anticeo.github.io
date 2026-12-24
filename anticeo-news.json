@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:03:56.318600Z",
+  "generated_at": "2026-12-24T07:18:25.512510Z",
   "lead_date": "2026-12-23",
   "headline": {
     "title": "‘Where the Lord is, the Nord is’: Keyboard, gadgets set soundtrack for worship",
@@ -14,6 +14,22 @@
           "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
           "source": "Human Rights Watch News",
           "ts": "Thu, 24 Dec 2026 12:10:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Where Do Letters To Santa Go? 11 Stories From Around The World",
+          "url": "https://www.thepinknews.com/2026/12/24/santa-tracker-letters-to-santa/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Thu, 24 Dec 2026 07:15:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "23 Christmas Cracker Jokes To Make The Whole Dinner Table Groan",
+          "url": "https://www.thepinknews.com/2026/12/24/christmas-cracker-jokes/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Thu, 24 Dec 2026 07:05:00 +0000",
           "section": "",
           "direct": false
         },
@@ -82,22 +98,6 @@
           "direct": false
         },
         {
-          "title": "Anthropic AI tried to hide its cheating in over 40% of runs in some tests, watchdog finds",
-          "url": "https://www.thepinknews.com/2026/12/24/anthropic-ai-cheating-2026/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Thu, 24 Dec 2026 01:09:38 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Robert Bell of The Blue Nile, the band Taylor Swift name-checked, dies aged 74",
-          "url": "https://www.thepinknews.com/2026/12/24/blue-nile-bassist-dies/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Thu, 24 Dec 2026 01:08:19 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
           "url": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
           "source": "NPR Topics: Politics",
@@ -146,6 +146,14 @@
           "direct": false
         },
         {
+          "title": "U.S. Rep. Grace Meng touts 'Get Home Safe' legislation in wake of NYC subway attack",
+          "url": "https://www.washingtontimes.com/news/2026/dec/23/grace-meng-touts-get-home-safe-legislation-wake-nyc-subway-attack/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 23 Dec 2026 16:44:15 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Florida “Blacklists” 3 More Countries for Cutting Trade With Israeli Settlements",
           "url": "https://truthout.org/articles/florida-blacklists-3-more-countries-for-cutting-trade-with-israeli-settlements/",
           "source": "Truthout",
@@ -166,6 +174,22 @@
           "url": "https://www.currentaffairs.org/news/the-godfather-of-palestinian-hip-hop-has-a-new-story-to-tell",
           "source": "blog",
           "ts": "Wed, 23 Dec 2026 20:45:18 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "'Bad news piled on top of another': Biden beset by post-presidential setbacks",
+          "url": "https://www.washingtontimes.com/news/2026/dec/23/joe-biden-beset-post-presidential-setbacks-bad-news-piled-top-another/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 23 Dec 2026 14:13:20 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Heartland Institute Wants You to Know It Had a Very Good Year",
+          "url": "https://www.motherjones.com/environment/2026/12/heartland-institute-climate-denial-crisis-annual-conference-holiday-card/",
+          "source": "Mother Jones",
+          "ts": "Wed, 23 Dec 2026 18:20:27 +0000",
           "section": "",
           "direct": false
         },
@@ -246,30 +270,6 @@
           "url": "https://www.moonofalabama.org/2026/12/serbia-u-s-appears-to-incite-hostility-to-russia.html",
           "source": "Moon of Alabama",
           "ts": "Wed, 23 Dec 2026 09:24:48 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Is the West Judeo-Christian?, by Balbuziente",
-          "url": "https://www.unz.com/article/is-the-west-judeo-christian/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 23 Dec 2026 05:00:58 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Congress Hates China, and America Will Pay for It, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/congress-hates-china-and-america-will-pay-for-it/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 23 Dec 2026 05:00:37 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "E.U. Sanctions George Galloway’s Cat, by Kevin Barrett",
-          "url": "https://www.unz.com/kbarrett/e-u-sanctions-george-galloways-cat/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 23 Dec 2026 05:00:28 +0000",
           "section": "",
           "direct": false
         },
@@ -423,10 +423,10 @@
           "direct": false
         },
         {
-          "title": "Government sale of the Red Cross headquarters block to the Trump presidential library foundation: 22 Dec 2026",
-          "url": "https://publictrusttracker.org/case/inv-102-government-sale-of-the-red-cross-headquarters-block-to-the/",
+          "title": "Justice Department demands full state voter rolls: 23 Dec 2026",
+          "url": "https://publictrusttracker.org/case/elx-003-justice-department-demands-full-state-voter-rolls/",
           "source": "Public Trust Tracker",
-          "ts": "2026-12-22T00:00:00Z",
+          "ts": "2026-12-23T00:00:00Z",
           "section": "YOU LIVE IN A SHITHOLE COUNTRY",
           "direct": false
         }
@@ -585,14 +585,6 @@
           "direct": false
         },
         {
-          "title": "US Economic Warfare Directed Against Europe and Russia: Through the Ukraine War",
-          "url": "https://www.globalresearch.ca/us-economic-warfare-directed-against-europe-russia-ukraine-war/5949096",
-          "source": "Global Research",
-          "ts": "Thu, 24 Dec 2026 04:00:29 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
           "title": "US, China extend trade truce by six months amid AI chip tensions",
           "url": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -681,46 +673,6 @@
           "direct": false
         },
         {
-          "title": "Let’s Bring the Christmas Cheer and Never Repeat the Lockdown Fear!",
-          "url": "https://www.globalresearch.ca/lets-bring-christmas-cheer-never-repeat-lockdown-fear/5948547",
-          "source": "Global Research",
-          "ts": "Wed, 23 Dec 2026 17:03:35 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
-          "title": "Beyond De-Dollarization: Russia’s BRICS Maritime Initiative Challenges Western Dominance",
-          "url": "https://www.globalresearch.ca/beyond-de-dollarization-russia-brics-maritime-initiative-challenges-western-dominance/5949043",
-          "source": "Global Research",
-          "ts": "Wed, 23 Dec 2026 17:00:08 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
-          "title": "Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate",
-          "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/",
-          "source": "Naval News",
-          "ts": "Wed, 23 Dec 2026 14:59:56 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Fincantieri Secures €40M EIB Loan for Shipbuilding Digitalisation",
-          "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-eib-digital-transformation-financing/",
-          "source": "Naval News",
-          "ts": "Wed, 23 Dec 2026 14:41:41 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "First U.S. Navy MQ-25A Stingray Arrives at NAS Patuxent River",
-          "url": "https://www.navalnews.com/naval-news/2026/12/first-mq-25a-stingray-arrives-nas-patuxent-river/",
-          "source": "Naval News",
-          "ts": "Wed, 23 Dec 2026 12:13:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming",
           "url": "https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/",
           "source": "War on the Rocks",
@@ -761,6 +713,14 @@
           "direct": false
         },
         {
+          "title": "‘Zionism is Failing’: Ilan Pappé Addresses Gaza International Solidarity Festival - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUktOc24waTQ3cjNJSjlTcjZWU3RrQV9laW1XTjJiX0R0cV9TdkJIWFBoRHd0SXpxLWlucXZacXl6enFzbHBoTUlzaTJVVUw4RXk5RUN0cGxYWmlKbFdfcVFXUXhKYkl2QUFVRWlLVDFTV0NCbkJ0S0g4WVFYSDVGcWRJVFc5cUlVQ2UtODFhaG9UNGJCenJsTmRvRE5aN2xhV05uaG1nV0hRVm9XdHhoNXhOSDM?oc=5",
+          "source": "via Google News",
+          "ts": "Sun, 20 Dec 2026 18:15:41 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Mearsheimer Shows Realism and Morality Are Not Incompatible",
           "url": "https://quincyinst.org/2026/12/20/mearsheimer-shows-realism-and-morality-are-not-incompatible/",
           "source": "Quincy Institute for Responsible Statecraft",
@@ -790,19 +750,19 @@
           "direct": false
         },
         {
+          "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmltaURia1YwMGZxZVF3Zy1ITDRwM2FybWRGRk1iNjlZUUwtenZrazVMcllMUHpfZV9NeHR4eFlQMW9NYktqZmk2OTk5UjJ2eklqMTZ1OV9SSE5Dc09QZl9hQlB2dEI3d0JnWnk4TkRib1FEdWxiYjFWVFAyTy1VbHpwZlRfVjRKNElxWjZ4VFJKYlJXQ0JCWlppbGtmZERIUXQyMnl5d0pEYTY0cmhvdE9YeE9nMFdnOXgycndGeHpvZ0ROOEE?oc=5",
+          "source": "Latin America News",
+          "ts": "Thu, 24 Dec 2026 04:29:00 GMT",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
+          "direct": false
+        },
+        {
           "title": "Cuba’s warning to Trump: ‘We will not surrender’ w/ UN Ambassador Ernesto Soberón Guzmán",
           "url": "https://breakthroughnews.org/2026/12/24/cubas-warning-to-trump-we-will-not-surrender-w-un-ambassador-ernesto-soberon-guzman/",
           "source": "BreakThrough News",
           "ts": "Thu, 24 Dec 2026 04:15:06 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORjBDV1pPdXRleDNGalUxcGptckJDTHVHN2RkdG4wMTJnblhiQzRSY0ZBNjlSeGZJdTM1cGdrSmYxN0R4dm1UZHpmcU9GVV9BVTBmQzJWc2ZuWnhBQ0pBYkhtS2dhMDFNOTRaX2JVRlEyZWNkZlczQ2pFdm5wVnlCaUYwaEpvbXdZYlFnLUxpdC1WekNoTUQ3aGVfaw?oc=5",
-          "source": "Latin America News",
-          "ts": "Thu, 24 Dec 2026 01:09:32 GMT",
-          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
         {
@@ -818,6 +778,14 @@
           "url": "https://www.vox.com/the-logoff-newsletter-trump/515749/trump-cuba-guantanamo-venezuela-playbook",
           "source": "Vox",
           "ts": "2026-12-23T19:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released",
+          "url": "https://www.washingtontimes.com/news/2026/dec/23/venezuelan-man-who-shot-ice-officer-texas-later-pleaded-guilty/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 23 Dec 2026 17:21:35 -0500",
           "section": "",
           "direct": false
         },
@@ -851,14 +819,6 @@
           "source": "News From Antiwar.com",
           "ts": "Tue, 22 Dec 2026 19:56:04 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "Report: ‘Terrorist’ Control of Venezuelan Gold Mines Hampering U.S. Investment",
-          "url": "https://headlineusa.com/report-terrorist-control-of-venezuelan-gold-mines-hampering-u-s-investment/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Mon, 21 Dec 2026 15:00:42 +0000",
-          "section": "PARA POLITICAL INTRIGUE",
           "direct": false
         },
         {
@@ -904,14 +864,6 @@
           "source": "Techdirt",
           "ts": "Wed, 23 Dec 2026 21:15:24 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "DOJ Must Produce Info about FBI Informants Who Also Worked for SPLC, Judge Rules",
-          "url": "https://headlineusa.com/doj-must-produce-info-about-fbi-informants-who-also-worked-for-splc-judge-rules/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Wed, 23 Dec 2026 21:14:10 +0000",
-          "section": "PARA POLITICAL INTRIGUE",
           "direct": false
         },
         {
@@ -1011,14 +963,6 @@
           "direct": false
         },
         {
-          "title": "Ex-FBI Informant Starting a New National Militia",
-          "url": "https://headlineusa.com/ex-fbi-informant-starting-a-new-national-militia/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Mon, 21 Dec 2026 13:52:59 +0000",
-          "section": "PARA POLITICAL INTRIGUE",
-          "direct": false
-        },
-        {
           "title": "Ansarallah Takes Strategic Mountain, USA To Restart MQ-9, Iran Increases Attacks On Tankers",
           "url": "https://www.dropsitenews.com/p/ansarallah-takes-strategic-mountain",
           "source": "Drop Site News",
@@ -1031,6 +975,22 @@
     {
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
+        {
+          "title": "'Let Me Through, I'm Jewish!' - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTENDOGdRUk1QZF9tb2dNUGl2Y2RqcndVQ0F0aU5XeVR1bXBnY1REOFFwTmhfTkU5TWR3LVJvME5GX3ZoN3BWWTJvQlFHLVRsVkFWVkNlRk1ERWFqd2ZId2JabDB0NXI1UnJ6Ylo5QVhua2x6bWdBSmVYRVphcnY4Ynh5YS1LM3pOakFrenVxNmQ3SUFWOVBiTDNycDhhbHpxYWRRTTVfTzNROGFVRWVoc0FyQjFIX2MzWjIwczFhbFVLM28tejh3TkxKQmZXV2JEUnlnT3RyU1JOVWdjMnB5UDJiSlpqUXJscnd3MzMzNXVvYUYzM21jTnNEYmtRNUFMdGtR?oc=5",
+          "source": "Gideon Levy (Haaretz)",
+          "ts": "Thu, 24 Dec 2026 04:01:00 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "The Anti-War Movement Just Did the “Impossible” - CODEPINK - Women for Peace",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0MDJ6UFl4d05Iem1VeVRvUVF4M3pBN1BNb28yQUF3MHhWZExWc0MxTWJoVEpmdVREck1fOTdQeDNuc0JxcE9yQ0otU2NlQ3pwa1kyT0RhV3lmb3R3eGV1WGpzM3k2RXk0NUlLOVA1bDBXVGFpU0wwcXpR?oc=5",
+          "source": "CODEPINK",
+          "ts": "Wed, 23 Dec 2026 22:33:49 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
         {
           "title": "After Netanyahu’s Defeat, Israeli Protesters Target Palestinians in Attacks",
           "url": "https://truthout.org/articles/after-netanyahus-defeat-israeli-protesters-target-palestinians-in-attacks/",
@@ -1072,6 +1032,14 @@
           "direct": false
         },
         {
+          "title": "UN reports record high Israeli occupier attacks in West Bank in 2026",
+          "url": "https://www.middleeastmonitor.com/20261223-un-reports-record-high-israeli-occupier-attacks-in-west-bank-in-2026/",
+          "source": "Middle East Monitor",
+          "ts": "Wed, 23 Dec 2026 19:59:16 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "Write to your Reps: Call for Dr. Hussam Abu Safiya’s release! - CODEPINK - Women for Peace",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuek1obENWdXg3QlNvTkpSQ1ZPRnh0YW1qMGQtRHkwVE8wbVp2VGo2YzlMUnMwV1Azcy1UVHZCWldrcDU3b3NJcTZoTQ?oc=5",
           "source": "CODEPINK",
@@ -1104,6 +1072,22 @@
           "direct": false
         },
         {
+          "title": "Major victory against Israel lobby attack on California public schools",
+          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/major-victory-against-israel-lobby-attack-california-public-schools",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 23 Dec 2026 16:36:21 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "Envoy named Bigot snuggles up to Israel's bigots",
+          "url": "https://electronicintifada.net/blogs/david-cronin/envoy-named-bigot-snuggles-israels-bigots",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 23 Dec 2026 08:38:58 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "Excavating over a century of anti-Zionist Jewish thought - +972 Magazine",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EWjI2OWZQZGVFQ0pzR0taNFMzNUd5SktJdkpOdTRva0Q0OGFYaF9FSlp4Nnh0Q3RKRHhjWFpJVzZ0ZzNUV3Z4SXpfSzJfWTBhaWdJWElqSHg5NTlkeGlidVhzako4bEJxb3oyQnlXOERoZmc?oc=5",
           "source": "+972 Magazine (via Google News)",
@@ -1128,10 +1112,26 @@
           "direct": false
         },
         {
+          "title": "Collapsing buildings or flooded tents pose impossible choice",
+          "url": "https://electronicintifada.net/content/collapsing-buildings-or-flooded-tents-pose-impossible-choice/51812",
+          "source": "The Electronic Intifada",
+          "ts": "Tue, 22 Dec 2026 11:39:55 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "On the streets of Tel Aviv, a far-right insurrection is brewing - +972 Magazine",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WeFM4bUdjU25MUWpRSHJua0JIcDN1cjk3WGgySnNjZkFMYXlIWHJlUmJrT1VhdkVXY1VDVEx6RDd6bXg3aU80elhSSFd2aWNreEN4QXZLUFZXRHpYcHQ2OGU1X0JyRGw1TnJVMG05ZUpqYjhqc0Z1dDgxQ2ZMdw?oc=5",
           "source": "+972 Magazine (via Google News)",
           "ts": "Tue, 22 Dec 2026 06:10:15 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "Palestinian Christians are not an exception to Palestine’s reality. The media must stop treating us as such.",
+          "url": "https://mondoweiss.net/2026/12/palestinian-christians-are-not-an-exception-to-palestines-reality-the-media-must-stop-treating-us-as-such/",
+          "source": "Mondoweiss",
+          "ts": "Mon, 21 Dec 2026 18:00:00 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1183,6 +1183,14 @@
         {
           "title": "Immigration News Today: ICE Spent Millions on Risky Intelligence-Gathering Tools",
           "url": "https://documentedny.com/2026/12/23/ice-intelligence-data-risk/",
+          "source": "Documented",
+          "ts": "Wed, 23 Dec 2026 11:00:00 +0000",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
+          "direct": false
+        },
+        {
+          "title": "How This Brooklyn Christmas Market Is Keeping Latino Traditions Close to Home",
+          "url": "https://documentedny.com/2026/12/23/cultura-takeover-holiday-market-latina-entrepreneurship/",
           "source": "Documented",
           "ts": "Wed, 23 Dec 2026 11:00:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
