@@ -97,10 +97,10 @@ def cap_per_domain_global(sections, max_per: int):
     return sections
 
 # ---------- Section rules ----------
-# Classification priority = list order (first match wins), which is decoupled
-# from display order (ORDER below): the settler-colonial rule is checked FIRST
-# so its specific keywords beat the generic "israel"/"iran" hits in MILITARY
-# INDUSTRIAL COMPLEX, but it still RENDERS at the bottom of the page.
+# Classification is decoupled from display order (ORDER below). Priority topics
+# run first, followed by specific keywords, generic political keywords, and
+# finally domain fallbacks. Priority topics also override feed section hints;
+# all other intentional feed hints remain pinned by the assignment below.
 RULES = [
     {"title":"EPSTEIN",
      "domains":[],
@@ -178,11 +178,12 @@ RULES = [
             "bomb iran","bombing iran","war on iran","war with iran",
             "israel threatens","israeli threats"]},
     {"title":"CHUDS VS SHITLIBS",
+     "generic":True,
      "domains":["thehill.com","realclearpolitics.com","washingtontimes.com","politico.com","npr.org","nytimes.com","bbc.com","headlineusa.com"],
      "any":["trump","biden","democrat","republican","gop","election","primary","congress","senate","house","white house","campaign"]},
     {"title":"CULTURE WAR",
      "domains":["religionnews.com","pinknews.co.uk","vox.com","nationalreview.com","theatlantic.com","theguardian.com","tabletmag.com","christianitytoday.com"],
-     "any":["lgbt","trans","religion","church","faith","dei","campus","pronoun","abortion","book ban","school board","drag","culture war","race","crt"]},
+     "any":["lgbt","transgender","trans","religion","church","faith","dei","campus","pronoun","abortion","book ban","school board","drag","culture war","race","crt"]},
     {"title":"MILITARY INDUSTRIAL COMPLEX",
      "domains":["defenseone.com","twz.com","warontherocks.com","navalnews.com","armytimes.com","aljazeera.com","reuters.com","dw.com","antiwar.com","quincyinst.org","scheerpost.com","venezuelanalysis.com","mintpressnews.com","rss.dw.com","electronicintifada.net"],
      "any":["israel","gaza","palestin","ukraine","nato","pentagon","defense","weapons","missile","airstrike","drone","war","military","army","navy","marines","iran","yemen","hezbollah","taiwan","venezuela"]},
@@ -191,7 +192,7 @@ RULES = [
      # must route to the ICE section by keyword; other ACLU items still match
      # PARA keywords (foia, surveillance, doj, ...) below.
      "domains":["lawfaremedia.org","eff.org","techdirt.com","justsecurity.org","theintercept.com","scheerpost.com","unlimitedhangout.com","dropsitenews.com"],
-     "any":["cia","fbi","nsa","surveillance","whistleblower","leak","foia","spy","informant","homeland security","doj","dhs","patriot act","9/11","oklahoma city","okc bombing"]}
+     "any":["cia","fbi","nsa","surveillance","whistleblower","leak","foia","espionage","spying","spy agency","informant","homeland security","doj","dhs","patriot act","9/11","oklahoma city","okc bombing"]}
 ]
 ORDER = ["CHUDS VS SHITLIBS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MILITARY INDUSTRIAL COMPLEX",
          "CUBA BLOCKADE - GUSANO NARCO RUBIO","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE FALSE FLAG LIES",
@@ -216,16 +217,26 @@ def classify(title: str, url: str) -> str:
     priority = classify_priority(title)
     if priority:
         return priority
-    for r in RULES:                 # domain next
-        if h in (r.get("domains") or []):
-            return r["title"]
-    for r in RULES:                 # remaining keywords last
-        if r.get("keyword_first"):
+    # Specific topics come before broad outlet defaults: an NPR immigration
+    # story belongs in ICE, and a Guardian Pentagon story belongs in MILITARY.
+    for r in RULES:
+        if r.get("keyword_first") or r.get("generic"):
             continue
         for kw in (r.get("any") or []):
-            # word-boundary match so "adl" doesn't fire inside "headlines"
             if re.search(r"(?<!\w)" + re.escape(kw) + r"(?!\w)", t):
                 return r["title"]
+    # Generic political terms are still more informative than an outlet-wide
+    # default, but must not steal stories from the specific categories above.
+    for r in RULES:
+        if not r.get("generic"):
+            continue
+        for kw in (r.get("any") or []):
+            if re.search(r"(?<!\w)" + re.escape(kw) + r"(?!\w)", t):
+                return r["title"]
+    # Domain mappings are fallbacks for stories with no useful topic keyword.
+    for r in RULES:
+        if h in (r.get("domains") or []):
+            return r["title"]
     return ORDER[0]                 # default to first DISPLAY section (CHUDS)
 
 # ---------- Load items ----------
