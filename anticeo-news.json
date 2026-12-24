@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:47:10.680586Z",
+  "generated_at": "2026-12-24T13:03:54.175757Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -444,6 +444,22 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Advent, explained",
+          "url": "https://www.vox.com/culture/21805198/advent-explained-wreath-calendar-season-nazi-christmas-catholic",
+          "source": "Vox",
+          "ts": "2026-12-24T08:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Literary Fiction’s AI-Slop Problem",
+          "url": "https://www.theatlantic.com/culture/2026/12/literary-fiction-ai-slop/689967/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-24T07:35:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Christmas on the bayou: the book that puts a Cajun twist on a festive classic",
           "url": "https://www.theguardian.com/us-news/2026/dec/24/cajun-night-before-christmas-book",
           "source": "US news | The Guardian",
@@ -478,14 +494,6 @@
         {
           "title": "Trusting God Through the Fire",
           "url": "https://www.theatlantic.com/ideas/2026/12/house-fire-faith-lessons/689888/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-24T07:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The 18 Best Podcasts of 2026",
-          "url": "https://www.theatlantic.com/culture/2026/12/the-best-podcasts-of-2026-onlyfantasy-paper-trail/689461/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-24T07:00:00-05:00",
           "section": "",
@@ -528,14 +536,6 @@
           "url": "https://www.nationalreview.com/article/europe-s-regulators-threaten-american-capital-markets",
           "source": "National Review",
           "ts": "Thu, 24 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "10 things America actually got right this year",
-          "url": "https://www.vox.com/future-perfect/515589/good-news-2026-america-infrastructure-wildlife-crossing-clean-energy",
-          "source": "Vox",
-          "ts": "2026-12-24T06:00:00-05:00",
           "section": "",
           "direct": false
         },
@@ -585,10 +585,26 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Germany: Teenager 'trainsurfs' from Hamburg to Hanover",
-          "url": "https://www.dw.com/en/germany-teenager-trainsurfs-from-hamburg-to-hanover/a-80292050?maca=en-rss-en-all-1573-rdf",
+          "title": "India and Pakistan close 2026 with old rows, new accusations",
+          "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
-          "ts": "2026-12-24T12:29:00Z",
+          "ts": "2026-12-24T12:56:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Why Japan's LGBTQ+ campaigners see resistance as progress",
+          "url": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-24T12:55:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+          "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-24T12:52:00Z",
           "section": "",
           "direct": false
         },
@@ -641,26 +657,10 @@
           "direct": false
         },
         {
-          "title": "Afghanistan claims retaliatory strikes on Pakistan",
-          "url": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-24T10:38:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Aegis Warships",
           "url": "https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships/",
           "source": "Naval News",
           "ts": "Thu, 24 Dec 2026 10:30:01 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Ukraine war: Kyiv and European allies call for extending two-day truce",
-          "url": "https://www.dw.com/en/ukraine-war-kyiv-and-european-allies-call-for-extending-two-day-truce/live-80289926?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-24T09:50:00Z",
           "section": "",
           "direct": false
         },
@@ -1056,18 +1056,18 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
-          "title": "Hezbollah suspends street protests in Lebanon for Christmas holiday",
-          "url": "https://www.middleeastmonitor.com/20261224-hezbollah-suspends-street-protests-in-lebanon-for-christmas-holiday/",
+          "title": "Macron pledges efforts to facilitate Gaza aid, halt Israeli occupiers’ expansion",
+          "url": "https://www.middleeastmonitor.com/20261224-macron-pledges-efforts-to-facilitate-gaza-aid-halt-israeli-occupiers-expansion/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 24 Dec 2026 12:46:24 +0000",
+          "ts": "Thu, 24 Dec 2026 12:53:28 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
         {
-          "title": "1 million people in Yemen’s Taiz trapped by fighting, cut off from supplies: UN",
-          "url": "https://www.middleeastmonitor.com/20261224-1-million-people-in-yemens-taiz-trapped-by-fighting-cut-off-from-supplies-un/",
+          "title": "Hezbollah suspends street protests in Lebanon for Christmas holiday",
+          "url": "https://www.middleeastmonitor.com/20261224-hezbollah-suspends-street-protests-in-lebanon-for-christmas-holiday/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 24 Dec 2026 12:38:15 +0000",
+          "ts": "Thu, 24 Dec 2026 12:46:24 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
