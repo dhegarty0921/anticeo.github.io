@@ -5,7 +5,7 @@
     <link>https://anticeo.com/</link>
     <description>A continuously updated index of accountability journalism, politics, culture, and power, linking directly to original reporting.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:03:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:06:27 GMT</lastBuildDate>
     <generator>ANTICEO</generator>
     <atom:link href="https://anticeo.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -17,10 +17,24 @@
       <description>Via LA Progressive. Read the original story from the publisher.</description>
     </item>
     <item>
+      <title>JMail | Jeffrey Epstein document archive</title>
+      <link>https://jmail.world/</link>
+      <guid isPermaLink="true">https://jmail.world/</guid>
+      <category>EPSTEIN</category>
+      <description>Via JMail. Read the original story from the publisher.</description>
+    </item>
+    <item>
+      <title>JShred | Little St. James documents — panel 323</title>
+      <link>https://jmail.world/jshred#panel-323</link>
+      <guid isPermaLink="true">https://jmail.world/jshred#panel-323</guid>
+      <category>EPSTEIN</category>
+      <description>Via JShred. Read the original story from the publisher.</description>
+    </item>
+    <item>
       <title>JShred | The shredded papers of Little St. James</title>
       <link>https://jmail.world/jshred</link>
       <guid isPermaLink="true">https://jmail.world/jshred</guid>
-      <category>JSHRED</category>
+      <category>EPSTEIN</category>
       <description>Via JShred. Read the original story from the publisher.</description>
     </item>
     <item>
@@ -54,6 +68,14 @@
       <pubDate>Thu, 24 Dec 2026 17:00:00 GMT</pubDate>
       <category>PARA POLITICAL INTRIGUE</category>
       <description>Via Techdirt. Read the original story from the publisher.</description>
+    </item>
+    <item>
+      <title>Christmas storm brings snow and rain and threatens US holiday travelers</title>
+      <link>https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us</link>
+      <guid isPermaLink="true">https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us</guid>
+      <pubDate>Thu, 24 Dec 2026 16:56:34 GMT</pubDate>
+      <category>CULTURE WAR</category>
+      <description>Via US news | The Guardian. Read the original story from the publisher.</description>
     </item>
     <item>
       <title>Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?</title>
@@ -196,14 +218,6 @@
       <link>https://www.theguardian.com/us-news/2026/dec/24/clint-eastwood-carmel-california-mayor</link>
       <guid isPermaLink="true">https://www.theguardian.com/us-news/2026/dec/24/clint-eastwood-carmel-california-mayor</guid>
       <pubDate>Thu, 24 Dec 2026 15:30:27 GMT</pubDate>
-      <category>CULTURE WAR</category>
-      <description>Via US news | The Guardian. Read the original story from the publisher.</description>
-    </item>
-    <item>
-      <title>Judge tosses legal challenge to Trump’s planned Miami presidential library</title>
-      <link>https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami</link>
-      <guid isPermaLink="true">https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami</guid>
-      <pubDate>Thu, 24 Dec 2026 15:06:36 GMT</pubDate>
       <category>CULTURE WAR</category>
       <description>Via US news | The Guardian. Read the original story from the publisher.</description>
     </item>

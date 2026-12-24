@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:03:28.741400Z",
+  "generated_at": "2026-12-24T17:06:27.682537Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -428,6 +428,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 24 Dec 2026 16:56:34 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
           "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
           "source": "US news | The Guardian",
@@ -448,14 +456,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/24/clint-eastwood-carmel-california-mayor",
           "source": "US news | The Guardian",
           "ts": "Thu, 24 Dec 2026 15:30:27 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
-          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 24 Dec 2026 15:06:36 GMT",
           "section": "",
           "direct": false
         },
@@ -1017,14 +1017,6 @@
           "ts": "Mon, 21 Dec 2026 13:52:59 +0000",
           "section": "PARA POLITICAL INTRIGUE",
           "direct": false
-        },
-        {
-          "title": "Ansarallah Takes Strategic Mountain, USA To Restart MQ-9, Iran Increases Attacks On Tankers",
-          "url": "https://www.dropsitenews.com/p/ansarallah-takes-strategic-mountain",
-          "source": "Drop Site News",
-          "ts": "Sun, 20 Dec 2026 17:05:35 GMT",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -1199,14 +1191,30 @@
       ]
     },
     {
-      "title": "JSHRED",
+      "title": "EPSTEIN",
       "items": [
+        {
+          "title": "JMail | Jeffrey Epstein document archive",
+          "url": "https://jmail.world/",
+          "source": "JMail",
+          "ts": "",
+          "section": "EPSTEIN",
+          "direct": true
+        },
+        {
+          "title": "JShred | Little St. James documents — panel 323",
+          "url": "https://jmail.world/jshred#panel-323",
+          "source": "JShred",
+          "ts": "",
+          "section": "EPSTEIN",
+          "direct": true
+        },
         {
           "title": "JShred | The shredded papers of Little St. James",
           "url": "https://jmail.world/jshred",
           "source": "JShred",
           "ts": "",
-          "section": "JSHRED",
+          "section": "EPSTEIN",
           "direct": true
         }
       ]
