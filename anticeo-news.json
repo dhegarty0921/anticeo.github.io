@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:22:02.793890Z",
+  "generated_at": "2026-12-24T12:35:52.333392Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -14,6 +14,22 @@
           "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
           "source": "Human Rights Watch News",
           "ts": "Thu, 24 Dec 2026 12:10:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Ford’s CEO Loved His Chinese EV. You Can’t Have One.",
+          "url": "https://www.motherjones.com/politics/2026/12/fords-ceo-loved-his-chinese-ev-you-cant-have-one/",
+          "source": "Mother Jones",
+          "ts": "Thu, 24 Dec 2026 12:30:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Hero of 2026: Libby the Library App",
+          "url": "https://www.motherjones.com/politics/2026/12/hero-of-2026-libby-the-library-app/",
+          "source": "Mother Jones",
+          "ts": "Thu, 24 Dec 2026 12:30:00 +0000",
           "section": "",
           "direct": false
         },
@@ -186,14 +202,6 @@
           "direct": false
         },
         {
-          "title": "Some New Yorkers Demand More Than Subway Cops After Jacky Liang’s Killing",
-          "url": "https://www.motherjones.com/politics/2026/12/jacky-liang-jie-cai-new-york-subway-killing-police-divestment-neighborhood-vigil/",
-          "source": "Mother Jones",
-          "ts": "Wed, 23 Dec 2026 21:58:53 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Florida “Blacklists” 3 More Countries for Cutting Trade With Israeli Settlements",
           "url": "https://truthout.org/articles/florida-blacklists-3-more-countries-for-cutting-trade-with-israeli-settlements/",
           "source": "Truthout",
@@ -262,14 +270,6 @@
           "url": "https://www.themarshallproject.org/2026/12/23/news-inside-issue-24",
           "source": "The Marshall Project",
           "ts": "Wed, 23 Dec 2026 06:00:00 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Serbia – U.S. ‘Appears To’ Incite Hostility To Russia",
-          "url": "https://www.moonofalabama.org/2026/12/serbia-u-s-appears-to-incite-hostility-to-russia.html",
-          "source": "Moon of Alabama",
-          "ts": "Wed, 23 Dec 2026 09:24:48 +0000",
           "section": "",
           "direct": false
         },
@@ -577,6 +577,22 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Germany: Teenager 'trainsurfs' from Hamburg to Hanover",
+          "url": "https://www.dw.com/en/germany-teenager-trainsurfs-from-hamburg-to-hanover/a-80292050?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-24T12:29:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Iran Open Thread 2026-288",
+          "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-288.html",
+          "source": "Moon of Alabama",
+          "ts": "Thu, 24 Dec 2026 12:22:06 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Ukraine Open Thread 2026-287",
           "url": "https://www.moonofalabama.org/2026/12/ukraine-open-thread-2026-287.html",
           "source": "Moon of Alabama",
@@ -645,14 +661,6 @@
           "url": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
           "source": "War on the Rocks",
           "ts": "Thu, 24 Dec 2026 09:00:45 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "India news: Dense fog descends over New Delhi",
-          "url": "https://www.dw.com/en/india-news-dense-fog-descends-over-new-delhi/live-80290669?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-24T08:36:00Z",
           "section": "",
           "direct": false
         },
@@ -830,19 +838,19 @@
           "direct": false
         },
         {
+          "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmltaURia1YwMGZxZVF3Zy1ITDRwM2FybWRGRk1iNjlZUUwtenZrazVMcllMUHpfZV9NeHR4eFlQMW9NYktqZmk2OTk5UjJ2eklqMTZ1OV9SSE5Dc09QZl9hQlB2dEI3d0JnWnk4TkRib1FEdWxiYjFWVFAyTy1VbHpwZlRfVjRKNElxWjZ4VFJKYlJXQ0JCWlppbGtmZERIUXQyMnl5d0pEYTY0cmhvdE9YeE9nMFdnOXgycndGeHpvZ0ROOEE?oc=5",
+          "source": "Latin America News",
+          "ts": "Thu, 24 Dec 2026 04:29:00 GMT",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
+          "direct": false
+        },
+        {
           "title": "Cuba’s warning to Trump: ‘We will not surrender’ w/ UN Ambassador Ernesto Soberón Guzmán",
           "url": "https://breakthroughnews.org/2026/12/24/cubas-warning-to-trump-we-will-not-surrender-w-un-ambassador-ernesto-soberon-guzman/",
           "source": "BreakThrough News",
           "ts": "Thu, 24 Dec 2026 04:15:06 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "Pentagon deliberates Cuba military options as signs of action multiply - The Hill",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVVhldXpKT0RaVVZSLXhab1dZaFhfaEhwZ0p4UVN4VUpuSWJKakNYZU9hMkxZQ2xCVjVCYzhLbXBKSmVhNGxXdFNzbXRDaVFmbHF4eHQ5Y3RTV21YSU0zQWVFdW4zR3pSRkpMaUw0UVRNdnd0bjNtUjJnbUdINGtPd2JzTHRZeGZSYTFlaVZGNNIBlAFBVV95cUxQLTBObm81Ymk1eWJTQTNKbldqSDBSWHV3cTlNWHhyQmJ3MzBpRW5aQjN1cS1JbUtjRGdnd3VveXpuc2pnd214ZHFCQXZPNVhWc05VME15eFppbVJoVHRSYTRNM3paNjFJenRVaEJza3lPSFhLLVBaQ2VNOC1jemVTdTcyeWd1dnRMeEFnc0x0d1M4RkZv?oc=5",
-          "source": "Latin America News",
-          "ts": "Wed, 23 Dec 2026 23:21:00 GMT",
-          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
         {
@@ -1040,18 +1048,18 @@
       "title": "SETTLER COLONIAL STATE FALSE FLAG LIES",
       "items": [
         {
-          "title": "Syrian court sentences former Assad-era military police chief to death",
-          "url": "https://www.middleeastmonitor.com/20261224-syrian-court-sentences-former-assad-era-military-police-chief-to-death/",
+          "title": "Israeli strike kills Palestinian couple, wounds their 2 children in southern Gaza",
+          "url": "https://www.middleeastmonitor.com/20261224-israeli-strike-kills-palestinian-couple-wounds-their-2-children-in-southern-gaza/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 24 Dec 2026 11:36:40 +0000",
+          "ts": "Thu, 24 Dec 2026 12:31:32 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
         {
-          "title": "Palestinians warn Eisenkot against diverting withheld tax revenues to Gaza Peace Council",
-          "url": "https://www.middleeastmonitor.com/20261224-palestinians-warn-eisenkot-against-diverting-withheld-tax-revenues-to-gaza-peace-council/",
+          "title": "Syrian court sentences former Assad-era military police chief to death",
+          "url": "https://www.middleeastmonitor.com/20261224-syrian-court-sentences-former-assad-era-military-police-chief-to-death/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 24 Dec 2026 11:23:48 +0000",
+          "ts": "Thu, 24 Dec 2026 11:36:40 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1177,14 +1185,6 @@
           "url": "https://lapublicpress.org/2026/12/teen-filmed-lausd-parents-arrest-santee-south-central/",
           "source": "LA Public Press",
           "ts": "Wed, 23 Dec 2026 22:04:05 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Unrelenting Horror of Being Trans In ICE Detention",
-          "url": "https://www.motherjones.com/politics/2026/12/transgender-ice-detention-aurora-dhs-ada-arista-salinas-jail/",
-          "source": "Mother Jones",
-          "ts": "Wed, 23 Dec 2026 21:15:42 +0000",
           "section": "",
           "direct": false
         },
