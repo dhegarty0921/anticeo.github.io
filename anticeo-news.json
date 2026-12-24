@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:04:14.036126Z",
+  "generated_at": "2026-12-24T04:19:35.049801Z",
   "lead_date": "2026-12-23",
   "headline": {
     "title": "‘Where the Lord is, the Nord is’: Keyboard, gadgets set soundtrack for worship",
@@ -14,6 +14,14 @@
           "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
           "source": "Human Rights Watch News",
           "ts": "Thu, 24 Dec 2026 12:10:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Health alert in Santiago: from water privatization to disaster",
+          "url": "https://breakthroughnews.org/2026/12/24/health-alert-in-santiago-from-water-privatization-to-disaster/",
+          "source": "BreakThrough News",
+          "ts": "Thu, 24 Dec 2026 04:13:56 +0000",
           "section": "",
           "direct": false
         },
@@ -126,14 +134,6 @@
           "url": "https://lapublicpress.org/2026/12/flock-license-plate-readers-delete-data-organizers-monterey-park-suing-the-city-to-preserve-records/",
           "source": "LA Public Press",
           "ts": "Wed, 23 Dec 2026 22:50:41 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Why the Democrats won’t save us in 2027 w/ Brian Becker",
-          "url": "https://breakthroughnews.org/2026/12/23/why-the-democrats-wont-save-us-in-2027-w-brian-becker/",
-          "source": "BreakThrough News",
-          "ts": "Wed, 23 Dec 2026 22:22:15 +0000",
           "section": "",
           "direct": false
         },
@@ -254,14 +254,6 @@
           "url": "https://www.moonofalabama.org/2026/12/serbia-u-s-appears-to-incite-hostility-to-russia.html",
           "source": "Moon of Alabama",
           "ts": "Wed, 23 Dec 2026 09:24:48 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "2026: another year of genocide, ethnic cleansing, and deadlock for Palestinians",
-          "url": "https://breakthroughnews.org/2026/12/23/2026-another-year-of-genocide-ethnic-cleansing-and-deadlock-for-palestinians/",
-          "source": "BreakThrough News",
-          "ts": "Wed, 23 Dec 2026 05:13:16 +0000",
           "section": "",
           "direct": false
         },
@@ -797,6 +789,14 @@
     {
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
+        {
+          "title": "Cuba’s warning to Trump: ‘We will not surrender’ w/ UN Ambassador Ernesto Soberón Guzmán",
+          "url": "https://breakthroughnews.org/2026/12/24/cubas-warning-to-trump-we-will-not-surrender-w-un-ambassador-ernesto-soberon-guzman/",
+          "source": "BreakThrough News",
+          "ts": "Thu, 24 Dec 2026 04:15:06 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
