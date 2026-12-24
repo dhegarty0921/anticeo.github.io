@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:32:25.787385Z",
+  "generated_at": "2026-12-24T23:47:05.371260Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -9,6 +9,22 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Wood burning ban extended through Christmas for much of Southern California",
+          "url": "https://www.latimes.com/california/story/2026-12-24/air-officials-have-extend-wood-burning-ban-to-christmas-day",
+          "source": "California",
+          "ts": "Thu, 24 Dec 2026 23:37:14 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
+          "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Thu, 24 Dec 2026 23:34:00 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "LAX's nightmare before Christmas: Gridlock, long walks into the airport",
           "url": "https://www.latimes.com/california/story/2026-12-24/la-me-lax-construction",
@@ -34,14 +50,6 @@
           "direct": false
         },
         {
-          "title": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
-          "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 24 Dec 2026 22:59:38 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Taylor Sheridan told 17-year-old Jennifer Lawrence she’d win an Oscar – then refunded her lesson",
           "url": "https://www.thepinknews.com/2026/12/24/taylor-sheridan-jennifer-lawrence-oscar/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -62,14 +70,6 @@
           "url": "https://www.thepinknews.com/2026/12/24/studio-madonna-biopic-2026/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Thu, 24 Dec 2026 22:55:30 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Southern California coast spared worst of king tide fears",
-          "url": "https://www.latimes.com/california/story/2026-12-24/southern-california-coast-spared-worst-of-king-tide-fears",
-          "source": "California",
-          "ts": "Thu, 24 Dec 2026 22:45:05 GMT",
           "section": "",
           "direct": false
         },
@@ -122,7 +122,7 @@
           "direct": false
         },
         {
-          "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+          "title": "Demand for cash jumps in Canada after cyber-attack warning",
           "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Thu, 24 Dec 2026 19:16:27 GMT",
