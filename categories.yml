@@ -70,7 +70,7 @@ categories:
       - drone
       - troop
       - escalation
-  - key: PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY
+  - key: "PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY"
     max_items: 40
     any:
       - pete hegseth
