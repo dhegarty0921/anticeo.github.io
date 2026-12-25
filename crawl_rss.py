@@ -142,7 +142,9 @@ for url in src.get("feeds", []):
             "title": title.strip(),
             "url": link.strip(),
             "source": source,
-            "ts": ts
+            "ts": ts,
+            # Used only for category routing; removed before news JSON is written.
+            "summary": (e.get("summary") or e.get("description") or "").strip()
         }
         if url in SECTION_HINT:
             rec["section"] = SECTION_HINT[url]

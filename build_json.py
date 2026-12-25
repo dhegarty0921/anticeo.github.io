@@ -188,7 +188,10 @@ RULES = [
      "domains":[],
      "keyword_first":True,
      "any":["ukraine","ukrainian","zelensky","zelenskyy","kyiv","kiev",
-            "azov","bandera","right sector"]},
+            "azov","bandera","right sector","donetsk","luhansk","lugansk",
+            "crimea","crimean","kharkiv","kharkov","odesa","odessa","dnipro",
+            "dnepropetrovsk","zaporizhzhia","zaporozhye","kherson","mariupol",
+            "bakhmut","avdiivka","pokrovsk"]},
     {"title":"MILITARY INDUSTRIAL COMPLEX",
      "domains":["defenseone.com","twz.com","warontherocks.com","navalnews.com","armytimes.com","aljazeera.com","reuters.com","dw.com","antiwar.com","quincyinst.org","scheerpost.com","venezuelanalysis.com","mintpressnews.com","rss.dw.com","electronicintifada.net"],
      "any":["israel","gaza","palestin","ukraine","nato","pentagon","defense","weapons","missile","airstrike","drone","war","military","army","navy","marines","iran","yemen","hezbollah","taiwan","venezuela"]},
@@ -203,23 +206,28 @@ ORDER = ["CHUDS VS SHITLIBS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MIL
          "URKANAZI NIGHTMARES","CUBA BLOCKADE - GUSANO NARCO RUBIO","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE GENOCIDE",
          "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION","EPSTEIN"]
 
-def classify_priority(title: str):
+def classify_priority(title: str, summary: str = "", url: str = ""):
     t = (title or "").lower()
     # Highly specific topic rules beat broad domain defaults and feed-level
     # section hints, keeping Epstein, regional, and settler-colonial stories correctly routed.
     for r in RULES:
         if not r.get("keyword_first"):
             continue
+        # Ukraine coverage is often identifiable only from the feed description
+        # or article slug when the headline names a city, strike, or negotiation.
+        # Other priority topics remain title-only to avoid unrelated rerouting.
+        text = " ".join((t, (summary or "").lower(), (url or "").lower())) \
+            if r["title"] == "URKANAZI NIGHTMARES" else t
         for kw in (r.get("any") or []):
-            if re.search(r"(?<!\w)" + re.escape(kw) + r"(?!\w)", t):
+            if re.search(r"(?<!\w)" + re.escape(kw) + r"(?!\w)", text):
                 return r["title"]
     return None
 
 
-def classify(title: str, url: str) -> str:
+def classify(title: str, url: str, summary: str = "") -> str:
     t = (title or "").lower()
     h = _host(url or "")
-    priority = classify_priority(title)
+    priority = classify_priority(title, summary, url)
     if priority:
         return priority
     # Specific topics come before broad outlet defaults: an NPR immigration
@@ -264,6 +272,7 @@ if NDJSON.exists():
             "source": rec.get("source") or h or "",
             "ts": (rec.get("ts") or "") if rec.get("direct") else (rec.get("ts") or _nowz()),
             "section": rec.get("section") or "",
+            "summary": rec.get("summary") or "",
             "direct": bool(rec.get("direct")),
         })
 
@@ -285,7 +294,10 @@ def _ts_key(it):
 
 sections_map = {t: [] for t in ORDER}
 for it in items:
-    bucket = classify_priority(it.get("title","")) or it.get("section") or classify(it.get("title",""), it.get("url",""))
+    bucket = (classify_priority(it.get("title",""), it.get("summary",""), it.get("url",""))
+              or it.get("section")
+              or classify(it.get("title",""), it.get("url",""), it.get("summary","")))
+    it.pop("summary", None)  # routing metadata is not needed by the public site
     sections_map.setdefault(bucket, []).append(it)
 
 sections = []

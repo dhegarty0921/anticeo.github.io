@@ -82,6 +82,24 @@ categories:
       - azov
       - bandera
       - right sector
+      - donetsk
+      - luhansk
+      - lugansk
+      - crimea
+      - crimean
+      - kharkiv
+      - kharkov
+      - odesa
+      - odessa
+      - dnipro
+      - dnepropetrovsk
+      - zaporizhzhia
+      - zaporozhye
+      - kherson
+      - mariupol
+      - bakhmut
+      - avdiivka
+      - pokrovsk
   - key: CUBA BLOCKADE - GUSANO NARCO RUBIO
     max_items: 40
     any:
