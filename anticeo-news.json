@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:17:26.292270Z",
+  "generated_at": "2026-12-25T20:33:50.360925Z",
   "lead_date": "2026-12-25",
   "headline": {
     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
@@ -388,6 +388,22 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+          "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Fri, 25 Dec 2026 20:18:49 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "New York governor extends moratorium on datacenters until end of 2027",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+          "source": "US news | The Guardian",
+          "ts": "Fri, 25 Dec 2026 20:12:36 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
           "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
           "source": "US news | The Guardian",
@@ -416,22 +432,6 @@
           "url": "https://www.theatlantic.com/photography/2026/12/day-25-2026-space-telescope-advent-calendar-starburst-galaxy/689748/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-25T11:07:35-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
-          "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Fri, 25 Dec 2026 15:49:03 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Potent US Christmas storm knocks out power and disrupts travel",
-          "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 25 Dec 2026 15:00:48 GMT",
           "section": "",
           "direct": false
         },
@@ -553,18 +553,18 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 19:45:43 +0000",
+          "title": "NASA Administrator Quotes Emperor Palpatine In Response To SR-71 Parts Hunt Report",
+          "url": "https://www.twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report",
+          "source": "TWZ",
+          "ts": "Fri, 25 Dec 2026 15:19:31 -0500",
           "section": "",
           "direct": false
         },
         {
-          "title": "Israeli strikes leave widespread destruction across Gaza",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+          "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 19:15:44 +0000",
+          "ts": "Fri, 25 Dec 2026 19:45:43 +0000",
           "section": "",
           "direct": false
         },
@@ -689,14 +689,6 @@
           "direct": false
         },
         {
-          "title": "NASA Goes Picking For SR-71 Parts At Museums As Signs Of Blackbird Revival Grow",
-          "url": "https://www.twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request",
-          "source": "TWZ",
-          "ts": "Wed, 23 Dec 2026 16:30:47 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "What the “USAID Files” Say About Imran Khan and Pakistan’s Military",
           "url": "https://www.dropsitenews.com/p/usaid-pakistan-democracy-biden-trump-imran-khan",
           "source": "Drop Site News",
@@ -757,6 +749,14 @@
     {
       "title": "URKANAZI NIGHTMARES",
       "items": [
+        {
+          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 25 Dec 2026 20:18:38 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
           "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
@@ -965,6 +965,14 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
+          "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 25 Dec 2026 20:12:52 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Israeli PM warns against violence, racism ahead of Netanyahu-backed protests",
           "url": "https://www.middleeastmonitor.com/20261225-israeli-pm-warns-against-violence-racism-ahead-of-netanyahu-backed-protests/",
           "source": "Middle East Monitor",
@@ -1073,14 +1081,6 @@
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
-        {
-          "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
-          "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 19:12:43 +0000",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "Immigrants at Georgia ICE Jail Staged Month-Long Hunger Strike",
           "url": "https://truthout.org/articles/immigrants-at-georgia-ice-jail-staged-month-long-hunger-strike/",
