@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:33:09.239243Z",
+  "generated_at": "2026-12-25T13:48:15.918380Z",
   "lead_date": "2026-12-25",
   "headline": {
     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Fri, 25 Dec 2026 13:26:26 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Camilla misses traditional service at Sandringham due to flu",
           "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
@@ -66,14 +74,6 @@
           "direct": false
         },
         {
-          "title": "Biden in Winter",
-          "url": "https://www.theatlantic.com/politics/2026/12/joe-biden-legacy/689944/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-25T07:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Hollywood, labor unions and trade groups helped bankroll Raman's inauguration events",
           "url": "https://www.latimes.com/california/story/2026-12-25/hollywood-unions-trade-groups-helped-bankroll-ramans-inauguration",
           "source": "California",
@@ -94,14 +94,6 @@
           "url": "https://www.unz.com/kbarrett/merry-christmas-to-our-christian-friends-and-neighbors/",
           "source": "The Unz Review:",
           "ts": "Fri, 25 Dec 2026 05:00:08 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Fri, 25 Dec 2026 01:21:15 GMT",
           "section": "",
           "direct": false
         },
@@ -420,6 +412,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "The Most Memorable Advice of 2026",
+          "url": "https://www.theatlantic.com/newsletters/2026/12/most-memorable-advice-2026/689963/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-25T08:30:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The case against Love Actually",
           "url": "https://www.vox.com/culture/22189822/love-actually-review-overrated-hugh-grant-liam-neeson-keira-knightley-christmas-holiday-movie",
           "source": "Vox",
@@ -553,6 +553,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+          "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-25T13:34:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Iran: Victims without justice one year after protests",
           "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -581,14 +589,6 @@
           "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Fri, 25 Dec 2026 12:05:58 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Sydney records coldest Christmas in 14 years",
-          "url": "https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-25T11:05:00Z",
           "section": "",
           "direct": false
         },
@@ -827,10 +827,10 @@
           "direct": false
         },
         {
-          "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’ - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3hNUlVDYUVJNUFtZS13Qk4xTl9fS2ZlWFRueTdpajVramRKZEg2dGp6LWx2YUM2NEVqaHd1U1ZZLTBWWVZTc1Z1OV9VTGlvaXNkYVRqRHBqbGFtZWhOQWI5VEZWTmkteV9BU3VKTnAwQ19mVlJwTC1aWG9iR2hxa3lkOVJBcm02eHhHWEdSMlRmNVlzcTZ5YWdMbzFxUmMyT0xQMlRaY1ZvRDjSAbABQVVfeXFMTmZLYng5YURmb2hMMGw4b3UtZlppZmRTQThMQUtwQmtCZ3ptaWdiZ1hCZDhoOVVQRVBoSzcxNng4RU1qWDFQRDd3ZGVWd3p1TWxCbTJmeURjRFVXMXN5REtidDlTQ2Q3d0h6N0FkYkNTd2hCZDV4RnV5NF9PejZXX2tGUmN0cEo3OS1UbVUxcXowTWc2MjNjWFRHRjRFeTNhbV8wUk5lR0ZsZ0RtdDY0M1Q?oc=5",
+          "title": "Trump refuses to rule out US military action against Cuba amid escalating tensions - DW.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV3kyNEp4SlJ1RHVaaVJEM0JaeWxsMU80VGp1TTBSejhnWm93cEtmakVmTWFBVEV3LTlHbElTNmF1VmNqakp3SWFGRGctOE1senZsOWU5ZnMzTlc1TGZCQ0pVR0QzVWJHSWM0QnVna0VZSjNPdDl0eVB0S1JOUGVDejd1N1NWejQ4QWsxc1lIQdIBjwFBVV95cUxOSkozQ3gteV81eVlYVy1WampMLTNKVS10aWdXQTVJVjdYMS1iM0pDbU5WaFhoZzRwQ0tqczlINHJOM1BZQ19NRlVlbTZ4YjVaT0ZfR291My1zU3hJbTFWLUhkdE9fSHJKalpCY0wxNmNOSlZ5LTY2cloyT2JlTzBKTlZVUjFnSDhCbjFwM3FIZw?oc=5",
           "source": "Latin America News",
-          "ts": "Fri, 25 Dec 2026 01:10:06 GMT",
+          "ts": "Fri, 25 Dec 2026 04:32:39 GMT",
           "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
