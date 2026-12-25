@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:47:59.511450Z",
+  "generated_at": "2026-12-25T21:03:42.668387Z",
   "lead_date": "2026-12-25",
   "headline": {
     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
@@ -412,14 +412,6 @@
           "direct": false
         },
         {
-          "title": "Falling birth rates: Russia's controversial anti-abortion drive",
-          "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-25T18:28:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
           "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
           "source": "US news | The Guardian",
@@ -552,6 +544,14 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+          "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-25T20:54:00Z",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "NASA Administrator Quotes Emperor Palpatine In Response To SR-71 Parts Hunt Report",
           "url": "https://www.twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report",
@@ -1143,14 +1143,6 @@
           "source": "The Marshall Project",
           "ts": "Wed, 23 Dec 2026 06:00:02 -0500",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "Practice Advisory Matter of Mendez Maldonado - National Immigration Project",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHNMSkJIcHJBX2E1T2FTaEVTWEpicHd0Y0Fkb3I2UTlTazVLSEEzeW11cXg1cXIwZ2hQN0VJbU5JcGxiLUpjZDh4UThIc1o2SVRHZk5DM0loS0cyRHJQLUw4NU5kRk5nV240ei1ST0xwOHpFSkcyME5mTVVVMDJEMA?oc=5",
-          "source": "National Immigration Project",
-          "ts": "Mon, 21 Dec 2026 20:57:54 GMT",
-          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
           "direct": false
         }
       ]
