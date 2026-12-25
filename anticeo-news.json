@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:32:53.397351Z",
+  "generated_at": "2026-12-25T19:48:12.609251Z",
   "lead_date": "2026-12-25",
   "headline": {
     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
@@ -388,6 +388,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+          "source": "US news | The Guardian",
+          "ts": "Fri, 25 Dec 2026 19:15:56 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Falling birth rates: Russia's controversial anti-abortion drive",
           "url": "https://www.dw.com/en/falling-birth-rates-russia-s-controversial-anti-abortion-drive/a-80111404?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -545,6 +553,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Israeli strikes leave widespread destruction across Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 25 Dec 2026 19:15:44 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Before Santa Claus came to town, he went to war",
           "url": "https://www.armytimes.com/veterans/military-history/2026/12/25/before-santa-claus-came-to-town-he-went-to-war/",
           "source": "News - Army Times",
@@ -573,14 +589,6 @@
           "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-25T18:30:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-          "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 18:23:08 +0000",
           "section": "",
           "direct": false
         },
@@ -1150,14 +1158,6 @@
     {
       "title": "EPSTEIN",
       "items": [
-        {
-          "title": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
-          "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 25 Dec 2026 12:00:54 GMT",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "JMail | Jeffrey Epstein document archive",
           "url": "https://jmail.world/",
