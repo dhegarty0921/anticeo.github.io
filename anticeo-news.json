@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:48:12.609251Z",
+  "generated_at": "2026-12-25T20:03:47.028272Z",
   "lead_date": "2026-12-25",
   "headline": {
     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
@@ -553,6 +553,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 25 Dec 2026 19:45:43 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Israeli strikes leave widespread destruction across Gaza",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -573,14 +581,6 @@
           "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-25T18:50:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 18:45:31 +0000",
           "section": "",
           "direct": false
         },
@@ -819,6 +819,14 @@
           "direct": false
         },
         {
+          "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action - France 24",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSE5ZczV1OEhyeVB1OFFhbExTZFU3S1p2N1NIZkNVX3pTYmJUZzNYNXZLZFJxR21pNTJaUXVHblpHdEVTcl9nbGtHZGdpVFBzZi1ORkhpU1EzelRuZGpicXpFb3EyZGc4SHRTejQ4WERFVHZvbnBrbWlWelhZLU9QWlR0TWNQV0lTMTdtTWs4T0hJc1I0NVNDRXFKQTJwX0gxaUZEREZMczBTQW5hYzFhbk9LSk5TWFlqWnlCcThWVWhKLUJuVElGc3VKdw?oc=5",
+          "source": "Latin America News",
+          "ts": "Fri, 25 Dec 2026 08:22:34 GMT",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
+          "direct": false
+        },
+        {
           "title": "Cuba’s warning to Trump: ‘We will not surrender’ w/ UN Ambassador Ernesto Soberón Guzmán",
           "url": "https://breakthroughnews.org/2026/12/24/cubas-warning-to-trump-we-will-not-surrender-w-un-ambassador-ernesto-soberon-guzman/",
           "source": "BreakThrough News",
@@ -840,14 +848,6 @@
           "source": "News From Antiwar.com",
           "ts": "Tue, 22 Dec 2026 19:56:04 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXVJazVuTGx1SFhuVGdOVUt2Q0V4cEs5b1J5V0JXSFRWc1dpTWhmQVNSeU5odS1LRjRUNUZtUnJUVHVBd05jeDZxOFBDMWVWblhzdk5LUDRQMks2cDlRSjcxV2kyc0xId0dOaDZsNUl4dDRESWdmSDNXTTQtcmd0TQ?oc=5",
-          "source": "Latin America News",
-          "ts": "Tue, 22 Dec 2026 17:45:24 GMT",
-          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
         {
