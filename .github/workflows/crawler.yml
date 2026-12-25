@@ -82,6 +82,7 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: .
+          include-hidden-files: true
 
       # deploy-pages reads artifacts via the REST API, which can lag a few
       # seconds behind a successful upload — runs 44905587442 and 44909308481
@@ -123,6 +124,7 @@ jobs:
         with:
           name: github-pages-retry
           path: .
+          include-hidden-files: true
 
       - name: Wait for retry artifact visibility
         if: steps.deployment.outcome == 'failure'
