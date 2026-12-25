@@ -5,7 +5,7 @@
     <link>https://anticeo.com/</link>
     <description>A continuously updated index of accountability journalism, politics, culture, and power, linking directly to original reporting.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:20:49 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:32:51 GMT</lastBuildDate>
     <generator>ANTICEO</generator>
     <atom:link href="https://anticeo.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -52,6 +52,14 @@
       <guid isPermaLink="true">https://jmail.world/jshred</guid>
       <category>EPSTEIN</category>
       <description>Via JShred. Read the original story from the publisher.</description>
+    </item>
+    <item>
+      <title>The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms</title>
+      <link>https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/</link>
+      <guid isPermaLink="true">https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:30:44 GMT</pubDate>
+      <category>MILITARY INDUSTRIAL COMPLEX</category>
+      <description>Via War on the Rocks. Read the original story from the publisher.</description>
     </item>
     <item>
       <title>22 Celebrities Who Were Born On Christmas Day</title>
@@ -444,14 +452,6 @@
       <pubDate>Thu, 24 Dec 2026 16:29:32 GMT</pubDate>
       <category>CULTURE WAR</category>
       <description>Via The Atlantic. Read the original story from the publisher.</description>
-    </item>
-    <item>
-      <title>Wishing You a Brighter 2027!</title>
-      <link>https://www.truthdig.com/articles/wishing-you-a-brighter-2027/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=wishing-you-a-brighter-2027</link>
-      <guid isPermaLink="true">https://www.truthdig.com/articles/wishing-you-a-brighter-2027/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=wishing-you-a-brighter-2027</guid>
-      <pubDate>Thu, 24 Dec 2026 16:12:04 GMT</pubDate>
-      <category>CHUDS VS SHITLIBS</category>
-      <description>Via Truthdig. Read the original story from the publisher.</description>
     </item>
   </channel>
 </rss>
