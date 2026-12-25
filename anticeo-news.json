@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:04:20.151027Z",
+  "generated_at": "2026-12-25T22:17:40.303346Z",
   "lead_date": "2026-12-25",
   "headline": {
     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
@@ -388,6 +388,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Israel Bombs Homes Near Gaza’s Holy Family Church on Christmas Eve",
+          "url": "https://www.dropsitenews.com/p/gaza-christmas-church-israel-strikes-displacement",
+          "source": "Drop Site News",
+          "ts": "Fri, 25 Dec 2026 22:12:39 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
           "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
           "source": "NYT > U.S. > Politics",
@@ -520,14 +528,6 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
-        {
-          "title": "Analyst criticises closure of Al Jazeera in Pakistan",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 21:58:09 +0000",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
           "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
@@ -794,6 +794,14 @@
     {
       "title": "URKANAZI NIGHTMARES",
       "items": [
+        {
+          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 25 Dec 2026 20:18:38 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
           "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
