@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:47:58.754291Z",
+  "generated_at": "2026-12-25T19:03:28.805717Z",
   "lead_date": "2026-12-25",
   "headline": {
     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+          "source": "NPR Topics: News",
+          "ts": "Fri, 25 Dec 2026 13:50:32 -0500",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
           "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
@@ -66,14 +74,6 @@
           "direct": false
         },
         {
-          "title": "GOP's new Senate campaign chief to put vulnerable incumbents on 'performance improvement plans'",
-          "url": "https://www.washingtontimes.com/news/2026/dec/25/gops-new-senate-campaign-chief-put-vulnerable-incumbents-performance/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 25 Dec 2026 12:11:16 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
           "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -94,14 +94,6 @@
           "url": "https://truthout.org/articles/doctors-are-fighting-to-save-babies-lives-after-parents-refuse-vitamin-k-shots/",
           "source": "Truthout",
           "ts": "Fri, 25 Dec 2026 15:09:09 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump praises 'one nation under God' in Christmas message",
-          "url": "https://www.washingtontimes.com/news/2026/dec/25/donald-trump-praises-one-nation-god-christmas-message/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 25 Dec 2026 09:54:54 -0500",
           "section": "",
           "direct": false
         },
@@ -142,6 +134,14 @@
           "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
           "source": "NPR Topics: Politics",
           "ts": "Fri, 25 Dec 2026 05:56:42 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Merry Christmas to Our Christian Friends and Neighbors, by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/merry-christmas-to-our-christian-friends-and-neighbors/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 25 Dec 2026 05:00:08 +0000",
           "section": "",
           "direct": false
         },
@@ -242,10 +242,10 @@
           "direct": false
         },
         {
-          "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028",
-          "source": "NPR Topics: Politics",
-          "ts": "Thu, 24 Dec 2026 04:48:04 -0500",
+          "title": "Warren Buffett and the Rape of Buffalo, by Steve Penfield",
+          "url": "https://www.unz.com/article/warren-buffett-and-the-rape-of-buffalo/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 24 Dec 2026 05:05:40 +0000",
           "section": "",
           "direct": false
         },
@@ -545,6 +545,30 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Before Santa Claus came to town, he went to war",
+          "url": "https://www.armytimes.com/veterans/military-history/2026/12/25/before-santa-claus-came-to-town-he-went-to-war/",
+          "source": "News - Army Times",
+          "ts": "Fri, 25 Dec 2026 19:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Nigeria: Christmas Day stampede leaves many dead",
+          "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-25T18:50:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 25 Dec 2026 18:45:31 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Saudi pop music is thriving — but for the right reasons?",
           "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -565,22 +589,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Fri, 25 Dec 2026 18:18:20 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Stampede at Nigeria Christmas charity event kills 19",
-          "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 17:57:12 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Sudan army says it repelled alleged RSF attacks from Ethiopia",
-          "url": "https://www.dw.com/en/sudan-army-says-it-repelled-alleged-rsf-attacks-from-ethiopia/a-80296295?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-25T17:49:00Z",
           "section": "",
           "direct": false
         },
@@ -621,14 +629,6 @@
           "url": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system",
           "source": "TWZ",
           "ts": "Thu, 24 Dec 2026 12:10:56 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "A Christmas mission: Military spouse puts a bow on White House tradition",
-          "url": "https://www.armytimes.com/news/your-army/2026/12/24/a-christmas-mission-military-spouse-puts-a-bow-on-white-house-tradition/",
-          "source": "News - Army Times",
-          "ts": "Thu, 24 Dec 2026 17:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -678,6 +678,14 @@
           "source": "Global Research",
           "ts": "Thu, 24 Dec 2026 07:17:46 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
+          "title": "The World’s Mightiest Military Is Waiting on a Grocery Boat, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/the-worlds-mightiest-military-is-waiting-on-a-grocery-boat/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 24 Dec 2026 05:10:12 +0000",
+          "section": "",
           "direct": false
         },
         {
@@ -888,6 +896,22 @@
           "direct": false
         },
         {
+          "title": "Support Techdirt: We Don’t Make You Fight The Site To Read It",
+          "url": "https://www.techdirt.com/2026/12/24/support-techdirt-we-dont-make-you-fight-the-site-to-read-it/",
+          "source": "Techdirt",
+          "ts": "Thu, 24 Dec 2026 17:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Flock’s Going To Fix Its ‘Stalker Cop’ Problem By Deleting Cop Shop Search Logs Faster",
+          "url": "https://www.techdirt.com/2026/12/23/flocks-going-to-fix-its-stalker-cop-problem-by-deleting-cop-shop-search-logs-faster/",
+          "source": "Techdirt",
+          "ts": "Wed, 23 Dec 2026 23:19:54 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "DOJ Must Produce Info about FBI Informants Who Also Worked for SPLC, Judge Rules",
           "url": "https://headlineusa.com/doj-must-produce-info-about-fbi-informants-who-also-worked-for-splc-judge-rules/",
           "source": "Ken Silva, Author at Headline USA",
@@ -957,10 +981,10 @@
           "direct": false
         },
         {
-          "title": "Opinion | From Ben-Gurion to Gaza: How Israel wore out the Nazi comparison - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQnV5ZmdKb2JBT3FqQzIwcnNuZzZLZkZwWWJYa1RLeGZtcmZtU0ZlV1Z0SGt1S0RNM1kwQWd3TFY1VXRiTjBXOWlQZlRPQjRUVkFjWUh1alJ6YTI2endMV3FseElaS1FTWUFwRGRRTlRUamtwS0tEdkU1Z1ZHRm9acVNnSmdoQkE3LTV6OGVFZDdoSml0WkVNQzNVVXlLd01vWXpReExvOHp4b3VmYVZjT0p6QmpESDNLd2M2VXJNSGxWMVZxcGlHTjVPQ2F1VFEyY0s2R2NWSjRmT1BfMmFZVy1pZzVwQ2JNbFBzWWJuQnpLTjYtMzVPaDh2a2hhNlBQ?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Thu, 24 Dec 2026 22:43:00 GMT",
+          "title": "For Gaza’s tiny Christian community, Christmas is little more than a memory",
+          "url": "https://mondoweiss.net/2026/12/for-gazas-tiny-christian-community-christmas-is-little-more-than-a-memory/",
+          "source": "Mondoweiss",
+          "ts": "Fri, 25 Dec 2026 17:11:48 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -1029,34 +1053,10 @@
           "direct": false
         },
         {
-          "title": "Why does Israel fear the bells of Bethlehem?",
-          "url": "https://mondoweiss.net/2026/12/why-does-israel-fear-the-bells-of-bethlehem/",
-          "source": "Mondoweiss",
-          "ts": "Wed, 23 Dec 2026 18:54:19 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
           "title": "Ben Gvir is gone, but scabies still plagues Palestinian prisoners - +972 Magazine",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qOV8tVXVDVm9mdlhmRk1tREdENVpCdWRxLV9OVmI2dmswX1hlc19HQ1Q4VDRCT19JQVZLZGNiU3paclBiODN0aXNldTRHNTFZaDZUMk5TQktadk5NclA3SFNTZ2VkTFU3azdIMFJ4aVY?oc=5",
           "source": "+972 Magazine (via Google News)",
           "ts": "Wed, 23 Dec 2026 17:27:14 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "Major victory against Israel lobby attack on California public schools",
-          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/major-victory-against-israel-lobby-attack-california-public-schools",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 23 Dec 2026 16:36:21 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "Envoy named Bigot snuggles up to Israel's bigots",
-          "url": "https://electronicintifada.net/blogs/david-cronin/envoy-named-bigot-snuggles-israels-bigots",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 23 Dec 2026 08:38:58 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -1067,28 +1067,12 @@
           "ts": "Wed, 23 Dec 2026 01:30:46 +0000",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "Collapsing buildings or flooded tents pose impossible choice",
-          "url": "https://electronicintifada.net/content/collapsing-buildings-or-flooded-tents-pose-impossible-choice/51812",
-          "source": "The Electronic Intifada",
-          "ts": "Tue, 22 Dec 2026 11:39:55 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
         }
       ]
     },
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
-        {
-          "title": "Sen.-elect Peggy Flanagan shares Christmas Eve painting of Holy Family as migrants",
-          "url": "https://www.washingtontimes.com/news/2026/dec/25/sen-elect-peggy-flanagan-shares-christmas-eve-painting-holy-family/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 25 Dec 2026 11:43:05 -0500",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "Immigrants at Georgia ICE Jail Staged Month-Long Hunger Strike",
           "url": "https://truthout.org/articles/immigrants-at-georgia-ice-jail-staged-month-long-hunger-strike/",
@@ -1127,6 +1111,14 @@
           "source": "Documented",
           "ts": "Thu, 24 Dec 2026 11:55:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
+          "direct": false
+        },
+        {
+          "title": "Noncitizen Mayor That Voted Illegally Pardoned By Kansas Gov.; Immigration Case Still Pending",
+          "url": "https://www.techdirt.com/2026/12/23/noncitizen-mayor-that-voted-illegally-pardoned-by-kansas-gov-immigration-case-still-pending/",
+          "source": "Techdirt",
+          "ts": "Thu, 24 Dec 2026 03:39:00 +0000",
+          "section": "",
           "direct": false
         },
         {
