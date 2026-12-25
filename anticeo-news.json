@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:47:37.109014Z",
+  "generated_at": "2026-12-25T09:03:53.740547Z",
   "lead_date": "2026-12-25",
   "headline": {
     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Is there a Doctor Who Christmas special 2026? No – but Christopher Eccleston’s free audio is out",
+          "url": "https://www.thepinknews.com/2026/12/25/is-there-a-doctor-who-christmas-special-2026-no-but-christopher-ecclestons-free-audio-is-out/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Fri, 25 Dec 2026 09:00:05 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "9 Christmas Day Twists That Changed British Soaps",
           "url": "https://www.thepinknews.com/2026/12/25/british-soap-christmas-episodes/",
@@ -22,14 +30,6 @@
           "url": "https://www.thepinknews.com/2026/12/25/channel-4-alternative-christmas-messages/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Fri, 25 Dec 2026 08:35:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Is Christmas Day 2026 the warmest on record? Met Office forecast vs the 15.6C record",
-          "url": "https://www.thepinknews.com/2026/12/25/is-christmas-day-2026-the-warmest-on-record-met-office-forecast-vs-the-15-6c-record/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Fri, 25 Dec 2026 08:30:37 +0000",
           "section": "",
           "direct": false
         },
@@ -577,14 +577,6 @@
           "direct": false
         },
         {
-          "title": "Japan boosts five-year spending on US troops to record $10.25bn",
-          "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 07:47:58 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
           "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -811,6 +803,14 @@
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
         {
+          "title": "A Christmas of grief for Venezuela families six months after earthquake",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 25 Dec 2026 08:46:24 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
           "url": "https://www.aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -827,18 +827,18 @@
           "direct": false
         },
         {
-          "title": "Trump on Cuba’s leadership: ‘If they don’t behave, they’re not going to be around too long’ - The Hill",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONzVXUHVjdlJSWHV2TlpXQ0FkQU84bGV4ZFJhc2x2SzNjLWNGUzJ2V2ROc3YxdGlVYVNnVDE4SHl6Tld2V0tOd25mLUZwT1B6Z1A4XzZKYVRBbURsb25XSEI3SXVxYWVhNEVBR0pxbnJtY19pQnQxTS03bzQzMlExUE9Na3RkX2JjR051WmJR0gGTAUFVX3lxTFA2RkhnbEEwdFc2bmk2czNweTdqS1RZTmlrTmRYVFhuMm1sQjdKUFlrS0VEZVBzQjA3aDNBWVR0U3lDNmZMZXNFTWFaZ3B4R2Q1QXF4MFlhN2owUjJuZms2V2xoUDNjWWlFVlhEMWttM2Rtd2k4NElSWjNKY1lld2tGei1DMUdlUXRUVDFzaHdBcjBuQQ?oc=5",
-          "source": "Latin America News",
-          "ts": "Fri, 25 Dec 2026 02:05:00 GMT",
-          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
-          "direct": false
-        },
-        {
           "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’ - Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3hNUlVDYUVJNUFtZS13Qk4xTl9fS2ZlWFRueTdpajVramRKZEg2dGp6LWx2YUM2NEVqaHd1U1ZZLTBWWVZTc1Z1OV9VTGlvaXNkYVRqRHBqbGFtZWhOQWI5VEZWTmkteV9BU3VKTnAwQ19mVlJwTC1aWG9iR2hxa3lkOVJBcm02eHhHWEdSMlRmNVlzcTZ5YWdMbzFxUmMyT0xQMlRaY1ZvRDjSAbABQVVfeXFMTmZLYng5YURmb2hMMGw4b3UtZlppZmRTQThMQUtwQmtCZ3ptaWdiZ1hCZDhoOVVQRVBoSzcxNng4RU1qWDFQRDd3ZGVWd3p1TWxCbTJmeURjRFVXMXN5REtidDlTQ2Q3d0h6N0FkYkNTd2hCZDV4RnV5NF9PejZXX2tGUmN0cEo3OS1UbVUxcXowTWc2MjNjWFRHRjRFeTNhbV8wUk5lR0ZsZ0RtdDY0M1Q?oc=5",
           "source": "Latin America News",
           "ts": "Fri, 25 Dec 2026 01:10:06 GMT",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
+          "direct": false
+        },
+        {
+          "title": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOUw3MHlqdV9EUmZUS1VHWk9NX3VnZ2kyeWR1aTJtSTBoZW1aLTJQVWZVdHpWZ1ZBZnY4SUhNak1qRXB6dGpXZWdLRF9jbUgtMXBmYW9HVE90TUx6S3JzZGxQMFcyeTlQS1B4bnMxT0hFZC1ET0tvV0F1Tkc0YXdMWHFwYkJCLXlSRm01NGFpeWNhY1IyQ0FhaDR3OWJtaGxFWEx2TDgtRnowbVFMdHdSdlNSSEhSbXdoQUZqRk5MRQ?oc=5",
+          "source": "Latin America News",
+          "ts": "Fri, 25 Dec 2026 01:00:00 GMT",
           "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
