@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:47:05.371260Z",
+  "generated_at": "2026-12-25T00:08:04.796509Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -30,14 +30,6 @@
           "url": "https://www.latimes.com/california/story/2026-12-24/la-me-lax-construction",
           "source": "California",
           "ts": "Thu, 24 Dec 2026 23:15:29 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Incoming Texas attorney general replaces decades of GOP control",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6071975/incoming-texas-attorney-general-replaces-decades-of-gop-control",
-          "source": "NPR Topics: Politics",
-          "ts": "Thu, 24 Dec 2026 18:15:20 -0500",
           "section": "",
           "direct": false
         },
@@ -246,6 +238,14 @@
           "url": "https://www.propublica.org/article/propublica-most-read-stories-2026",
           "source": "ProPublica",
           "ts": "Thu, 24 Dec 2026 10:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028",
+          "source": "NPR Topics: Politics",
+          "ts": "Thu, 24 Dec 2026 04:48:04 -0500",
           "section": "",
           "direct": false
         },
@@ -561,10 +561,26 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "What’s behind the $1 trillion US holiday shopping spree?",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+          "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 24 Dec 2026 22:08:21 +0000",
+          "ts": "Fri, 25 Dec 2026 00:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+          "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 24 Dec 2026 23:37:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Libya’s eastern commander hands military command to son in succession move",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 24 Dec 2026 23:28:18 +0000",
           "section": "",
           "direct": false
         },
@@ -573,22 +589,6 @@
           "url": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-24T21:31:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 24 Dec 2026 21:29:16 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 24 Dec 2026 20:30:39 +0000",
           "section": "",
           "direct": false
         },
