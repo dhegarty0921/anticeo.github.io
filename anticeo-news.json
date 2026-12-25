@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:47:31.680501Z",
+  "generated_at": "2026-12-25T10:03:57.741203Z",
   "lead_date": "2026-12-25",
   "headline": {
     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
@@ -9,6 +9,22 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Morning news brief",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+          "source": "NPR Topics: News",
+          "ts": "Fri, 25 Dec 2026 04:47:36 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "20 Stories From Behind The Scenes Of Home Alone 2",
+          "url": "https://www.thepinknews.com/2026/12/25/home-alone-2-behind-scenes/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Fri, 25 Dec 2026 09:45:00 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "12 Christmas Advert Songs That Made The UK Charts: From Lily Allen To Bastille",
           "url": "https://www.thepinknews.com/2026/12/25/christmas-advert-songs-uk-charts/",
@@ -22,22 +38,6 @@
           "url": "https://www.thepinknews.com/2026/12/25/christmas-vacation-hidden-details/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Fri, 25 Dec 2026 09:15:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "15 Creative Choices That Made Home Alone A Christmas Classic",
-          "url": "https://www.thepinknews.com/2026/12/25/home-alone-christmas-classic/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Fri, 25 Dec 2026 09:05:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
-          "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 08:54:51 +0000",
           "section": "",
           "direct": false
         },
@@ -94,14 +94,6 @@
           "url": "https://thelalocal.org/los-angeles-city/la-neighborhood-council-candidate-applications-open/",
           "source": "LA Local",
           "ts": "Thu, 24 Dec 2026 22:31:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-          "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-          "source": "NPR Topics: News",
-          "ts": "Thu, 24 Dec 2026 16:27:24 -0500",
           "section": "",
           "direct": false
         },
@@ -569,6 +561,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Israeli army probe finds it killed its own soldier in Gaza",
+          "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 25 Dec 2026 09:54:06 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The language of Jesus, on the lips of Syria’s children",
           "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -997,18 +997,18 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "12 children at risk of dying within hours as Gaza hospital generators lack fuel",
-          "url": "https://www.middleeastmonitor.com/20261224-12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/",
+          "title": "Latin Patriarch: Gaza residents lack water, electricity, food",
+          "url": "https://www.middleeastmonitor.com/20261225-latin-patriarch-gaza-residents-lack-water-electricity-food/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 24 Dec 2026 20:07:05 +0000",
+          "ts": "Fri, 25 Dec 2026 09:57:50 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
-          "title": "A publicity stunt does not qualify as entering Gaza",
-          "url": "https://www.middleeastmonitor.com/20261224-a-publicity-stunt-does-not-qualify-as-entering-gaza/",
+          "title": "12 children at risk of dying within hours as Gaza hospital generators lack fuel",
+          "url": "https://www.middleeastmonitor.com/20261224-12-children-at-risk-of-dying-within-hours-as-gaza-hospital-generators-lack-fuel/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 24 Dec 2026 18:18:20 +0000",
+          "ts": "Thu, 24 Dec 2026 20:07:05 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
