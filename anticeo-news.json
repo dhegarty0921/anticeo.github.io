@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:53:46.117364Z",
+  "generated_at": "2026-12-25T22:04:20.151027Z",
   "lead_date": "2026-12-25",
   "headline": {
     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
@@ -352,14 +352,6 @@
           "ts": "Tue, 22 Dec 2026 15:29:30 GMT",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "The Sun Also Sets",
-          "url": "https://inthesetimes.com/article/spain-elections-antifascist-politics-vox-party",
-          "source": "In These Times",
-          "ts": "Mon, 21 Dec 2026 16:00:00 -0600",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -528,6 +520,14 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 25 Dec 2026 21:58:09 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
           "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
@@ -794,14 +794,6 @@
     {
       "title": "URKANAZI NIGHTMARES",
       "items": [
-        {
-          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 20:18:38 +0000",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
           "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
