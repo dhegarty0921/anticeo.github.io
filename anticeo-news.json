@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:33:11.463523Z",
+  "generated_at": "2026-12-25T02:47:21.044993Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -142,6 +142,14 @@
           "url": "https://www.moonofalabama.org/2026/12/happy-christmas-2.html",
           "source": "Moon of Alabama",
           "ts": "Thu, 24 Dec 2026 18:00:44 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Japan: National Plan Sidelines Safe Sport Center",
+          "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
+          "source": "Human Rights Watch News",
+          "ts": "Thu, 24 Dec 2026 12:10:00 -0500",
           "section": "",
           "direct": false
         },
@@ -342,6 +350,14 @@
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjdNMzcxUGllWWhPV01ZZGY3cURERVJoWXdVdllPOXRWYjB4OTh0QUh1WVRKTno3V3NtT094ZWVDWno2VHBJek1INGFkUlRpSXBFZ0hCczNWUTUyeWR5Wl9ZRW5iSHJlcnRBWmI2eG1HTzJjdTRUbTBwd25DM3V4WGM4MWJwZ1o1WmhUWGE1c0cwQUhuX0d0WVVKN1Q4TGc1Z1Q5QlBpaXViQkJicjJpSmRwYklSdzBwQlhR?oc=5",
           "source": "\"\"Jared Kushner\" investigation\" - Google News",
           "ts": "Tue, 22 Dec 2026 18:40:00 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Attacking the Messenger in DR Congo",
+          "url": "https://www.hrw.org/news/2026/12/22/attacking-the-messenger-in-dr-congo",
+          "source": "Human Rights Watch News",
+          "ts": "Tue, 22 Dec 2026 13:03:53 -0500",
           "section": "",
           "direct": false
         },
@@ -553,6 +569,22 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 25 Dec 2026 02:30:55 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Can Libya overcome its divisions and build a unified army?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 25 Dec 2026 02:30:16 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Gaza’s Christians mark fourth Christmas amid genocide",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -561,26 +593,10 @@
           "direct": false
         },
         {
-          "title": "Libya reopens Tripoli International Airport after 12 years of closure",
-          "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 01:15:21 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
           "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-25T00:37:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "A Christmas message from the International Space Station",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 00:36:09 +0000",
           "section": "",
           "direct": false
         },
@@ -665,14 +681,6 @@
           "direct": false
         },
         {
-          "title": "Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Aegis Warships",
-          "url": "https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships/",
-          "source": "Naval News",
-          "ts": "Thu, 24 Dec 2026 10:30:01 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
           "url": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
           "source": "War on the Rocks",
@@ -750,22 +758,6 @@
           "source": "Global Research",
           "ts": "Wed, 23 Dec 2026 17:03:35 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
-          "title": "Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate",
-          "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/",
-          "source": "Naval News",
-          "ts": "Wed, 23 Dec 2026 14:59:56 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Fincantieri Secures €40M EIB Loan for Shipbuilding Digitalisation",
-          "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-eib-digital-transformation-financing/",
-          "source": "Naval News",
-          "ts": "Wed, 23 Dec 2026 14:41:41 +0000",
-          "section": "",
           "direct": false
         },
         {
