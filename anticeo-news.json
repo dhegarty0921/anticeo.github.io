@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:04:09.472841Z",
+  "generated_at": "2026-12-25T01:17:51.454600Z",
   "lead_date": "2026-12-24",
   "headline": {
     "title": "Japan: National Plan Sidelines Safe Sport Center",
@@ -561,6 +561,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+          "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 25 Dec 2026 01:15:21 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Libya reopens Tripoli airport after 12-year closure due to conflict",
           "url": "https://www.dw.com/en/libya-reopens-tripoli-airport-after-12-year-closure-due-to-conflict/a-80293705?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -573,14 +581,6 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Fri, 25 Dec 2026 00:36:09 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 00:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -673,6 +673,14 @@
           "direct": false
         },
         {
+          "title": "Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Aegis Warships",
+          "url": "https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships/",
+          "source": "Naval News",
+          "ts": "Thu, 24 Dec 2026 10:30:01 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
           "url": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
           "source": "War on the Rocks",
@@ -686,22 +694,6 @@
           "source": "War on the Rocks",
           "ts": "Thu, 24 Dec 2026 08:30:50 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "This Week’s Most Popular Articles",
-          "url": "https://www.globalresearch.ca/this-weeks-most-popular-articles-235/5949106",
-          "source": "Global Research",
-          "ts": "Thu, 24 Dec 2026 07:17:46 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
-          "title": "US Economic Warfare Directed Against Europe and Russia: Through the Ukraine War",
-          "url": "https://www.globalresearch.ca/us-economic-warfare-directed-against-europe-russia-ukraine-war/5949096",
-          "source": "Global Research",
-          "ts": "Thu, 24 Dec 2026 04:00:29 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false
         },
         {
@@ -745,11 +737,19 @@
           "direct": false
         },
         {
-          "title": "Let’s Bring the Christmas Cheer and Never Repeat the Lockdown Fear!",
-          "url": "https://www.globalresearch.ca/lets-bring-christmas-cheer-never-repeat-lockdown-fear/5948547",
-          "source": "Global Research",
-          "ts": "Wed, 23 Dec 2026 17:03:35 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "title": "Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate",
+          "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/",
+          "source": "Naval News",
+          "ts": "Wed, 23 Dec 2026 14:59:56 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Fincantieri Secures €40M EIB Loan for Shipbuilding Digitalisation",
+          "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-eib-digital-transformation-financing/",
+          "source": "Naval News",
+          "ts": "Wed, 23 Dec 2026 14:41:41 +0000",
+          "section": "",
           "direct": false
         },
         {
@@ -790,10 +790,10 @@
           "direct": false
         },
         {
-          "title": "Why are tensions high between the US and Cuba right now? - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yYW1MTW5TaV9sSUhOeDJyZ2pBblFzS0JGb0NnamI4QVRNZXMtZXVDUXo2ZG1HNlVLbUpwbV9kSHZFOFU0RlRDWlZrV21xMl8wb2JWUHRrNkdNSjA?oc=5",
+          "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
           "source": "Latin America News",
-          "ts": "Thu, 24 Dec 2026 21:56:13 GMT",
+          "ts": "Fri, 25 Dec 2026 00:08:18 GMT",
           "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
@@ -846,14 +846,6 @@
           "direct": false
         },
         {
-          "title": "Report: ‘Terrorist’ Control of Venezuelan Gold Mines Hampering U.S. Investment",
-          "url": "https://headlineusa.com/report-terrorist-control-of-venezuelan-gold-mines-hampering-u-s-investment/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Mon, 21 Dec 2026 15:00:42 +0000",
-          "section": "PARA POLITICAL INTRIGUE",
-          "direct": false
-        },
-        {
           "title": "The ‘Historic’ US-Venezuela Oil Deal - Venezuelanalysis",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1JKcHZHVHBVTG9aNlVJdUhvbW9xaFhTMkNfeGNoZkI4cDYzZG1xS3ZfcXg5SFNXT0VHRGs5ZGNPSVhNWDlzYi1KeElnQWdoX3A5cFhKYkVrcE5xdzE1N2xrOVNjNE5SNnc5V0NhTUdsNEVaQ2J6YWFHc3RFLTJqaURDNA?oc=5",
           "source": "Venezuelanalysis (via Google News)",
@@ -866,14 +858,6 @@
     {
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
-        {
-          "title": "Report: Secret Service is in ‘Final Stages’ of Plan to Build $290M Replica White House",
-          "url": "https://headlineusa.com/report-secret-service-is-in-final-stages-of-plan-to-build-290m-replica-white-house/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Thu, 24 Dec 2026 21:21:53 +0000",
-          "section": "PARA POLITICAL INTRIGUE",
-          "direct": false
-        },
         {
           "title": "Meeting the Moment: Standing Up to Online Intimidation",
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
@@ -896,14 +880,6 @@
           "source": "Techdirt",
           "ts": "Wed, 23 Dec 2026 23:19:54 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "DOJ Must Produce Info about FBI Informants Who Also Worked for SPLC, Judge Rules",
-          "url": "https://headlineusa.com/doj-must-produce-info-about-fbi-informants-who-also-worked-for-splc-judge-rules/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Wed, 23 Dec 2026 21:14:10 +0000",
-          "section": "PARA POLITICAL INTRIGUE",
           "direct": false
         },
         {
@@ -980,6 +956,14 @@
           "url": "https://www.middleeastmonitor.com/20261224-a-publicity-stunt-does-not-qualify-as-entering-gaza/",
           "source": "Middle East Monitor",
           "ts": "Thu, 24 Dec 2026 18:18:20 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
+          "title": "Bethlehem brings back Christmas cheer despite Israeli war",
+          "url": "https://www.middleeastmonitor.com/20261224-bethlehem-brings-back-christmas-cheer-despite-israeli-war/",
+          "source": "Middle East Monitor",
+          "ts": "Thu, 24 Dec 2026 17:26:54 +0000",
           "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
@@ -1072,11 +1056,27 @@
           "direct": false
         },
         {
+          "title": "Excavating over a century of anti-Zionist Jewish thought - +972 Magazine",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EWjI2OWZQZGVFQ0pzR0taNFMzNUd5SktJdkpOdTRva0Q0OGFYaF9FSlp4Nnh0Q3RKRHhjWFpJVzZ0ZzNUV3Z4SXpfSzJfWTBhaWdJWElqSHg5NTlkeGlidVhzako4bEJxb3oyQnlXOERoZmc?oc=5",
+          "source": "+972 Magazine (via Google News)",
+          "ts": "Wed, 23 Dec 2026 06:10:16 GMT",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+          "direct": false
+        },
+        {
           "title": "After Meeting Eisenkot, Trump Signals Support for Expanded Israeli Military Operations in Gaza",
           "url": "https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/?utm_source=rss&utm_medium=rss&utm_campaign=after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza",
           "source": "News From Antiwar.com",
           "ts": "Wed, 23 Dec 2026 01:30:46 +0000",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "Israeli strikes on South Lebanon’s water threaten local farmers’ livelihoods",
+          "url": "https://mondoweiss.net/2026/12/israeli-strikes-on-south-lebanons-water-threaten-local-farmers-livelihoods/",
+          "source": "Mondoweiss",
+          "ts": "Tue, 22 Dec 2026 20:04:01 +0000",
+          "section": "SETTLER COLONIAL STATE FALSE FLAG LIES",
           "direct": false
         },
         {
