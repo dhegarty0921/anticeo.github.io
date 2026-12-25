@@ -569,14 +569,6 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 03:58:01 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -665,14 +657,6 @@
           "direct": false
         },
         {
-          "title": "Ukraine Open Thread 2026-287",
-          "url": "https://www.moonofalabama.org/2026/12/ukraine-open-thread-2026-287.html",
-          "source": "Moon of Alabama",
-          "ts": "Thu, 24 Dec 2026 12:21:06 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Aegis Warships",
           "url": "https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships/",
           "source": "Naval News",
@@ -701,14 +685,6 @@
           "url": "https://www.globalresearch.ca/this-weeks-most-popular-articles-235/5949106",
           "source": "Global Research",
           "ts": "Thu, 24 Dec 2026 07:17:46 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
-          "title": "US Economic Warfare Directed Against Europe and Russia: Through the Ukraine War",
-          "url": "https://www.globalresearch.ca/us-economic-warfare-directed-against-europe-russia-ukraine-war/5949096",
-          "source": "Global Research",
-          "ts": "Thu, 24 Dec 2026 04:00:29 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false
         },
@@ -791,13 +767,42 @@
           "ts": "Tue, 22 Dec 2026 14:55:43 GMT",
           "section": "",
           "direct": false
+        }
+      ]
+    },
+    {
+      "title": "URKANAZI NIGHTMARES",
+      "items": [
+        {
+          "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 25 Dec 2026 03:58:01 +0000",
+          "section": "URKANAZI NIGHTMARES",
+          "direct": false
+        },
+        {
+          "title": "Ukraine Open Thread 2026-287",
+          "url": "https://www.moonofalabama.org/2026/12/ukraine-open-thread-2026-287.html",
+          "source": "Moon of Alabama",
+          "ts": "Thu, 24 Dec 2026 12:21:06 +0000",
+          "section": "URKANAZI NIGHTMARES",
+          "direct": false
+        },
+        {
+          "title": "US Economic Warfare Directed Against Europe and Russia: Through the Ukraine War",
+          "url": "https://www.globalresearch.ca/us-economic-warfare-directed-against-europe-russia-ukraine-war/5949096",
+          "source": "Global Research",
+          "ts": "Thu, 24 Dec 2026 04:00:29 +0000",
+          "section": "URKANAZI NIGHTMARES",
+          "direct": false
         },
         {
           "title": "Open White Supremacy in Ukraine",
           "url": "https://www.laprogressive.com/racism/open-white-supremacy-in-ukraine",
           "source": "LA Progressive",
           "ts": "2023-01-09T12:00:00Z",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "section": "URKANAZI NIGHTMARES",
           "direct": true
         }
       ]

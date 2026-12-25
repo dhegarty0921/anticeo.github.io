@@ -70,6 +70,18 @@ categories:
       - drone
       - troop
       - escalation
+  - key: URKANAZI NIGHTMARES
+    max_items: 40
+    any:
+      - ukraine
+      - ukrainian
+      - zelensky
+      - zelenskyy
+      - kyiv
+      - kiev
+      - azov
+      - bandera
+      - right sector
   - key: CUBA BLOCKADE - GUSANO NARCO RUBIO
     max_items: 40
     any:
