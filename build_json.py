@@ -195,7 +195,7 @@ RULES = [
     {"title":"MILITARY INDUSTRIAL COMPLEX",
      "domains":["defenseone.com","twz.com","warontherocks.com","navalnews.com","armytimes.com","aljazeera.com","reuters.com","dw.com","antiwar.com","quincyinst.org","scheerpost.com","venezuelanalysis.com","mintpressnews.com","rss.dw.com","electronicintifada.net"],
      "any":["israel","gaza","palestin","ukraine","nato","pentagon","defense","weapons","missile","airstrike","drone","war","military","army","navy","marines","iran","yemen","hezbollah","taiwan","venezuela"]},
-    {"title":"HEGSETH ALLEGATIONS, MILITARY LEGALITY & ADELSON INFLUENCE",
+    {"title":"PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY",
      "domains":[],
      "keyword_first":True,
      "any":["pete hegseth","hegseth","jennifer rauchet",
@@ -209,7 +209,7 @@ RULES = [
      "any":["cia","fbi","nsa","surveillance","whistleblower","leak","foia","espionage","spying","spy agency","informant","homeland security","doj","dhs","patriot act","9/11","oklahoma city","okc bombing"]}
 ]
 ORDER = ["CHUDS VS SHITLIBS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MILITARY INDUSTRIAL COMPLEX",
-         "HEGSETH ALLEGATIONS, MILITARY LEGALITY & ADELSON INFLUENCE","URKANAZI NIGHTMARES","CUBA BLOCKADE - GUSANO NARCO RUBIO","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE GENOCIDE",
+         "PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY","URKANAZI NIGHTMARES","CUBA BLOCKADE - GUSANO NARCO RUBIO","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE GENOCIDE",
          "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION","EPSTEIN"]
 
 def classify_priority(title: str, summary: str = "", url: str = ""):
