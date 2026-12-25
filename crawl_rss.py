@@ -43,22 +43,22 @@ SECTION_HINT = {
     "https://headlineusa.com/author/ksilva/feed/": "PARA POLITICAL INTRIGUE",
     "https://www.globalresearch.ca/feed/": "MILITARY INDUSTRIAL COMPLEX",
     # New section: author feeds pinned wholesale (their beats span the theme)
-    "https://mikopeled.com/feed/": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-    "https://news.google.com/rss/search?q=site:davidsheen.com&hl=en-US&gl=US&ceid=US:en": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-    "https://news.google.com/rss/search?q=site:haaretz.com+%22Gideon+Levy%22&hl=en-US&gl=US&ceid=US:en": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-    "https://news.google.com/rss/search?q=site:nybooks.com+%22Wallace+Shawn%22&hl=en-US&gl=US&ceid=US:en": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+    "https://mikopeled.com/feed/": "SETTLER COLONIAL STATE GENOCIDE",
+    "https://news.google.com/rss/search?q=site:davidsheen.com&hl=en-US&gl=US&ceid=US:en": "SETTLER COLONIAL STATE GENOCIDE",
+    "https://news.google.com/rss/search?q=site:haaretz.com+%22Gideon+Levy%22&hl=en-US&gl=US&ceid=US:en": "SETTLER COLONIAL STATE GENOCIDE",
+    "https://news.google.com/rss/search?q=site:nybooks.com+%22Wallace+Shawn%22&hl=en-US&gl=US&ceid=US:en": "SETTLER COLONIAL STATE GENOCIDE",
     # Theme publications pinned wholesale (from David Sheen's portfolio list)
-    "https://thegrayzone.com/feed/": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-    "https://mondoweiss.net/feed/": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-    "https://www.972mag.com/feed/": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-    "https://www.middleeastmonitor.com/feed/": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+    "https://thegrayzone.com/feed/": "SETTLER COLONIAL STATE GENOCIDE",
+    "https://mondoweiss.net/feed/": "SETTLER COLONIAL STATE GENOCIDE",
+    "https://www.972mag.com/feed/": "SETTLER COLONIAL STATE GENOCIDE",
+    "https://www.middleeastmonitor.com/feed/": "SETTLER COLONIAL STATE GENOCIDE",
     # Repinned from MILITARY INDUSTRIAL COMPLEX / keyword routing: both beats
     # are squarely the settler-colonial theme.
-    "https://electronicintifada.net/rss.xml": "SETTLER COLONIAL STATE FALSE FLAG LIES",
-    "https://www.mintpressnews.com/feed/": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+    "https://electronicintifada.net/rss.xml": "SETTLER COLONIAL STATE GENOCIDE",
+    "https://www.mintpressnews.com/feed/": "SETTLER COLONIAL STATE GENOCIDE",
     # CODEPINK: no native RSS; Google News mirror pinned wholesale (antiwar/
     # anti-Zionist beat spans the settler-colonial theme).
-    "https://news.google.com/rss/search?q=site:codepink.org&hl=en-US&gl=US&ceid=US:en": "SETTLER COLONIAL STATE FALSE FLAG LIES",
+    "https://news.google.com/rss/search?q=site:codepink.org&hl=en-US&gl=US&ceid=US:en": "SETTLER COLONIAL STATE GENOCIDE",
     "https://news.google.com/rss/search?q=%28Cuba%20OR%20Cuban%20OR%20Venezuela%20OR%20Venezuelan%20OR%20%22Latin%20America%22%20OR%20%22Latin%20American%22%29&hl=en-US&gl=US&ceid=US:en": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
     # Palestine Chronicle intentionally UNPINNED: Gaza war coverage classifies
     # into MILITARY INDUSTRIAL COMPLEX by keyword.

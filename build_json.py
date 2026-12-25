@@ -168,7 +168,7 @@ RULES = [
             "border patrol","customs and border protection","cbp",
             "kristi noem","tom homan","greg bovino",
             "masked agents","masked officer","masked officers"]},
-    {"title":"SETTLER COLONIAL STATE FALSE FLAG LIES",
+    {"title":"SETTLER COLONIAL STATE GENOCIDE",
      "domains":[],
      "keyword_first":True,
      "any":["netanyahu","eisenkot","ben-gvir","ben gvir","bengvir","gvir","itamar",
@@ -195,7 +195,7 @@ RULES = [
      "any":["cia","fbi","nsa","surveillance","whistleblower","leak","foia","espionage","spying","spy agency","informant","homeland security","doj","dhs","patriot act","9/11","oklahoma city","okc bombing"]}
 ]
 ORDER = ["CHUDS VS SHITLIBS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MILITARY INDUSTRIAL COMPLEX",
-         "CUBA BLOCKADE - GUSANO NARCO RUBIO","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE FALSE FLAG LIES",
+         "CUBA BLOCKADE - GUSANO NARCO RUBIO","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE GENOCIDE",
          "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION","EPSTEIN"]
 
 def classify_priority(title: str):
