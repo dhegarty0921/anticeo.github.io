@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:17:37.023911Z",
+  "generated_at": "2026-12-25T15:32:46.512605Z",
   "lead_date": "2026-12-25",
   "headline": {
     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
@@ -18,6 +18,14 @@
           "direct": false
         },
         {
+          "title": "Watch: The King's Christmas message in full",
+          "url": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Fri, 25 Dec 2026 15:10:04 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Doctors Are Fighting to Save Babies’ Lives After Parents Refuse Vitamin K Shots",
           "url": "https://truthout.org/articles/doctors-are-fighting-to-save-babies-lives-after-parents-refuse-vitamin-k-shots/",
           "source": "Truthout",
@@ -30,14 +38,6 @@
           "url": "https://www.thepinknews.com/2026/12/25/nba-christmas-day-2026-all-five-games-uk-times-and-how-to-watch/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Fri, 25 Dec 2026 15:00:19 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Camilla misses traditional service at Sandringham due to flu",
-          "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Fri, 25 Dec 2026 14:18:05 GMT",
           "section": "",
           "direct": false
         },
@@ -352,14 +352,6 @@
           "ts": "Mon, 21 Dec 2026 16:00:00 -0600",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "The Wonderful British Art of Being a Little Outrageous",
-          "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/21/the-wonderful-british-art-of-being-a-little-outrageous/",
-          "source": "Canary",
-          "ts": "Mon, 21 Dec 2026 15:21:01 +0000",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -537,18 +529,26 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "China launches remote-sensing satellites",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/china-launches-remote-sensing-satellites?traffic_source=rss",
+          "title": "Europe’s far right says it is saving Christmas; but from whom?",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 14:28:11 +0000",
+          "ts": "Fri, 25 Dec 2026 15:11:51 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+          "title": "Finland says it likely shot down an armed Russian cruise missile",
+          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 14:15:09 +0000",
+          "ts": "Fri, 25 Dec 2026 15:10:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+          "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 25 Dec 2026 15:02:20 +0000",
           "section": "",
           "direct": false
         },
@@ -749,14 +749,6 @@
     {
       "title": "URKANAZI NIGHTMARES",
       "items": [
-        {
-          "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-          "url": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 25 Dec 2026 14:29:32 +0000",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
           "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
@@ -1159,7 +1151,7 @@
       "title": "EPSTEIN",
       "items": [
         {
-          "title": "Epstein scandal to continue in 2027 with Democrats on attack and Republicans rejecting Trump, experts say",
+          "title": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
           "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
           "source": "US news | The Guardian",
           "ts": "Fri, 25 Dec 2026 12:00:54 GMT",
