@@ -74,7 +74,7 @@ def cap_per_domain(items, max_per: int):
     counts, out = {}, []
     for it in items:
         host = _host(it.get("url",""))
-        if not host:  # keep unknowns
+        if it.get("direct") or not host:  # permanent curated links and unknown hosts
             out.append(it); continue
         limit = CAP_LAX_HOSTS.get(host, max_per)
         if counts.get(host, 0) < limit:
@@ -88,7 +88,7 @@ def cap_per_domain_global(sections, max_per: int):
         kept = []
         for it in sec.get("items", []):
             host = _host(it.get("url",""))
-            if not host or host in CAP_LAX_HOSTS:
+            if it.get("direct") or not host or host in CAP_LAX_HOSTS:
                 kept.append(it); continue
             if counts.get(host, 0) < max_per:
                 kept.append(it)
@@ -195,6 +195,12 @@ RULES = [
     {"title":"MILITARY INDUSTRIAL COMPLEX",
      "domains":["defenseone.com","twz.com","warontherocks.com","navalnews.com","armytimes.com","aljazeera.com","reuters.com","dw.com","antiwar.com","quincyinst.org","scheerpost.com","venezuelanalysis.com","mintpressnews.com","rss.dw.com","electronicintifada.net"],
      "any":["israel","gaza","palestin","ukraine","nato","pentagon","defense","weapons","missile","airstrike","drone","war","military","army","navy","marines","iran","yemen","hezbollah","taiwan","venezuela"]},
+    {"title":"HEGSETH ALLEGATIONS, MILITARY LEGALITY & ADELSON INFLUENCE",
+     "domains":[],
+     "keyword_first":True,
+     "any":["pete hegseth","hegseth","jennifer rauchet",
+            "unlawful order","unlawful orders","illegal order","illegal orders",
+            "refuse illegal orders"]},
     {"title":"PARA POLITICAL INTRIGUE",
      # aclu.org intentionally NOT domain-pinned: its heavy ICE/detention coverage
      # must route to the ICE section by keyword; other ACLU items still match
@@ -203,7 +209,7 @@ RULES = [
      "any":["cia","fbi","nsa","surveillance","whistleblower","leak","foia","espionage","spying","spy agency","informant","homeland security","doj","dhs","patriot act","9/11","oklahoma city","okc bombing"]}
 ]
 ORDER = ["CHUDS VS SHITLIBS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MILITARY INDUSTRIAL COMPLEX",
-         "URKANAZI NIGHTMARES","CUBA BLOCKADE - GUSANO NARCO RUBIO","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE GENOCIDE",
+         "HEGSETH ALLEGATIONS, MILITARY LEGALITY & ADELSON INFLUENCE","URKANAZI NIGHTMARES","CUBA BLOCKADE - GUSANO NARCO RUBIO","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE GENOCIDE",
          "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION","EPSTEIN"]
 
 def classify_priority(title: str, summary: str = "", url: str = ""):

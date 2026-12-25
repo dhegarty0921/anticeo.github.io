@@ -70,6 +70,17 @@ categories:
       - drone
       - troop
       - escalation
+  - key: HEGSETH ALLEGATIONS, MILITARY LEGALITY & ADELSON INFLUENCE
+    max_items: 40
+    any:
+      - pete hegseth
+      - hegseth
+      - jennifer rauchet
+      - unlawful order
+      - unlawful orders
+      - illegal order
+      - illegal orders
+      - refuse illegal orders
   - key: URKANAZI NIGHTMARES
     max_items: 40
     any:
