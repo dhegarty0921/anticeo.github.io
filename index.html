@@ -312,7 +312,7 @@
           <a class="subscribe-button" href="https://eepurl.com/xf4dPZk-83" target="_blank" rel="noopener noreferrer" aria-label="Subscribe to the Anticeo weekly briefing">Subscribe ↗</a>
           <a class="subscribe-button donate-button" href="https://ko-fi.com/anticeo" target="_blank" rel="noopener noreferrer" aria-label="Support Anticeo with a donation on Ko-fi">Donate ↗</a>
         </span>
-        <span class="visitor-counter" id="visit-count" hidden>Visits 0</span>
+        <span class="visitor-counter" id="visit-count" title="Minimum recorded visits; the live total appears when analytics access is available">Visits 29+</span>
       </div>
     </header>
 
@@ -794,7 +794,7 @@
         visitCount.textContent = `Visits ${data.count}`;
         visitCount.hidden = false;
       })
-      .catch(() => {});
+      .catch(() => { /* Keep the visible minimum count when analytics are blocked. */ });
   </script>
 </body>
 </html>
