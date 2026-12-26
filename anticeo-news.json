@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:17:09.323896Z",
+  "generated_at": "2026-12-26T22:32:56.777598Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -118,6 +118,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Sat, 26 Dec 2026 13:35:20 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
+          "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
+          "source": "Just Security",
+          "ts": "Sat, 26 Dec 2026 12:52:32 +0000",
           "section": "",
           "direct": false
         },
@@ -304,14 +312,6 @@
           "ts": "Tue, 22 Dec 2026 23:21:00 GMT",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "US Bombs Commercial Ship in the Gulf of Oman",
-          "url": "https://news.antiwar.com/2026/12/22/us-bombs-commercial-ship-in-the-gulf-of-oman/?utm_source=rss&utm_medium=rss&utm_campaign=us-bombs-commercial-ship-in-the-gulf-of-oman",
-          "source": "News From Antiwar.com",
-          "ts": "Tue, 22 Dec 2026 22:26:46 +0000",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -477,6 +477,14 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 26 Dec 2026 21:37:24 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Germany deports Syrian mother, child stuck at Munich Airport for weeks",
+          "url": "https://www.dw.com/en/germany-deports-syrian-mother-child-stuck-at-munich-airport-for-weeks/a-80298655?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-26T20:30:00Z",
           "section": "",
           "direct": false
         },
@@ -899,14 +907,6 @@
           "ts": "Wed, 23 Dec 2026 01:21:04 +0000",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "Revamping the Consolidated “Umbrella” Agency",
-          "url": "https://www.justsecurity.org/149055/revamping-consolidated-umbrella-agency/?utm_source=rss&utm_medium=rss&utm_campaign=revamping-consolidated-umbrella-agency",
-          "source": "Just Security",
-          "ts": "Tue, 22 Dec 2026 22:27:21 +0000",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -918,14 +918,6 @@
           "url": "https://mondoweiss.net/2026/12/groundbreaking-report-details-italys-complicity-in-the-gaza-genocide/",
           "source": "Mondoweiss",
           "ts": "Sat, 26 Dec 2026 14:30:00 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "Sign Our Letter of Support to Jacky Liang's Family! - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Qek1Ma3QtckxzbnVIdTM5TFY4cFlzN2ZRQzM2ZnJXbGN4V2VKNVZ2aGRJcm9TeGxIWXNyazJ5a05HWnlOY29SYmg0OA?oc=5",
-          "source": "CODEPINK",
-          "ts": "Sat, 26 Dec 2026 00:31:42 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -966,6 +958,14 @@
           "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTENDOGdRUk1QZF9tb2dNUGl2Y2RqcndVQ0F0aU5XeVR1bXBnY1REOFFwTmhfTkU5TWR3LVJvME5GX3ZoN3BWWTJvQlFHLVRsVkFWVkNlRk1ERWFqd2ZId2JabDB0NXI1UnJ6Ylo5QVhua2x6bWdBSmVYRVphcnY4Ynh5YS1LM3pOakFrenVxNmQ3SUFWOVBiTDNycDhhbHpxYWRRTTVfTzNROGFVRWVoc0FyQjFIX2MzWjIwczFhbFVLM28tejh3TkxKQmZXV2JEUnlnT3RyU1JOVWdjMnB5UDJiSlpqUXJscnd3MzMzNXVvYUYzM21jTnNEYmtRNUFMdGtR?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Thu, 24 Dec 2026 04:01:00 GMT",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "The Anti-War Movement Just Did the “Impossible” - CODEPINK - Women for Peace",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0MDJ6UFl4d05Iem1VeVRvUVF4M3pBN1BNb28yQUF3MHhWZExWc0MxTWJoVEpmdVREck1fOTdQeDNuc0JxcE9yQ0otU2NlQ3pwa1kyT0RhV3lmb3R3eGV1WGpzM3k2RXk0NUlLOVA1bDBXVGFpU0wwcXpR?oc=5",
+          "source": "CODEPINK",
+          "ts": "Wed, 23 Dec 2026 22:33:49 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -1022,14 +1022,6 @@
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
-        {
-          "title": "Syrian mother and toddler daughter deported from Germany",
-          "url": "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-26T20:30:00Z",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "Legal Groups Sue Over New Immigration Court Deadlines They Say Put Lives at Risk",
           "url": "https://truthout.org/articles/legal-groups-sue-over-new-immigration-court-deadlines-they-say-put-lives-at-risk/",
