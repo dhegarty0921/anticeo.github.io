@@ -5,7 +5,7 @@
     <link>https://anticeo.com/</link>
     <description>A continuously updated index of accountability journalism, politics, culture, and power, linking directly to original reporting.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:32:40 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:47:02 GMT</lastBuildDate>
     <generator>ANTICEO</generator>
     <atom:link href="https://anticeo.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -84,6 +84,14 @@
       <guid isPermaLink="true">https://jmail.world/jshred</guid>
       <category>EPSTEIN</category>
       <description>Via JShred. Read the original story from the publisher.</description>
+    </item>
+    <item>
+      <title>Boko Haram attack kills dozens of Chadian soldiers</title>
+      <link>https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers</link>
+      <guid isPermaLink="true">https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers</guid>
+      <pubDate>Sat, 26 Dec 2026 11:32:03 GMT</pubDate>
+      <category>CHUDS VS SHITLIBS</category>
+      <description>Via NPR Topics: News. Read the original story from the publisher.</description>
     </item>
     <item>
       <title>The dreaded Pap smear is on the verge of a major transformation</title>
@@ -476,14 +484,6 @@
       <pubDate>Fri, 25 Dec 2026 13:30:00 GMT</pubDate>
       <category>CULTURE WAR</category>
       <description>Via The Atlantic. Read the original story from the publisher.</description>
-    </item>
-    <item>
-      <title>The case against Love Actually</title>
-      <link>https://www.vox.com/culture/22189822/love-actually-review-overrated-hugh-grant-liam-neeson-keira-knightley-christmas-holiday-movie</link>
-      <guid isPermaLink="true">https://www.vox.com/culture/22189822/love-actually-review-overrated-hugh-grant-liam-neeson-keira-knightley-christmas-holiday-movie</guid>
-      <pubDate>Fri, 25 Dec 2026 13:15:00 GMT</pubDate>
-      <category>CULTURE WAR</category>
-      <description>Via Vox. Read the original story from the publisher.</description>
     </item>
   </channel>
 </rss>
