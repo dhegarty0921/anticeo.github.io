@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:32:44.130833Z",
+  "generated_at": "2026-12-26T20:47:20.934834Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -38,6 +38,14 @@
           "url": "https://www.thepinknews.com/2026/12/26/charlie-holland-divorce-2026/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Sat, 26 Dec 2026 20:16:05 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Vance favored over Rubio for 2028 GOP presidential nomination: Poll",
+          "url": "https://www.washingtontimes.com/news/2026/dec/26/vance-favored-rubio-2028-gop-presidential-nomination-poll/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Sat, 26 Dec 2026 13:52:22 -0500",
           "section": "",
           "direct": false
         },
@@ -162,26 +170,18 @@
           "direct": false
         },
         {
+          "title": "Congress' outgoing budget scorekeeper expects U.S. to solve fiscal impasse",
+          "url": "https://www.washingtontimes.com/news/2026/dec/26/phillip-swagel-congress-outgoing-budget-scorekeeper-expects-us-solve/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Sat, 26 Dec 2026 06:00:07 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Trump Accounts Spur a New Form of Philanthropy",
           "url": "https://www.nationalreview.com/article/trump-accounts-spur-a-new-form-of-philanthropy",
           "source": "National Review",
           "ts": "Sat, 26 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Is the US Sanctioning Itself Into Oblivion?, by Kevin Barrett",
-          "url": "https://www.unz.com/kbarrett/is-the-us-sanctioning-itself-into-oblivion/",
-          "source": "The Unz Review:",
-          "ts": "Sat, 26 Dec 2026 05:00:54 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Have Yourself a Josh Shapiro Christmas, by E. Michael Jones",
-          "url": "https://www.unz.com/ejones/have-yourself-a-josh-shapiro-christmas/",
-          "source": "The Unz Review:",
-          "ts": "Sat, 26 Dec 2026 05:00:40 +0000",
           "section": "",
           "direct": false
         },
@@ -497,14 +497,6 @@
           "direct": false
         },
         {
-          "title": "Two women killed in Riyadh as Yemen fighting escalates",
-          "url": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-26T17:20:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "A Bit Error And More Signs of War",
           "url": "https://www.moonofalabama.org/2026/12/a-bit-error-and-more-signs-of-war.html",
           "source": "Moon of Alabama",
@@ -549,14 +541,6 @@
           "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
           "source": "War on the Rocks",
           "ts": "Fri, 25 Dec 2026 08:30:44 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The “Gas Station” Bought the Trucks: How Russia Is Cashing In on Our War, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/the-gas-station-bought-the-trucks-how-russia-is-cashing-in-on-our-war/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 25 Dec 2026 05:10:20 +0000",
           "section": "",
           "direct": false
         },
@@ -773,6 +757,14 @@
           "source": "Latin America News",
           "ts": "Sat, 26 Dec 2026 15:46:07 GMT",
           "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
+          "direct": false
+        },
+        {
+          "title": "Waltz: Cuban regime about to collapse",
+          "url": "https://www.washingtontimes.com/news/2026/dec/26/waltz-cuban-regime-collapse/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Sat, 26 Dec 2026 10:10:49 -0500",
+          "section": "",
           "direct": false
         },
         {
@@ -1026,6 +1018,22 @@
           "direct": false
         },
         {
+          "title": "Major victory against Israel lobby attack on California public schools",
+          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/major-victory-against-israel-lobby-attack-california-public-schools",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 23 Dec 2026 16:36:21 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Envoy named Bigot snuggles up to Israel's bigots",
+          "url": "https://electronicintifada.net/blogs/david-cronin/envoy-named-bigot-snuggles-israels-bigots",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 23 Dec 2026 08:38:58 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
           "title": "After Meeting Eisenkot, Trump Signals Support for Expanded Israeli Military Operations in Gaza",
           "url": "https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/?utm_source=rss&utm_medium=rss&utm_campaign=after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza",
           "source": "News From Antiwar.com",
@@ -1038,6 +1046,14 @@
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
+        {
+          "title": "Syrian mother and toddler daughter deported from Germany",
+          "url": "https://www.dw.com/en/syrian-mother-and-toddler-daughter-deported-from-germany/a-80298655?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-26T20:30:00Z",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Legal Groups Sue Over New Immigration Court Deadlines They Say Put Lives at Risk",
           "url": "https://truthout.org/articles/legal-groups-sue-over-new-immigration-court-deadlines-they-say-put-lives-at-risk/",
