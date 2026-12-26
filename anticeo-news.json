@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:32:43.197167Z",
+  "generated_at": "2026-12-26T09:47:26.896163Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -10,18 +10,26 @@
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
-          "title": "18 British Panto Traditions, From ‘He’s Behind You!’ To The Pantomime Cow",
-          "url": "https://www.thepinknews.com/2026/12/26/british-panto-traditions/",
+          "title": "15 Ways Animals Survive Winter: Frogs Freeze. Monkeys Take Hot Baths.",
+          "url": "https://www.thepinknews.com/2026/12/26/how-animals-survive-winter/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 26 Dec 2026 09:15:00 +0000",
+          "ts": "Sat, 26 Dec 2026 09:45:00 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "10 Christmas Leftover Recipes Better Than Another Turkey Sandwich",
-          "url": "https://www.thepinknews.com/2026/12/26/christmas-leftovers-recipes/",
+          "title": "15 Odd Winter Traditions Around The World",
+          "url": "https://www.thepinknews.com/2026/12/26/winter-solstice-traditions-world/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 26 Dec 2026 09:05:00 +0000",
+          "ts": "Sat, 26 Dec 2026 09:35:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "18 British Panto Traditions, From ‘He’s Behind You!’ To The Pantomime Cow",
+          "url": "https://www.thepinknews.com/2026/12/26/british-panto-traditions/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 26 Dec 2026 09:15:00 +0000",
           "section": "",
           "direct": false
         },
@@ -356,14 +364,6 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "A trans Tony winner, a gay senator and 150,000 at Trans+ Pride: the 21 biggest LGBTQ+ wins of 2026",
-          "url": "https://www.thepinknews.com/2026/12/26/a-trans-tony-winner-a-gay-senator-and-150000-at-trans-pride-the-21-biggest-lgbtq-wins-of-2026/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 26 Dec 2026 08:00:20 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Faith leaders warn AI personhood would harm society",
           "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
           "source": "NPR Topics: News",
@@ -533,14 +533,6 @@
           "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-martacs-2027-goals-aukus-fast-attack-sub-delays-and-happy-holidays/417986/",
           "source": "Defense One - All Content",
           "ts": "Sat, 26 Dec 2026 03:36:47 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 26 Dec 2026 07:55:15 +0000",
           "section": "",
           "direct": false
         },
@@ -847,6 +839,14 @@
     {
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
+        {
+          "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 26 Dec 2026 09:35:41 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Fire at retirement home in Brazil leaves several dead",
           "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
