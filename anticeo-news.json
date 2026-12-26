@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:18:58.949004Z",
+  "generated_at": "2026-12-26T08:34:03.032084Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -82,10 +82,58 @@
           "direct": false
         },
         {
+          "title": "Bruce Willis' wife calls for US dementia registry",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Fri, 25 Dec 2026 21:01:04 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Rep.-elect Darializa Chevalier says NYPD partly to blame for death of 'Jacky' Liang in subway",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/rep-elect-darializa-chevalier-says-nypd-partly-blame-death-jacky/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 25 Dec 2026 15:07:45 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
           "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
           "source": "NPR Topics: News",
           "ts": "Fri, 25 Dec 2026 13:50:32 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Senate Democrats' message to Trump on nominees: 'Send qualified nominees, and we'll consider them'",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/senate-democrats-message-trump-nominees-send-qualified-nominees-well/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 25 Dec 2026 13:25:24 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/trump-drags-fed-affordability-debate-argues-rate-hikes-another-form/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 25 Dec 2026 13:21:26 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Landslide shuts down Pacific Coast Highway near Malibu",
+          "url": "https://www.latimes.com/california/story/2026-12-25/landslide-shuts-down-pacific-coast-highway-near-malibu",
+          "source": "California",
+          "ts": "Fri, 25 Dec 2026 17:57:07 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+          "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+          "source": "NPR Topics: News",
+          "ts": "Fri, 25 Dec 2026 12:33:44 -0500",
           "section": "",
           "direct": false
         },
@@ -114,18 +162,18 @@
           "direct": false
         },
         {
-          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-          "source": "NPR Topics: Politics",
-          "ts": "Fri, 25 Dec 2026 05:56:42 -0500",
+          "title": "How This Monster El Niño Is Scrambling the Animal Kingdom",
+          "url": "https://www.motherjones.com/environment/2026/12/how-this-monster-el-nino-is-scrambling-the-animal-kingdom/",
+          "source": "Mother Jones",
+          "ts": "Fri, 25 Dec 2026 12:30:00 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Merry Christmas to Our Christian Friends and Neighbors, by Kevin Barrett",
-          "url": "https://www.unz.com/kbarrett/merry-christmas-to-our-christian-friends-and-neighbors/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 25 Dec 2026 05:00:08 +0000",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "source": "NPR Topics: Politics",
+          "ts": "Fri, 25 Dec 2026 05:56:42 -0500",
           "section": "",
           "direct": false
         },
@@ -138,18 +186,18 @@
           "direct": false
         },
         {
-          "title": "Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages",
-          "url": "https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/",
-          "source": "The Intercept",
-          "ts": "Thu, 24 Dec 2026 20:33:40 +0000",
+          "title": "Calling all candidates! Filing period for LA neighborhood councils is open",
+          "url": "https://thelalocal.org/los-angeles-city/la-neighborhood-council-candidate-applications-open/",
+          "source": "LA Local",
+          "ts": "Thu, 24 Dec 2026 22:31:00 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Thu, 24 Dec 2026 19:16:27 GMT",
+          "title": "Campaign Workers Sue Former NYC Mayoral Candidate Curtis Sliwa for Unpaid Wages",
+          "url": "https://theintercept.com/2026/12/24/curtis-sliwa-nyc-mayor-lawsuit/",
+          "source": "The Intercept",
+          "ts": "Thu, 24 Dec 2026 20:33:40 +0000",
           "section": "",
           "direct": false
         },
@@ -194,6 +242,14 @@
           "direct": false
         },
         {
+          "title": "Two Years Into Trump 2.0, How Safe is the Food on Your Plate?",
+          "url": "https://www.truthdig.com/articles/two-years-into-trump-2-0-how-safe-is-the-food-on-your-plate/?utm_source=rss&utm_medium=rss&utm_campaign=two-years-into-trump-2-0-how-safe-is-the-food-on-your-plate",
+          "source": "Truthdig",
+          "ts": "Thu, 24 Dec 2026 16:08:36 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Clint Eastwood--the Babe Ruth of Hollywood",
           "url": "https://www.realclearpolitics.com/cultural-issues/links/clint-eastwood--the-babe-ruth-of-hollywood-2026-12-24",
           "source": "RealClearPolitics - Homepage",
@@ -226,14 +282,6 @@
           "direct": false
         },
         {
-          "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028",
-          "source": "NPR Topics: Politics",
-          "ts": "Thu, 24 Dec 2026 04:48:04 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Health alert in Santiago: from water privatization to disaster",
           "url": "https://breakthroughnews.org/2026/12/24/health-alert-in-santiago-from-water-privatization-to-disaster/",
           "source": "BreakThrough News",
@@ -250,10 +298,26 @@
           "direct": false
         },
         {
+          "title": "Why the Democrats won’t save us in 2027 w/ Brian Becker",
+          "url": "https://breakthroughnews.org/2026/12/23/why-the-democrats-wont-save-us-in-2027-w-brian-becker/",
+          "source": "BreakThrough News",
+          "ts": "Wed, 23 Dec 2026 22:22:15 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The Godfather of Palestinian Hip-Hop Has a New Story to Tell",
           "url": "https://www.currentaffairs.org/news/the-godfather-of-palestinian-hip-hop-has-a-new-story-to-tell",
           "source": "blog",
           "ts": "Wed, 23 Dec 2026 20:45:18 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "California Bill Would Require Greater Scrutiny of Theme Park Rides After Serious Injury",
+          "url": "https://www.propublica.org/article/california-bill-theme-park-injuries-six-flags-x2",
+          "source": "ProPublica",
+          "ts": "Wed, 23 Dec 2026 17:30:00 +0000",
           "section": "",
           "direct": false
         },
@@ -270,6 +334,14 @@
           "url": "https://www.themarshallproject.org/2026/12/23/news-inside-issue-24",
           "source": "The Marshall Project",
           "ts": "Wed, 23 Dec 2026 06:00:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "A West Adams posada brings community together",
+          "url": "https://lapublicpress.org/2026/12/west-adams-posada/",
+          "source": "LA Public Press",
+          "ts": "Wed, 23 Dec 2026 01:06:53 +0000",
           "section": "",
           "direct": false
         },
@@ -306,14 +378,6 @@
           "direct": false
         },
         {
-          "title": "Democrats plot Trump investigations, but what can new Congress really achieve? - The Independent",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjdNMzcxUGllWWhPV01ZZGY3cURERVJoWXdVdllPOXRWYjB4OTh0QUh1WVRKTno3V3NtT094ZWVDWno2VHBJek1INGFkUlRpSXBFZ0hCczNWUTUyeWR5Wl9ZRW5iSHJlcnRBWmI2eG1HTzJjdTRUbTBwd25DM3V4WGM4MWJwZ1o1WmhUWGE1c0cwQUhuX0d0WVVKN1Q4TGc1Z1Q5QlBpaXViQkJicjJpSmRwYklSdzBwQlhR?oc=5",
-          "source": "\"\"Jared Kushner\" investigation\" - Google News",
-          "ts": "Tue, 22 Dec 2026 18:40:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Attacking the Messenger in DR Congo",
           "url": "https://www.hrw.org/news/2026/12/22/attacking-the-messenger-in-dr-congo",
           "source": "Human Rights Watch News",
@@ -334,6 +398,14 @@
           "url": "https://www.currentaffairs.org/news/these-are-not-heartwarming-holiday-stories",
           "source": "blog",
           "ts": "Tue, 22 Dec 2026 15:29:30 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Some of Our Best Work of 2026",
+          "url": "https://www.themarshallproject.org/2026/12/22/some-of-our-best-work-of-2026",
+          "source": "The Marshall Project",
+          "ts": "Tue, 22 Dec 2026 06:00:00 -0500",
           "section": "",
           "direct": false
         }
@@ -513,6 +585,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 26 Dec 2026 07:55:15 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Iran: Victims without justice one year after protests",
           "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -525,14 +605,6 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 26 Dec 2026 07:22:36 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "What the Middle East needs in 2027",
-          "url": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 26 Dec 2026 07:06:49 +0000",
           "section": "",
           "direct": false
         },
@@ -569,6 +641,14 @@
           "direct": false
         },
         {
+          "title": "5 Babies Have Died of Hypothermia as Gaza Faces Winter Under Israeli Blockade",
+          "url": "https://truthout.org/articles/5-babies-have-died-of-hypothermia-as-gaza-faces-winter-under-israeli-blockade/",
+          "source": "Truthout",
+          "ts": "Fri, 25 Dec 2026 15:06:17 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
           "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
           "source": "Naval News",
@@ -581,14 +661,6 @@
           "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
           "source": "War on the Rocks",
           "ts": "Fri, 25 Dec 2026 08:30:44 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The “Gas Station” Bought the Trucks: How Russia Is Cashing In on Our War, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/the-gas-station-bought-the-trucks-how-russia-is-cashing-in-on-our-war/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 25 Dec 2026 05:10:20 +0000",
           "section": "",
           "direct": false
         },
@@ -657,14 +729,6 @@
           "direct": false
         },
         {
-          "title": "The World’s Mightiest Military Is Waiting on a Grocery Boat, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/the-worlds-mightiest-military-is-waiting-on-a-grocery-boat/",
-          "source": "The Unz Review:",
-          "ts": "Thu, 24 Dec 2026 05:10:12 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "What the “USAID Files” Say About Imran Khan and Pakistan’s Military",
           "url": "https://www.dropsitenews.com/p/usaid-pakistan-democracy-biden-trump-imran-khan",
           "source": "Drop Site News",
@@ -681,14 +745,6 @@
           "direct": false
         },
         {
-          "title": "‘Defense of Existence’: Lebanese Block Roads as Israeli Warplanes Strike Bekaa - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV1g3eURnazF4aG14WDVqUFEwZnpSaVVWbnlPTG9TdnNRNTExdVJfLTBoZ3BHWWN4dzg2ejFmSFpQcUcyNHFoSThHUW9QTEtCUExEeEJFRzdVMkJOZ0ZJSWdFNVFyX1E2MnZzTzFidkYxTzAtRzk4TlBySGJMQXl6ZXJSVG0zMDBWZ1U4NDVMQ3dtZms0QW9qQ09xZjR5SHhLUWF1UlJYUUNqZXE4Q0FEUw?oc=5",
-          "source": "via Google News",
-          "ts": "Wed, 23 Dec 2026 18:03:35 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The Pentagon has dozens of new projects on its docket. Tracking their progress has often been impossible.",
           "url": "https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/",
           "source": "Defense One - All Content",
@@ -701,14 +757,6 @@
           "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/",
           "source": "Naval News",
           "ts": "Wed, 23 Dec 2026 14:59:56 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Today's Headlines: Iran Attacks US Base | Gaza Apartment Bombed | 'Monitor and Intimidate' - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZDVXc0hsY1lrU0FGX0tOVERfWFhKTTdLa2stS3lLUXdsOVJSTlF1UVRyaTFDeUFjMUJFNU1QMVhRVXRCd05tX0FFOHU2RWFUcHBlQ2xhNHMtVWV3eGlKRWcycDhhSWI2Q0NYd0FCXzB5dGNWWDFna1ZJSWtKYkJqWS1yeEh1UkRPMFhtZFdYall2UUdZbnN4dHNuRVY0RF9NSG15amNLcW9CRThqXzlOTENlckdndWtWdnc?oc=5",
-          "source": "via Google News",
-          "ts": "Tue, 22 Dec 2026 14:55:43 GMT",
           "section": "",
           "direct": false
         }
@@ -856,22 +904,6 @@
           "direct": false
         },
         {
-          "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-          "source": "Latin America News",
-          "ts": "Sat, 26 Dec 2026 06:07:43 GMT",
-          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
-          "direct": false
-        },
-        {
-          "title": "US Navy warship spotted off the coast of Cuba - The Hill",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SUFVSSWlBVzk0NVRnQUhoLWxkN0xuNGVMbHNtSjlQTDlBczI5ZmZSVERYQ3JTeXp5bWJWNTNxZzgyVTI2MjVqMXh5M2xqb1ducVB3UlhOa25EMnhNN0pjZDVNTmlrMWxVanJTMS03MFR4SlZQTzVEUFEwd1_SAYIBQVVfeXFMTWZCZVNETHk4d040dllyOWtibzBocU10MDM1YWcyc3R2ZmZFNlI2eEtJYkRBOGRUYnJOZ1hGckdEUnBvb1RjRWdGUFNOcks2bEpBcDdWTVpXRHFLNC1JUU1LYVVmaUlZdzlNZ2E4bnc4NGdhYWN1ejdvX1drd2dyTW9NQQ?oc=5",
-          "source": "Latin America News",
-          "ts": "Sat, 26 Dec 2026 04:09:00 GMT",
-          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
-          "direct": false
-        },
-        {
           "title": "Cuba’s warning to Trump: ‘We will not surrender’ w/ UN Ambassador Ernesto Soberón Guzmán",
           "url": "https://breakthroughnews.org/2026/12/24/cubas-warning-to-trump-we-will-not-surrender-w-un-ambassador-ernesto-soberon-guzman/",
           "source": "BreakThrough News",
@@ -1010,14 +1042,6 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Write to your Reps: Call for Dr. Hussam Abu Safiya’s release! - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuek1obENWdXg3QlNvTkpSQ1ZPRnh0YW1qMGQtRHkwVE8wbVp2VGo2YzlMUnMwV1Azcy1UVHZCWldrcDU3b3NJcTZoTQ?oc=5",
-          "source": "CODEPINK",
-          "ts": "Fri, 25 Dec 2026 21:01:32 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
           "title": "Israeli PM warns against violence, racism ahead of Netanyahu-backed protests",
           "url": "https://www.middleeastmonitor.com/20261225-israeli-pm-warns-against-violence-racism-ahead-of-netanyahu-backed-protests/",
           "source": "Middle East Monitor",
@@ -1042,26 +1066,18 @@
           "direct": false
         },
         {
+          "title": "Forty-Five years after Balqis, Iraq still owes an answer",
+          "url": "https://www.middleeastmonitor.com/20261225-forty-five-years-after-balqis-iraq-still-owes-an-answer/",
+          "source": "Middle East Monitor",
+          "ts": "Fri, 25 Dec 2026 16:29:38 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
           "title": "Five infants die of hypothermia in Gaza amid Israel’s continuing blockade",
           "url": "https://mondoweiss.net/2026/12/five-infants-die-of-hypothermia-in-gaza-amid-israels-continuing-blockade/",
           "source": "Mondoweiss",
           "ts": "Thu, 24 Dec 2026 12:38:41 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "The world has leverage over Israel — and must not squander it this time - +972 Magazine",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2MDl6em9oNWdubUpDZ3hNanBmejlGNGNaNjF6YVVtYVhXaVZvZ1o4d29JcXJ6czQwYmJBTmhla0M4cjVGXzBmMTR3QWpJZkpSUXBKUXNCV2d4V1VlX0xkVERpZWJGeDFlbVpjbjVIZ3pnWWpX?oc=5",
-          "source": "+972 Magazine (via Google News)",
-          "ts": "Thu, 24 Dec 2026 06:11:09 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "'Let Me Through, I'm Jewish!' - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTENDOGdRUk1QZF9tb2dNUGl2Y2RqcndVQ0F0aU5XeVR1bXBnY1REOFFwTmhfTkU5TWR3LVJvME5GX3ZoN3BWWTJvQlFHLVRsVkFWVkNlRk1ERWFqd2ZId2JabDB0NXI1UnJ6Ylo5QVhua2x6bWdBSmVYRVphcnY4Ynh5YS1LM3pOakFrenVxNmQ3SUFWOVBiTDNycDhhbHpxYWRRTTVfTzNROGFVRWVoc0FyQjFIX2MzWjIwczFhbFVLM28tejh3TkxKQmZXV2JEUnlnT3RyU1JOVWdjMnB5UDJiSlpqUXJscnd3MzMzNXVvYUYzM21jTnNEYmtRNUFMdGtR?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Thu, 24 Dec 2026 04:01:00 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -1098,10 +1114,26 @@
           "direct": false
         },
         {
-          "title": "Excavating over a century of anti-Zionist Jewish thought - +972 Magazine",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EWjI2OWZQZGVFQ0pzR0taNFMzNUd5SktJdkpOdTRva0Q0OGFYaF9FSlp4Nnh0Q3RKRHhjWFpJVzZ0ZzNUV3Z4SXpfSzJfWTBhaWdJWElqSHg5NTlkeGlidVhzako4bEJxb3oyQnlXOERoZmc?oc=5",
-          "source": "+972 Magazine (via Google News)",
-          "ts": "Wed, 23 Dec 2026 06:10:16 GMT",
+          "title": "Why does Israel fear the bells of Bethlehem?",
+          "url": "https://mondoweiss.net/2026/12/why-does-israel-fear-the-bells-of-bethlehem/",
+          "source": "Mondoweiss",
+          "ts": "Wed, 23 Dec 2026 18:54:19 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Major victory against Israel lobby attack on California public schools",
+          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/major-victory-against-israel-lobby-attack-california-public-schools",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 23 Dec 2026 16:36:21 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Envoy named Bigot snuggles up to Israel's bigots",
+          "url": "https://electronicintifada.net/blogs/david-cronin/envoy-named-bigot-snuggles-israels-bigots",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 23 Dec 2026 08:38:58 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -1111,6 +1143,14 @@
           "source": "News From Antiwar.com",
           "ts": "Wed, 23 Dec 2026 01:30:46 +0000",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "Collapsing buildings or flooded tents pose impossible choice",
+          "url": "https://electronicintifada.net/content/collapsing-buildings-or-flooded-tents-pose-impossible-choice/51812",
+          "source": "The Electronic Intifada",
+          "ts": "Tue, 22 Dec 2026 11:39:55 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         }
       ]
@@ -1164,6 +1204,14 @@
           "source": "LA Public Press",
           "ts": "Wed, 23 Dec 2026 22:04:05 +0000",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "一个人在纽约过节？这里有食物和陪伴",
+          "url": "https://documentedny.com/2026/12/23/solo-holidays-nyc-chinese-lang/",
+          "source": "Documented",
+          "ts": "Wed, 23 Dec 2026 14:20:09 +0000",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
           "direct": false
         },
         {
