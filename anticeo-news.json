@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:03:54.422163Z",
+  "generated_at": "2026-12-26T15:17:21.842735Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -9,6 +9,22 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "US storm continues to disrupt holiday travel",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sat, 26 Dec 2026 15:12:08 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "22 Incredible World Records Broken In 2026",
+          "url": "https://www.thepinknews.com/2026/12/26/world-records-broken-2026/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 26 Dec 2026 15:05:00 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
           "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
@@ -54,14 +70,6 @@
           "url": "https://www.thepinknews.com/2026/12/26/boxing-day-football-matches/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Sat, 26 Dec 2026 14:05:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Cara Delevingne, Franchaela and lesbian mud wrestling: the most sapphic moments of 2026",
-          "url": "https://www.thepinknews.com/2026/12/26/cara-delevingne-franchaela-and-lesbian-mud-wrestling-the-most-sapphic-moments-of-2026/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 26 Dec 2026 14:00:22 +0000",
           "section": "",
           "direct": false
         },
@@ -190,14 +198,6 @@
           "url": "https://www.latimes.com/california/story/2026-12-25/rain-on-rose-parade-is-likely-again-with-major-storm-expected-next-week",
           "source": "California",
           "ts": "Fri, 25 Dec 2026 21:37:36 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Fri, 25 Dec 2026 21:15:05 GMT",
           "section": "",
           "direct": false
         },
@@ -529,6 +529,30 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Iran-US conflict: Will tensions escalate again in 2027?",
+          "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-26T15:06:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 26 Dec 2026 15:05:29 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 26 Dec 2026 15:04:20 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -545,34 +569,10 @@
           "direct": false
         },
         {
-          "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 26 Dec 2026 13:42:22 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
-          "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 26 Dec 2026 13:13:59 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Far right in power: How Europe's parties compare to AfD",
           "url": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-26T10:58:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "DR Congo: Ebola outbreak death toll tops 7,000",
-          "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-26T10:48:00Z",
           "section": "",
           "direct": false
         },
@@ -864,18 +864,10 @@
           "direct": false
         },
         {
-          "title": "Venezuela Between ‘Rebirth’ and a ‘Land of Grace’ - Venezuelanalysis",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRTJtcEE1bmMyWGNDQ1ZlZW1yVnVCbFgtbFBpNmxXMGhRTmRRa0dBMjZxRHZvNC1xaTBTZ2NzVXFuSHltSUk3VXlPRzUxTktwdnBlN2FHTVl0SDZNOGJYUkE5SnpnZlB6WHQ0dHh2UXBwWWZ1VVhhTC1jWUl0VXQ4S2ZCQUJwU0Vod3FV?oc=5",
-          "source": "Venezuelanalysis (via Google News)",
-          "ts": "Sat, 26 Dec 2026 12:24:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX3lZMkpDcFRVOUk2aDdHclRjOTZhamRITkM2ejAwREJxU3dycXR4TGZWc2tHSHJLT3hsdk1GdW1PRE5BNGY5OTl1dFh3SUdTUjFVUGcySkRiNE1ZSVQ0S2VtQVUtN1BteWdqUDhRcnk0SFNWZUdkSG1JMTZjS1FIVXFvb2o?oc=5",
+          "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba - The Hill",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEZ6dEx4UWhLb181UThJQTVzbHlsVUIwSTZKdXo2LUl5VTUwdkxBSnpEMGRaWWNzODh4OVFQaVVNZTdaWENoUmtOTHR3WXNQSlpscDBlNGc2bTRlTWk1QnpyOVR6LWV0N2dERG1vTk9rcHJBN0tKTEczbkJhX1lib05wVE9RM3ZG0gGOAUFVX3lxTFAxRlI4VU1ObGNRU0NSMFlJZzRMVy1kRWg3SGE2VDhhR2d6QXlYeU9NTEY0Y09lV3p3N1RlRkZldTl5MkRsTDc4a2I4dkxRZ281OEpqX0JOTnJHMVlEMTFnbER0YlBBZnoxOTE1ZzFtbTU2dWRfb0VrWkZfeGFNNm1TaGNKTWxKMERxb0tMRnc?oc=5",
           "source": "Latin America News",
-          "ts": "Sat, 26 Dec 2026 11:00:00 GMT",
+          "ts": "Sat, 26 Dec 2026 13:08:00 GMT",
           "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
@@ -1054,6 +1046,14 @@
           "url": "https://mondoweiss.net/2026/12/for-gazas-tiny-christian-community-christmas-is-little-more-than-a-memory/",
           "source": "Mondoweiss",
           "ts": "Fri, 25 Dec 2026 17:11:48 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Opinion | From Ben-Gurion to Gaza: How Israel wore out the Nazi comparison - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQnV5ZmdKb2JBT3FqQzIwcnNuZzZLZkZwWWJYa1RLeGZtcmZtU0ZlV1Z0SGt1S0RNM1kwQWd3TFY1VXRiTjBXOWlQZlRPQjRUVkFjWUh1alJ6YTI2endMV3FseElaS1FTWUFwRGRRTlRUamtwS0tEdkU1Z1ZHRm9acVNnSmdoQkE3LTV6OGVFZDdoSml0WkVNQzNVVXlLd01vWXpReExvOHp4b3VmYVZjT0p6QmpESDNLd2M2VXJNSGxWMVZxcGlHTjVPQ2F1VFEyY0s2R2NWSjRmT1BfMmFZVy1pZzVwQ2JNbFBzWWJuQnpLTjYtMzVPaDh2a2hhNlBQ?oc=5",
+          "source": "Gideon Levy (Haaretz)",
+          "ts": "Thu, 24 Dec 2026 22:43:00 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
