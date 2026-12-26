@@ -124,6 +124,23 @@ RULES = [
     {"title":"YOU LIVE IN A SHITHOLE COUNTRY",
      "domains":[],
      "any":[
+            # US police violence and accountability
+            "police brutality","police violence","police killing","police killings",
+            "killed by police","shot by police","police shoot","police shot",
+            "officer-involved shooting","officer involved shooting",
+            "police misconduct","police abuse","excessive force","police accountability",
+            "death in police custody","deaths in police custody",
+            # Declining US living standards and affordability
+            "u.s. cost of living","us cost of living","american cost of living",
+            "america's cost of living","cost of living in america",
+            "cost of living in the u.s.","cost of living in the us",
+            "u.s. standard of living","us standard of living","american standard of living",
+            "america's standard of living","standard of living in america",
+            "declining standard of living","declining living standards",
+            "americans cannot afford","americans can't afford","americans struggling to afford",
+            "u.s. affordability crisis","american affordability crisis",
+            "u.s. poverty","american poverty","poverty in america",
+            "u.s. food insecurity","food insecurity in america","medical debt","eviction crisis",
             # trump family / kushner — specific people and entities
             "jared kushner","kushner","ivanka","donald trump jr","don jr",
             "eric trump","trump organization","trump org","trump family",
