@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:05:29.323936Z",
+  "generated_at": "2026-12-26T08:18:58.949004Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -74,14 +74,6 @@
           "direct": false
         },
         {
-          "title": "BBC Radio Wales star Stephanie Webber and wife expecting first baby: ‘Best Christmas present’",
-          "url": "https://www.thepinknews.com/2026/12/25/stephanie-webber-baby-2027/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Fri, 25 Dec 2026 21:37:33 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
           "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -126,6 +118,14 @@
           "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
           "source": "NPR Topics: Politics",
           "ts": "Fri, 25 Dec 2026 05:56:42 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Merry Christmas to Our Christian Friends and Neighbors, by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/merry-christmas-to-our-christian-friends-and-neighbors/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 25 Dec 2026 05:00:08 +0000",
           "section": "",
           "direct": false
         },
@@ -364,6 +364,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "A trans Tony winner, a gay senator and 150,000 at Trans+ Pride: the 21 biggest LGBTQ+ wins of 2026",
+          "url": "https://www.thepinknews.com/2026/12/26/a-trans-tony-winner-a-gay-senator-and-150000-at-trans-pride-the-21-biggest-lgbtq-wins-of-2026/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 26 Dec 2026 08:00:20 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Israel Bombs Homes Near Gaza’s Holy Family Church on Christmas Eve",
           "url": "https://www.dropsitenews.com/p/gaza-christmas-church-israel-strikes-displacement",
           "source": "Drop Site News",
@@ -521,14 +529,6 @@
           "direct": false
         },
         {
-          "title": "Sheikh Hasina plans to return to Bangladesh on December 28",
-          "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-26T07:09:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "What the Middle East needs in 2027",
           "url": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -581,6 +581,14 @@
           "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
           "source": "War on the Rocks",
           "ts": "Fri, 25 Dec 2026 08:30:44 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The “Gas Station” Bought the Trucks: How Russia Is Cashing In on Our War, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/the-gas-station-bought-the-trucks-how-russia-is-cashing-in-on-our-war/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 25 Dec 2026 05:10:20 +0000",
           "section": "",
           "direct": false
         },
@@ -645,6 +653,14 @@
           "url": "https://warontherocks.com/nuts-mcauliffes-1944-christmas-letter-7/",
           "source": "War on the Rocks",
           "ts": "Thu, 24 Dec 2026 08:30:50 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The World’s Mightiest Military Is Waiting on a Grocery Boat, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/the-worlds-mightiest-military-is-waiting-on-a-grocery-boat/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 24 Dec 2026 05:10:12 +0000",
           "section": "",
           "direct": false
         },
@@ -823,6 +839,14 @@
     {
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
+        {
+          "title": "Fire at retirement home in Brazil leaves several dead",
+          "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-26T08:00:00Z",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "At least 14 people killed in retirement home fire in southern Brazil",
           "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
