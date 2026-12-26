@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:47:20.934834Z",
+  "generated_at": "2026-12-26T21:03:39.734381Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -30,14 +30,6 @@
           "url": "https://www.thepinknews.com/2026/12/26/charlie-holland-divorce-2026/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Sat, 26 Dec 2026 20:16:05 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Vance favored over Rubio for 2028 GOP presidential nomination: Poll",
-          "url": "https://www.washingtontimes.com/news/2026/dec/26/vance-favored-rubio-2028-gop-presidential-nomination-poll/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sat, 26 Dec 2026 13:52:22 -0500",
           "section": "",
           "direct": false
         },
@@ -162,18 +154,26 @@
           "direct": false
         },
         {
-          "title": "Congress' outgoing budget scorekeeper expects U.S. to solve fiscal impasse",
-          "url": "https://www.washingtontimes.com/news/2026/dec/26/phillip-swagel-congress-outgoing-budget-scorekeeper-expects-us-solve/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sat, 26 Dec 2026 06:00:07 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Trump Accounts Spur a New Form of Philanthropy",
           "url": "https://www.nationalreview.com/article/trump-accounts-spur-a-new-form-of-philanthropy",
           "source": "National Review",
           "ts": "Sat, 26 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Is the US Sanctioning Itself Into Oblivion?, by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/is-the-us-sanctioning-itself-into-oblivion/",
+          "source": "The Unz Review:",
+          "ts": "Sat, 26 Dec 2026 05:00:54 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Have Yourself a Josh Shapiro Christmas, by E. Michael Jones",
+          "url": "https://www.unz.com/ejones/have-yourself-a-josh-shapiro-christmas/",
+          "source": "The Unz Review:",
+          "ts": "Sat, 26 Dec 2026 05:00:40 +0000",
           "section": "",
           "direct": false
         },
@@ -465,6 +465,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 26 Dec 2026 20:22:46 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Can the US block China’s access to AI chips?",
           "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -533,6 +541,14 @@
           "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
           "source": "War on the Rocks",
           "ts": "Fri, 25 Dec 2026 08:30:44 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The “Gas Station” Bought the Trucks: How Russia Is Cashing In on Our War, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/the-gas-station-bought-the-trucks-how-russia-is-cashing-in-on-our-war/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 25 Dec 2026 05:10:20 +0000",
           "section": "",
           "direct": false
         },
@@ -683,14 +699,6 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
-          "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
-          "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 26 Dec 2026 18:44:12 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
           "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
           "source": "RNS",
@@ -732,7 +740,7 @@
           "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sat, 26 Dec 2026 20:18:06 +0000",
-          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
+          "section": "",
           "direct": false
         },
         {
@@ -757,14 +765,6 @@
           "source": "Latin America News",
           "ts": "Sat, 26 Dec 2026 15:46:07 GMT",
           "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
-          "direct": false
-        },
-        {
-          "title": "Waltz: Cuban regime about to collapse",
-          "url": "https://www.washingtontimes.com/news/2026/dec/26/waltz-cuban-regime-collapse/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sat, 26 Dec 2026 10:10:49 -0500",
-          "section": "",
           "direct": false
         },
         {
@@ -1014,22 +1014,6 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qOV8tVXVDVm9mdlhmRk1tREdENVpCdWRxLV9OVmI2dmswX1hlc19HQ1Q4VDRCT19JQVZLZGNiU3paclBiODN0aXNldTRHNTFZaDZUMk5TQktadk5NclA3SFNTZ2VkTFU3azdIMFJ4aVY?oc=5",
           "source": "+972 Magazine (via Google News)",
           "ts": "Wed, 23 Dec 2026 17:27:14 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "Major victory against Israel lobby attack on California public schools",
-          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/major-victory-against-israel-lobby-attack-california-public-schools",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 23 Dec 2026 16:36:21 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "Envoy named Bigot snuggles up to Israel's bigots",
-          "url": "https://electronicintifada.net/blogs/david-cronin/envoy-named-bigot-snuggles-israels-bigots",
-          "source": "The Electronic Intifada",
-          "ts": "Wed, 23 Dec 2026 08:38:58 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
