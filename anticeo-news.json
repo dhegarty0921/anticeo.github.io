@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:47:36.504168Z",
+  "generated_at": "2026-12-26T23:03:32.094281Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -352,14 +352,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/27/john-wayne-airport-ronald-reagan-controversy",
           "source": "US news | The Guardian",
           "ts": "Sat, 26 Dec 2026 15:00:25 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "These feral cats fight DC’s rats: a non-profit initiative spreads love and reduces vermin",
-          "url": "https://www.theguardian.com/us-news/2026/dec/26/washington-dc-rats-blue-collar-cats",
-          "source": "US news | The Guardian",
-          "ts": "Sat, 26 Dec 2026 15:00:24 GMT",
           "section": "",
           "direct": false
         },
@@ -1030,6 +1022,14 @@
     {
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
+        {
+          "title": "Three people die in ICE custody in December, marking grim record",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 26 Dec 2026 22:44:23 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "DHS Denied Detaining U.S. Citizens, But We Found Hundreds. Now It Admits to Thousands.",
           "url": "https://www.propublica.org/article/american-citizens-ice-detention-update",
