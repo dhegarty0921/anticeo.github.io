@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:03:39.734381Z",
+  "generated_at": "2026-12-26T21:17:17.877802Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -194,18 +194,18 @@
           "direct": false
         },
         {
-          "title": "Q&A with Jamz Creamery, a family-owned Inglewood favorite",
-          "url": "https://thelalocal.org/neighborhoods/inglewood/inglewood-jamz-creamery-jay-allen-q-and-a/",
-          "source": "LA Local",
-          "ts": "Fri, 25 Dec 2026 14:00:00 +0000",
+          "title": "Bruce Willis' wife calls for US dementia registry",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Fri, 25 Dec 2026 21:01:04 GMT",
           "section": "",
           "direct": false
         },
         {
-          "title": "Demand for cash jumps in Canada after cyber-attack warning",
-          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Thu, 24 Dec 2026 19:16:27 GMT",
+          "title": "Q&A with Jamz Creamery, a family-owned Inglewood favorite",
+          "url": "https://thelalocal.org/neighborhoods/inglewood/inglewood-jamz-creamery-jay-allen-q-and-a/",
+          "source": "LA Local",
+          "ts": "Fri, 25 Dec 2026 14:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -473,14 +473,6 @@
           "direct": false
         },
         {
-          "title": "Can the US block China’s access to AI chips?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 26 Dec 2026 19:04:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Nigeria: At least 20 women killed in second Christmas stampede",
           "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -735,6 +727,14 @@
     {
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
+        {
+          "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+          "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 26 Dec 2026 20:47:28 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
           "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
