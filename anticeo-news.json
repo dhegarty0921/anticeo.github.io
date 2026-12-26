@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:17:18.944239Z",
+  "generated_at": "2026-12-26T23:32:30.223738Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -304,14 +304,6 @@
           "ts": "Wed, 23 Dec 2026 06:00:00 -0500",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "How airborne microplastics could alter clouds and the climate — and more UCLA media",
-          "url": "https://newsroom.ucla.edu/in-the-news/how-airborne-microplastics-could-alter-clouds-and-the-climate-and-more-ucla-media",
-          "source": "UCLA",
-          "ts": "Tue, 22 Dec 2026 23:21:00 GMT",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -457,6 +449,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Hezbollah blocks roads to Beirut airport, flights canceled",
+          "url": "https://www.dw.com/en/hezbollah-blocks-roads-to-beirut-airport-flights-canceled/a-80299510?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-26T23:28:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "How Europe’s security organisation narrowly avoided a breakdown",
           "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -493,14 +493,6 @@
           "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-26T19:00:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Mada Masr case puts press freedom on trial in Egypt",
-          "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-26T18:59:00Z",
           "section": "",
           "direct": false
         },
