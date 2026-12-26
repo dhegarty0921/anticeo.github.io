@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:04:03.761683Z",
+  "generated_at": "2026-12-26T03:18:23.908891Z",
   "lead_date": "2026-12-25",
   "headline": {
     "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
@@ -513,10 +513,10 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Israeli military officer tells class to shoot four-year-old children",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
+          "title": "Families in DR Congo grieve over Christmas after deadly floods",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 26 Dec 2026 01:08:32 +0000",
+          "ts": "Sat, 26 Dec 2026 02:48:15 +0000",
           "section": "",
           "direct": false
         },
@@ -565,14 +565,6 @@
           "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-25T18:50:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Saudi pop music is thriving — but for the right reasons?",
-          "url": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-25T18:30:00Z",
           "section": "",
           "direct": false
         },
@@ -832,19 +824,19 @@
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
         {
+          "title": "Ecuador floods and landslides kill at least 17",
+          "url": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-26T03:09:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "US warship spotted off Cuban coast as fears of strike grow",
           "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 26 Dec 2026 02:38:16 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-          "source": "Latin America News",
-          "ts": "Sat, 26 Dec 2026 01:26:15 GMT",
-          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
         {
@@ -860,6 +852,14 @@
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSzZoN191TTloQkU1SXkyS0N3M0g2azhGd3JHWF9uUVR6RmdxeTJrUlRvQlRyTnF2MFhMWW5iYlNCbWdaR28zYnJwR0VORzRsM0FKcVEzbzJZb1A0cXR5M3Y5Z0hsWVhxb1JETmdBT0RqcUJNeXY4TW9KQmpsdzRtYmFlSFBFQVpFSTVR0gGQAUFVX3lxTE1RQmxyZmZmenEwVVZzQndhNHRHY1FJQ1ZyT0ZhNFZCSzhoa0FGdzNXR2JiOERGclEzTGVSQ3N0NFJ6WnlCQjhRZ0NSOTdhdzlaUEo4dTFFS09DWjg4V0FVR3VXNWFOUHVCRVZzMTlmRGlrb0VrVGFBQkJaUmdXWmRsNl9sZl90dXdRbEk2MDFwcQ?oc=5",
           "source": "Latin America News",
           "ts": "Fri, 25 Dec 2026 23:20:00 GMT",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
+          "direct": false
+        },
+        {
+          "title": "Trinidad and Tobago pulls diplomats from Cuba amid fears of a US military intervention - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcGRKejNjX09MM3hNUEtLTlpubGpQMDZMcWpaUEVkeHcxVUU1YWh4UGtQTV9EcHNBNGdSQ0pZdXFwYXZXS0J3eXp5eGJIOHozeWVRY3pDSGUwQm50OVA0X3RnRDgzRXZXd1NQU0FJbC1fbkJvT1E4TWtlZzNJemIycENUeF9WRGR5ajNHellwRXJpNzhZNnJaRlNYTS1BRHlFSkRTMllSc9IBrAFBVV95cUxPNzZ4Zkl3MXl4R1NpRDN0LXJveUZZc0FjS1pxaHBwRlVtSW5GcHBUbVZWdDdVdDk0czBBUUJIbEstTXAzMHJsOGUtRTNJVkhWbWFQQVBKWFNjVXd4Y05VQ0JoMFowUmx6UDB4Q3lUY1RFUHFuazFYVE9ONTBsMGhrc3BjYnFVcDdfTFhBTTFudVU5c3lUOGRWUktNRGliTldvV04xcVZubGZPNi1a?oc=5",
+          "source": "Latin America News",
+          "ts": "Fri, 25 Dec 2026 21:39:25 GMT",
           "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
           "direct": false
         },
@@ -1001,14 +1001,6 @@
     {
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
-        {
-          "title": "Write to your Reps: Call for Dr. Hussam Abu Safiya’s release! - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuek1obENWdXg3QlNvTkpSQ1ZPRnh0YW1qMGQtRHkwVE8wbVp2VGo2YzlMUnMwV1Azcy1UVHZCWldrcDU3b3NJcTZoTQ?oc=5",
-          "source": "CODEPINK",
-          "ts": "Fri, 25 Dec 2026 21:01:32 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
         {
           "title": "Israeli PM warns against violence, racism ahead of Netanyahu-backed protests",
           "url": "https://www.middleeastmonitor.com/20261225-israeli-pm-warns-against-violence-racism-ahead-of-netanyahu-backed-protests/",
