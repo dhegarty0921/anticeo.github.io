@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:04:27.564381Z",
+  "generated_at": "2026-12-26T12:20:21.601082Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -10,6 +10,14 @@
       "title": "CHUDS VS SHITLIBS",
       "items": [
         {
+          "title": "How the Rising Cost of Living Is Changing the Habits of British Families",
+          "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/26/how-the-rising-cost-of-living-is-changing-the-habits-of-british-families/",
+          "source": "Canary",
+          "ts": "Sat, 26 Dec 2026 12:06:16 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Masked Singer Christmas special 2026: start time, characters and panel for all four unmaskings",
           "url": "https://www.thepinknews.com/2026/12/26/masked-singer-christmas-special-2026-start-time-characters-and-panel-for-all-four-unmaskings/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -18,10 +26,26 @@
           "direct": false
         },
         {
+          "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 26 Dec 2026 12:00:21 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The 18 best queer TV shows of 2026, ranked – from Bridgerton to Tip Toe",
           "url": "https://www.thepinknews.com/2026/12/26/the-18-best-queer-tv-shows-of-2026-ranked-from-bridgerton-to-tip-toe/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Sat, 26 Dec 2026 12:00:13 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Most Outrageous Member of Congress Hasn’t Even Been Sworn In Yet",
+          "url": "https://www.theatlantic.com/politics/2026/12/anthony-constantino-republican-congress/689968/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-26T07:00:00-05:00",
           "section": "",
           "direct": false
         },
@@ -380,6 +404,22 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "The Black people preparing for the end of the world",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/black-preppers",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 26 Dec 2026 12:00:23 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Rise of the Uncs",
+          "url": "https://www.theatlantic.com/culture/2026/12/49ers-uncs-age/689959/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-26T07:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The dreaded Pap smear is on the verge of a major transformation",
           "url": "https://www.vox.com/future-perfect/511795/rethinking-pap-smear-and-speculum",
           "source": "Vox",
@@ -420,50 +460,10 @@
           "direct": false
         },
         {
-          "title": "New York governor extends moratorium on datacenters until end of 2027",
-          "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 25 Dec 2026 20:12:36 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
-          "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 25 Dec 2026 19:15:56 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "A Starburst Galaxy",
-          "url": "https://www.theatlantic.com/photography/2026/12/day-25-2026-space-telescope-advent-calendar-starburst-galaxy/689748/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-25T11:07:35-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Most Memorable Advice of 2026",
-          "url": "https://www.theatlantic.com/newsletters/2026/12/most-memorable-advice-2026/689963/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-25T08:30:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The case against Love Actually",
           "url": "https://www.vox.com/culture/22189822/love-actually-review-overrated-hugh-grant-liam-neeson-keira-knightley-christmas-holiday-movie",
           "source": "Vox",
           "ts": "2026-12-25T08:15:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Who Will You Be at the End of the World?",
-          "url": "https://www.theatlantic.com/podcasts/2026/12/emily-st-john-mandel-exit-party-timelines/689840/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-25T08:00:00-05:00",
           "section": "",
           "direct": false
         },
@@ -900,6 +900,14 @@
     {
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
+        {
+          "title": "Cute, Cheerful Extractive-Surveillance Gizmos",
+          "url": "https://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-26T07:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Lame Ducks Rush Through AI Data Center Approvals After Losing Their Seats",
           "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
