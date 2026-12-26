@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:47:11.925077Z",
+  "generated_at": "2026-12-26T09:03:35.534723Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -150,6 +150,14 @@
           "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Thu, 24 Dec 2026 19:16:27 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Happy Christmas",
+          "url": "https://www.moonofalabama.org/2026/12/happy-christmas-2.html",
+          "source": "Moon of Alabama",
+          "ts": "Thu, 24 Dec 2026 18:00:44 +0000",
           "section": "",
           "direct": false
         },
@@ -625,6 +633,14 @@
           "direct": false
         },
         {
+          "title": "Iran Open Thread 2026-288",
+          "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-288.html",
+          "source": "Moon of Alabama",
+          "ts": "Thu, 24 Dec 2026 12:22:06 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Raytheon Eyes SPY-6 Integration on Japan’s Aegis and Non-Aegis Warships",
           "url": "https://www.navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships/",
           "source": "Naval News",
@@ -783,6 +799,14 @@
           "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
           "source": "RNS",
           "ts": "Fri, 25 Dec 2026 13:04:48 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Ukraine Open Thread 2026-287",
+          "url": "https://www.moonofalabama.org/2026/12/ukraine-open-thread-2026-287.html",
+          "source": "Moon of Alabama",
+          "ts": "Thu, 24 Dec 2026 12:21:06 +0000",
           "section": "",
           "direct": false
         },
