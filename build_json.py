@@ -130,6 +130,16 @@ RULES = [
             "officer-involved shooting","officer involved shooting",
             "police misconduct","police abuse","excessive force","police accountability",
             "death in police custody","deaths in police custody",
+            # Police lawsuits and municipal financial collapse
+            "police brutality lawsuit","police brutality lawsuits",
+            "police misconduct lawsuit","police misconduct lawsuits",
+            "police lawsuit","police lawsuits","police settlement","police settlements",
+            "police payout","police payouts","police liability","police liability costs",
+            "police misconduct settlement","police misconduct settlements",
+            "police brutality settlement","police brutality settlements",
+            "municipal bankruptcy","municipal bankruptcies","municipal insolvency",
+            "city bankruptcy","city bankruptcies","city goes bankrupt","cities going bankrupt",
+            "town bankruptcy","town bankruptcies",
             # Declining US living standards and affordability
             "u.s. cost of living","us cost of living","american cost of living",
             "america's cost of living","cost of living in america",
