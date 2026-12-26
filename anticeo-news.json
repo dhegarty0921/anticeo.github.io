@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:47:23.180526Z",
+  "generated_at": "2026-12-26T13:03:35.243025Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -9,6 +9,22 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Perspective: Another year, another chat with the man in the big red suit",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+          "source": "NPR Topics: News",
+          "ts": "Sat, 26 Dec 2026 08:00:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+          "url": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sat, 26 Dec 2026 12:54:42 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
           "url": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
@@ -82,14 +98,6 @@
           "direct": false
         },
         {
-          "title": "Boko Haram attack kills dozens of Chadian soldiers",
-          "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-          "source": "NPR Topics: News",
-          "ts": "Sat, 26 Dec 2026 06:32:03 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "King George VI Chase 2026: runners, time and how to watch at Kempton on Boxing Day",
           "url": "https://www.thepinknews.com/2026/12/26/king-george-vi-chase-2026-runners-time-and-how-to-watch-at-kempton-on-boxing-day/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -102,14 +110,6 @@
           "url": "https://www.nationalreview.com/article/trump-accounts-spur-a-new-form-of-philanthropy",
           "source": "National Review",
           "ts": "Sat, 26 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
-          "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Sat, 26 Dec 2026 10:09:42 GMT",
           "section": "",
           "direct": false
         },
@@ -697,10 +697,26 @@
           "direct": false
         },
         {
+          "title": "‘Defense of Existence’: Lebanese Block Roads as Israeli Warplanes Strike Bekaa - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV1g3eURnazF4aG14WDVqUFEwZnpSaVVWbnlPTG9TdnNRNTExdVJfLTBoZ3BHWWN4dzg2ejFmSFpQcUcyNHFoSThHUW9QTEtCUExEeEJFRzdVMkJOZ0ZJSWdFNVFyX1E2MnZzTzFidkYxTzAtRzk4TlBySGJMQXl6ZXJSVG0zMDBWZ1U4NDVMQ3dtZms0QW9qQ09xZjR5SHhLUWF1UlJYUUNqZXE4Q0FEUw?oc=5",
+          "source": "via Google News",
+          "ts": "Wed, 23 Dec 2026 18:03:35 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate",
           "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/",
           "source": "Naval News",
           "ts": "Wed, 23 Dec 2026 14:59:56 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Today's Headlines: Iran Attacks US Base | Gaza Apartment Bombed | 'Monitor and Intimidate' - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZDVXc0hsY1lrU0FGX0tOVERfWFhKTTdLa2stS3lLUXdsOVJSTlF1UVRyaTFDeUFjMUJFNU1QMVhRVXRCd05tX0FFOHU2RWFUcHBlQ2xhNHMtVWV3eGlKRWcycDhhSWI2Q0NYd0FCXzB5dGNWWDFna1ZJSWtKYkJqWS1yeEh1UkRPMFhtZFdYall2UUdZbnN4dHNuRVY0RF9NSG15amNLcW9CRThqXzlOTENlckdndWtWdnc?oc=5",
+          "source": "via Google News",
+          "ts": "Tue, 22 Dec 2026 14:55:43 GMT",
           "section": "",
           "direct": false
         }
