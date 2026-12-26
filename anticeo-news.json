@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:03:32.094281Z",
+  "generated_at": "2026-12-26T23:17:18.944239Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -348,14 +348,6 @@
           "direct": false
         },
         {
-          "title": "John Wayne airport? 90s move to honor Reagan gave foretaste of controversy",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/john-wayne-airport-ronald-reagan-controversy",
-          "source": "US news | The Guardian",
-          "ts": "Sat, 26 Dec 2026 15:00:25 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "A Year in Review",
           "url": "https://www.theatlantic.com/national/2026/12/year-in-review-washington-week/689979/?utm_source=feed",
           "source": "The Atlantic",
@@ -465,6 +457,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "How Europe’s security organisation narrowly avoided a breakdown",
+          "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 26 Dec 2026 23:05:52 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Who are Manchester United’s top five January transfer window targets?",
           "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -477,14 +477,6 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 26 Dec 2026 21:44:53 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 26 Dec 2026 21:37:24 +0000",
           "section": "",
           "direct": false
         },
@@ -751,6 +743,14 @@
     {
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
+        {
+          "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 26 Dec 2026 22:47:40 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
           "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
