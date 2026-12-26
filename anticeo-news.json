@@ -26,14 +26,6 @@
           "direct": false
         },
         {
-          "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
-          "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sat, 26 Dec 2026 20:18:06 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Charlie Willett clarifies viral Christmas Day divorce post after it hit 33 million views",
           "url": "https://www.thepinknews.com/2026/12/26/charlie-holland-divorce-2026/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -735,6 +727,14 @@
     {
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
+        {
+          "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+          "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sat, 26 Dec 2026 20:18:06 +0000",
+          "section": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
+          "direct": false
+        },
         {
           "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
           "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",

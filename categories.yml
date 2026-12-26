@@ -114,6 +114,7 @@ categories:
   - key: CUBA BLOCKADE - GUSANO NARCO RUBIO
     max_items: 40
     any:
+      - rubio finds in history
       - cuba
       - cuban
       - havana

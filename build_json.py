@@ -110,8 +110,8 @@ RULES = [
      "domains":[],
      "keyword_first":True,
      # Rubio is intentionally not a standalone keyword: a Rubio story enters
-     # this section only when it also mentions Cuba or another regional topic.
-     "any":["cuba","cuban","havana","venezuela","venezuelan","caracas",
+     # this section only for a curated headline or another regional topic.
+     "any":["rubio finds in history","cuba","cuban","havana","venezuela","venezuelan","caracas",
             "latin america","latin american","latam","south america","south american",
             "central america","central american","caribbean",
             "mexico","mexican","brazil","brazilian","argentina","argentine",
