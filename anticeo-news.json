@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:17:12.136900Z",
+  "generated_at": "2026-12-26T10:32:22.330721Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "12 Christmas Screen Favourites That Got A Second Life On Stage",
+          "url": "https://www.thepinknews.com/2026/12/26/christmas-films-adapted-for-stage/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 26 Dec 2026 10:15:00 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "21 Movies John Hughes Wrote, From Home Alone To Christmas Vacation",
           "url": "https://www.thepinknews.com/2026/12/26/movies-john-hughes-wrote/",
@@ -46,14 +54,6 @@
           "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sat, 26 Dec 2026 10:00:29 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Sebastian Croft, Fontana and a same-sex Strictly row: 2026’s 15 biggest queer reality TV moments",
-          "url": "https://www.thepinknews.com/2026/12/26/sebastian-croft-fontana-and-a-same-sex-strictly-row-2026s-15-biggest-queer-reality-tv-moments/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 26 Dec 2026 10:00:22 +0000",
           "section": "",
           "direct": false
         },
@@ -122,6 +122,30 @@
           "direct": false
         },
         {
+          "title": "Rep.-elect Darializa Chevalier says NYPD partly to blame for death of 'Jacky' Liang in subway",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/rep-elect-darializa-chevalier-says-nypd-partly-blame-death-jacky/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 25 Dec 2026 15:07:45 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Senate Democrats' message to Trump on nominees: 'Send qualified nominees, and we'll consider them'",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/senate-democrats-message-trump-nominees-send-qualified-nominees-well/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 25 Dec 2026 13:25:24 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation",
+          "url": "https://www.washingtontimes.com/news/2026/dec/25/trump-drags-fed-affordability-debate-argues-rate-hikes-another-form/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 25 Dec 2026 13:21:26 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Doctors Are Fighting to Save Babies’ Lives After Parents Refuse Vitamin K Shots",
           "url": "https://truthout.org/articles/doctors-are-fighting-to-save-babies-lives-after-parents-refuse-vitamin-k-shots/",
           "source": "Truthout",
@@ -150,14 +174,6 @@
           "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
           "source": "NPR Topics: Politics",
           "ts": "Fri, 25 Dec 2026 05:56:42 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Merry Christmas to Our Christian Friends and Neighbors, by Kevin Barrett",
-          "url": "https://www.unz.com/kbarrett/merry-christmas-to-our-christian-friends-and-neighbors/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 25 Dec 2026 05:00:08 +0000",
           "section": "",
           "direct": false
         },
@@ -513,6 +529,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+          "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-26T10:10:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "What’s happening along the Sudan-Ethiopia border?",
           "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -541,14 +565,6 @@
           "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-martacs-2027-goals-aukus-fast-attack-sub-delays-and-happy-holidays/417986/",
           "source": "Defense One - All Content",
           "ts": "Sat, 26 Dec 2026 03:36:47 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Iran: Victims without justice one year after protests",
-          "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-26T07:40:00Z",
           "section": "",
           "direct": false
         },
@@ -597,14 +613,6 @@
           "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
           "source": "War on the Rocks",
           "ts": "Fri, 25 Dec 2026 08:30:44 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The “Gas Station” Bought the Trucks: How Russia Is Cashing In on Our War, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/the-gas-station-bought-the-trucks-how-russia-is-cashing-in-on-our-war/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 25 Dec 2026 05:10:20 +0000",
           "section": "",
           "direct": false
         },
@@ -673,14 +681,6 @@
           "direct": false
         },
         {
-          "title": "The World’s Mightiest Military Is Waiting on a Grocery Boat, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/the-worlds-mightiest-military-is-waiting-on-a-grocery-boat/",
-          "source": "The Unz Review:",
-          "ts": "Thu, 24 Dec 2026 05:10:12 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "What the “USAID Files” Say About Imran Khan and Pakistan’s Military",
           "url": "https://www.dropsitenews.com/p/usaid-pakistan-democracy-biden-trump-imran-khan",
           "source": "Drop Site News",
@@ -697,26 +697,10 @@
           "direct": false
         },
         {
-          "title": "‘Defense of Existence’: Lebanese Block Roads as Israeli Warplanes Strike Bekaa - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV1g3eURnazF4aG14WDVqUFEwZnpSaVVWbnlPTG9TdnNRNTExdVJfLTBoZ3BHWWN4dzg2ejFmSFpQcUcyNHFoSThHUW9QTEtCUExEeEJFRzdVMkJOZ0ZJSWdFNVFyX1E2MnZzTzFidkYxTzAtRzk4TlBySGJMQXl6ZXJSVG0zMDBWZ1U4NDVMQ3dtZms0QW9qQ09xZjR5SHhLUWF1UlJYUUNqZXE4Q0FEUw?oc=5",
-          "source": "via Google News",
-          "ts": "Wed, 23 Dec 2026 18:03:35 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate",
           "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate/",
           "source": "Naval News",
           "ts": "Wed, 23 Dec 2026 14:59:56 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Today's Headlines: Iran Attacks US Base | Gaza Apartment Bombed | 'Monitor and Intimidate' - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZDVXc0hsY1lrU0FGX0tOVERfWFhKTTdLa2stS3lLUXdsOVJSTlF1UVRyaTFDeUFjMUJFNU1QMVhRVXRCd05tX0FFOHU2RWFUcHBlQ2xhNHMtVWV3eGlKRWcycDhhSWI2Q0NYd0FCXzB5dGNWWDFna1ZJSWtKYkJqWS1yeEh1UkRPMFhtZFdYall2UUdZbnN4dHNuRVY0RF9NSG15amNLcW9CRThqXzlOTENlckdndWtWdnc?oc=5",
-          "source": "via Google News",
-          "ts": "Tue, 22 Dec 2026 14:55:43 GMT",
           "section": "",
           "direct": false
         }
@@ -1098,6 +1082,22 @@
           "direct": false
         },
         {
+          "title": "Major victory against Israel lobby attack on California public schools",
+          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/major-victory-against-israel-lobby-attack-california-public-schools",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 23 Dec 2026 16:36:21 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Envoy named Bigot snuggles up to Israel's bigots",
+          "url": "https://electronicintifada.net/blogs/david-cronin/envoy-named-bigot-snuggles-israels-bigots",
+          "source": "The Electronic Intifada",
+          "ts": "Wed, 23 Dec 2026 08:38:58 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
           "title": "Excavating over a century of anti-Zionist Jewish thought - +972 Magazine",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EWjI2OWZQZGVFQ0pzR0taNFMzNUd5SktJdkpOdTRva0Q0OGFYaF9FSlp4Nnh0Q3RKRHhjWFpJVzZ0ZzNUV3Z4SXpfSzJfWTBhaWdJWElqSHg5NTlkeGlidVhzako4bEJxb3oyQnlXOERoZmc?oc=5",
           "source": "+972 Magazine (via Google News)",
@@ -1111,6 +1111,14 @@
           "source": "News From Antiwar.com",
           "ts": "Wed, 23 Dec 2026 01:30:46 +0000",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "Collapsing buildings or flooded tents pose impossible choice",
+          "url": "https://electronicintifada.net/content/collapsing-buildings-or-flooded-tents-pose-impossible-choice/51812",
+          "source": "The Electronic Intifada",
+          "ts": "Tue, 22 Dec 2026 11:39:55 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         }
       ]
