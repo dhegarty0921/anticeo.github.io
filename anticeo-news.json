@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:20:21.601082Z",
+  "generated_at": "2026-12-26T12:33:14.303103Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -9,6 +9,22 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Hero of 2026: André Janones",
+          "url": "https://www.motherjones.com/politics/2026/12/hero-of-2026-andre-janones/",
+          "source": "Mother Jones",
+          "ts": "Sat, 26 Dec 2026 12:30:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Hero of 2026: Resale Platforms",
+          "url": "https://www.motherjones.com/politics/2026/12/hero-of-2026-resale-platforms/",
+          "source": "Mother Jones",
+          "ts": "Sat, 26 Dec 2026 12:30:00 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "How the Rising Cost of Living Is Changing the Habits of British Families",
           "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/26/how-the-rising-cost-of-living-is-changing-the-habits-of-british-families/",
@@ -114,10 +130,10 @@
           "direct": false
         },
         {
-          "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
-          "url": "https://www.motherjones.com/media/2026/12/inconsequential-investigations-google-video-archive-team-doppelganger-neutral-milk-hotel-2026-update/",
-          "source": "Mother Jones",
-          "ts": "Sat, 26 Dec 2026 08:00:00 +0000",
+          "title": "How one family went from auto shop owners to environmental campaigners",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+          "source": "NPR Topics: News",
+          "ts": "Sat, 26 Dec 2026 05:00:00 -0500",
           "section": "",
           "direct": false
         },
@@ -162,26 +178,10 @@
           "direct": false
         },
         {
-          "title": "Monster of 2026: Spineless Celebs",
-          "url": "https://www.motherjones.com/politics/2026/12/monster-of-2026-spineless-celebs-sydney-sweeney-ed-sheeran/",
-          "source": "Mother Jones",
-          "ts": "Fri, 25 Dec 2026 14:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Q&A with Jamz Creamery, a family-owned Inglewood favorite",
           "url": "https://thelalocal.org/neighborhoods/inglewood/inglewood-jamz-creamery-jay-allen-q-and-a/",
           "source": "LA Local",
           "ts": "Fri, 25 Dec 2026 14:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-          "source": "NPR Topics: Politics",
-          "ts": "Fri, 25 Dec 2026 05:56:42 -0500",
           "section": "",
           "direct": false
         },
