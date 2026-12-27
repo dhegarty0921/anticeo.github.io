@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:17:23.389446Z",
+  "generated_at": "2026-12-27T15:32:35.148558Z",
   "lead_date": "2026-12-27",
   "headline": {
     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -356,6 +356,14 @@
           "direct": false
         },
         {
+          "title": "Cityscape",
+          "url": "https://www.theatlantic.com/books/2026/12/a-poem-by-georgia-san-li-cityscape/689941/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-27T10:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Oregon police confirm there is video of officer shooting woman dead in parking lot",
           "url": "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video",
           "source": "US news | The Guardian",
@@ -400,14 +408,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
           "source": "US news | The Guardian",
           "ts": "Sun, 27 Dec 2026 13:00:51 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The $1,915 Hair Appointment",
-          "url": "https://www.theatlantic.com/ideas/2026/12/hair-salon-black-women-styling-cost/689920/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-27T08:00:00-05:00",
           "section": "",
           "direct": false
         },
@@ -497,6 +497,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 27 Dec 2026 15:21:37 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
           "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
           "source": "NPR Topics: News",
@@ -525,22 +533,6 @@
           "url": "https://www.dw.com/en/kashmir-srinagar-sees-heaviest-snowfall-in-decades/a-80300816?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-27T13:33:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Israeli forces bombard several areas of southern Syria",
-          "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 13:09:16 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
-          "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 13:07:15 +0000",
           "section": "",
           "direct": false
         },
@@ -653,6 +645,14 @@
           "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/",
           "source": "Defense One - All Content",
           "ts": "Thu, 24 Dec 2026 10:00:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Iran Open Thread 2026-288",
+          "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-288.html",
+          "source": "Moon of Alabama",
+          "ts": "Thu, 24 Dec 2026 12:22:06 +0000",
           "section": "",
           "direct": false
         },
@@ -776,6 +776,22 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 27 Dec 2026 15:23:21 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 27 Dec 2026 15:23:16 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Argentina’s Milei sparks condemnation after labelling Palestinians ‘neo-Nazis’",
           "url": "https://www.middleeastmonitor.com/20261227-argentinas-milei-sparks-condemnation-after-labelling-palestinians-neo-nazis/",
           "source": "Middle East Monitor",
@@ -784,11 +800,11 @@
           "direct": false
         },
         {
-          "title": "Tracking the US warship spotted off Cuba",
-          "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 14:02:39 +0000",
-          "section": "",
+          "title": "Rep. Jim Hines discusses the possibility of a U.S. invasion of Cuba - NPR",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVA2ZF9SYkZTWWVNdmU1MzUyU2FLTm5iRzYzUWZ2b1QyYzlYNV9LOTVXeHlxM0lPTHJOallUN2I5SUVfSzJDZjhVUm5WZmxtYUxmVXhTT2tOaF92aXZJaTJJYlFkUEVwM3M0N2M1eVliVThRbGhxN3hkSS1yenp0Q25DRzVRVk9TbEhnMm9TRC1JdXYtR0pXZVUyVEs3SGVuZEY0RkhJTmNNOEVtNGsw?oc=5",
+          "source": "Latin America News",
+          "ts": "Sun, 27 Dec 2026 13:01:26 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
@@ -800,26 +816,18 @@
           "direct": false
         },
         {
-          "title": "US Navy ship spotted off Cuba as fears of military strike mount",
-          "url": "https://www.armytimes.com/news/your-army/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
-          "source": "News - Army Times",
-          "ts": "Sat, 26 Dec 2026 18:58:15 +0000",
+          "title": "Havana Is Not Caracas: The CIA Had Friends in Venezuela. In Cuba, the Friends Worked for Castro, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/havana-is-not-caracas-the-cia-had-friends-in-venezuela-in-cuba-the-friends-worked-for-castro/",
+          "source": "The Unz Review:",
+          "ts": "Sun, 27 Dec 2026 05:05:18 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "U.S. warship spotted near Cuba as Trump weighs military action - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1Rlby1iS1lJLVVmbTlpUkhjaUNOOGV6SjdzaEVrT0dhbmY0aWVGWkMwLWd0dkRTUDhxRVVVLWVwbEczTjBISHZtMlZPcW04cVdPWU4tTDh1V1p5ajMxNXJkeW8wWlBIOTIyZnItY3dvSnFvR2dLbjFsNTYzNWt3ejZOWXIwa0NWTDVmMzNmZGlHY3I4d2ZUbXNlYVREQ0U?oc=5",
-          "source": "Latin America News",
-          "ts": "Sat, 26 Dec 2026 16:37:00 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
-        },
-        {
-          "title": "Venezuela Between ‘Rebirth’ and a ‘Land of Grace’ - Venezuelanalysis",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRTJtcEE1bmMyWGNDQ1ZlZW1yVnVCbFgtbFBpNmxXMGhRTmRRa0dBMjZxRHZvNC1xaTBTZ2NzVXFuSHltSUk3VXlPRzUxTktwdnBlN2FHTVl0SDZNOGJYUkE5SnpnZlB6WHQ0dHh2UXBwWWZ1VVhhTC1jWUl0VXQ4S2ZCQUJwU0Vod3FV?oc=5",
-          "source": "Venezuelanalysis (via Google News)",
-          "ts": "Sat, 26 Dec 2026 12:24:00 GMT",
+          "title": "US Navy ship spotted off Cuba as fears of military strike mount",
+          "url": "https://www.armytimes.com/news/your-army/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+          "source": "News - Army Times",
+          "ts": "Sat, 26 Dec 2026 18:58:15 +0000",
           "section": "",
           "direct": false
         },
