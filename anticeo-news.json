@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:04:07.928599Z",
+  "generated_at": "2026-12-27T22:17:39.266354Z",
   "lead_date": "2026-12-27",
   "headline": {
     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -58,7 +58,7 @@
           "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
           "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "ts": "Sun, 27 Dec 2026 21:55:02 GMT",
+          "ts": "Sun, 27 Dec 2026 22:12:03 GMT",
           "section": "",
           "direct": false
         },
@@ -135,14 +135,6 @@
           "direct": false
         },
         {
-          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Sun, 27 Dec 2026 19:16:26 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
           "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
           "source": "NPR Topics: News",
@@ -211,6 +203,14 @@
           "url": "https://www.unz.com/proberts/large-numbers-of-ai-developers-are-convinced-that-ai-is-an-immediate-treat-to-human-existence-and-nothing-is-done-about-it/",
           "source": "The Unz Review:",
           "ts": "Sun, 27 Dec 2026 05:00:24 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Liberal Inferno, by Tom Sunic",
+          "url": "https://www.unz.com/article/the-liberal-inferno/",
+          "source": "The Unz Review:",
+          "ts": "Sun, 27 Dec 2026 05:00:05 +0000",
           "section": "",
           "direct": false
         },
@@ -481,6 +481,14 @@
           "direct": false
         },
         {
+          "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sun, 27 Dec 2026 17:51:10 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Secret Report Found Air Force Was Unprepared for Iran War",
           "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
           "source": "NYT > U.S. > Politics",
@@ -720,7 +728,15 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
-          "title": "‘We have a chance to free Cuba’, Trump says amid warnings from US lawmakers",
+          "title": "What are the Trump administration's goals with Cuba?",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+          "source": "NPR Topics: Politics",
+          "ts": "Sun, 27 Dec 2026 17:01:22 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
           "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
           "source": "US news | The Guardian",
           "ts": "Sun, 27 Dec 2026 21:47:29 GMT",
@@ -732,14 +748,6 @@
           "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sun, 27 Dec 2026 21:29:11 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-          "source": "NPR Topics: Politics",
-          "ts": "Sun, 27 Dec 2026 16:12:10 -0500",
           "section": "",
           "direct": false
         },
@@ -771,7 +779,7 @@
           "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba - AP News",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5",
           "source": "Latin America News",
-          "ts": "Sun, 27 Dec 2026 16:29:10 GMT",
+          "ts": "Sun, 27 Dec 2026 17:36:00 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
@@ -873,6 +881,14 @@
           "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
           "source": "The Intercept",
           "ts": "Sat, 26 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Got a New Phone? Here’s How to Melt Your Old One With Thermite",
+          "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
+          "source": "The Intercept",
+          "ts": "Fri, 25 Dec 2026 11:00:00 +0000",
           "section": "",
           "direct": false
         },
