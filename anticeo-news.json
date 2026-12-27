@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:17:17.094711Z",
+  "generated_at": "2026-12-27T16:32:42.623218Z",
   "lead_date": "2026-12-27",
   "headline": {
     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -317,14 +317,6 @@
           "ts": "Wed, 23 Dec 2026 20:45:18 GMT",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "Fear and Voting in the USA",
-          "url": "https://inthesetimes.com/article/in-those-times-voting-election-integrity-midterms-george-w-bush-trump",
-          "source": "In These Times",
-          "ts": "Wed, 23 Dec 2026 10:30:00 -0600",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -473,6 +465,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 27 Dec 2026 16:17:30 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Secret Report Found Air Force Was Unprepared for Iran War",
           "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
           "source": "NYT > U.S. > Politics",
@@ -485,14 +485,6 @@
           "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-291.html",
           "source": "Moon of Alabama",
           "ts": "Sun, 27 Dec 2026 15:48:30 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
-          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 15:21:37 +0000",
           "section": "",
           "direct": false
         },
@@ -776,10 +768,10 @@
           "direct": false
         },
         {
-          "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+          "title": "Rep. Jim Hines discusses the possibility of a U.S. invasion of Cuba - NPR",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVA2ZF9SYkZTWWVNdmU1MzUyU2FLTm5iRzYzUWZ2b1QyYzlYNV9LOTVXeHlxM0lPTHJOallUN2I5SUVfSzJDZjhVUm5WZmxtYUxmVXhTT2tOaF92aXZJaTJJYlFkUEVwM3M0N2M1eVliVThRbGhxN3hkSS1yenp0Q25DRzVRVk9TbEhnMm9TRC1JdXYtR0pXZVUyVEs3SGVuZEY0RkhJTmNNOEVtNGsw?oc=5",
           "source": "Latin America News",
-          "ts": "Sun, 27 Dec 2026 08:43:44 GMT",
+          "ts": "Sun, 27 Dec 2026 13:01:26 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
@@ -800,19 +792,19 @@
           "direct": false
         },
         {
+          "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+          "source": "Latin America News",
+          "ts": "Sat, 26 Dec 2026 13:18:25 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false
+        },
+        {
           "title": "Venezuela Between ‘Rebirth’ and a ‘Land of Grace’ - Venezuelanalysis",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRTJtcEE1bmMyWGNDQ1ZlZW1yVnVCbFgtbFBpNmxXMGhRTmRRa0dBMjZxRHZvNC1xaTBTZ2NzVXFuSHltSUk3VXlPRzUxTktwdnBlN2FHTVl0SDZNOGJYUkE5SnpnZlB6WHQ0dHh2UXBwWWZ1VVhhTC1jWUl0VXQ4S2ZCQUJwU0Vod3FV?oc=5",
           "source": "Venezuelanalysis (via Google News)",
           "ts": "Sat, 26 Dec 2026 12:24:00 GMT",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "US Navy warship spotted near Cuba amid mounting tensions - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ1dxUUE5QnRhTGNhNTBXMnREa2NOeFZTREZqdjN0ZW1zcm10eC00em9OZWZnbkxnTm44eEctMlB5aW1IaE9FZjJVczFzLVRBSXdicDlUcGU5b3RvU0pDb1FueTNFWkpoZzB3RFpGcF8xVlVGdzVrczd5UjNYcWlBbDJuTm1tZ0NzWm9F?oc=5",
-          "source": "Latin America News",
-          "ts": "Sat, 26 Dec 2026 07:02:39 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
