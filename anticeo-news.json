@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:04:06.285705Z",
+  "generated_at": "2026-12-27T02:05:15.111298Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -263,14 +263,6 @@
           "direct": false
         },
         {
-          "title": "Japan: National Plan Sidelines Safe Sport Center",
-          "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
-          "source": "Human Rights Watch News",
-          "ts": "Thu, 24 Dec 2026 12:10:00 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The Night the Guns Fell Silent",
           "url": "https://www.currentaffairs.org/news/christmas-truce",
           "source": "blog",
@@ -490,14 +482,6 @@
           "ts": "Wed, 23 Dec 2026 17:07:00 +0000",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "Christianity Today’s Top News Stories of 2026",
-          "url": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
-          "source": "Christianity Today",
-          "ts": "Wed, 23 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -505,10 +489,18 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+          "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+          "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 00:00:00 +0000",
+          "ts": "Sun, 27 Dec 2026 01:53:44 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Clashes erupt at anti-government protests in Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 27 Dec 2026 01:37:04 +0000",
           "section": "",
           "direct": false
         },
@@ -565,14 +557,6 @@
           "url": "https://www.armytimes.com/veterans/military-history/2026/12/25/before-santa-claus-came-to-town-he-went-to-war/",
           "source": "News - Army Times",
           "ts": "Fri, 25 Dec 2026 19:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
-          "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
-          "source": "RNS",
-          "ts": "Fri, 25 Dec 2026 13:04:48 +0000",
           "section": "",
           "direct": false
         },
@@ -755,6 +739,22 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
+          "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
+          "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
+          "source": "RNS",
+          "ts": "Fri, 25 Dec 2026 13:04:48 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Christianity Today’s Top News Stories of 2026",
+          "url": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
+          "source": "Christianity Today",
+          "ts": "Wed, 23 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "What If Europe Abandons Ukraine?",
           "url": "https://www.foreignaffairs.com/russia/what-if-europe-abandons-ukraine",
           "source": "Foreign Affairs",
@@ -775,14 +775,6 @@
     {
       "title": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
       "items": [
-        {
-          "title": "Dominican Republic seizes Cuba-bound fuel shipment",
-          "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 00:00:02 +0000",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
           "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
@@ -898,6 +890,14 @@
           "source": "Ken Silva, Author at Headline USA",
           "ts": "Thu, 24 Dec 2026 21:21:53 +0000",
           "section": "PARA POLITICAL INTRIGUE",
+          "direct": false
+        },
+        {
+          "title": "Meeting the Moment: Standing Up to Online Intimidation",
+          "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-standing-online-intimidation",
+          "source": "Deeplinks",
+          "ts": "Thu, 24 Dec 2026 17:16:02 +0000",
+          "section": "",
           "direct": false
         },
         {
@@ -1068,6 +1068,14 @@
           "source": "Documented",
           "ts": "Thu, 24 Dec 2026 11:55:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
+          "direct": false
+        },
+        {
+          "title": "Noncitizen Mayor That Voted Illegally Pardoned By Kansas Gov.; Immigration Case Still Pending",
+          "url": "https://www.techdirt.com/2026/12/23/noncitizen-mayor-that-voted-illegally-pardoned-by-kansas-gov-immigration-case-still-pending/",
+          "source": "Techdirt",
+          "ts": "Thu, 24 Dec 2026 03:39:00 +0000",
+          "section": "",
           "direct": false
         },
         {
