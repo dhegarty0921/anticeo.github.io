@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:35:21.681718Z",
+  "generated_at": "2026-12-27T01:36:07.386923Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -14,6 +14,38 @@
           "url": "https://www.wsj.com/politics/elections/a-29-year-old-democratic-socialist-shook-colorado-politics-now-she-has-to-govern-aec88e19",
           "source": "The Wall Street Journal",
           "ts": "",
+          "section": "CHUDS VS SHITLIBS",
+          "direct": true
+        },
+        {
+          "title": "MAGA voters split over what kind of candidate to vote for in 2028",
+          "url": "https://www.the-independent.com/news/world/americas/us-politics/maga-voters-2028-poll-vance-rubio-b3108174.html",
+          "source": "The Independent",
+          "ts": "2026-12-24T14:58:32Z",
+          "section": "CHUDS VS SHITLIBS",
+          "direct": true
+        },
+        {
+          "title": "A Year in Zohran Mamdani’s New York",
+          "url": "https://www.newyorker.com/culture/2026-in-review/a-year-in-zohran-mamdanis-new-york",
+          "source": "The New Yorker",
+          "ts": "2026-12-23T11:00:00Z",
+          "section": "CHUDS VS SHITLIBS",
+          "direct": true
+        },
+        {
+          "title": "'It's a dire situation right now': Raman's Hollywood challenge",
+          "url": "https://www.politico.com/news/2026/12/26/raman-mayor-hollywood-01228081",
+          "source": "Politico",
+          "ts": "2026-12-26",
+          "section": "CHUDS VS SHITLIBS",
+          "direct": true
+        },
+        {
+          "title": "Democrats, DSA join Republicans to escalate trade war against China",
+          "url": "https://www.wsws.org/en/articles/2026/12/23/irfb-d23.html",
+          "source": "World Socialist Web Site",
+          "ts": "2026-12-23",
           "section": "CHUDS VS SHITLIBS",
           "direct": true
         }
@@ -514,6 +546,14 @@
           "ts": "Wed, 23 Dec 2026 17:07:00 +0000",
           "section": "",
           "direct": false
+        },
+        {
+          "title": "Christianity Today’s Top News Stories of 2026",
+          "url": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
+          "source": "Christianity Today",
+          "ts": "Wed, 23 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
         }
       ]
     },
@@ -589,6 +629,14 @@
           "url": "https://www.armytimes.com/veterans/military-history/2026/12/25/before-santa-claus-came-to-town-he-went-to-war/",
           "source": "News - Army Times",
           "ts": "Fri, 25 Dec 2026 19:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
+          "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
+          "source": "RNS",
+          "ts": "Fri, 25 Dec 2026 13:04:48 +0000",
           "section": "",
           "direct": false
         },
@@ -746,22 +794,6 @@
     {
       "title": "URKANAZI NIGHTMARES",
       "items": [
-        {
-          "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
-          "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
-          "source": "RNS",
-          "ts": "Fri, 25 Dec 2026 13:04:48 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Christianity Today’s Top News Stories of 2026",
-          "url": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
-          "source": "Christianity Today",
-          "ts": "Wed, 23 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "What If Europe Abandons Ukraine?",
           "url": "https://www.foreignaffairs.com/russia/what-if-europe-abandons-ukraine",
