@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:47:34.576812Z",
+  "generated_at": "2026-12-27T00:08:36.036584Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -317,20 +317,20 @@
           "ts": "2026-12-24T00:00:00Z",
           "section": "YOU LIVE IN A SHITHOLE COUNTRY",
           "direct": false
-        },
-        {
-          "title": "Envoy Witkoff, World Liberty and UAE chips: 23 Dec 2026",
-          "url": "https://publictrusttracker.org/case/inv-016-envoy-witkoff-world-liberty-and-uae-chips/",
-          "source": "Public Trust Tracker",
-          "ts": "2026-12-23T00:00:00Z",
-          "section": "YOU LIVE IN A SHITHOLE COUNTRY",
-          "direct": false
         }
       ]
     },
     {
       "title": "CULTURE WAR",
       "items": [
+        {
+          "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
+          "url": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 26 Dec 2026 23:44:34 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "King Charles teased by family for ‘snoring’ in church on Christmas Day, lip reader claims",
           "url": "https://www.thepinknews.com/2026/12/26/king-charles-snoring-2026/",
@@ -457,26 +457,18 @@
           "direct": false
         },
         {
+          "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+          "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 26 Dec 2026 23:25:44 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "How Europe’s security organisation narrowly avoided a breakdown",
           "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 26 Dec 2026 23:05:52 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Who are Manchester United’s top five January transfer window targets?",
-          "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 26 Dec 2026 22:19:57 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Halal butchery in France faces online Islamophobic attacks",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 26 Dec 2026 21:44:53 +0000",
           "section": "",
           "direct": false
         },
@@ -906,6 +898,14 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
+          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+          "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 26 Dec 2026 23:26:07 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Groundbreaking report details Italy’s complicity in the Gaza genocide",
           "url": "https://mondoweiss.net/2026/12/groundbreaking-report-details-italys-complicity-in-the-gaza-genocide/",
           "source": "Mondoweiss",
@@ -1075,14 +1075,6 @@
     {
       "title": "EPSTEIN",
       "items": [
-        {
-          "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
-          "url": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
-          "source": "US news | The Guardian",
-          "ts": "Sat, 26 Dec 2026 17:24:42 GMT",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "JMail | Jeffrey Epstein document archive",
           "url": "https://jmail.world/",
