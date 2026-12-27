@@ -100,6 +100,11 @@ feeds:
 # Direct-link pages without RSS feeds. Optional publication dates are
 # preserved; undated resources are not labeled as new stories.
 pages:
+  - url: https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews
+    title: "Arab bus driver attacked by group of yeshiva Jews"
+    source: Al Jazeera
+    section: SETTLER COLONIAL STATE GENOCIDE
+    published: "2026-12-27"
   - url: https://www.wsj.com/politics/elections/a-29-year-old-democratic-socialist-shook-colorado-politics-now-she-has-to-govern-aec88e19
     title: "A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern."
     source: The Wall Street Journal
