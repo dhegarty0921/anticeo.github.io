@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:17:13.066656Z",
+  "generated_at": "2026-12-27T13:32:42.437004Z",
   "lead_date": "2026-12-27",
   "headline": {
     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -55,6 +55,14 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+          "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sun, 27 Dec 2026 13:25:19 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Screen Time, Billionaires & Global Warming: 25 Astonishing Stats From 2026",
           "url": "https://www.thepinknews.com/2026/12/27/surprising-statistics-2026/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -79,7 +87,7 @@
           "direct": false
         },
         {
-          "title": "I Tried to Figure Out Why Soy Milk is So Expensive. It nearly Broke Me.",
+          "title": "I Tried to Figure Out Why Soy Milk Is So Expensive. It Nearly Broke Me.",
           "url": "https://www.motherjones.com/environment/2026/12/i-tried-to-figure-out-why-soy-milk-is-so-expensive-it-nearly-broke-me/",
           "source": "Mother Jones",
           "ts": "Sun, 27 Dec 2026 12:30:00 +0000",
@@ -175,6 +183,14 @@
           "direct": false
         },
         {
+          "title": "Large Numbers of AI Developers Are Convinced That AI Is an Immediate Treat to Human Existence and Nothing Is Done About It, by Paul Craig Roberts",
+          "url": "https://www.unz.com/proberts/large-numbers-of-ai-developers-are-convinced-that-ai-is-an-immediate-treat-to-human-existence-and-nothing-is-done-about-it/",
+          "source": "The Unz Review:",
+          "ts": "Sun, 27 Dec 2026 05:00:24 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Give Trump Some Credit! Look At What He Accomplished in 2026, by Kevin Barrett",
           "url": "https://www.unz.com/kbarrett/give-trump-some-credit-look-at-what-he-accomplished-in-2026/",
           "source": "The Unz Review:",
@@ -195,14 +211,6 @@
           "url": "https://truthout.org/articles/congress-should-move-to-scale-back-massive-network-of-foreign-us-bases-in-2027/",
           "source": "Truthout",
           "ts": "Sun, 27 Dec 2026 01:16:29 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
-          "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sun, 27 Dec 2026 00:43:01 +0000",
           "section": "",
           "direct": false
         },
@@ -340,6 +348,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "The spiritual life calls out to me. But is it self-indulgent?",
+          "url": "https://www.vox.com/future-perfect/417866/meditation-spirituality-altruism-doing-good-selfishness",
+          "source": "Vox",
+          "ts": "2026-12-27T08:30:20-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Post-Trump, we could see the most wide open presidential race in more than a generation",
           "url": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
           "source": "NPR Topics: Politics",
@@ -444,14 +460,6 @@
           "direct": false
         },
         {
-          "title": "How Germany’s far-right party is winning power",
-          "url": "https://www.vox.com/podcasts/514767/germany-far-right-afd-ulrich-siegmund",
-          "source": "Vox",
-          "ts": "2026-12-26T06:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Israel Bombs Homes Near Gaza’s Holy Family Church on Christmas Eve",
           "url": "https://www.dropsitenews.com/p/gaza-christmas-church-israel-strikes-displacement",
           "source": "Drop Site News",
@@ -489,18 +497,26 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
-          "url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
+          "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+          "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 12:35:57 +0000",
+          "ts": "Sun, 27 Dec 2026 13:07:15 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Trabzonspor and Salah: Can the team and its city harness his star power?",
-          "url": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
+          "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+          "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 11:35:26 +0000",
+          "ts": "Sun, 27 Dec 2026 13:03:18 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Manchester United vs Nottingham Forest LIVE: Premier League",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 27 Dec 2026 13:00:54 +0000",
           "section": "",
           "direct": false
         },
@@ -549,14 +565,6 @@
           "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-martacs-2027-goals-aukus-fast-attack-sub-delays-and-happy-holidays/417986/",
           "source": "Defense One - All Content",
           "ts": "Sat, 26 Dec 2026 03:36:47 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "US Says Countries It Dislikes Can't Have Any Weapons At All, by Caitlin Johnstone",
-          "url": "https://www.unz.com/cjohnstone/us-says-countries-it-dislikes-cant-have-any-weapons-at-all/",
-          "source": "The Unz Review:",
-          "ts": "Sat, 26 Dec 2026 05:20:51 +0000",
           "section": "",
           "direct": false
         },
@@ -768,26 +776,18 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
-          "title": "Why have US lawmakers warned Trump over attacking Cuba? - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRnJhMG1zLXhrNGh5bzBQV0pJaXhPakVyenZuam9JY3dNRmdkQU9SanZBaTFjaTZSSmppTzd5SzhwcTFuMGx6RlpPUENlUVRaaGpleUE5S2dadnJYQzNILWowNkJMQ05oZUhQV0Z1NU9YakVuM1dZR182eXZWX1BYc2FxYTE1VFNzUWc4Q3BDd2FaRm5nOFJKb0JUR27SAaIBQVVfeXFMUG9PWl9RakRMMmhXNTUxNkNKaFl4R0tOcXBNczlSNUR1cW1iQlhmbC1PdkJueVFuM1Z3S2l4N25BMHhBZDByMlNJN0dUZVQxY19NTUxSMGhZRlRCcE1oWk9jNGlQQ1VxRUQ2VW85X3hPc204NjQzVkRZaHN4azVaOTlYdDVLY2RpSnVSZTJ5czRydHE2cVBQLWotS3NBX1pKTnp3?oc=5",
-          "source": "Latin America News",
-          "ts": "Sun, 27 Dec 2026 12:14:57 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
-        },
-        {
-          "title": "Why have US lawmakers warned Trump over attacking Cuba?",
-          "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 12:13:07 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle - NBC News",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUVlqQ2hpRkVJbkVxYnNUS0xuRjNHWXV4UExJMlN4V21LeEd4RXRFLWRVZGl3U3d5TzBmdXltd1RVbWRHVVItNklsWExxTVNoQTgtM3ZuekhrSDVqSWIxTTZRbjlPVmZ1MFc3SUFTckFCazQwUDRZRHVMVEtpWkc5NE5teEdGNEN5dXVVd1lMcV9OSnRDeVZtVjNLUXVtZ0FFU3h3ZDVCYVVleF9VMnBZ?oc=5",
           "source": "Latin America News",
           "ts": "Sun, 27 Dec 2026 10:23:45 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false
+        },
+        {
+          "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aTXN1RjRXX19CS1M2amhlNF9jLXRtNzhnOGFZRHpZNlBsZ1J5X2VEV290Q0hOV282RnZTb1h1cWxhYTBrSWo2RG53V292ZENkcDVNMGo4b1RYYVk?oc=5",
+          "source": "Latin America News",
+          "ts": "Sun, 27 Dec 2026 08:33:11 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
@@ -906,6 +906,14 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
+          "title": "My Christmas wish for 2026",
+          "url": "https://www.middleeastmonitor.com/20261227-my-christmas-wish-for-2026/",
+          "source": "Middle East Monitor",
+          "ts": "Sun, 27 Dec 2026 13:16:52 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
           "title": "Opinion | A state that gouges out people's eyes - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRXZXV3FiSjNHektnaFdaaWRmTk9MY2Iwdklkb01zYjNhYXIwNElGM1hjWUdQbUk1Q2ZTQ2ZWTHF0SkpCTi1qMnRWRFY0Z1k1NmkzdFlfZjI5dkZMLWRibWZjOVBXUDB0dkZyckV5ckx0TDVtNGRESG0yQlJHN0I0cUlDcmxMOE9WSWI4MUhyQXNwTmE5NVB2MjhGdHdyRTFNcWpDT3M3cHJ4MnBYWVRDS0k1VjFreVY1RXBwZXNiVnZDVnp4MXQ2dlhsWEsweVp1b0RlUjdpNEtMV29V?oc=5",
           "source": "Gideon Levy (Haaretz)",
@@ -938,14 +946,6 @@
           "direct": false
         },
         {
-          "title": "Iran disputes French account of Macron-Pezeshkian call, rejects cyberattack allegations",
-          "url": "https://www.middleeastmonitor.com/20261225-iran-disputes-french-account-of-macron-pezeshkian-call-rejects-cyberattack-allegations/",
-          "source": "Middle East Monitor",
-          "ts": "Fri, 25 Dec 2026 17:12:59 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
           "title": "For Gaza’s tiny Christian community, Christmas is little more than a memory",
           "url": "https://mondoweiss.net/2026/12/for-gazas-tiny-christian-community-christmas-is-little-more-than-a-memory/",
           "source": "Mondoweiss",
@@ -958,6 +958,14 @@
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2MDl6em9oNWdubUpDZ3hNanBmejlGNGNaNjF6YVVtYVhXaVZvZ1o4d29JcXJ6czQwYmJBTmhla0M4cjVGXzBmMTR3QWpJZkpSUXBKUXNCV2d4V1VlX0xkVERpZWJGeDFlbVpjbjVIZ3pnWWpX?oc=5",
           "source": "+972 Magazine (via Google News)",
           "ts": "Thu, 24 Dec 2026 06:11:09 GMT",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "The Anti-War Movement Just Did the “Impossible” - CODEPINK - Women for Peace",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0MDJ6UFl4d05Iem1VeVRvUVF4M3pBN1BNb28yQUF3MHhWZExWc0MxTWJoVEpmdVREck1fOTdQeDNuc0JxcE9yQ0otU2NlQ3pwa1kyT0RhV3lmb3R3eGV1WGpzM3k2RXk0NUlLOVA1bDBXVGFpU0wwcXpR?oc=5",
+          "source": "CODEPINK",
+          "ts": "Wed, 23 Dec 2026 22:33:49 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
