@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:36:58.590096Z",
+  "generated_at": "2026-12-27T00:53:49.502915Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -9,6 +9,14 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+          "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sun, 27 Dec 2026 00:43:01 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Pussycat Dolls star Ashley Roberts ‘splits’ from boyfriend George Rollinson after three years",
           "url": "https://www.thepinknews.com/2026/12/27/ashley-roberts-george-rollinson-2026/",
@@ -748,14 +756,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
           "source": "US news | The Guardian",
           "ts": "Sat, 26 Dec 2026 22:47:40 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
-          "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sat, 26 Dec 2026 20:18:06 +0000",
           "section": "",
           "direct": false
         },
