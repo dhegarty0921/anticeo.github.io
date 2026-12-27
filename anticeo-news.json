@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:53:49.502915Z",
+  "generated_at": "2026-12-27T00:56:27.365093Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -8,6 +8,10 @@
   "sections": [
     {
       "title": "CHUDS VS SHITLIBS",
+      "items": []
+    },
+    {
+      "title": "GENERAL NEWS",
       "items": [
         {
           "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
@@ -130,14 +134,6 @@
           "direct": false
         },
         {
-          "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
-          "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
-          "source": "Just Security",
-          "ts": "Sat, 26 Dec 2026 12:52:32 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
           "url": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
           "source": "NPR Topics: Politics",
@@ -174,14 +170,6 @@
           "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/26/how-the-rising-cost-of-living-is-changing-the-habits-of-british-families/",
           "source": "Canary",
           "ts": "Sat, 26 Dec 2026 12:06:16 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump Accounts Spur a New Form of Philanthropy",
-          "url": "https://www.nationalreview.com/article/trump-accounts-spur-a-new-form-of-philanthropy",
-          "source": "National Review",
-          "ts": "Sat, 26 Dec 2026 11:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -396,6 +384,14 @@
           "direct": false
         },
         {
+          "title": "Trump Accounts Spur a New Form of Philanthropy",
+          "url": "https://www.nationalreview.com/article/trump-accounts-spur-a-new-form-of-philanthropy",
+          "source": "National Review",
+          "ts": "Sat, 26 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "A Federal Judge’s Failure to Impose Life Sentence on Luigi Mangione",
           "url": "https://www.nationalreview.com/article/a-federal-judge-s-failure-to-impose-life-sentence-on-luigi-mangione",
           "source": "National Review",
@@ -456,6 +452,14 @@
           "url": "https://www.christianitytoday.com/2026/12/race-relations/",
           "source": "Christianity Today",
           "ts": "Wed, 23 Dec 2026 17:07:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Christianity Today’s Top News Stories of 2026",
+          "url": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
+          "source": "Christianity Today",
+          "ts": "Wed, 23 Dec 2026 11:00:00 +0000",
           "section": "",
           "direct": false
         }
@@ -533,6 +537,14 @@
           "url": "https://www.armytimes.com/veterans/military-history/2026/12/25/before-santa-claus-came-to-town-he-went-to-war/",
           "source": "News - Army Times",
           "ts": "Fri, 25 Dec 2026 19:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
+          "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
+          "source": "RNS",
+          "ts": "Fri, 25 Dec 2026 13:04:48 +0000",
           "section": "",
           "direct": false
         },
@@ -707,22 +719,6 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
-          "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
-          "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
-          "source": "RNS",
-          "ts": "Fri, 25 Dec 2026 13:04:48 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Christianity Today’s Top News Stories of 2026",
-          "url": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
-          "source": "Christianity Today",
-          "ts": "Wed, 23 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "What If Europe Abandons Ukraine?",
           "url": "https://www.foreignaffairs.com/russia/what-if-europe-abandons-ukraine",
           "source": "Foreign Affairs",
@@ -825,6 +821,14 @@
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
           "source": "Deeplinks",
           "ts": "Sat, 26 Dec 2026 13:46:05 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
+          "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
+          "source": "Just Security",
+          "ts": "Sat, 26 Dec 2026 12:52:32 +0000",
           "section": "",
           "direct": false
         },

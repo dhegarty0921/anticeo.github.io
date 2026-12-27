@@ -97,6 +97,23 @@ def cap_per_domain_global(sections, max_per: int):
     return sections
 
 # ---------- Section rules ----------
+PARTISAN_RIGHT = [
+    "maga", "trump", "republican", "republicans", "gop", "conservative",
+    "conservatives", "right-wing", "far-right", "vance", "rubio", "rnc",
+]
+PARTISAN_LEFT = [
+    "democrat", "democrats", "democratic", "liberal", "liberals", "progressive",
+    "progressives", "left-wing", "dnc", "biden", "harris", "aoc",
+    "ocasio-cortez", "bernie sanders",
+]
+
+def is_partisan_clash(title: str) -> bool:
+    """Require both opposing partisan camps, not merely a political topic."""
+    text = (title or "").lower()
+    def has_any(keywords):
+        return any(re.search(r"(?<!\w)" + re.escape(kw) + r"(?!\w)", text) for kw in keywords)
+    return has_any(PARTISAN_RIGHT) and has_any(PARTISAN_LEFT)
+
 # Classification is decoupled from display order (ORDER below). Priority topics
 # run first, followed by specific keywords, generic political keywords, and
 # finally domain fallbacks. Priority topics also override feed section hints;
@@ -205,9 +222,9 @@ RULES = [
             "bomb iran","bombing iran","war on iran","war with iran",
             "israel threatens","israeli threats"]},
     {"title":"CHUDS VS SHITLIBS",
-     "generic":True,
-     "domains":["thehill.com","realclearpolitics.com","washingtontimes.com","politico.com","npr.org","nytimes.com","bbc.com","headlineusa.com"],
-     "any":["trump","biden","democrat","republican","gop","election","primary","congress","senate","house","white house","campaign"]},
+     "partisan_clash":True,
+     "domains":[],
+     "any":[]},
     {"title":"CULTURE WAR",
      "domains":["religionnews.com","pinknews.co.uk","vox.com","nationalreview.com","theatlantic.com","theguardian.com","tabletmag.com","christianitytoday.com"],
      "any":["lgbt","transgender","trans","religion","church","faith","dei","campus","pronoun","abortion","book ban","school board","drag","culture war","race","crt"]},
@@ -235,7 +252,7 @@ RULES = [
      "domains":["lawfaremedia.org","eff.org","techdirt.com","justsecurity.org","theintercept.com","scheerpost.com","unlimitedhangout.com","dropsitenews.com"],
      "any":["cia","fbi","nsa","surveillance","whistleblower","leak","foia","espionage","spying","spy agency","informant","homeland security","doj","dhs","patriot act","9/11","oklahoma city","okc bombing"]}
 ]
-ORDER = ["CHUDS VS SHITLIBS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MILITARY INDUSTRIAL COMPLEX",
+ORDER = ["CHUDS VS SHITLIBS","GENERAL NEWS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MILITARY INDUSTRIAL COMPLEX",
          "PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY","URKANAZI NIGHTMARES","CUBA BLOCKADE - GUSANO NARCO RUBIO","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE GENOCIDE",
          "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION","EPSTEIN"]
 
@@ -271,6 +288,10 @@ def classify(title: str, url: str, summary: str = "") -> str:
         for kw in (r.get("any") or []):
             if re.search(r"(?<!\w)" + re.escape(kw) + r"(?!\w)", t):
                 return r["title"]
+    # CHUDS requires an actual partisan clash: both camps must be present.
+    for r in RULES:
+        if r.get("partisan_clash") and is_partisan_clash(t):
+            return r["title"]
     # Generic political terms are still more informative than an outlet-wide
     # default, but must not steal stories from the specific categories above.
     for r in RULES:
@@ -283,7 +304,7 @@ def classify(title: str, url: str, summary: str = "") -> str:
     for r in RULES:
         if h in (r.get("domains") or []):
             return r["title"]
-    return ORDER[0]                 # default to first DISPLAY section (CHUDS)
+    return "GENERAL NEWS"            # neutral fallback for stories without a themed fit
 
 # ---------- Load items ----------
 items = []

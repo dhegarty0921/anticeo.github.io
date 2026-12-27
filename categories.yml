@@ -1,26 +1,38 @@
 categories:
   - key: CHUDS VS SHITLIBS
     max_items: 40
-    any:
-      # parties/players
-      - trump
+    partisan_clash: true
+    right:
       - maga
-      - biden
-      - democrat
-      - democrats
+      - trump
       - republican
       - republicans
       - gop
-      - dnc
+      - conservative
+      - conservatives
+      - right-wing
+      - far-right
+      - vance
+      - rubio
       - rnc
-      # election/politics words
-      - election
-      - primary
-      - debate
-      - congress
-      - senate
-      - house of representatives
-      - impeachment
+    left:
+      - democrat
+      - democrats
+      - democratic
+      - liberal
+      - liberals
+      - progressive
+      - progressives
+      - left-wing
+      - dnc
+      - biden
+      - harris
+      - aoc
+      - ocasio-cortez
+      - bernie sanders
+  - key: GENERAL NEWS
+    max_items: 40
+    fallback: true
   - key: CULTURE WAR
     max_items: 40
     any:
