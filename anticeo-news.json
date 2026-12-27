@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:32:42.623218Z",
+  "generated_at": "2026-12-27T16:47:19.482188Z",
   "lead_date": "2026-12-27",
   "headline": {
     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -59,6 +59,14 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
           "source": "US news | The Guardian",
           "ts": "Sun, 27 Dec 2026 16:00:55 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The MoA Week In Review – OT 2026-289",
+          "url": "https://www.moonofalabama.org/2026/12/the-moa-week-in-review-ot-2026-289.html",
+          "source": "Moon of Alabama",
+          "ts": "Sun, 27 Dec 2026 15:47:21 +0000",
           "section": "",
           "direct": false
         },
@@ -199,6 +207,14 @@
           "direct": false
         },
         {
+          "title": "Give Trump Some Credit! Look At What He Accomplished in 2026, by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/give-trump-some-credit-look-at-what-he-accomplished-in-2026/",
+          "source": "The Unz Review:",
+          "ts": "Sun, 27 Dec 2026 05:00:03 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Private Equity Is Buying Up Opioid Treatment Clinics",
           "url": "https://truthout.org/articles/private-equity-is-buying-up-opioid-treatment-clinics/",
           "source": "Truthout",
@@ -243,14 +259,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Fri, 25 Dec 2026 21:01:04 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Japan: National Plan Sidelines Safe Sport Center",
-          "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
-          "source": "Human Rights Watch News",
-          "ts": "Thu, 24 Dec 2026 12:10:00 -0500",
           "section": "",
           "direct": false
         },
@@ -464,6 +472,14 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Gaza’s displaced children share their wishes for 2027",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gazas-displaced-children-share-their-wishes-for-2027?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 27 Dec 2026 16:31:03 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Hezbollah holds funeral for commander killed in Israeli strike",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
@@ -707,6 +723,14 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
+          "title": "Russian attacks kill at least 12 across Ukraine",
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 27 Dec 2026 16:30:35 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Ukraine Open Thread 2026-290",
           "url": "https://www.moonofalabama.org/2026/12/ukraine-open-thread-2026-290.html",
           "source": "Moon of Alabama",
@@ -752,26 +776,18 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
-          "title": "El Nino floods cause destruction across Paraguay, Brazil and Ecuador",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 15:23:21 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 15:23:16 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Rep. Jim Hines discusses the possibility of a U.S. invasion of Cuba - NPR",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaVA2ZF9SYkZTWWVNdmU1MzUyU2FLTm5iRzYzUWZ2b1QyYzlYNV9LOTVXeHlxM0lPTHJOallUN2I5SUVfSzJDZjhVUm5WZmxtYUxmVXhTT2tOaF92aXZJaTJJYlFkUEVwM3M0N2M1eVliVThRbGhxN3hkSS1yenp0Q25DRzVRVk9TbEhnMm9TRC1JdXYtR0pXZVUyVEs3SGVuZEY0RkhJTmNNOEVtNGsw?oc=5",
+          "title": "US Navy warship spotted near Cuba amid mounting tensions - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ1dxUUE5QnRhTGNhNTBXMnREa2NOeFZTREZqdjN0ZW1zcm10eC00em9OZWZnbkxnTm44eEctMlB5aW1IaE9FZjJVczFzLVRBSXdicDlUcGU5b3RvU0pDb1FueTNFWkpoZzB3RFpGcF8xVlVGdzVrczd5UjNYcWlBbDJuTm1tZ0NzWm9F0gGQAUFVX3lxTE8zRm1DMkZycWV0aTEzX3VjRXZaYlp3aXhtb3ZvcmhSYkhYcXk5WXlLWDlMZ1hUQ2pUdGFZRkJrUzZrdVdfcGhYUTNyZTFOOXA4ZkJJQUVIb3EtNnpYS2dzMUdEZjV3aGhyNnJqdFg0Nk1vUHR2VVF2QkRpeEdqZmYwZWgtT0RxdWE0OG9IX3k0bA?oc=5",
           "source": "Latin America News",
-          "ts": "Sun, 27 Dec 2026 13:01:26 GMT",
+          "ts": "Sun, 27 Dec 2026 16:43:34 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false
+        },
+        {
+          "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+          "source": "Latin America News",
+          "ts": "Sun, 27 Dec 2026 08:43:44 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
@@ -789,14 +805,6 @@
           "source": "News - Army Times",
           "ts": "Sat, 26 Dec 2026 18:58:15 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-          "source": "Latin America News",
-          "ts": "Sat, 26 Dec 2026 13:18:25 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
@@ -891,14 +899,6 @@
           "ts": "Wed, 23 Dec 2026 21:14:10 +0000",
           "section": "PARA POLITICAL INTRIGUE",
           "direct": false
-        },
-        {
-          "title": "The NSA Wants to Regulate Mathematical Research That Could Reveal Encryption Weaknesses",
-          "url": "https://www.aclu.org/news/privacy-technology/nsa-regulation-of-ai",
-          "source": "Posts | American Civil Liberties Union",
-          "ts": "Wed, 23 Dec 2026 16:38:03 +0000",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -906,18 +906,18 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Post-Assad Syria: Political transition, state reconstruction and regional competition",
-          "url": "https://www.middleeastmonitor.com/20261227-post-assad-syria-political-transition-state-reconstruction-and-regional-competition/",
+          "title": "The Quincy Bargain is broken. Who will inherit the Gulf?",
+          "url": "https://www.middleeastmonitor.com/20261227-the-quincy-bargain-is-broken-who-will-inherit-the-gulf/",
           "source": "Middle East Monitor",
-          "ts": "Sun, 27 Dec 2026 16:12:39 +0000",
+          "ts": "Sun, 27 Dec 2026 16:33:05 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
-          "title": "The BBC’s ‘Silent Night’ and silent newsroom",
-          "url": "https://www.middleeastmonitor.com/20261227-the-bbcs-silent-night-and-silent-newsroom/",
+          "title": "Post-Assad Syria: Political transition, state reconstruction and regional competition",
+          "url": "https://www.middleeastmonitor.com/20261227-post-assad-syria-political-transition-state-reconstruction-and-regional-competition/",
           "source": "Middle East Monitor",
-          "ts": "Sun, 27 Dec 2026 15:58:10 +0000",
+          "ts": "Sun, 27 Dec 2026 16:12:39 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
