@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:58:27.433539Z",
+  "generated_at": "2026-12-27T01:03:44.380898Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -449,14 +449,6 @@
           "ts": "Wed, 23 Dec 2026 17:07:00 +0000",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "Christianity Today’s Top News Stories of 2026",
-          "url": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
-          "source": "Christianity Today",
-          "ts": "Wed, 23 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -536,10 +528,10 @@
           "direct": false
         },
         {
-          "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
-          "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
-          "source": "RNS",
-          "ts": "Fri, 25 Dec 2026 13:04:48 +0000",
+          "title": "Praying for a New Dawn: Christmas in Gaza as Christian Population Nearly Halves - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkVrSUdyZzFtWUNuX1RSdm43OHRmaEotcEszcU42UzExS0VOU3dDUVdJZ2JsYVRvRXp0MzlzTFBWVi04M1BHVFV2MXh5a080QlNzN0UwWC1rT2ZlWlBxMkVGTTgxZE9PZGpfOHROWHR1ZG5zWEpSb1B3ZGpOT0gxa1drTnAtNTVyWlJIaTB1QzBaQk8yM1p0Y0RlYmJYcC1tOWdFVFZEaGFYM0JXN3RVLTVRWWM?oc=5",
+          "source": "via Google News",
+          "ts": "Fri, 25 Dec 2026 11:05:59 GMT",
           "section": "",
           "direct": false
         },
@@ -713,6 +705,22 @@
     {
       "title": "URKANAZI NIGHTMARES",
       "items": [
+        {
+          "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
+          "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
+          "source": "RNS",
+          "ts": "Fri, 25 Dec 2026 13:04:48 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Christianity Today’s Top News Stories of 2026",
+          "url": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
+          "source": "Christianity Today",
+          "ts": "Wed, 23 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "What If Europe Abandons Ukraine?",
           "url": "https://www.foreignaffairs.com/russia/what-if-europe-abandons-ukraine",
