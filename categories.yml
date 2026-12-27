@@ -30,9 +30,6 @@ categories:
       - aoc
       - ocasio-cortez
       - bernie sanders
-  - key: GENERAL NEWS
-    max_items: 40
-    fallback: true
   - key: CULTURE WAR
     max_items: 40
     any:
@@ -180,6 +177,7 @@ categories:
       - puerto rican
   - key: YOU LIVE IN A SHITHOLE COUNTRY
     max_items: 40
+    fallback: true
     any:
       # US police violence and accountability
       - police brutality

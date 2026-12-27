@@ -252,7 +252,7 @@ RULES = [
      "domains":["lawfaremedia.org","eff.org","techdirt.com","justsecurity.org","theintercept.com","scheerpost.com","unlimitedhangout.com","dropsitenews.com"],
      "any":["cia","fbi","nsa","surveillance","whistleblower","leak","foia","espionage","spying","spy agency","informant","homeland security","doj","dhs","patriot act","9/11","oklahoma city","okc bombing"]}
 ]
-ORDER = ["CHUDS VS SHITLIBS","GENERAL NEWS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MILITARY INDUSTRIAL COMPLEX",
+ORDER = ["CHUDS VS SHITLIBS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MILITARY INDUSTRIAL COMPLEX",
          "PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY","URKANAZI NIGHTMARES","CUBA BLOCKADE - GUSANO NARCO RUBIO","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE GENOCIDE",
          "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION","EPSTEIN"]
 
@@ -304,7 +304,7 @@ def classify(title: str, url: str, summary: str = "") -> str:
     for r in RULES:
         if h in (r.get("domains") or []):
             return r["title"]
-    return "GENERAL NEWS"            # neutral fallback for stories without a themed fit
+    return "YOU LIVE IN A SHITHOLE COUNTRY"  # default for stories without a themed fit
 
 # ---------- Load items ----------
 items = []

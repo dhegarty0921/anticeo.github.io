@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:56:27.365093Z",
+  "generated_at": "2026-12-27T00:58:27.433539Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
@@ -11,7 +11,7 @@
       "items": []
     },
     {
-      "title": "GENERAL NEWS",
+      "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
           "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
@@ -270,6 +270,14 @@
           "direct": false
         },
         {
+          "title": "Commerce Department's Megaspeed export-control inquiry and its transfer to the Justice Department (allegation): 24 Dec 2026",
+          "url": "https://publictrusttracker.org/case/cor-009-commerce-departments-megaspeed-export-control-inquiry-and/",
+          "source": "Public Trust Tracker",
+          "ts": "2026-12-24T00:00:00Z",
+          "section": "YOU LIVE IN A SHITHOLE COUNTRY",
+          "direct": false
+        },
+        {
           "title": "Flock plans to delete its records in January. Organizers in Monterey Park are suing the city to preserve them.",
           "url": "https://lapublicpress.org/2026/12/flock-license-plate-readers-delete-data-organizers-monterey-park-suing-the-city-to-preserve-records/",
           "source": "LA Public Press",
@@ -299,19 +307,6 @@
           "source": "The Marshall Project",
           "ts": "Wed, 23 Dec 2026 06:00:00 -0500",
           "section": "",
-          "direct": false
-        }
-      ]
-    },
-    {
-      "title": "YOU LIVE IN A SHITHOLE COUNTRY",
-      "items": [
-        {
-          "title": "Commerce Department's Megaspeed export-control inquiry and its transfer to the Justice Department (allegation): 24 Dec 2026",
-          "url": "https://publictrusttracker.org/case/cor-009-commerce-departments-megaspeed-export-control-inquiry-and/",
-          "source": "Public Trust Tracker",
-          "ts": "2026-12-24T00:00:00Z",
-          "section": "YOU LIVE IN A SHITHOLE COUNTRY",
           "direct": false
         }
       ]
