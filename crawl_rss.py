@@ -59,7 +59,7 @@ SECTION_HINT = {
     # CODEPINK: no native RSS; Google News mirror pinned wholesale (antiwar/
     # anti-Zionist beat spans the settler-colonial theme).
     "https://news.google.com/rss/search?q=site:codepink.org&hl=en-US&gl=US&ceid=US:en": "SETTLER COLONIAL STATE GENOCIDE",
-    "https://news.google.com/rss/search?q=%28Cuba%20OR%20Cuban%20OR%20Venezuela%20OR%20Venezuelan%20OR%20%22Latin%20America%22%20OR%20%22Latin%20American%22%29&hl=en-US&gl=US&ceid=US:en": "CUBA BLOCKADE - GUSANO NARCO RUBIO",
+    "https://news.google.com/rss/search?q=%28Cuba%20OR%20Cuban%20OR%20Venezuela%20OR%20Venezuelan%20OR%20%22Latin%20America%22%20OR%20%22Latin%20American%22%29&hl=en-US&gl=US&ceid=US:en": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
     # Palestine Chronicle intentionally UNPINNED: Gaza war coverage classifies
     # into MILITARY INDUSTRIAL COMPLEX by keyword.
     # Immigration-centric outlets pinned wholesale to the ICE section.

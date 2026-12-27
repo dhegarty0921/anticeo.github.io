@@ -123,7 +123,7 @@ RULES = [
      "domains":[],
      "keyword_first":True,
      "any":["jeffrey epstein","epstein","jmail","jshred","shredded papers","little st. james"]},
-    {"title":"CUBA BLOCKADE - GUSANO NARCO RUBIO",
+    {"title":"WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
      "domains":[],
      "keyword_first":True,
      # Rubio is intentionally not a standalone keyword: a Rubio story enters
@@ -259,7 +259,7 @@ RULES = [
      "any":["cia","fbi","nsa","surveillance","whistleblower","leak","foia","espionage","spying","spy agency","informant","homeland security","doj","dhs","patriot act","9/11","oklahoma city","okc bombing"]}
 ]
 ORDER = ["CHUDS VS SHITLIBS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MILITARY INDUSTRIAL COMPLEX",
-         "PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY","URKANAZI NIGHTMARES","CUBA BLOCKADE - GUSANO NARCO RUBIO","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE GENOCIDE",
+         "PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY","URKANAZI NIGHTMARES","WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE GENOCIDE",
          "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION","EPSTEIN"]
 
 def classify_priority(title: str, summary: str = "", url: str = ""):

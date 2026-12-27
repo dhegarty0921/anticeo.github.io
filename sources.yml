@@ -77,7 +77,7 @@ feeds:
   - https://www.latimes.com/california.rss # LA Times California section (ICE-surge/voter-intimidation coverage; routes by keyword)
   - https://filmthepolicela.com/feed/ # Film The Police LA (police oversight/accountability, pinned)
 
- # --- CUBA BLOCKADE - GUSANO NARCO RUBIO ---
+ # --- WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES ---
   - https://news.google.com/rss/search?q=%28Cuba%20OR%20Cuban%20OR%20Venezuela%20OR%20Venezuelan%20OR%20%22Latin%20America%22%20OR%20%22Latin%20American%22%29&hl=en-US&gl=US&ceid=US:en # Cuba, Venezuela, and regional Latin America coverage
 
  # --- General wires / balance (helps fill gaps & dedupe logic handles repeats) ---
@@ -154,7 +154,7 @@ pages:
   - url: https://prospect.org/2025/12/23/narco-terrorist-elite-rubio-south-america-iran-contra/
     title: "The Narco-Terrorist Elite"
     source: The American Prospect
-    section: CUBA BLOCKADE - GUSANO NARCO RUBIO
+    section: WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES
     published: "2025-12-23T10:30:00Z"
   - url: https://www.npr.org/2025/12/12/nx-s1-5629164/boat-strikes-service-members-legal-risk
     title: "U.S. military members fear personal legal blowback tied to boat strikes"
