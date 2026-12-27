@@ -2,6 +2,17 @@ categories:
   - key: CHUDS VS SHITLIBS
     max_items: 40
     partisan_clash: true
+    any:
+      # Pro-police/bootlicker content needs no opposing partisan camp.
+      - thin blue line
+      - back the blue
+      - blue lives matter
+      - bootlicker
+      - bootlicking
+      - boot licker
+      - boot licking
+      - police worship
+      - pro-police
     right:
       - maga
       - trump
