@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:32:42.437004Z",
+  "generated_at": "2026-12-27T13:47:16.323484Z",
   "lead_date": "2026-12-27",
   "headline": {
     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -55,18 +55,34 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
-          "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sun, 27 Dec 2026 13:25:19 +0000",
+          "title": "Who is Ashley Bagley? Harry Potter’s new Voldemort has already played a gay vampire",
+          "url": "https://www.thepinknews.com/2026/12/27/who-is-ashley-bagley-voldemort/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sun, 27 Dec 2026 13:44:58 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Screen Time, Billionaires & Global Warming: 25 Astonishing Stats From 2026",
-          "url": "https://www.thepinknews.com/2026/12/27/surprising-statistics-2026/",
+          "title": "Lana Del Rey teases New Year’s Eve announcement with ‘super bummer’ of a new song",
+          "url": "https://www.thepinknews.com/2026/12/27/lana-del-rey-new-song-new-years-eve-2026/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sun, 27 Dec 2026 13:05:01 +0000",
+          "ts": "Sun, 27 Dec 2026 13:42:55 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Westlife’s Mark Feehily to return to radio as fans ask when he’ll rejoin the band",
+          "url": "https://www.thepinknews.com/2026/12/27/mark-feehily-radio-return-2026/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sun, 27 Dec 2026 13:42:31 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+          "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sun, 27 Dec 2026 13:25:19 +0000",
           "section": "",
           "direct": false
         },
@@ -103,26 +119,10 @@
           "direct": false
         },
         {
-          "title": "30 Of 2026’s Biggest Movie Disappointments: From Supergirl To Scream 7",
-          "url": "https://www.thepinknews.com/2026/12/27/biggest-movie-disappointments-2026/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sun, 27 Dec 2026 12:05:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
           "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
           "source": "NPR Topics: News",
           "ts": "Sun, 27 Dec 2026 07:00:00 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Every Country Where Same-Sex Marriage Is Legal In 2026",
-          "url": "https://www.thepinknews.com/2026/12/27/same-sex-marriage-countries-2026/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sun, 27 Dec 2026 11:05:00 +0000",
           "section": "",
           "direct": false
         },
@@ -356,6 +356,14 @@
           "direct": false
         },
         {
+          "title": "The Secret to a Good Jane Austen Adaptation",
+          "url": "https://www.theatlantic.com/culture/2026/12/jane-austen-pride-prejudice-netflix-adaptation/689928/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-27T08:20:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Post-Trump, we could see the most wide open presidential race in more than a generation",
           "url": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
           "source": "NPR Topics: Politics",
@@ -444,14 +452,6 @@
           "direct": false
         },
         {
-          "title": "A Year in Review",
-          "url": "https://www.theatlantic.com/national/2026/12/year-in-review-washington-week/689979/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-26T09:38:47-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The dreaded Pap smear is on the verge of a major transformation",
           "url": "https://www.vox.com/future-perfect/511795/rethinking-pap-smear-and-speculum",
           "source": "Vox",
@@ -497,6 +497,22 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Kashmir: Srinagar sees heaviest snowfall in decades",
+          "url": "https://www.dw.com/en/kashmir-srinagar-sees-heaviest-snowfall-in-decades/a-80300816?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-27T13:33:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Israeli forces bombard several areas of southern Syria",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 27 Dec 2026 13:09:16 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
           "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -509,14 +525,6 @@
           "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sun, 27 Dec 2026 13:03:18 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Manchester United vs Nottingham Forest LIVE: Premier League",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 13:00:54 +0000",
           "section": "",
           "direct": false
         },
@@ -545,14 +553,6 @@
           "direct": false
         },
         {
-          "title": "Four killed in helicopter crash in Nepal",
-          "url": "https://www.dw.com/en/four-killed-in-helicopter-crash-in-nepal/a-80299941?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-27T09:12:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "A Bit Error And More Signs of War",
           "url": "https://www.moonofalabama.org/2026/12/a-bit-error-and-more-signs-of-war.html",
           "source": "Moon of Alabama",
@@ -565,6 +565,14 @@
           "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-martacs-2027-goals-aukus-fast-attack-sub-delays-and-happy-holidays/417986/",
           "source": "Defense One - All Content",
           "ts": "Sat, 26 Dec 2026 03:36:47 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "US Says Countries It Dislikes Can't Have Any Weapons At All, by Caitlin Johnstone",
+          "url": "https://www.unz.com/cjohnstone/us-says-countries-it-dislikes-cant-have-any-weapons-at-all/",
+          "source": "The Unz Review:",
+          "ts": "Sat, 26 Dec 2026 05:20:51 +0000",
           "section": "",
           "direct": false
         },
@@ -593,10 +601,10 @@
           "direct": false
         },
         {
-          "title": "Before Santa Claus came to town, he went to war",
-          "url": "https://www.armytimes.com/veterans/military-history/2026/12/25/before-santa-claus-came-to-town-he-went-to-war/",
-          "source": "News - Army Times",
-          "ts": "Fri, 25 Dec 2026 19:00:00 +0000",
+          "title": "Praying for a New Dawn: Christmas in Gaza as Christian Population Nearly Halves - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkVrSUdyZzFtWUNuX1RSdm43OHRmaEotcEszcU42UzExS0VOU3dDUVdJZ2JsYVRvRXp0MzlzTFBWVi04M1BHVFV2MXh5a080QlNzN0UwWC1rT2ZlWlBxMkVGTTgxZE9PZGpfOHROWHR1ZG5zWEpSb1B3ZGpOT0gxa1drTnAtNTVyWlJIaTB1QzBaQk8yM1p0Y0RlYmJYcC1tOWdFVFZEaGFYM0JXN3RVLTVRWWM?oc=5",
+          "source": "via Google News",
+          "ts": "Fri, 25 Dec 2026 11:05:59 GMT",
           "section": "",
           "direct": false
         },
@@ -613,14 +621,6 @@
           "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
           "source": "War on the Rocks",
           "ts": "Fri, 25 Dec 2026 08:30:44 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Washington on Christmas: Crossing the Delaware to save the Continental Army",
-          "url": "https://www.armytimes.com/veterans/military-history/2026/12/24/washington-on-christmas-crossing-the-delaware-to-save-the-continental-army/",
-          "source": "News - Army Times",
-          "ts": "Thu, 24 Dec 2026 20:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -645,6 +645,14 @@
           "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/",
           "source": "Defense One - All Content",
           "ts": "Thu, 24 Dec 2026 10:00:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Iran Open Thread 2026-288",
+          "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-288.html",
+          "source": "Moon of Alabama",
+          "ts": "Thu, 24 Dec 2026 12:22:06 +0000",
           "section": "",
           "direct": false
         },
@@ -685,14 +693,6 @@
           "url": "https://www.defenseone.com/threats/2026/12/new-counter-drone-handbook-lays-out-lessonsand-unsolved-problems/417977/",
           "source": "Defense One - All Content",
           "ts": "Wed, 23 Dec 2026 13:19:09 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "‘Defense of Existence’: Lebanese Block Roads as Israeli Warplanes Strike Bekaa - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV1g3eURnazF4aG14WDVqUFEwZnpSaVVWbnlPTG9TdnNRNTExdVJfLTBoZ3BHWWN4dzg2ejFmSFpQcUcyNHFoSThHUW9QTEtCUExEeEJFRzdVMkJOZ0ZJSWdFNVFyX1E2MnZzTzFidkYxTzAtRzk4TlBySGJMQXl6ZXJSVG0zMDBWZ1U4NDVMQ3dtZms0QW9qQ09xZjR5SHhLUWF1UlJYUUNqZXE4Q0FEUw?oc=5",
-          "source": "via Google News",
-          "ts": "Wed, 23 Dec 2026 18:03:35 GMT",
           "section": "",
           "direct": false
         }
@@ -789,14 +789,6 @@
           "source": "Latin America News",
           "ts": "Sun, 27 Dec 2026 08:33:11 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
-        },
-        {
-          "title": "US Navy ship spotted off Cuba as fears of military strike mount",
-          "url": "https://www.armytimes.com/news/your-army/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
-          "source": "News - Army Times",
-          "ts": "Sat, 26 Dec 2026 18:58:15 +0000",
-          "section": "",
           "direct": false
         },
         {
@@ -906,6 +898,14 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
+          "title": "Iran says 4 oil tankers hit naval mines near Strait of Hormuz",
+          "url": "https://www.middleeastmonitor.com/20261227-iran-says-4-oil-tankers-hit-naval-mines-near-strait-of-hormuz/",
+          "source": "Middle East Monitor",
+          "ts": "Sun, 27 Dec 2026 13:32:51 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
           "title": "My Christmas wish for 2026",
           "url": "https://www.middleeastmonitor.com/20261227-my-christmas-wish-for-2026/",
           "source": "Middle East Monitor",
@@ -934,14 +934,6 @@
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBuek1obENWdXg3QlNvTkpSQ1ZPRnh0YW1qMGQtRHkwVE8wbVp2VGo2YzlMUnMwV1Azcy1UVHZCWldrcDU3b3NJcTZoTQ?oc=5",
           "source": "CODEPINK",
           "ts": "Fri, 25 Dec 2026 21:01:32 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "Israeli PM warns against violence, racism ahead of Netanyahu-backed protests",
-          "url": "https://www.middleeastmonitor.com/20261225-israeli-pm-warns-against-violence-racism-ahead-of-netanyahu-backed-protests/",
-          "source": "Middle East Monitor",
-          "ts": "Fri, 25 Dec 2026 17:23:28 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
