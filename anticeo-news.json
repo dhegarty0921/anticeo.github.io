@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:19:39.977986Z",
+  "generated_at": "2026-12-27T05:32:42.756263Z",
   "lead_date": "2026-12-26",
   "headline": {
     "title": "England faces more water restrictions this summer unless heavy rain falls",
@@ -271,6 +271,14 @@
           "direct": false
         },
         {
+          "title": "Japan: National Plan Sidelines Safe Sport Center",
+          "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
+          "source": "Human Rights Watch News",
+          "ts": "Thu, 24 Dec 2026 12:10:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The Night the Guns Fell Silent",
           "url": "https://www.currentaffairs.org/news/christmas-truce",
           "source": "blog",
@@ -490,14 +498,6 @@
           "ts": "Wed, 23 Dec 2026 17:07:00 +0000",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "Christianity Today’s Top News Stories of 2026",
-          "url": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
-          "source": "Christianity Today",
-          "ts": "Wed, 23 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -517,14 +517,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sun, 27 Dec 2026 03:55:34 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 03:44:05 +0000",
           "section": "",
           "direct": false
         },
@@ -593,14 +585,6 @@
           "direct": false
         },
         {
-          "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
-          "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
-          "source": "RNS",
-          "ts": "Fri, 25 Dec 2026 13:04:48 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
           "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
           "source": "Naval News",
@@ -613,14 +597,6 @@
           "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
           "source": "War on the Rocks",
           "ts": "Fri, 25 Dec 2026 08:30:44 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The “Gas Station” Bought the Trucks: How Russia Is Cashing In on Our War, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/the-gas-station-bought-the-trucks-how-russia-is-cashing-in-on-our-war/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 25 Dec 2026 05:10:20 +0000",
           "section": "",
           "direct": false
         },
@@ -771,6 +747,22 @@
           "direct": false
         },
         {
+          "title": "In Christmas message, Pope Leo urges world to ‘wake up’ to war and injustice",
+          "url": "https://religionnews.com/2026/12/25/in-christmas-message-pope-leo-urges-world-to-wake-up-to-war-and-injustice/",
+          "source": "RNS",
+          "ts": "Fri, 25 Dec 2026 13:04:48 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Christianity Today’s Top News Stories of 2026",
+          "url": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
+          "source": "Christianity Today",
+          "ts": "Wed, 23 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "What If Europe Abandons Ukraine?",
           "url": "https://www.foreignaffairs.com/russia/what-if-europe-abandons-ukraine",
           "source": "Foreign Affairs",
@@ -791,6 +783,14 @@
     {
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
+        {
+          "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sun, 27 Dec 2026 05:06:12 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Cuba's president vows 'no surrender' as US tensions rise",
           "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf",
