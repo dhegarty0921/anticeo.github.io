@@ -224,10 +224,12 @@ RULES = [
     {"title":"CHUDS VS SHITLIBS",
      "partisan_clash":True,
      "domains":[],
-     # Pro-police/bootlicker content fits even without an opposing partisan camp.
+     # Pro-police/bootlicker and Democratic Socialist political coverage fit
+     # even without an explicitly named opposing partisan camp.
      "any":["thin blue line","back the blue","blue lives matter",
             "bootlicker","bootlicking","boot licker","boot licking",
-            "police worship","pro-police"]},
+            "police worship","pro-police",
+            "democratic socialist","democratic socialism"]},
     {"title":"CULTURE WAR",
      "domains":["religionnews.com","pinknews.co.uk","vox.com","nationalreview.com","theatlantic.com","theguardian.com","tabletmag.com","christianitytoday.com"],
      "any":["lgbt","transgender","trans","religion","church","faith","dei","campus","pronoun","abortion","book ban","school board","drag","culture war","race","crt"]},
