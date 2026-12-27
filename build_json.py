@@ -216,7 +216,7 @@ RULES = [
      "domains":[],
      "keyword_first":True,
      "any":["netanyahu","eisenkot","ben-gvir","ben gvir","bengvir","gvir","itamar",
-            "aipac","adl","anti-defamation league",
+            "yeshiva","aipac","adl","anti-defamation league",
             "threatens iran","threatened iran","threatens war on iran",
             "strike on iran","strikes on iran","attacked iran","attack iran",
             "bomb iran","bombing iran","war on iran","war with iran",
