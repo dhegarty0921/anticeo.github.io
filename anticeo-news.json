@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:38:05.366373Z",
+  "generated_at": "2026-12-28T00:56:33.703690Z",
   "lead_date": "2026-12-27",
   "headline": {
     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -55,18 +55,26 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "Heavy rain, high surf: A peek at what may hit L.A. amid approaching storms",
-          "url": "https://www.latimes.com/california/story/2026-12-27/atmospheric-river-storms-headed-to-los-angeles-region-may-bring-heavy-rain-high-surf-mountain-snow",
-          "source": "California",
-          "ts": "Sun, 27 Dec 2026 23:53:33 GMT",
+          "title": "Trump Says He Will Not Sign A.I. Chip Bill",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Mon, 28 Dec 2026 00:49:45 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Trump Says He Will Not Sign A.I. Chip Bill",
-          "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sun, 27 Dec 2026 23:32:15 +0000",
+          "title": "SoCal teen was driving Hummer at 100 mph before fatal freeway crash, CHP says",
+          "url": "https://www.latimes.com/california/story/2026-12-27/socal-teen-was-driving-hummer-at-100-mph-before-fatal-crash-chp-says",
+          "source": "California",
+          "ts": "Mon, 28 Dec 2026 00:48:04 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Heavy rain, high surf: A peek at what may hit L.A. amid approaching storms",
+          "url": "https://www.latimes.com/california/story/2026-12-27/atmospheric-river-storms-headed-to-los-angeles-region-may-bring-heavy-rain-high-surf-mountain-snow",
+          "source": "California",
+          "ts": "Sun, 27 Dec 2026 23:53:33 GMT",
           "section": "",
           "direct": false
         },
@@ -115,14 +123,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Sun, 27 Dec 2026 21:44:15 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Small plane makes emergency landing near Long Beach pier; no injuries reported",
-          "url": "https://www.latimes.com/california/story/2026-12-27/small-plane-makes-emergency-landing-in-long-beach-near-belmont-pier",
-          "source": "California",
-          "ts": "Sun, 27 Dec 2026 21:40:07 GMT",
           "section": "",
           "direct": false
         },
@@ -284,18 +284,18 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "US family killed in crash while driving wrongfully accused son home from jail",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
+          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
           "source": "US news | The Guardian",
-          "ts": "Sun, 27 Dec 2026 22:50:23 GMT",
+          "ts": "Mon, 28 Dec 2026 00:39:46 GMT",
           "section": "",
           "direct": false
         },
         {
-          "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
+          "title": "US family killed in crash while driving wrongfully accused son home from jail",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
           "source": "US news | The Guardian",
-          "ts": "Sun, 27 Dec 2026 20:55:45 GMT",
+          "ts": "Sun, 27 Dec 2026 22:50:23 GMT",
           "section": "",
           "direct": false
         },
@@ -356,14 +356,6 @@
           "direct": false
         },
         {
-          "title": "Mitch McConnell’s Judicial Legacy",
-          "url": "https://www.nationalreview.com/article/mitch-mcconnell-s-judicial-legacy",
-          "source": "National Review",
-          "ts": "Sun, 27 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The Holy Family Were Refugees: Father Jim Martin",
           "url": "https://religionnews.com/2026/12/26/the-holy-family-were-refugees-father-jim-martin/",
           "source": "RNS",
@@ -409,26 +401,26 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Serbia’s Saicic set to win presidential vote",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 28 Dec 2026 00:37:14 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "After France, who will shape the Sahel?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 28 Dec 2026 00:33:07 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
           "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Mon, 28 Dec 2026 00:26:20 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 28 Dec 2026 00:09:28 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 28 Dec 2026 00:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -696,6 +688,14 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "Twilight of the Cuban Regime",
+          "url": "https://www.nationalreview.com/article/twilight-of-the-cuban-regime",
+          "source": "National Review",
+          "ts": "Mon, 28 Dec 2026 00:37:17 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
           "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -874,14 +874,6 @@
           "source": "Ken Silva, Author at Headline USA",
           "ts": "Thu, 24 Dec 2026 21:21:53 +0000",
           "section": "PARA POLITICAL INTRIGUE",
-          "direct": false
-        },
-        {
-          "title": "Support Techdirt: We Don’t Make You Fight The Site To Read It",
-          "url": "https://www.techdirt.com/2026/12/24/support-techdirt-we-dont-make-you-fight-the-site-to-read-it/",
-          "source": "Techdirt",
-          "ts": "Thu, 24 Dec 2026 17:00:00 +0000",
-          "section": "",
           "direct": false
         }
       ]
