@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:47:37.790676Z",
+  "generated_at": "2026-12-28T06:07:36.822020Z",
   "lead_date": "2026-12-27",
   "headline": {
     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -55,6 +55,14 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Supermarket opening times for bank holiday Monday, New Year’s Eve and New Year’s Day",
+          "url": "https://www.thepinknews.com/2026/12/28/supermarket-opening-times-new-year-2027/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Mon, 28 Dec 2026 06:04:30 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
           "url": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -75,30 +83,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Mon, 28 Dec 2026 04:52:41 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Two Faces of JD Vance: MAGA's Contradictions",
-          "url": "https://www.realclearpolitics.com/republican-party/links/the-two-faces-of-jd-vance-magas-contradictions-2026-12-27",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Sun, 27 Dec 2026 21:40:09 -0600",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump Still Controls the Fate of the GOP",
-          "url": "https://www.realclearpolitics.com/republican-party/links/trump-still-controls-the-fate-of-the-gop-2026-12-27",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Sun, 27 Dec 2026 21:40:09 -0600",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Can We Just Not? Defeat AI Apocalypse With Laziness",
-          "url": "https://www.realclearpolitics.com/technology/links/can-we-just-not-defeat-ai-apocalypse-with-laziness-2026-12-27",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Sun, 27 Dec 2026 21:40:08 -0600",
           "section": "",
           "direct": false
         },
@@ -143,14 +127,6 @@
           "direct": false
         },
         {
-          "title": "Josh Widdicombe reportedly wants to return to Strictly in 2027 despite backlash",
-          "url": "https://www.thepinknews.com/2026/12/27/josh-widdicombe-strictly-2027-return/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sun, 27 Dec 2026 22:31:20 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Trump says he plans to ban US cash transfers to Somalia",
           "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -171,6 +147,30 @@
           "url": "https://www.moonofalabama.org/2026/12/the-moa-week-in-review-ot-2026-289.html",
           "source": "Moon of Alabama",
           "ts": "Sun, 27 Dec 2026 15:47:21 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Democrats Uniting After Years of Fighting About Health Care",
+          "url": "https://www.realclearpolitics.com/health-care/links/democrats-uniting-after-years-of-fighting-about-health-care-2026-12-27",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Sun, 27 Dec 2026 08:33:33 -0600",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Year in Review",
+          "url": "https://www.realclearpolitics.com/cultural-issues/links/the-year-in-review-2026-12-27",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Sun, 27 Dec 2026 08:16:08 -0600",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Musk's XMas Gift Gives Kids a Reason To Root for Capitalism",
+          "url": "https://www.realclearpolitics.com/markets/links/musks-xmas-gift-gives-kids-a-reason-to-root-for-capitalism-2026-12-27",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Sun, 27 Dec 2026 08:15:08 -0600",
           "section": "",
           "direct": false
         },
@@ -449,8 +449,8 @@
           "direct": false
         },
         {
-          "title": "Sheikh Hasina on her way to Bangladesh border — reports",
-          "url": "https://www.dw.com/en/sheikh-hasina-on-her-way-to-bangladesh-border-reports/a-80302475?maca=en-rss-en-all-1573-rdf",
+          "title": "Sheikh Hasina arrives at Bangladesh border ahead of planned return",
+          "url": "https://www.dw.com/en/sheikh-hasina-arrives-at-bangladesh-border-ahead-of-planned-return/a-80302475?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-28T02:53:00Z",
           "section": "",
@@ -747,7 +747,7 @@
           "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba - AP News",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5",
           "source": "Latin America News",
-          "ts": "Sun, 27 Dec 2026 17:36:00 GMT",
+          "ts": "Sun, 27 Dec 2026 16:29:10 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
@@ -764,14 +764,6 @@
           "url": "https://www.armytimes.com/news/your-army/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
           "source": "News - Army Times",
           "ts": "Sat, 26 Dec 2026 18:58:15 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Venezuela Between ‘Rebirth’ and a ‘Land of Grace’ - Venezuelanalysis",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRTJtcEE1bmMyWGNDQ1ZlZW1yVnVCbFgtbFBpNmxXMGhRTmRRa0dBMjZxRHZvNC1xaTBTZ2NzVXFuSHltSUk3VXlPRzUxTktwdnBlN2FHTVl0SDZNOGJYUkE5SnpnZlB6WHQ0dHh2UXBwWWZ1VVhhTC1jWUl0VXQ4S2ZCQUJwU0Vod3FV?oc=5",
-          "source": "Venezuelanalysis (via Google News)",
-          "ts": "Sat, 26 Dec 2026 12:24:00 GMT",
           "section": "",
           "direct": false
         },
@@ -837,11 +829,27 @@
           "direct": false
         },
         {
+          "title": "Got a New Phone? Here’s How to Melt Your Old One With Thermite",
+          "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
+          "source": "The Intercept",
+          "ts": "Fri, 25 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Report: Secret Service is in ‘Final Stages’ of Plan to Build $290M Replica White House",
           "url": "https://headlineusa.com/report-secret-service-is-in-final-stages-of-plan-to-build-290m-replica-white-house/",
           "source": "Ken Silva, Author at Headline USA",
           "ts": "Thu, 24 Dec 2026 21:21:53 +0000",
           "section": "PARA POLITICAL INTRIGUE",
+          "direct": false
+        },
+        {
+          "title": "Support Techdirt: We Don’t Make You Fight The Site To Read It",
+          "url": "https://www.techdirt.com/2026/12/24/support-techdirt-we-dont-make-you-fight-the-site-to-read-it/",
+          "source": "Techdirt",
+          "ts": "Thu, 24 Dec 2026 17:00:00 +0000",
+          "section": "",
           "direct": false
         }
       ]
