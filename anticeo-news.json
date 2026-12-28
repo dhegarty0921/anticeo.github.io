@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:03:42.414292Z",
+  "generated_at": "2026-12-28T11:17:16.435873Z",
   "lead_date": "2026-12-28",
   "headline": {
     "title": "Gaza mayor: Available water meets only 30% of city’s needs",
@@ -67,6 +67,14 @@
           "url": "https://www.latimes.com/california/story/2026-12-28/series-of-powerful-el-nino-fueled-storms-target-california-we-are-really-in-for-it",
           "source": "California",
           "ts": "Mon, 28 Dec 2026 11:00:00 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Remembering the actors, writers and artists we lost in 2026",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+          "source": "NPR Topics: News",
+          "ts": "Mon, 28 Dec 2026 06:00:00 -0500",
           "section": "",
           "direct": false
         },
@@ -155,14 +163,6 @@
           "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
           "source": "ProPublica",
           "ts": "Mon, 28 Dec 2026 10:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
-          "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-          "source": "NPR Topics: News",
-          "ts": "Mon, 28 Dec 2026 05:00:00 -0500",
           "section": "",
           "direct": false
         },
@@ -356,14 +356,6 @@
           "direct": false
         },
         {
-          "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
-          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 28 Dec 2026 00:39:46 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Cityscape",
           "url": "https://www.theatlantic.com/books/2026/12/a-poem-by-georgia-san-li-cityscape/689941/?utm_source=feed",
           "source": "The Atlantic",
@@ -417,6 +409,22 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Beau Greaves: History-making darts player aiming for world title",
+          "url": "https://www.dw.com/en/beau-greaves-history-making-darts-player-aiming-for-world-title/a-80304458?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-28T11:04:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "‘Bondage, war, migration and resilience’: two centuries of Michelle Obama’s family history explored",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/michelle-obama-history-genealogy",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 28 Dec 2026 11:00:18 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers",
           "url": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -445,14 +453,6 @@
           "url": "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/",
           "source": "Naval News",
           "ts": "Mon, 28 Dec 2026 09:28:37 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Mukbang: The psychology of watching strangers eat",
-          "url": "https://www.dw.com/en/mukbang-the-psychology-of-watching-strangers-eat/a-80256141?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-28T09:24:00Z",
           "section": "",
           "direct": false
         },
@@ -667,7 +667,7 @@
           "title": "Trump says US launched ‘precision strike’ against Cuba and claims ‘all offensive weapons’ destroyed – live updates",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
           "source": "US news | The Guardian",
-          "ts": "Mon, 28 Dec 2026 10:50:21 GMT",
+          "ts": "Mon, 28 Dec 2026 10:56:15 GMT",
           "section": "",
           "direct": false
         },
