@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:47:29.932155Z",
+  "generated_at": "2026-12-28T03:05:08.962040Z",
   "lead_date": "2026-12-27",
   "headline": {
     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -247,14 +247,6 @@
           "direct": false
         },
         {
-          "title": "Japan: National Plan Sidelines Safe Sport Center",
-          "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
-          "source": "Human Rights Watch News",
-          "ts": "Thu, 24 Dec 2026 12:10:00 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The Night the Guns Fell Silent",
           "url": "https://www.currentaffairs.org/news/christmas-truce",
           "source": "blog",
@@ -408,6 +400,14 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Sheikh Hasina on her way to Bangladesh border — reports",
+          "url": "https://www.dw.com/en/sheikh-hasina-on-her-way-to-bangladesh-border-reports/a-80302475?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-28T02:53:00Z",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Three explosions in Beirut’s southern suburbs",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
@@ -651,14 +651,6 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
-          "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
-          "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-27T17:38:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Ukraine Open Thread 2026-290",
           "url": "https://www.moonofalabama.org/2026/12/ukraine-open-thread-2026-290.html",
           "source": "Moon of Alabama",
@@ -857,6 +849,14 @@
           "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
           "source": "The Intercept",
           "ts": "Sat, 26 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Got a New Phone? Here’s How to Melt Your Old One With Thermite",
+          "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
+          "source": "The Intercept",
+          "ts": "Fri, 25 Dec 2026 11:00:00 +0000",
           "section": "",
           "direct": false
         },
