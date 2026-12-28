@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:08:57.195118Z",
+  "generated_at": "2026-12-28T00:38:05.366373Z",
   "lead_date": "2026-12-27",
   "headline": {
     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -409,26 +409,34 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+          "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Mon, 28 Dec 2026 00:26:20 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 28 Dec 2026 00:09:28 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 28 Dec 2026 00:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Vance and Bessent Sent Letter to Iran Urging Direct Talks To ‘Avoid Escalation’",
           "url": "https://news.antiwar.com/2026/12/27/vance-and-bessent-sent-letter-to-iran-urging-direct-talks-to-avoid-escalation/?utm_source=rss&utm_medium=rss&utm_campaign=vance-and-bessent-sent-letter-to-iran-urging-direct-talks-to-avoid-escalation",
           "source": "News From Antiwar.com",
           "ts": "Sun, 27 Dec 2026 23:56:25 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-          "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 23:30:10 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
-          "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 23:03:37 +0000",
           "section": "",
           "direct": false
         },
@@ -457,14 +465,6 @@
           "direct": false
         },
         {
-          "title": "Secret Report Found Air Force Was Unprepared for Iran War",
-          "url": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Sun, 27 Dec 2026 17:48:19 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Iran Open Thread 2026-291",
           "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-291.html",
           "source": "Moon of Alabama",
@@ -485,6 +485,14 @@
           "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
           "source": "Naval News",
           "ts": "Sun, 27 Dec 2026 09:29:28 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5",
+          "source": "via Google News",
+          "ts": "Sun, 27 Dec 2026 06:07:44 GMT",
           "section": "",
           "direct": false
         },
@@ -517,14 +525,6 @@
           "url": "https://www.armytimes.com/veterans/military-history/2026/12/25/before-santa-claus-came-to-town-he-went-to-war/",
           "source": "News - Army Times",
           "ts": "Fri, 25 Dec 2026 19:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Praying for a New Dawn: Christmas in Gaza as Christian Population Nearly Halves - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkVrSUdyZzFtWUNuX1RSdm43OHRmaEotcEszcU42UzExS0VOU3dDUVdJZ2JsYVRvRXp0MzlzTFBWVi04M1BHVFV2MXh5a080QlNzN0UwWC1rT2ZlWlBxMkVGTTgxZE9PZGpfOHROWHR1ZG5zWEpSb1B3ZGpOT0gxa1drTnAtNTVyWlJIaTB1QzBaQk8yM1p0Y0RlYmJYcC1tOWdFVFZEaGFYM0JXN3RVLTVRWWM?oc=5",
-          "source": "via Google News",
-          "ts": "Fri, 25 Dec 2026 11:05:59 GMT",
           "section": "",
           "direct": false
         },
@@ -696,10 +696,10 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
-          "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
-          "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+          "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sun, 27 Dec 2026 23:11:19 +0000",
+          "ts": "Mon, 28 Dec 2026 00:17:14 +0000",
           "section": "",
           "direct": false
         },
@@ -763,7 +763,7 @@
           "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba - AP News",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5",
           "source": "Latin America News",
-          "ts": "Sun, 27 Dec 2026 16:29:10 GMT",
+          "ts": "Sun, 27 Dec 2026 17:36:00 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
@@ -861,11 +861,27 @@
           "direct": false
         },
         {
+          "title": "Got a New Phone? Here’s How to Melt Your Old One With Thermite",
+          "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
+          "source": "The Intercept",
+          "ts": "Fri, 25 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Report: Secret Service is in ‘Final Stages’ of Plan to Build $290M Replica White House",
           "url": "https://headlineusa.com/report-secret-service-is-in-final-stages-of-plan-to-build-290m-replica-white-house/",
           "source": "Ken Silva, Author at Headline USA",
           "ts": "Thu, 24 Dec 2026 21:21:53 +0000",
           "section": "PARA POLITICAL INTRIGUE",
+          "direct": false
+        },
+        {
+          "title": "Support Techdirt: We Don’t Make You Fight The Site To Read It",
+          "url": "https://www.techdirt.com/2026/12/24/support-techdirt-we-dont-make-you-fight-the-site-to-read-it/",
+          "source": "Techdirt",
+          "ts": "Thu, 24 Dec 2026 17:00:00 +0000",
+          "section": "",
           "direct": false
         }
       ]
