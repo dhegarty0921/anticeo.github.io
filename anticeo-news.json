@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:07:36.822020Z",
+  "generated_at": "2026-12-28T06:33:27.790507Z",
   "lead_date": "2026-12-27",
   "headline": {
     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -55,10 +55,18 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "Supermarket opening times for bank holiday Monday, New Year’s Eve and New Year’s Day",
-          "url": "https://www.thepinknews.com/2026/12/28/supermarket-opening-times-new-year-2027/",
+          "title": "Japan executes man who murdered 19 disabled people at care home where he used to work",
+          "url": "https://www.thepinknews.com/2026/12/28/japan-executes-satoshi-uematsu-care-home-killer/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Mon, 28 Dec 2026 06:04:30 +0000",
+          "ts": "Mon, 28 Dec 2026 06:17:11 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Serbia’s first gay president is out. What does her replacement think about LGBTQ+ rights?",
+          "url": "https://www.thepinknews.com/2026/12/28/serbia-new-president-radomir-saicic-lgbtq-rights/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Mon, 28 Dec 2026 06:16:23 +0000",
           "section": "",
           "direct": false
         },
@@ -107,22 +115,6 @@
           "url": "https://news.antiwar.com/2026/12/27/putin-says-he-trusts-trump-after-first-us-brokered-holiday-ceasefire/?utm_source=rss&utm_medium=rss&utm_campaign=putin-says-he-trusts-trump-after-first-us-brokered-holiday-ceasefire",
           "source": "News From Antiwar.com",
           "ts": "Sun, 27 Dec 2026 22:47:27 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Dua Lipa ‘in advanced talks’ for huge free show on Copacabana Beach",
-          "url": "https://www.thepinknews.com/2026/12/27/dua-lipa-copacabana-beach-2027/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sun, 27 Dec 2026 22:32:07 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "EastEnders fans in stitches as Alfie Moon becomes a ‘floating head’ on Christmas Day",
-          "url": "https://www.thepinknews.com/2026/12/27/eastenders-alfie-moon-floating-head-christmas/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sun, 27 Dec 2026 22:31:52 +0000",
           "section": "",
           "direct": false
         },
@@ -235,14 +227,6 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcFl1am1WN21XTVN1c21ZLTczWVdrckU4ck10WXFsRWZFcG9RdVljbFdEc0t4R0dNZGlzWWZJYXpnRkFNLTkzd2Nfb3B3MzUxRHZleUlGSnZFMXlkR3pGMmJ0dW1kUTd0SWptT0J4elhDcVlWd2J0VV80dzhUVTRZckh5ekFtZ3FhOGl3b29RNk1maXp1bTdvb2lDcFNoN0U0NlFDdlNmS1ZaOXo2SlE?oc=5",
           "source": "via Google News",
           "ts": "Sat, 26 Dec 2026 07:02:26 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Japan: National Plan Sidelines Safe Sport Center",
-          "url": "https://www.hrw.org/news/2026/12/24/japan-national-plan-sidelines-safe-sport-center",
-          "source": "Human Rights Watch News",
-          "ts": "Thu, 24 Dec 2026 12:10:00 -0500",
           "section": "",
           "direct": false
         },
@@ -401,6 +385,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "The AI bill Trump’s team warned could end in ‘World War III’ is about to become law",
+          "url": "https://www.thepinknews.com/2026/12/28/ai-chip-bill-trump-world-war-iii-explained/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Mon, 28 Dec 2026 06:14:43 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Red rebellion: Fans protest as United climb off bottom of table",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -481,6 +473,14 @@
           "direct": false
         },
         {
+          "title": "2026 in review: Army",
+          "url": "https://www.defenseone.com/policy/2026/12/2026-review-army/417991/",
+          "source": "Defense One - All Content",
+          "ts": "Sun, 27 Dec 2026 06:00:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
           "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
           "source": "Naval News",
@@ -493,6 +493,14 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5",
           "source": "via Google News",
           "ts": "Sun, 27 Dec 2026 06:07:44 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "2026 in review: Tech",
+          "url": "https://www.defenseone.com/technology/2026/12/2026-review-tech/417990/",
+          "source": "Defense One - All Content",
+          "ts": "Sat, 26 Dec 2026 06:00:00 -0500",
           "section": "",
           "direct": false
         },
@@ -565,14 +573,6 @@
           "url": "https://www.twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system",
           "source": "TWZ",
           "ts": "Thu, 24 Dec 2026 12:10:56 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
-          "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/",
-          "source": "Defense One - All Content",
-          "ts": "Thu, 24 Dec 2026 10:00:00 -0500",
           "section": "",
           "direct": false
         },
@@ -768,6 +768,14 @@
           "direct": false
         },
         {
+          "title": "Venezuela Between ‘Rebirth’ and a ‘Land of Grace’ - Venezuelanalysis",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRTJtcEE1bmMyWGNDQ1ZlZW1yVnVCbFgtbFBpNmxXMGhRTmRRa0dBMjZxRHZvNC1xaTBTZ2NzVXFuSHltSUk3VXlPRzUxTktwdnBlN2FHTVl0SDZNOGJYUkE5SnpnZlB6WHQ0dHh2UXBwWWZ1VVhhTC1jWUl0VXQ4S2ZCQUJwU0Vod3FV?oc=5",
+          "source": "Venezuelanalysis (via Google News)",
+          "ts": "Sat, 26 Dec 2026 12:24:00 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The Narco-Terrorist Elite",
           "url": "https://prospect.org/2025/12/23/narco-terrorist-elite-rubio-south-america-iran-contra/",
           "source": "The American Prospect",
@@ -825,6 +833,14 @@
           "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
           "source": "The Intercept",
           "ts": "Sat, 26 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Meeting the Moment: A Global Fight for a Free Internet",
+          "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+          "source": "Deeplinks",
+          "ts": "Fri, 25 Dec 2026 17:01:59 +0000",
           "section": "",
           "direct": false
         },
@@ -902,14 +918,6 @@
           "url": "https://mondoweiss.net/2026/12/groundbreaking-report-details-italys-complicity-in-the-gaza-genocide/",
           "source": "Mondoweiss",
           "ts": "Sat, 26 Dec 2026 14:30:00 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "The world has leverage over Israel — and must not squander it this time - +972 Magazine",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2MDl6em9oNWdubUpDZ3hNanBmejlGNGNaNjF6YVVtYVhXaVZvZ1o4d29JcXJ6czQwYmJBTmhla0M4cjVGXzBmMTR3QWpJZkpSUXBKUXNCV2d4V1VlX0xkVERpZWJGeDFlbVpjbjVIZ3pnWWpX?oc=5",
-          "source": "+972 Magazine (via Google News)",
-          "ts": "Thu, 24 Dec 2026 06:11:09 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
