@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:47:32.377194Z",
+  "generated_at": "2026-12-28T00:08:57.195118Z",
   "lead_date": "2026-12-27",
   "headline": {
     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -54,6 +54,14 @@
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
+        {
+          "title": "Heavy rain, high surf: A peek at what may hit L.A. amid approaching storms",
+          "url": "https://www.latimes.com/california/story/2026-12-27/atmospheric-river-storms-headed-to-los-angeles-region-may-bring-heavy-rain-high-surf-mountain-snow",
+          "source": "California",
+          "ts": "Sun, 27 Dec 2026 23:53:33 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Trump Says He Will Not Sign A.I. Chip Bill",
           "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
@@ -115,14 +123,6 @@
           "url": "https://www.latimes.com/california/story/2026-12-27/small-plane-makes-emergency-landing-in-long-beach-near-belmont-pier",
           "source": "California",
           "ts": "Sun, 27 Dec 2026 21:40:07 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Driver arrested after South L.A. hit-and-run crash left two dead, a third injured",
-          "url": "https://www.latimes.com/california/story/2026-12-27/driver-arrested-in-south-los-angeles-hit-and-run-crash",
-          "source": "California",
-          "ts": "Sun, 27 Dec 2026 20:40:28 GMT",
           "section": "",
           "direct": false
         },
@@ -277,14 +277,6 @@
           "ts": "Thu, 24 Dec 2026 10:00:00 +0000",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "Commerce Department's Megaspeed export-control inquiry and its transfer to the Justice Department (allegation): 24 Dec 2026",
-          "url": "https://publictrusttracker.org/case/cor-009-commerce-departments-megaspeed-export-control-inquiry-and/",
-          "source": "Public Trust Tracker",
-          "ts": "2026-12-24T00:00:00Z",
-          "section": "YOU LIVE IN A SHITHOLE COUNTRY",
-          "direct": false
         }
       ]
     },
@@ -417,6 +409,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Vance and Bessent Sent Letter to Iran Urging Direct Talks To ‘Avoid Escalation’",
+          "url": "https://news.antiwar.com/2026/12/27/vance-and-bessent-sent-letter-to-iran-urging-direct-talks-to-avoid-escalation/?utm_source=rss&utm_medium=rss&utm_campaign=vance-and-bessent-sent-letter-to-iran-urging-direct-talks-to-avoid-escalation",
+          "source": "News From Antiwar.com",
+          "ts": "Sun, 27 Dec 2026 23:56:25 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
           "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -437,14 +437,6 @@
           "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-27T20:31:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Kataib Hezbollah Orders Stand Down Amid Tensions in Iraq Following US Drone Strike",
-          "url": "https://news.antiwar.com/2026/12/27/kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike/?utm_source=rss&utm_medium=rss&utm_campaign=kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike",
-          "source": "News From Antiwar.com",
-          "ts": "Sun, 27 Dec 2026 19:39:04 +0000",
           "section": "",
           "direct": false
         },
@@ -728,19 +720,19 @@
           "direct": false
         },
         {
+          "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory' - Fox News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlFzblhkUEttcFE0ZkdUOVBraHo2TV9iRktjZ0FxSGNOT1RYVjhlT2FseFNkT010WDdrZ1lERk1NUF94RFB2TjhuTDZ2ZXBNaTRvaDFKV0Fka01Ua0pxSHA2MXBCd1lKa25oTEYyZjN5bEZTODNINXhMWDR3V2VRWjN1Mjk0YVhYLTU0MUpMTTJLNmpzTXppMHFKYU9ENDRqTHlHM0NpaUV0dFotZUZrUy1HZ21IQdIBuwFBVV95cUxNZXhwVGVnbVB0N2ZuS3EyNXFuNHktUF9KS3B6YkJUSFJHSmtRYlU4UUhQYmItRkh0MFNNcnR4MVMtR1ZfdU9zYUZCcFQ2eFpyTnI2ZE9hdnNPOENMWnlIWkgtc2xjSmRwdVNmcDU3am5uUXdjZzdId0w2YTZ5aU9JYkNXT2h4U0tUTWNaUmRNMXNVMUk2c3d0ZVY1N3pGZkZKX2tXQWNySjREeEtkOHNJQXFYQjIxOUJBNVVn?oc=5",
+          "source": "Latin America News",
+          "ts": "Sun, 27 Dec 2026 21:37:04 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false
+        },
+        {
           "title": "Lawmakers Warn Trump Against Military Action in Cuba",
           "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sun, 27 Dec 2026 21:29:11 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle - NPR",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXBCYm4xQmxXdDlNaERPSm9rZnlvY05mNTJ2cXRhVDAtQmk0anFSclBWVmt6c3VGUkNkSEI2UEFHbnRGVmV5Nmtlai1MeUNqanZ2cm5wdnFwNHRiMzZfMGVRM0pvZWhmVlhZUWctSHZJelRRRW5vNzBSR2hORDRBNGFxVktockU3VUZDQ1JwbmxZUV9qOS1kQ25Ed29XS3NENWd1dU1QWThYeXJT?oc=5",
-          "source": "Latin America News",
-          "ts": "Sun, 27 Dec 2026 21:12:10 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
@@ -771,7 +763,7 @@
           "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba - AP News",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5",
           "source": "Latin America News",
-          "ts": "Sun, 27 Dec 2026 17:36:00 GMT",
+          "ts": "Sun, 27 Dec 2026 16:29:10 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
