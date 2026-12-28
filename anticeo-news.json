@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:33:32.192672Z",
+  "generated_at": "2026-12-28T07:47:30.795584Z",
   "lead_date": "2026-12-27",
   "headline": {
     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -95,6 +95,14 @@
           "direct": false
         },
         {
+          "title": "From Henry Kissinger and Zbigniew Brzezinski to Marco Rubio, by Ron Unz",
+          "url": "https://www.unz.com/runz/from-henry-kissinger-and-zbigniew-brzezinski-to-marco-rubio/",
+          "source": "The Unz Review:",
+          "ts": "Mon, 28 Dec 2026 05:00:10 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Shooting breaks out amid large gathering at Sikh temple in California: 6 hospitalized",
           "url": "https://www.latimes.com/business/story/2026-12-27/shooting-at-sikh-temple-in-california-6-hospitalized-suspect-detained",
           "source": "California",
@@ -135,26 +143,10 @@
           "direct": false
         },
         {
-          "title": "Trump targets Somali remittances in new national security move",
-          "url": "https://www.washingtontimes.com/news/2026/dec/27/trump-targets-somali-remittances-new-national-security-move/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sun, 27 Dec 2026 14:45:57 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The MoA Week In Review – OT 2026-289",
           "url": "https://www.moonofalabama.org/2026/12/the-moa-week-in-review-ot-2026-289.html",
           "source": "Moon of Alabama",
           "ts": "Sun, 27 Dec 2026 15:47:21 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Ernst: Republicans 'got what we deserved' in midterm elections",
-          "url": "https://www.washingtontimes.com/news/2026/dec/27/sen-joni-ernst-republicans-got-deserved-midterm-elections/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sun, 27 Dec 2026 10:06:55 -0500",
           "section": "",
           "direct": false
         },
@@ -203,6 +195,14 @@
           "url": "https://www.motherjones.com/politics/2026/12/hero-ivermectin-really/",
           "source": "Mother Jones",
           "ts": "Sun, 27 Dec 2026 12:30:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Large Numbers of AI Developers Are Convinced That AI Is an Immediate Treat to Human Existence and Nothing Is Done About It, by Paul Craig Roberts",
+          "url": "https://www.unz.com/proberts/large-numbers-of-ai-developers-are-convinced-that-ai-is-an-immediate-treat-to-human-existence-and-nothing-is-done-about-it/",
+          "source": "The Unz Review:",
+          "ts": "Sun, 27 Dec 2026 05:00:24 +0000",
           "section": "",
           "direct": false
         },
@@ -393,10 +393,18 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+          "title": "Germany news: Job market faces 'lackluster' 2027",
+          "url": "https://www.dw.com/en/germany-news-job-market-faces-lackluster-2027/live-80302889?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-28T07:41:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Israeli air strike interrupts live report in eastern Lebanon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 28 Dec 2026 07:20:59 +0000",
+          "ts": "Mon, 28 Dec 2026 07:12:14 +0000",
           "section": "",
           "direct": false
         },
@@ -417,26 +425,10 @@
           "direct": false
         },
         {
-          "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
-          "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-28T04:52:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
           "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Mon, 28 Dec 2026 03:34:55 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
-          "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-28T02:53:00Z",
           "section": "",
           "direct": false
         },
@@ -680,10 +672,34 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "Trump says US military launched strike on Cuba",
+          "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-28T07:36:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump says US launched ‘precision strike’ against Cuba – live updates",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 28 Dec 2026 07:31:50 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "LIVE: Trump says US launched strike against Cuba",
           "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Mon, 28 Dec 2026 07:15:58 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump says US launched strike against Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 28 Dec 2026 07:14:26 +0000",
           "section": "",
           "direct": false
         },
@@ -704,16 +720,8 @@
           "direct": false
         },
         {
-          "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-          "source": "US news | The Guardian",
-          "ts": "Sun, 27 Dec 2026 21:47:29 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory' - Fox News",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlFzblhkUEttcFE0ZkdUOVBraHo2TV9iRktjZ0FxSGNOT1RYVjhlT2FseFNkT010WDdrZ1lERk1NUF94RFB2TjhuTDZ2ZXBNaTRvaDFKV0Fka01Ua0pxSHA2MXBCd1lKa25oTEYyZjN5bEZTODNINXhMWDR3V2VRWjN1Mjk0YVhYLTU0MUpMTTJLNmpzTXppMHFKYU9ENDRqTHlHM0NpaUV0dFotZUZrUy1HZ21IQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlFzblhkUEttcFE0ZkdUOVBraHo2TV9iRktjZ0FxSGNOT1RYVjhlT2FseFNkT010WDdrZ1lERk1NUF94RFB2TjhuTDZ2ZXBNaTRvaDFKV0Fka01Ua0pxSHA2MXBCd1lKa25oTEYyZjN5bEZTODNINXhMWDR3V2VRWjN1Mjk0YVhYLTU0MUpMTTJLNmpzTXppMHFKYU9ENDRqTHlHM0NpaUV0dFotZUZrUy1HZ21IQdIBuwFBVV95cUxNZXhwVGVnbVB0N2ZuS3EyNXFuNHktUF9KS3B6YkJUSFJHSmtRYlU4UUhQYmItRkh0MFNNcnR4MVMtR1ZfdU9zYUZCcFQ2eFpyTnI2ZE9hdnNPOENMWnlIWkgtc2xjSmRwdVNmcDU3am5uUXdjZzdId0w2YTZ5aU9JYkNXT2h4U0tUTWNaUmRNMXNVMUk2c3d0ZVY1N3pGZkZKX2tXQWNySjREeEtkOHNJQXFYQjIxOUJBNVVn?oc=5",
           "source": "Latin America News",
           "ts": "Sun, 27 Dec 2026 21:37:04 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
@@ -757,6 +765,14 @@
           "source": "Latin America News",
           "ts": "Sun, 27 Dec 2026 17:36:00 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false
+        },
+        {
+          "title": "Havana Is Not Caracas: The CIA Had Friends in Venezuela. In Cuba, the Friends Worked for Castro, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/havana-is-not-caracas-the-cia-had-friends-in-venezuela-in-cuba-the-friends-worked-for-castro/",
+          "source": "The Unz Review:",
+          "ts": "Sun, 27 Dec 2026 05:05:18 +0000",
+          "section": "",
           "direct": false
         },
         {
@@ -866,26 +882,18 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Hamas leader congratulates Palestinian Christians on Christmas and New Year",
-          "url": "https://www.middleeastmonitor.com/20261228-hamas-leader-congratulates-palestinian-christians-on-christmas-and-new-year/",
+          "title": "Sudan’s Burhan vows to drive armed fighters out of Gedaref State",
+          "url": "https://www.middleeastmonitor.com/20261228-sudans-burhan-vows-to-drive-armed-fighters-out-of-gedaref-state/",
           "source": "Middle East Monitor",
-          "ts": "Mon, 28 Dec 2026 07:30:38 +0000",
+          "ts": "Mon, 28 Dec 2026 07:41:04 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
-          "title": "Why Netanyahu needs chaos",
-          "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 28 Dec 2026 07:21:08 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Iranian president praises Malaysia’s support, calls for stronger bilateral cooperation",
-          "url": "https://www.middleeastmonitor.com/20261228-iranian-president-praises-malaysias-support-calls-for-stronger-bilateral-cooperation/",
+          "title": "Hamas leader congratulates Palestinian Christians on Christmas and New Year",
+          "url": "https://www.middleeastmonitor.com/20261228-hamas-leader-congratulates-palestinian-christians-on-christmas-and-new-year/",
           "source": "Middle East Monitor",
-          "ts": "Mon, 28 Dec 2026 07:17:23 +0000",
+          "ts": "Mon, 28 Dec 2026 07:30:38 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -902,14 +910,6 @@
           "url": "https://mondoweiss.net/2026/12/eisenkots-government-of-change-is-off-to-a-dangerously-good-start-in-washington/",
           "source": "Mondoweiss",
           "ts": "Sun, 27 Dec 2026 14:00:00 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "Opinion | A state that gouges out people's eyes - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRXZXV3FiSjNHektnaFdaaWRmTk9MY2Iwdklkb01zYjNhYXIwNElGM1hjWUdQbUk1Q2ZTQ2ZWTHF0SkpCTi1qMnRWRFY0Z1k1NmkzdFlfZjI5dkZMLWRibWZjOVBXUDB0dkZyckV5ckx0TDVtNGRESG0yQlJHN0I0cUlDcmxMOE9WSWI4MUhyQXNwTmE5NVB2MjhGdHdyRTFNcWpDT3M3cHJ4MnBYWVRDS0k1VjFreVY1RXBwZXNiVnZDVnp4MXQ2dlhsWEsweVp1b0RlUjdpNEtMV29V?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Sun, 27 Dec 2026 03:45:00 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -987,14 +987,6 @@
     {
       "title": "EPSTEIN",
       "items": [
-        {
-          "title": "Congress and Justice Department in standoff over release of more Epstein files under new law",
-          "url": "https://www.washingtontimes.com/news/2026/dec/27/congress-justice-department-standoff-release-epstein-files/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Sun, 27 Dec 2026 13:16:35 -0500",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "JMail | Jeffrey Epstein document archive",
           "url": "https://jmail.world/",
