@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:32:24.330640Z",
+  "generated_at": "2026-12-28T21:47:38.239589Z",
   "lead_date": "2026-12-28",
   "headline": {
     "title": "Gaza mayor: Available water meets only 30% of city’s needs",
@@ -71,6 +71,14 @@
           "direct": false
         },
         {
+          "title": "Trump moves to ban remittances to Somalia, citing welfare fraud and national security",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/trump-moves-ban-remittances-somalia-citing-welfare-fraud-national/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 28 Dec 2026 15:59:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Occupy Wall Street Paved Way for Democratic Socialists to Enter the Mainstream",
           "url": "https://truthout.org/articles/occupy-wall-street-paved-way-for-democratic-socialists-to-enter-the-mainstream/",
           "source": "Truthout",
@@ -115,6 +123,14 @@
           "url": "https://www.thepinknews.com/2026/12/28/janice-sue-lesbian-couple-alzheimers-aruba/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Mon, 28 Dec 2026 20:10:31 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "12 years of making them squeal: Ernst passes torch as Senate's top waste-watcher",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/12-years-making-squeal-joni-ernst-passes-torch-senates-top-waste/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 28 Dec 2026 14:59:15 -0500",
           "section": "",
           "direct": false
         },
@@ -211,22 +227,6 @@
           "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
           "source": "ProPublica",
           "ts": "Mon, 28 Dec 2026 10:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "From Henry Kissinger and Zbigniew Brzezinski to Marco Rubio, by Ron Unz",
-          "url": "https://www.unz.com/runz/from-henry-kissinger-and-zbigniew-brzezinski-to-marco-rubio/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 28 Dec 2026 05:10:10 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Do We Live in a Simulation?, by Edward Dutton",
-          "url": "https://www.unz.com/article/do-we-live-in-a-simulation/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 28 Dec 2026 05:00:56 +0000",
           "section": "",
           "direct": false
         },
@@ -329,6 +329,30 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Finnish President Says Putin Apologized Over Russian Missile Incursion",
+          "url": "https://news.antiwar.com/2026/12/28/finnish-president-says-putin-apologized-over-russian-missile-incursion/?utm_source=rss&utm_medium=rss&utm_campaign=finnish-president-says-putin-apologized-over-russian-missile-incursion",
+          "source": "News From Antiwar.com",
+          "ts": "Mon, 28 Dec 2026 21:37:22 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
+          "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Mon, 28 Dec 2026 21:29:53 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Democrats vow to flex majority muscle in new Congress to stop Trump's military actions",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/democrats-vow-flex-majority-muscle-new-congress-stop-trumps-military/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 28 Dec 2026 16:01:14 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
           "url": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -349,14 +373,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Mon, 28 Dec 2026 20:28:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-          "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Mon, 28 Dec 2026 19:57:29 +0000",
           "section": "",
           "direct": false
         },
@@ -409,14 +425,6 @@
           "direct": false
         },
         {
-          "title": "Philippine Navy Tests Minelaying Off Subic Bay",
-          "url": "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/",
-          "source": "Naval News",
-          "ts": "Mon, 28 Dec 2026 09:28:37 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Iran Open Thread 2026-291",
           "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-291.html",
           "source": "Moon of Alabama",
@@ -433,14 +441,6 @@
           "direct": false
         },
         {
-          "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
-          "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
-          "source": "Naval News",
-          "ts": "Sun, 27 Dec 2026 09:29:28 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza - Palestine Chronicle",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5",
           "source": "via Google News",
@@ -453,14 +453,6 @@
           "url": "https://www.twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report",
           "source": "TWZ",
           "ts": "Fri, 25 Dec 2026 15:19:31 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
-          "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
-          "source": "Naval News",
-          "ts": "Fri, 25 Dec 2026 10:36:14 +0000",
           "section": "",
           "direct": false
         },
@@ -560,10 +552,18 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
-          "title": "Attack Bolsters Rubio’s Long-Held Goal of Remaking Cuba",
+          "title": "Cuban president says country won’t be intimidated into talks with US after Trump claims ‘we’re not finished’ – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+          "source": "US news | The Guardian",
+          "ts": "Mon, 28 Dec 2026 21:31:28 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Marco Rubio’s Goal of Remaking Cuba Is Bolstered by U.S. Strikes",
           "url": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Mon, 28 Dec 2026 21:23:11 +0000",
+          "ts": "Mon, 28 Dec 2026 21:23:12 +0000",
           "section": "",
           "direct": false
         },
@@ -584,18 +584,18 @@
           "direct": false
         },
         {
+          "title": "Trump says ‘we’re not finished’ after U.S. strikes Cuba - NPR",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BNU5DOEw2YURxSC1URmkwdG81eWw2T3dCQlFBREJfYnpIQ0hVNUVzT0hXTjIwUmp6VUtWQ3JVYS02ckNDcFlXUzk5bG5hbXVIRVhaVng5UEtqUW1jbjFBYlNBQ3paVUgxeEZ2LV9QUWhrMm8?oc=5",
+          "source": "Latin America News",
+          "ts": "Mon, 28 Dec 2026 21:13:56 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false
+        },
+        {
           "title": "Trump’s Unprovoked Attack on Cuba Met With International Condemnation",
           "url": "https://truthout.org/articles/trumps-unprovoked-attack-on-cuba-met-with-international-condemnation/",
           "source": "Truthout",
           "ts": "Mon, 28 Dec 2026 21:13:33 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Cuban president says country won’t be intimidated into talks with US after Trump claims ‘we’re not finished’ – live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 28 Dec 2026 21:13:25 GMT",
           "section": "",
           "direct": false
         },
@@ -648,14 +648,6 @@
           "direct": false
         },
         {
-          "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history - NPR",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92T3lkZWV1Qm8wTGdUQkNENHJfSDJvd01IdTg2dTg2OV9WQWZvLWhkWm5USDJWSUJPNDhvWVZjMHRsTlFWUVAtVXB5T09RRTRZZzctb2ZFTDN1eXVMVUtkV3JMS0xkem1Cd05aSWstOUdxVWE1dTl4NW9OMA?oc=5",
-          "source": "Latin America News",
-          "ts": "Mon, 28 Dec 2026 19:34:09 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
-        },
-        {
           "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
           "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
           "source": "NPR Topics: Politics",
@@ -692,14 +684,6 @@
           "url": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
           "source": "Just Security",
           "ts": "Mon, 28 Dec 2026 18:38:07 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Cuba Cuts Diplomatic Ties With US, Suspends Deportation Flights in Response to US Airstrikes",
-          "url": "https://news.antiwar.com/2026/12/28/cuba-cuts-diplomatic-ties-with-us-suspends-deportation-flights-in-response-to-us-airstrikes/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-cuts-diplomatic-ties-with-us-suspends-deportation-flights-in-response-to-us-airstrikes",
-          "source": "News From Antiwar.com",
-          "ts": "Mon, 28 Dec 2026 18:30:14 +0000",
           "section": "",
           "direct": false
         },
@@ -808,6 +792,14 @@
           "direct": false
         },
         {
+          "title": "U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat”",
+          "url": "https://theintercept.com/2026/12/28/trump-attack-cuba-airstrike/",
+          "source": "The Intercept",
+          "ts": "Mon, 28 Dec 2026 15:12:44 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The U.S. Assault on Cuba Is the Latest Act in a Long, Dark History of Aggression",
           "url": "https://inthesetimes.com/article/assault-cuba-trump-castro-hegseth",
           "source": "In These Times",
@@ -893,6 +885,14 @@
           "direct": false
         },
         {
+          "title": "Daily Deal: The Ultimate Guitar Lessons Bundle",
+          "url": "https://www.techdirt.com/2026/12/28/daily-deal-the-ultimate-guitar-lessons-bundle-3/",
+          "source": "Techdirt",
+          "ts": "Mon, 28 Dec 2026 19:08:32 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
           "source": "Deeplinks",
@@ -913,6 +913,14 @@
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
           "source": "Deeplinks",
           "ts": "Sun, 27 Dec 2026 11:48:05 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Meeting the Moment: Reclaiming Control of Your Data",
+          "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
+          "source": "Deeplinks",
+          "ts": "Sat, 26 Dec 2026 13:46:05 +0000",
           "section": "",
           "direct": false
         }
