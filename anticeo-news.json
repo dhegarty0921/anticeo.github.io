@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:04:05.824638Z",
+  "generated_at": "2026-12-28T05:19:16.596604Z",
   "lead_date": "2026-12-27",
   "headline": {
     "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -393,6 +393,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
+          "url": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-28T05:02:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
           "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -445,14 +453,6 @@
           "url": "https://news.antiwar.com/2026/12/27/vance-and-bessent-sent-letter-to-iran-urging-direct-talks-to-avoid-escalation/?utm_source=rss&utm_medium=rss&utm_campaign=vance-and-bessent-sent-letter-to-iran-urging-direct-talks-to-avoid-escalation",
           "source": "News From Antiwar.com",
           "ts": "Sun, 27 Dec 2026 23:56:25 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Serbia's student movement declares victory in presidential election",
-          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-27T20:31:00Z",
           "section": "",
           "direct": false
         },
@@ -712,10 +712,10 @@
           "direct": false
         },
         {
-          "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle - NPR",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXBCYm4xQmxXdDlNaERPSm9rZnlvY05mNTJ2cXRhVDAtQmk0anFSclBWVmt6c3VGUkNkSEI2UEFHbnRGVmV5Nmtlai1MeUNqanZ2cm5wdnFwNHRiMzZfMGVRM0pvZWhmVlhZUWctSHZJelRRRW5vNzBSR2hORDRBNGFxVktockU3VUZDQ1JwbmxZUV9qOS1kQ25Ed29XS3NENWd1dU1QWThYeXJT?oc=5",
+          "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory' - Fox News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVlFzblhkUEttcFE0ZkdUOVBraHo2TV9iRktjZ0FxSGNOT1RYVjhlT2FseFNkT010WDdrZ1lERk1NUF94RFB2TjhuTDZ2ZXBNaTRvaDFKV0Fka01Ua0pxSHA2MXBCd1lKa25oTEYyZjN5bEZTODNINXhMWDR3V2VRWjN1Mjk0YVhYLTU0MUpMTTJLNmpzTXppMHFKYU9ENDRqTHlHM0NpaUV0dFotZUZrUy1HZ21IQdIBuwFBVV95cUxNZXhwVGVnbVB0N2ZuS3EyNXFuNHktUF9KS3B6YkJUSFJHSmtRYlU4UUhQYmItRkh0MFNNcnR4MVMtR1ZfdU9zYUZCcFQ2eFpyTnI2ZE9hdnNPOENMWnlIWkgtc2xjSmRwdVNmcDU3am5uUXdjZzdId0w2YTZ5aU9JYkNXT2h4U0tUTWNaUmRNMXNVMUk2c3d0ZVY1N3pGZkZKX2tXQWNySjREeEtkOHNJQXFYQjIxOUJBNVVn?oc=5",
           "source": "Latin America News",
-          "ts": "Sun, 27 Dec 2026 21:12:10 GMT",
+          "ts": "Sun, 27 Dec 2026 21:37:04 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
@@ -747,7 +747,7 @@
           "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba - AP News",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjVoTG85aWdQT3VDd25Za29MZ3FCZUtvT2RFQjRHbFRxM1hNYWU1R0RxVnRDVDFWcFF5MURISUtBeGZ1V2pEUjNKRVlUWWpGcVlJazdZWnNtQmFEd3UtaU9GY1ZDaVk1MkFNVWhfd2R1SVhNaXd2VnIycEpKZ3dta3kwUGF6alpnUzdaLTB3VUpGdWhLV29PRkFLUkE?oc=5",
           "source": "Latin America News",
-          "ts": "Sun, 27 Dec 2026 17:36:00 GMT",
+          "ts": "Sun, 27 Dec 2026 16:29:10 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
@@ -833,14 +833,6 @@
           "url": "https://theintercept.com/2026/12/26/ai-data-center-permits-tax-breaks/",
           "source": "The Intercept",
           "ts": "Sat, 26 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Got a New Phone? Here’s How to Melt Your Old One With Thermite",
-          "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
-          "source": "The Intercept",
-          "ts": "Fri, 25 Dec 2026 11:00:00 +0000",
           "section": "",
           "direct": false
         },
