@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:17:32.999184Z",
+  "generated_at": "2026-12-28T22:32:35.150755Z",
   "lead_date": "2026-12-28",
   "headline": {
     "title": "Gaza mayor: Available water meets only 30% of city’s needs",
@@ -183,14 +183,6 @@
           "direct": false
         },
         {
-          "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-          "source": "NPR Topics: Politics",
-          "ts": "Mon, 28 Dec 2026 06:48:20 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "David Ortiz Claims He Was a Victim in Partnership That Made Him Millions",
           "url": "https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo",
           "source": "ProPublica",
@@ -243,6 +235,14 @@
     {
       "title": "CULTURE WAR",
       "items": [
+        {
+          "title": "An attack 200 years in the making",
+          "url": "https://www.vox.com/today-explained-newsletter/514824/2026-cuba-strikes",
+          "source": "Vox",
+          "ts": "2026-12-28T17:15:00-05:00",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "The Hottest Book to Carry Around in 2027",
           "url": "https://www.theatlantic.com/newsletters/2026/12/must-read-book-2027-memoirs-ulysses-grant/689957/?utm_source=feed",
@@ -329,6 +329,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 28 Dec 2026 21:59:32 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Russia Builds Independent Satellite Internet Network to Challenge Starlink",
           "url": "https://www.globalresearch.ca/russia-builds-independent-satellite-internet-network-challenge-starlink/5949190",
           "source": "Global Research",
@@ -349,22 +357,6 @@
           "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Mon, 28 Dec 2026 21:29:53 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
-          "url": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 28 Dec 2026 20:42:01 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 28 Dec 2026 20:28:14 +0000",
           "section": "",
           "direct": false
         },
@@ -560,6 +552,14 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "Trump made his case for Cuba strikes in press conference",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
+          "source": "NPR Topics: Politics",
+          "ts": "Mon, 28 Dec 2026 17:23:02 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Cuban president says country won’t be intimidated into talks with US after Trump claims ‘we’re not finished’ – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
           "source": "US news | The Guardian",
@@ -580,6 +580,14 @@
           "url": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat",
           "source": "TWZ",
           "ts": "Mon, 28 Dec 2026 16:59:29 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Mon, 28 Dec 2026 21:57:04 +0000",
           "section": "",
           "direct": false
         },
@@ -656,26 +664,10 @@
           "direct": false
         },
         {
-          "title": "What, if anything, can Congress do to stop Trump’s war with Cuba?",
-          "url": "https://www.vox.com/politics/515878/trump-cuba-war-powers-resolution-congress-stop-constitution",
-          "source": "Vox",
-          "ts": "2026-12-28T14:35:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
           "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
           "source": "NPR Topics: News",
           "ts": "Mon, 28 Dec 2026 14:34:09 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-          "source": "NPR Topics: Politics",
-          "ts": "Mon, 28 Dec 2026 14:30:58 -0500",
           "section": "",
           "direct": false
         },
@@ -685,6 +677,14 @@
           "source": "Latin America News",
           "ts": "Mon, 28 Dec 2026 19:30:58 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false
+        },
+        {
+          "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+          "source": "NPR Topics: Politics",
+          "ts": "Mon, 28 Dec 2026 14:30:58 -0500",
+          "section": "",
           "direct": false
         },
         {
