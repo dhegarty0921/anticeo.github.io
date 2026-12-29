@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:04:07.447341Z",
+  "generated_at": "2026-12-29T09:19:42.708172Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -14,14 +14,6 @@
           "url": "https://theintercept.com/2026/12/28/trump-cuba-black-lives-matter-minnesota/",
           "source": "The Intercept",
           "ts": "Mon, 28 Dec 2026 20:20:31 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Don’t Get Your Hopes Up About the DSA’s Foreign Policy, by Jose Alberto Nino",
-          "url": "https://www.unz.com/jnino/dont-get-your-hopes-up-about-the-dsas-foreign-policy/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 28 Dec 2026 05:09:51 +0000",
           "section": "",
           "direct": false
         },
@@ -151,6 +143,22 @@
           "direct": false
         },
         {
+          "title": "AI, cryptocurrency, spending bills top pile of unfinished business as Congress changes control",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/ai-cryptocurrency-spending-bills-top-pile-unfinished-business/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 28 Dec 2026 16:34:30 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump moves to ban remittances to Somalia, citing welfare fraud and national security",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/trump-moves-ban-remittances-somalia-citing-welfare-fraud-national/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 28 Dec 2026 15:59:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "DNC Taps Harris 'Dark Money' Group Director to Oversee Presidential Primary Debates",
           "url": "https://readsludge.com/2026/12/28/dnc-taps-harris-dark-money-group-director-to-oversee-presidential-primary-debates/",
           "source": "Sludge",
@@ -227,14 +235,6 @@
           "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
           "source": "ProPublica",
           "ts": "Mon, 28 Dec 2026 10:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "From Henry Kissinger and Zbigniew Brzezinski to Marco Rubio, by Ron Unz",
-          "url": "https://www.unz.com/runz/from-henry-kissinger-and-zbigniew-brzezinski-to-marco-rubio/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 28 Dec 2026 05:10:10 +0000",
           "section": "",
           "direct": false
         },
@@ -354,6 +354,14 @@
           "ts": "Mon, 28 Dec 2026 11:00:00 +0000",
           "section": "",
           "direct": false
+        },
+        {
+          "title": "Israel Bombs Homes Near Gaza’s Holy Family Church on Christmas Eve",
+          "url": "https://www.dropsitenews.com/p/gaza-christmas-church-israel-strikes-displacement",
+          "source": "Drop Site News",
+          "ts": "Fri, 25 Dec 2026 22:12:39 GMT",
+          "section": "",
+          "direct": false
         }
       ]
     },
@@ -365,14 +373,6 @@
           "url": "https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/",
           "source": "War on the Rocks",
           "ts": "Tue, 29 Dec 2026 09:00:28 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Denmark Orders Two ReconCraft Combatant Craft Medium Boats",
-          "url": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
-          "source": "Naval News",
-          "ts": "Tue, 29 Dec 2026 09:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -398,14 +398,6 @@
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Tue, 29 Dec 2026 07:39:20 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "Selected Articles: Fidel Castro Ruz. His Legacy Will Live Forever. Truth as a Revolutionary Instrument. The Dangers of Nuclear War",
-          "url": "https://www.globalresearch.ca/selected-articles-fidel-castro-ruz-his-legacy-live-forever-truth-revolutionary-instrument-dangers-nuclear-war/5949349",
-          "source": "Global Research",
-          "ts": "Tue, 29 Dec 2026 07:05:54 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false
         },
         {
@@ -449,6 +441,14 @@
           "direct": false
         },
         {
+          "title": "Democrats vowing to flex majority muscle, promise fight over war powers and a push for impeachment",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/democrats-vow-flex-majority-muscle-new-congress-stop-trumps-military/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 28 Dec 2026 16:01:14 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Iran Says No Direct Talks Until US Ends Blockade, Lifts Sanctions",
           "url": "https://news.antiwar.com/2026/12/28/iran-says-no-direct-talks-until-us-ends-blockade-lifts-sanctions/?utm_source=rss&utm_medium=rss&utm_campaign=iran-says-no-direct-talks-until-us-ends-blockade-lifts-sanctions",
           "source": "News From Antiwar.com",
@@ -473,26 +473,10 @@
           "direct": false
         },
         {
-          "title": "Philippine Navy Tests Minelaying Off Subic Bay",
-          "url": "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/",
-          "source": "Naval News",
-          "ts": "Mon, 28 Dec 2026 09:28:37 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Iran Open Thread 2026-291",
           "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-291.html",
           "source": "Moon of Alabama",
           "ts": "Sun, 27 Dec 2026 15:48:30 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
-          "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
-          "source": "Naval News",
-          "ts": "Sun, 27 Dec 2026 09:29:28 +0000",
           "section": "",
           "direct": false
         },
@@ -547,14 +531,6 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
-          "title": "US Congress Pushes for 100 F-16s to Ukraine and Peacekeepers on Russian Territory",
-          "url": "https://www.globalresearch.ca/us-congress-pushes-100-f-16s-ukraine-peacekeepers-russian-territory/5949250",
-          "source": "Global Research",
-          "ts": "Tue, 29 Dec 2026 03:38:10 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
           "title": "How the U.S. Used Ukraine",
           "url": "https://www.currentaffairs.org/news/how-the-u.s.-used-ukraine",
           "source": "blog",
@@ -567,6 +543,14 @@
           "url": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
           "source": "War on the Rocks",
           "ts": "Mon, 28 Dec 2026 08:30:11 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Ukraine Open Thread 2026-290",
+          "url": "https://www.moonofalabama.org/2026/12/ukraine-open-thread-2026-290.html",
+          "source": "Moon of Alabama",
+          "ts": "Sun, 27 Dec 2026 15:48:04 +0000",
           "section": "",
           "direct": false
         },
@@ -600,10 +584,10 @@
           "direct": false
         },
         {
-          "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana - The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
+          "title": "U.S. launches military strike on Cuba - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORENyWm9TRjVON0laeDV6U3pwSkRGSHhLczFNUWkwTUJRaHRXOHk1am40M3FMUzZ2blAteHk3Q1JpUlUtWXlHUC1jU0Q1cmx3T0hUcnM1QnFGd1U3YkhoYlFJakJsYUF6TWNESUNYM21ZOXJ5M251eUVzRXMzY1dkQTdLNlpJTVZPZ3dEci0zbjg?oc=5",
           "source": "Latin America News",
-          "ts": "Tue, 29 Dec 2026 07:41:00 GMT",
+          "ts": "Tue, 29 Dec 2026 07:35:00 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
@@ -629,14 +613,6 @@
           "source": "Latin America News",
           "ts": "Tue, 29 Dec 2026 04:03:57 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
-        },
-        {
-          "title": "War on Cuba: Washington’s Sanctions and Regime-Change Politics Fail the Tests of Liberty and Humanity",
-          "url": "https://www.globalresearch.ca/war-cuba-washington-sanctions-regime-change-politics-fail-tests-liberty-humanity/5949256",
-          "source": "Global Research",
-          "ts": "Tue, 29 Dec 2026 03:40:16 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false
         },
         {
@@ -840,6 +816,14 @@
           "direct": false
         },
         {
+          "title": "U.S. Official Condemns Trump Attack: “In No Universe Is Cuba a Threat”",
+          "url": "https://theintercept.com/2026/12/28/trump-attack-cuba-airstrike/",
+          "source": "The Intercept",
+          "ts": "Mon, 28 Dec 2026 15:12:44 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The U.S. Assault on Cuba Is the Latest Act in a Long, Dark History of Aggression",
           "url": "https://inthesetimes.com/article/assault-cuba-trump-castro-hegseth",
           "source": "In These Times",
@@ -901,6 +885,14 @@
           "direct": false
         },
         {
+          "title": "Who Let The Dogs Out? Why Every AI Agent Needs Someone To Answer For It",
+          "url": "https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/",
+          "source": "Techdirt",
+          "ts": "Mon, 28 Dec 2026 21:10:31 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
           "source": "Deeplinks",
@@ -909,10 +901,26 @@
           "direct": false
         },
         {
+          "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
+          "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
+          "source": "Just Security",
+          "ts": "Sun, 27 Dec 2026 12:52:32 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
           "source": "Deeplinks",
           "ts": "Sun, 27 Dec 2026 11:48:05 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Meeting the Moment: Reclaiming Control of Your Data",
+          "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
+          "source": "Deeplinks",
+          "ts": "Sat, 26 Dec 2026 13:46:05 +0000",
           "section": "",
           "direct": false
         }
@@ -934,6 +942,22 @@
           "url": "https://www.middleeastmonitor.com/20261229-the-political-economy-of-indonesias-double-standards-on-palestine/",
           "source": "Middle East Monitor",
           "ts": "Tue, 29 Dec 2026 08:43:50 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Eisenkot battles Netanyahu and woos Democratic leaders",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/eisenkot-battles-netanyahu-and-woos-democratic-leaders",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 28 Dec 2026 23:36:00 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Livestream: Jewish terrorism in America",
+          "url": "https://electronicintifada.net/blogs/eli-gerzon/livestream-jewish-terrorism-america",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 28 Dec 2026 21:45:09 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
