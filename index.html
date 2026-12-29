@@ -177,10 +177,17 @@
       text-transform: uppercase;
     }
     .lead-art {
-      width: min(100%, 680px);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      align-items: center;
+      width: min(100%, 1100px);
       margin: 22px auto 0;
-      border: 1px solid var(--rule);
       line-height: 0;
+    }
+    .lead-art-item {
+      margin: 0;
+      border: 1px solid var(--rule);
     }
     .lead-art img {
       display: block;
@@ -288,6 +295,7 @@
       .site-shell { width: min(100% - 56px, 1380px); }
       .masthead { padding-top: 24px; }
       .lead { padding: 34px 22px 32px; }
+      .lead-art { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .news-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .news-column { padding-inline: 20px; }
       .news-column:first-child { padding-left: 0; }
@@ -338,9 +346,14 @@
     <h2 id="lead-title">Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t</h2>
   </a>
   <p class="lead-source" id="lead-source">Via ALJAZEERA.COM ↗</p>
-  <figure class="lead-art">
-    <img src="./lead-narco-rubio.webp" alt="Highlighted excerpt from Granma’s &quot;Narco Rubio&quot; article by Jorge Elbaum about Marco Rubio’s family and Havana casinos" width="1795" height="1495" fetchpriority="high" decoding="async">
-  </figure>
+  <div class="lead-art">
+    <figure class="lead-art-item">
+      <img src="./lead-cartoon.webp" alt="Editorial cartoon of Donald Trump pointing toward bombs falling on Cuba while protesters demand release of the Epstein files" width="1200" height="1200" fetchpriority="high" decoding="async">
+    </figure>
+    <figure class="lead-art-item">
+      <img src="./lead-narco-rubio.webp" alt="Highlighted excerpt from Granma’s &quot;Narco Rubio&quot; article by Jorge Elbaum about Marco Rubio’s family and Havana casinos" width="1795" height="1495" decoding="async">
+    </figure>
+  </div>
   <p class="lead-rotation">Top story updates daily at midnight Pacific</p>
 </section>
 <!-- STATIC_LEAD_END -->
