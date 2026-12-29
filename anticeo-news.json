@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:22:30.754052Z",
+  "generated_at": "2026-12-29T12:35:47.519005Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -62,6 +62,14 @@
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
+        {
+          "title": "Monster of 2026: OpenAI",
+          "url": "https://www.motherjones.com/politics/2026/12/monster-of-2026-openai/",
+          "source": "Mother Jones",
+          "ts": "Tue, 29 Dec 2026 12:30:00 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "The 15 Biggest LGBTQ+ Celebrity Weddings",
           "url": "https://www.thepinknews.com/2026/12/29/lgbtq-celebrity-wedding-stories/",
@@ -191,14 +199,6 @@
           "direct": false
         },
         {
-          "title": "Hero: Dictate Your Destiny (With a Gel Pen)",
-          "url": "https://www.motherjones.com/politics/2026/12/hero-dictate-your-destiny-with-a-gel-pen/",
-          "source": "Mother Jones",
-          "ts": "Mon, 28 Dec 2026 18:05:19 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "State of Siege in Minnesota",
           "url": "https://www.truthdig.com/articles/state-of-siege-in-minnesota/?utm_source=rss&utm_medium=rss&utm_campaign=state-of-siege-in-minnesota",
           "source": "Truthdig",
@@ -244,8 +244,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "How regulating Kalshi could actually work",
+          "url": "https://www.vox.com/podcasts/515805/prediction-markets-regulation-new-congress-blumenthal",
+          "source": "Vox",
+          "ts": "2026-12-29T07:30:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The Hunt for the Next WNBA Commissioner",
           "url": "https://www.theatlantic.com/culture/2026/12/wnba-next-commissioner/689970/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-29T07:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "We Need Women Spies",
+          "url": "https://www.theatlantic.com/national-security/2026/12/women-spies-cia/689954/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-29T07:00:00-05:00",
           "section": "",
@@ -255,14 +271,6 @@
           "title": "Why seniors are the key to ending HIV",
           "url": "https://www.vox.com/health/515847/hiv-in-seniors-aging-nyc-us-aids-testing",
           "source": "Vox",
-          "ts": "2026-12-29T07:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "We Need Women Spies",
-          "url": "https://www.theatlantic.com/national-security/2026/12/women-spies-cia/689954/?utm_source=feed",
-          "source": "The Atlantic",
           "ts": "2026-12-29T07:00:00-05:00",
           "section": "",
           "direct": false
@@ -308,14 +316,6 @@
           "direct": false
         },
         {
-          "title": "11 of the best things that happened to animals in 2026",
-          "url": "https://www.vox.com/future-perfect/515063/good-news-animals-2026",
-          "source": "Vox",
-          "ts": "2026-12-29T06:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession",
           "url": "https://religionnews.com/2026/12/28/in-syrias-idlib-a-christmas-mass-signals-a-villages-comeback-after-years-of-dispossession/",
           "source": "RNS",
@@ -336,6 +336,14 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Hasina's failed return poses a dilemma for India",
+          "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-29T12:24:00Z",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
           "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss",
@@ -365,14 +373,6 @@
           "url": "https://theintercept.com/2026/12/29/israel-palestine-west-bank-settlements-sanctions/",
           "source": "The Intercept",
           "ts": "Tue, 29 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Berlin: Police locate illegal pyrotechnics warehouse",
-          "url": "https://www.dw.com/en/berlin-police-locate-illegal-pyrotechnics-warehouse/a-80311876?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-29T09:30:00Z",
           "section": "",
           "direct": false
         },
@@ -560,11 +560,11 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
-          "title": "Iran says US attack on Cuba aims to conceal its ‘strategic failures’ against Tehran",
-          "url": "https://www.middleeastmonitor.com/20261229-iran-says-us-attack-on-cuba-aims-to-conceal-its-strategic-failures-against-tehran/",
-          "source": "Middle East Monitor",
-          "ts": "Tue, 29 Dec 2026 12:02:42 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "title": "“The Greatest Joy in the World”: Cuban Americans in Tampa Celebrate Trump’s Strike",
+          "url": "https://www.motherjones.com/politics/2026/12/the-greatest-joy-in-the-world-cuban-americans-in-tampa-celebrate-trumps-strike/",
+          "source": "Mother Jones",
+          "ts": "Tue, 29 Dec 2026 12:30:00 +0000",
+          "section": "",
           "direct": false
         },
         {
@@ -616,14 +616,6 @@
           "direct": false
         },
         {
-          "title": "U.N. Security Council to hold emergency meeting on Trump’s Cuba attack - NPR",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR1lVQW94M1BKaF94Uk9qdjg2el9PSW0zcWNGdW02bmR0NEJuM3QzbUFDZElicE9QUmNXc05nU0lxZXZXLXp3RnFJc09CZmNoRnRGaGctcVNpN3d6cmlGUHI2RHpFWXc1bmpuZVRldWJyN3dybXh5enVLOHJRODE3V2F4QmFIdmJVTHBzUjVQemtWdEdMdWI5YlpXTmkwWWcwSkE?oc=5",
-          "source": "Latin America News",
-          "ts": "Tue, 29 Dec 2026 11:20:54 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
-        },
-        {
           "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
           "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
           "source": "US news | The Guardian",
@@ -640,11 +632,27 @@
           "direct": false
         },
         {
-          "title": "Trump Kicks Cuba in the Shins",
-          "url": "https://www.nationalreview.com/article/trump-kicks-cuba-in-the-shins",
+          "title": "Trump’s Justification for Cuba Strikes Is a Throwback to JFK",
+          "url": "https://www.nationalreview.com/article/trump-s-justification-for-cuba-strikes-is-a-throwback-to-jfk",
           "source": "National Review",
           "ts": "Tue, 29 Dec 2026 11:00:00 +0000",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "US military attack on Cuba violates international law says UN chief - UN News",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xb0NrVVFVQnBVei1ZU1hNVFd0UFRBVk81VkNoMWdLVEEzR1JHYkUzN09ndlpiTFo0b2NNYXNFYXRvOUFGU0p4ak5mSnpOVlJ3RVZDbXlfUQ?oc=5",
+          "source": "Latin America News",
+          "ts": "Tue, 29 Dec 2026 10:08:06 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false
+        },
+        {
+          "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading - NPR",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGJYQXRJNjdDR0VpXzBTZTFGZ1NUUGVvc1FEbWFJY3VseTZ5OVlWdEp6WnJSSlhOTFRsV0pOYURfa1YxNzB3eEF6NHRkZ25Kc1YzMmhoeDNqVDVoOWhyazdibF9LMzJmZU5JZTlLQjN2MDQxdTlHRXpBYzNOWnVHQWo4UHpPSWpKaTJHdE1fTmF3LVMtU1hzb0ZiSlBCVnpDenBKZGdGN3BWMmp1WVdwX1dsUmNQQUJqaEc5SklpY3BNRVN3cVJiaQ?oc=5",
+          "source": "Latin America News",
+          "ts": "Tue, 29 Dec 2026 10:00:00 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
@@ -701,14 +709,6 @@
           "source": "BBC News",
           "ts": "Tue, 29 Dec 2026 02:49:28 GMT",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-          "source": "Latin America News",
-          "ts": "Tue, 29 Dec 2026 02:04:00 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
@@ -792,14 +792,6 @@
           "direct": false
         },
         {
-          "title": "Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure",
-          "url": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/",
-          "source": "The Intercept",
-          "ts": "Mon, 28 Dec 2026 18:06:53 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Left in Europe condemns US bombing of Cuba: ‘Morally and politically wrong’",
           "url": "https://breakthroughnews.org/2026/12/28/left-in-europe-condemns-us-bombing-of-cuba-morally-and-politically-wrong/",
           "source": "BreakThrough News",
@@ -836,14 +828,6 @@
           "url": "https://www.rollingstone.com/politics/politics-news/trump-explains-why-were-bombing-cuba-1235684063/",
           "source": "Rolling Stone",
           "ts": "Mon, 28 Dec 2026 16:33:02 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump Uses His Illegal Attack on Cuba to Gin Up Fear About BLM, Leftists at Home",
-          "url": "https://www.motherjones.com/politics/2026/12/trump-uses-his-illegal-attack-on-cuba-to-gin-up-fear-about-blm-leftists-at-home/",
-          "source": "Mother Jones",
-          "ts": "Mon, 28 Dec 2026 16:20:27 +0000",
           "section": "",
           "direct": false
         },
@@ -925,14 +909,6 @@
           "direct": false
         },
         {
-          "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
-          "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
-          "source": "Just Security",
-          "ts": "Sun, 27 Dec 2026 12:52:32 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
           "source": "Deeplinks",
@@ -945,6 +921,14 @@
     {
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
+        {
+          "title": "South Korean parliament extends deployment of anti-piracy unit near Hormuz",
+          "url": "https://www.middleeastmonitor.com/20261229-south-korean-parliament-extends-deployment-of-anti-piracy-unit-near-hormuz/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 29 Dec 2026 12:27:24 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
         {
           "title": "Sudan urges UN Security Council to curb foreign interference, hold RSF backers accountable",
           "url": "https://www.middleeastmonitor.com/20261229-sudan-urges-un-security-council-to-curb-foreign-interference-hold-rsf-backers-accountable/",
@@ -974,6 +958,14 @@
           "url": "https://mondoweiss.net/2026/12/eisenkots-government-of-change-is-off-to-a-dangerously-good-start-in-washington/",
           "source": "Mondoweiss",
           "ts": "Sun, 27 Dec 2026 14:00:00 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Opinion | A state that gouges out people's eyes - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRXZXV3FiSjNHektnaFdaaWRmTk9MY2Iwdklkb01zYjNhYXIwNElGM1hjWUdQbUk1Q2ZTQ2ZWTHF0SkpCTi1qMnRWRFY0Z1k1NmkzdFlfZjI5dkZMLWRibWZjOVBXUDB0dkZyckV5ckx0TDVtNGRESG0yQlJHN0I0cUlDcmxMOE9WSWI4MUhyQXNwTmE5NVB2MjhGdHdyRTFNcWpDT3M3cHJ4MnBYWVRDS0k1VjFreVY1RXBwZXNiVnZDVnp4MXQ2dlhsWEsweVp1b0RlUjdpNEtMV29V?oc=5",
+          "source": "Gideon Levy (Haaretz)",
+          "ts": "Sun, 27 Dec 2026 03:45:00 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
