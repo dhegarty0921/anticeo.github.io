@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:34:22.052133Z",
+  "generated_at": "2026-12-29T10:48:33.483668Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -95,14 +95,6 @@
           "direct": false
         },
         {
-          "title": "In Memoriam 2026: The Musicians We Lost",
-          "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
-          "source": "NPR Topics: News",
-          "ts": "Tue, 29 Dec 2026 05:00:00 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "What the first Muslim U.S. senator will mean to these American Muslims",
           "url": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
           "source": "NPR Topics: Politics",
@@ -115,6 +107,14 @@
           "url": "https://www.propublica.org/article/propublica-saturday-story-newsletter-round-up",
           "source": "ProPublica",
           "ts": "Tue, 29 Dec 2026 10:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "In Memoriam 2026: The Musicians We Lost",
+          "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
+          "source": "NPR Topics: News",
+          "ts": "Tue, 29 Dec 2026 05:00:00 -0500",
           "section": "",
           "direct": false
         },
@@ -922,18 +922,18 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Israeli army kills 10-year-old Palestinian girl, blows up buildings in Gaza",
-          "url": "https://www.middleeastmonitor.com/20261229-israeli-army-kills-10-year-old-palestinian-girl-blows-up-buildings-in-gaza/",
+          "title": "Hamas warns of escalating Israeli measures against Palestinian prisoners, calls for urgent international intervention",
+          "url": "https://www.middleeastmonitor.com/20261229-hamas-warns-of-escalating-israeli-measures-against-palestinian-prisoners-calls-for-urgent-international-intervention/",
           "source": "Middle East Monitor",
-          "ts": "Tue, 29 Dec 2026 10:32:35 +0000",
+          "ts": "Tue, 29 Dec 2026 10:36:51 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
-          "title": "Syria puts reconstruction cost at $216B, seeks greater participation by Egyptian companies",
-          "url": "https://www.middleeastmonitor.com/20261229-syria-puts-reconstruction-cost-at-216b-seeks-greater-participation-by-egyptian-companies/",
+          "title": "Israeli army kills 10-year-old Palestinian girl, blows up buildings in Gaza",
+          "url": "https://www.middleeastmonitor.com/20261229-israeli-army-kills-10-year-old-palestinian-girl-blows-up-buildings-in-gaza/",
           "source": "Middle East Monitor",
-          "ts": "Tue, 29 Dec 2026 10:01:06 +0000",
+          "ts": "Tue, 29 Dec 2026 10:32:35 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
