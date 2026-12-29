@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:03:58.007293Z",
+  "generated_at": "2026-12-29T17:17:41.929133Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -62,6 +62,14 @@
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
+        {
+          "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 29 Dec 2026 16:59:41 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Six Steps Toward Health and Climate Resilience",
           "url": "https://www.truthdig.com/articles/six-steps-toward-health-and-climate-resilience/?utm_source=rss&utm_medium=rss&utm_campaign=six-steps-toward-health-and-climate-resilience",
@@ -151,8 +159,8 @@
           "direct": false
         },
         {
-          "title": "Autopsy shows cause of death in controversial killing of Olivia Kim Quinn",
-          "url": "https://www.latimes.com/california/story/2026-12-29/olivia-kim-quinn-killing-autopsy-shows-cause-of-death",
+          "title": "'Onslaught' of California storms begins as El Niño brings days of rain, flooding, mudslide threat",
+          "url": "https://www.latimes.com/california/story/2026-12-29/california-los-angeles-storm-el-nino-flooding-mudslide",
           "source": "California",
           "ts": "Tue, 29 Dec 2026 11:00:00 GMT",
           "section": "",
@@ -236,14 +244,6 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "From Shock and Awe to Loot and Pillage",
-          "url": "https://www.theatlantic.com/ideas/2026/12/trump-war-cuba-strikes-justification/689987/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-29T11:12:15-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Vatican confirms chow chow puppy is part of Pope Leo’s household",
           "url": "https://religionnews.com/2026/12/29/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household/",
           "source": "RNS",
@@ -272,14 +272,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
           "source": "US news | The Guardian",
           "ts": "Tue, 29 Dec 2026 15:40:13 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "‘It teaches you patience’: the identical twins taking over the US Senate in 2027",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/identical-twins-senate-2027",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 29 Dec 2026 15:00:02 GMT",
           "section": "",
           "direct": false
         },
@@ -345,18 +337,18 @@
           "direct": false
         },
         {
-          "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+          "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 29 Dec 2026 16:15:34 +0000",
+          "ts": "Tue, 29 Dec 2026 16:47:17 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Finland boosts air defences after shooting down Russian missile",
-          "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+          "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 29 Dec 2026 15:53:32 +0000",
+          "ts": "Tue, 29 Dec 2026 16:39:01 +0000",
           "section": "",
           "direct": false
         },
@@ -531,6 +523,14 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
+          "title": "Russian attack on Ukraine kills three people",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 29 Dec 2026 16:44:59 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "How the U.S. Used Ukraine",
           "url": "https://www.currentaffairs.org/news/how-the-u.s.-used-ukraine",
           "source": "blog",
@@ -576,6 +576,14 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "Democrats Want to Stop Trump’s Cuba Strikes. The War Powers Act Won’t Help.",
+          "url": "https://www.motherjones.com/politics/2026/12/democrats-want-to-stop-trumps-cuba-strikes-the-war-powers-act-wont-help/",
+          "source": "Mother Jones",
+          "ts": "Tue, 29 Dec 2026 17:09:46 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Trump Falsely Claims Cuba Strikes Are Popular “Among the Hispanic Community.”",
           "url": "https://truthout.org/articles/trump-falsely-claims-cuba-strikes-are-popular-among-the-hispanic-community/",
           "source": "Truthout",
@@ -584,18 +592,18 @@
           "direct": false
         },
         {
-          "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-          "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Tue, 29 Dec 2026 15:53:48 +0000",
+          "title": "Trump’s Motives in Cuba Are Obviously Suspect",
+          "url": "https://www.theatlantic.com/ideas/2026/12/trump-war-cuba-strikes-justification/689987/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-29T11:12:15-05:00",
           "section": "",
           "direct": false
         },
         {
-          "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
-          "url": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 29 Dec 2026 15:52:50 +0000",
+          "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+          "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Tue, 29 Dec 2026 15:53:48 +0000",
           "section": "",
           "direct": false
         },
@@ -660,14 +668,6 @@
           "url": "https://www.justsecurity.org/180716/expertos-ataque-cuba-manifiestamente-ilicito/?utm_source=rss&utm_medium=rss&utm_campaign=expertos-ataque-cuba-manifiestamente-ilicito",
           "source": "Just Security",
           "ts": "Tue, 29 Dec 2026 12:31:55 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "“The Greatest Joy in the World”: Cuban Americans in Tampa Celebrate Trump’s Strike",
-          "url": "https://www.motherjones.com/politics/2026/12/the-greatest-joy-in-the-world-cuban-americans-in-tampa-celebrate-trumps-strike/",
-          "source": "Mother Jones",
-          "ts": "Tue, 29 Dec 2026 12:30:00 +0000",
           "section": "",
           "direct": false
         },
