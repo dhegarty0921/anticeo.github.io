@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:20:45.426943Z",
+  "generated_at": "2026-12-29T18:34:16.789884Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -207,8 +207,8 @@
           "direct": false
         },
         {
-          "title": "One of the world's largest rodents is rescued from Indiana river and lands in SoCal",
-          "url": "https://www.latimes.com/california/story/2026-12-29/one-of-worlds-largest-rodents-is-rescued-from-indiana-river-lands-in-socal",
+          "title": "Autopsy shows cause of death in controversial killing of Olivia Kim Quinn",
+          "url": "https://www.latimes.com/california/story/2026-12-29/olivia-kim-quinn-killing-autopsy-shows-cause-of-death",
           "source": "California",
           "ts": "Tue, 29 Dec 2026 11:00:00 GMT",
           "section": "",
@@ -276,6 +276,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 29 Dec 2026 18:11:47 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Vatican confirms chow chow puppy is part of Pope Leo’s household",
           "url": "https://religionnews.com/2026/12/29/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household/",
           "source": "RNS",
@@ -288,22 +296,6 @@
           "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
           "source": "NPR Topics: Politics",
           "ts": "Tue, 29 Dec 2026 10:52:49 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
-          "url": "https://religionnews.com/2026/12/29/gunmen-kill-at-least-8-in-christmas-day-attack-on-mozambique-market-police-say/",
-          "source": "RNS",
-          "ts": "Tue, 29 Dec 2026 15:42:01 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 29 Dec 2026 15:40:13 GMT",
           "section": "",
           "direct": false
         },
@@ -360,6 +352,14 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+          "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+          "source": "War on the Rocks",
+          "ts": "Tue, 29 Dec 2026 18:30:15 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Military exchange warns of new email scam",
           "url": "https://www.armytimes.com/news/your-army/2026/12/29/military-exchange-warns-of-new-email-scam/",
@@ -552,6 +552,22 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "Judge Revokes Citizenship of Ex-Ambassador Convicted of Spying for Cuba",
+          "url": "https://www.nytimes.com/2026/12/29/us/politics/victor-manuel-rocha-cuban-spy-citizenship-revoked.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Tue, 29 Dec 2026 18:27:18 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Strikes on Cuba highlight challenges of Vatican diplomacy in the Trump era",
+          "url": "https://religionnews.com/2026/12/29/cuba-strikes-highlight-challenges-of-vatican-diplomacy-in-the-trump-era/",
+          "source": "RNS",
+          "ts": "Tue, 29 Dec 2026 18:23:40 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "US Intelligence Contradicts Trump’s Claims About ‘Threat’ From Cuba: Reports",
           "url": "https://news.antiwar.com/2026/12/29/us-intelligence-contradicts-trumps-claims-about-threat-from-cuba-reports/?utm_source=rss&utm_medium=rss&utm_campaign=us-intelligence-contradicts-trumps-claims-about-threat-from-cuba-reports",
           "source": "News From Antiwar.com",
@@ -696,14 +712,6 @@
           "direct": false
         },
         {
-          "title": "The U.S. Attack on Cuba",
-          "url": "https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Tue, 29 Dec 2026 11:00:05 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Trump’s Justification for Cuba Strikes Is a Throwback to JFK",
           "url": "https://www.nationalreview.com/article/trump-s-justification-for-cuba-strikes-is-a-throwback-to-jfk",
           "source": "National Review",
@@ -733,6 +741,14 @@
           "source": "Drop Site News",
           "ts": "Tue, 29 Dec 2026 03:36:45 GMT",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+          "source": "Latin America News",
+          "ts": "Tue, 29 Dec 2026 02:04:00 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
@@ -872,14 +888,6 @@
           "direct": false
         },
         {
-          "title": "Donald Trump Holds a Press Conference at Mar-a-Lago, December 28, 2026 - Factba.se - Roll Call",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVBNNm5VYXZZM2FKRTk1QnJwczBWX2dwMnJ1aDlqTUxNLVZIMk9XdHVzRlJUSXFzemZvN1EwY01udnJqaXZWX2h2TlNyTWJoY20tZ3hrOG1fUEFIOVpoR042ajdjLXg0aWY2cDNmRGFhMERJOWE5YTkzMUxITnhFN3B4T3YzX0RIdUN6WHF4MXZ0SHN4emVNMFlDZHdQc0RMWXo3MFhkMmlwS25qMmFWNjQtOUpHT041RWc?oc=5",
-          "source": "Latin America News",
-          "ts": "Mon, 28 Dec 2026 05:00:00 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
-        },
-        {
           "title": "Venezuela Between ‘Rebirth’ and a ‘Land of Grace’ - Venezuelanalysis",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRTJtcEE1bmMyWGNDQ1ZlZW1yVnVCbFgtbFBpNmxXMGhRTmRRa0dBMjZxRHZvNC1xaTBTZ2NzVXFuSHltSUk3VXlPRzUxTktwdnBlN2FHTVl0SDZNOGJYUkE5SnpnZlB6WHQ0dHh2UXBwWWZ1VVhhTC1jWUl0VXQ4S2ZCQUJwU0Vod3FV?oc=5",
           "source": "Venezuelanalysis (via Google News)",
@@ -922,22 +930,6 @@
           "source": "Ken Silva, Author at Headline USA",
           "ts": "Tue, 29 Dec 2026 14:27:10 +0000",
           "section": "PARA POLITICAL INTRIGUE",
-          "direct": false
-        },
-        {
-          "title": "Game Designer: AI Use In Game Development Is Already Widespread, But Nobody Admits It",
-          "url": "https://www.techdirt.com/2026/12/28/game-designer-ai-use-in-game-development-is-already-widespread-but-nobody-admits-it/",
-          "source": "Techdirt",
-          "ts": "Tue, 29 Dec 2026 04:14:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
-          "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
-          "source": "Deeplinks",
-          "ts": "Mon, 28 Dec 2026 17:31:10 +0000",
-          "section": "",
           "direct": false
         }
       ]
