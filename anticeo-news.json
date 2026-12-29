@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:47:10.497193Z",
+  "generated_at": "2026-12-29T12:04:54.926369Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -113,23 +113,7 @@
         {
           "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
           "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-          "source": "NPR Topics: Politics",
-          "ts": "Tue, 29 Dec 2026 05:00:00 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "In Memoriam 2026: The Musicians We Lost",
-          "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
           "source": "NPR Topics: News",
-          "ts": "Tue, 29 Dec 2026 05:00:00 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "What the first Muslim U.S. senator will mean to these American Muslims",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
-          "source": "NPR Topics: Politics",
           "ts": "Tue, 29 Dec 2026 05:00:00 -0500",
           "section": "",
           "direct": false
@@ -252,6 +236,22 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Why seniors are the key to ending HIV",
+          "url": "https://www.vox.com/health/515847/hiv-in-seniors-aging-nyc-us-aids-testing",
+          "source": "Vox",
+          "ts": "2026-12-29T07:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The death penalty is dying in the United States — except for Florida",
+          "url": "https://www.vox.com/policy/515504/death-penalty-dying-florida-ron-desantis",
+          "source": "Vox",
+          "ts": "2026-12-29T06:45:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Appeals court rejects emergency bid to make trans troops serve under sex assigned at birth",
           "url": "https://www.thepinknews.com/2026/12/29/dc-circuit-trans-troops-2026/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -276,14 +276,6 @@
           "direct": false
         },
         {
-          "title": "11 of the best things that happened to animals in 2026",
-          "url": "https://www.vox.com/future-perfect/515063/good-news-animals-2026",
-          "source": "Vox",
-          "ts": "2026-12-29T06:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Trump, Xi, and the Perils of ‘Head-of-State Diplomacy’",
           "url": "https://www.nationalreview.com/article/trump-xi-and-the-perils-of-head-of-state-diplomacy",
           "source": "National Review",
@@ -300,18 +292,18 @@
           "direct": false
         },
         {
-          "title": "Remember the Maine",
-          "url": "https://www.theatlantic.com/ideas/2026/12/cuba-maine/689988/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-28T17:59:32-05:00",
+          "title": "11 of the best things that happened to animals in 2026",
+          "url": "https://www.vox.com/future-perfect/515063/good-news-animals-2026",
+          "source": "Vox",
+          "ts": "2026-12-29T06:00:00-05:00",
           "section": "",
           "direct": false
         },
         {
-          "title": "An attack 200 years in the making",
-          "url": "https://www.vox.com/today-explained-newsletter/514824/2026-cuba-strikes",
-          "source": "Vox",
-          "ts": "2026-12-28T17:15:00-05:00",
+          "title": "Remember the Maine",
+          "url": "https://www.theatlantic.com/ideas/2026/12/cuba-maine/689988/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-28T17:59:32-05:00",
           "section": "",
           "direct": false
         },
@@ -345,18 +337,34 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Can Sanctions on Israel Stop Illegal West Bank Settlements?",
-          "url": "https://theintercept.com/2026/12/29/israel-palestine-west-bank-settlements-sanctions/",
-          "source": "The Intercept",
-          "ts": "Tue, 29 Dec 2026 11:00:00 +0000",
+          "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 29 Dec 2026 11:55:12 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
-          "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+          "title": "5 global economic risks in 2027",
+          "url": "https://www.dw.com/en/5-global-economic-risks-in-2027/a-80260692?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-29T11:42:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Cristiano Ronaldo urges world leaders to ‘stop the wars’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 29 Dec 2026 10:59:24 +0000",
+          "ts": "Tue, 29 Dec 2026 11:34:46 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Can Sanctions on Israel Stop Illegal West Bank Settlements?",
+          "url": "https://theintercept.com/2026/12/29/israel-palestine-west-bank-settlements-sanctions/",
+          "source": "The Intercept",
+          "ts": "Tue, 29 Dec 2026 11:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -390,22 +398,6 @@
           "source": "Global Research",
           "ts": "Tue, 29 Dec 2026 07:05:54 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
-          "title": "India news: Seven Naga men shot dead in Manipur",
-          "url": "https://www.dw.com/en/india-news-seven-naga-men-shot-dead-in-manipur/live-80311455?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-29T06:44:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Germany news: Several still missing after Leverkusen building collapse",
-          "url": "https://www.dw.com/en/germany-news-several-still-missing-after-leverkusen-building-collapse/live-80311444?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-29T06:24:00Z",
-          "section": "",
           "direct": false
         },
         {
@@ -568,11 +560,43 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
-          "title": "Palestinian factions condemn US military aggression against Cuba, warn of threat to international peace",
-          "url": "https://www.middleeastmonitor.com/20261229-palestinian-factions-condemn-us-military-aggression-against-cuba-warn-of-threat-to-international-peace/",
+          "title": "Iran says US attack on Cuba aims to conceal its ‘strategic failures’ against Tehran",
+          "url": "https://www.middleeastmonitor.com/20261229-iran-says-us-attack-on-cuba-aims-to-conceal-its-strategic-failures-against-tehran/",
           "source": "Middle East Monitor",
-          "ts": "Tue, 29 Dec 2026 11:31:26 +0000",
+          "ts": "Tue, 29 Dec 2026 12:02:42 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Fact check: Old videos falsely linked to US attack on Cuba",
+          "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-29T11:51:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump’s Cuba strike does not mean America is leaving the Middle East",
+          "url": "https://www.middleeastmonitor.com/20261229-trumps-cuba-strike-does-not-mean-america-is-leaving-the-middle-east/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 29 Dec 2026 11:48:41 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba",
+          "source": "NPR Topics: Politics",
+          "ts": "Tue, 29 Dec 2026 06:47:58 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "In Miami, US strikes on Cuba draw mixed emotions",
+          "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 29 Dec 2026 11:36:38 +0000",
+          "section": "",
           "direct": false
         },
         {
@@ -584,10 +608,10 @@
           "direct": false
         },
         {
-          "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 29 Dec 2026 11:23:03 +0000",
+          "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "source": "NPR Topics: News",
+          "ts": "Tue, 29 Dec 2026 06:20:54 -0500",
           "section": "",
           "direct": false
         },
@@ -612,14 +636,6 @@
           "url": "https://www.nationalreview.com/article/trump-kicks-cuba-in-the-shins",
           "source": "National Review",
           "ts": "Tue, 29 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Cuba attack: A desperate attempt to distract",
-          "url": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 29 Dec 2026 10:53:42 +0000",
           "section": "",
           "direct": false
         },
@@ -720,14 +736,6 @@
           "direct": false
         },
         {
-          "title": "The global stakes of Trump’s Cuba strike",
-          "url": "https://www.vox.com/the-logoff-newsletter-trump/515810/trump-cuba-strike-donroe-doctrine-stakes",
-          "source": "Vox",
-          "ts": "2026-12-28T19:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Poll: Majority of Americans Disapprove of Trump’s Attack on Cuba",
           "url": "https://news.antiwar.com/2026/12/28/poll-majority-of-americans-disapprove-of-trumps-attack-on-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=poll-majority-of-americans-disapprove-of-trumps-attack-on-cuba",
           "source": "News From Antiwar.com",
@@ -741,6 +749,14 @@
           "source": "Just Security",
           "ts": "Mon, 28 Dec 2026 23:36:56 +0000",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "DURHAM - Emergency Action: Stop the War on Cuba - CODEPINK - Women for Peace",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TTXY2V0FrN0VzbGZfeGFVNUtSQmVIcWIyWTJMMTd0S2s5X0pLdm5ZcFppWUtua2NUbW9Qc19XT3N6aHk5aWR6Rw?oc=5",
+          "source": "CODEPINK",
+          "ts": "Mon, 28 Dec 2026 23:00:00 GMT",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
@@ -784,14 +800,6 @@
           "direct": false
         },
         {
-          "title": "Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure",
-          "url": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/",
-          "source": "The Intercept",
-          "ts": "Mon, 28 Dec 2026 18:06:53 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Left in Europe condemns US bombing of Cuba: ‘Morally and politically wrong’",
           "url": "https://breakthroughnews.org/2026/12/28/left-in-europe-condemns-us-bombing-of-cuba-morally-and-politically-wrong/",
           "source": "BreakThrough News",
@@ -813,6 +821,14 @@
           "source": "Defense One - All Content",
           "ts": "Mon, 28 Dec 2026 11:46:00 -0500",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "Tell Congress: Stop the War on Cuba! - CODEPINK - Women for Peace",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tV3lIQ1UyU3RQLW5oN3ByY01aa0RJVWtvN3JlN1JFclZvLU9Fd1JSeWNTMDYxVmM3QW5UNHJVWERqRnM5cFZfUXI3NV80UQ?oc=5",
+          "source": "CODEPINK",
+          "ts": "Mon, 28 Dec 2026 16:44:42 GMT",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
@@ -901,26 +917,10 @@
           "direct": false
         },
         {
-          "title": "Who Let The Dogs Out? Why Every AI Agent Needs Someone To Answer For It",
-          "url": "https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/",
-          "source": "Techdirt",
-          "ts": "Mon, 28 Dec 2026 21:10:31 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
           "source": "Deeplinks",
           "ts": "Mon, 28 Dec 2026 17:31:10 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
-          "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
-          "source": "Just Security",
-          "ts": "Sun, 27 Dec 2026 12:52:32 +0000",
           "section": "",
           "direct": false
         },
@@ -931,28 +931,12 @@
           "ts": "Sun, 27 Dec 2026 11:48:05 +0000",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "Meeting the Moment: Reclaiming Control of Your Data",
-          "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-consumer-privacy",
-          "source": "Deeplinks",
-          "ts": "Sat, 26 Dec 2026 13:46:05 +0000",
-          "section": "",
-          "direct": false
         }
       ]
     },
     {
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
-        {
-          "title": "Itamar Ben-Gvir set to chair Knesset committee on the rights of the child",
-          "url": "https://www.middleeastmonitor.com/20261229-itamar-ben-gvir-set-to-chair-knesset-committee-on-the-rights-of-the-child/",
-          "source": "Middle East Monitor",
-          "ts": "Tue, 29 Dec 2026 11:16:29 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
         {
           "title": "We Pay, They Collect: How Washington’s War on Iran Is Enriching Russia, China and Iran, by Larry C. Johnson",
           "url": "https://www.unz.com/article/we-pay-they-collect-how-washingtons-war-on-iran-is-enriching-russia-china-and-iran/",
