@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:03:41.122379Z",
+  "generated_at": "2026-12-29T21:17:25.987507Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -324,14 +324,6 @@
           "direct": false
         },
         {
-          "title": "Why seniors are the key to ending HIV",
-          "url": "https://www.vox.com/health/515847/hiv-in-seniors-aging-nyc-us-aids-testing",
-          "source": "Vox",
-          "ts": "2026-12-29T07:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Trump, Xi, and the Perils of ‘Head-of-State Diplomacy’",
           "url": "https://www.nationalreview.com/article/trump-xi-and-the-perils-of-head-of-state-diplomacy",
           "source": "National Review",
@@ -405,14 +397,6 @@
           "url": "https://www.dw.com/en/can-iraq-s-crackdown-on-kataib-hezbollah-help-lebanon/a-80316366?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-29T17:33:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "More than just doner: 65 years of Turkish cuisine in Germany",
-          "url": "https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-29T17:19:00Z",
           "section": "",
           "direct": false
         },
@@ -567,6 +551,22 @@
     {
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
+        {
+          "title": "What Trump’s Cuba strikes are really about",
+          "url": "https://www.vox.com/politics/515957/why-trump-bombed-cuba-war-strikes",
+          "source": "Vox",
+          "ts": "2026-12-29T16:10:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "By attacking Cuba, what is Trump trying to achieve?",
+          "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-29T21:04:00Z",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "‘Arrogance, brutality’: Iranian supreme leader slams US attack on Cuba",
           "url": "https://www.middleeastmonitor.com/20261229-arrogance-brutality-iranian-supreme-leader-slams-us-attack-on-cuba/",
@@ -893,6 +893,14 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "Veteran Software Programmer Decides To Quit An Industry Robbed Of Joy By AI. Who’s Next?",
+          "url": "https://www.techdirt.com/2026/12/29/veteran-software-programmer-decides-to-quit-an-industry-robbed-of-joy-by-ai-whos-next/",
+          "source": "Techdirt",
+          "ts": "Tue, 29 Dec 2026 21:12:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Iranian Smuggled 17 of His Countrymen into the US, DOJ Says",
           "url": "https://headlineusa.com/iranian-smuggled-17-of-his-countrymen-into-the-us-doj-says/",
           "source": "Ken Silva, Author at Headline USA",
@@ -905,14 +913,6 @@
           "url": "https://www.techdirt.com/2026/12/29/uk-prime-minister-frets-over-exposed-passport-data-while-preparing-to-make-teens-hand-over-their-ids/",
           "source": "Techdirt",
           "ts": "Tue, 29 Dec 2026 19:06:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Daily Deal: Headway Premium",
-          "url": "https://www.techdirt.com/2026/12/29/daily-deal-headway-premium-25/",
-          "source": "Techdirt",
-          "ts": "Tue, 29 Dec 2026 19:01:00 +0000",
           "section": "",
           "direct": false
         },
@@ -946,10 +946,10 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "US vice president to meet Israeli security adviser for talks on renewed war against Iran: Report",
-          "url": "https://www.middleeastmonitor.com/20261229-us-vice-president-to-meet-israeli-security-adviser-for-talks-on-renewed-war-against-iran-report/",
+          "title": "Sudan’s Burhan vows to defeat RSF in Kordofan, Darfur and eastern Sudan within days",
+          "url": "https://www.middleeastmonitor.com/20261229-sudans-burhan-vows-to-defeat-rsf-in-kordofan-darfur-and-eastern-sudan-within-days/",
           "source": "Middle East Monitor",
-          "ts": "Tue, 29 Dec 2026 19:53:33 +0000",
+          "ts": "Tue, 29 Dec 2026 21:13:06 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
