@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:03:40.596909Z",
+  "generated_at": "2026-12-29T13:17:55.022523Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -215,6 +215,14 @@
           "direct": false
         },
         {
+          "title": "From Henry Kissinger and Zbigniew Brzezinski to Marco Rubio, by Ron Unz",
+          "url": "https://www.unz.com/runz/from-henry-kissinger-and-zbigniew-brzezinski-to-marco-rubio/",
+          "source": "The Unz Review:",
+          "ts": "Mon, 28 Dec 2026 05:10:10 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "How the Rising Cost of Living Is Changing the Habits of British Families",
           "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/26/how-the-rising-cost-of-living-is-changing-the-habits-of-british-families/",
           "source": "Canary",
@@ -235,6 +243,14 @@
     {
       "title": "CULTURE WAR",
       "items": [
+        {
+          "title": "‘The strongest year of the movement’: six wins for US protesters to celebrate in 2026",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/six-wins-protest-movements-causes",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 29 Dec 2026 13:00:52 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Families’ supporting their trans teens cuts odds of persistent severe anxiety and depression",
           "url": "https://www.thepinknews.com/2026/12/29/trans-teen-family-support-study/",
@@ -288,14 +304,6 @@
           "url": "https://www.vox.com/policy/515504/death-penalty-dying-florida-ron-desantis",
           "source": "Vox",
           "ts": "2026-12-29T06:45:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 29 Dec 2026 11:00:51 GMT",
           "section": "",
           "direct": false
         },
@@ -901,6 +909,14 @@
           "direct": false
         },
         {
+          "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
+          "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
+          "source": "Just Security",
+          "ts": "Sun, 27 Dec 2026 12:52:32 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Meeting the Moment: Building a Future Without Mass Surveillance",
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
           "source": "Deeplinks",
@@ -914,18 +930,18 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Israeli occupiers beat Palestinian Bedouin family, steal dozens of sheep in West Bank",
-          "url": "https://www.middleeastmonitor.com/20261229-israeli-occupiers-beat-palestinian-bedouin-family-steal-dozens-of-sheep-in-west-bank/",
+          "title": "When mental health initiatives become classified as a diplomatic achievement",
+          "url": "https://www.middleeastmonitor.com/20261229-when-mental-health-initiatives-become-classified-as-a-diplomatic-achievement/",
           "source": "Middle East Monitor",
-          "ts": "Tue, 29 Dec 2026 12:53:29 +0000",
+          "ts": "Tue, 29 Dec 2026 13:09:51 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
-          "title": "Iran says it seized 2 foreign vessels carrying 60,000 liters of smuggled fuel in Gulf of Oman",
-          "url": "https://www.middleeastmonitor.com/20261229-iran-says-it-seized-2-foreign-vessels-carrying-60000-liters-of-smuggled-fuel-in-gulf-of-oman/",
+          "title": "Israeli occupiers beat Palestinian Bedouin family, steal dozens of sheep in West Bank",
+          "url": "https://www.middleeastmonitor.com/20261229-israeli-occupiers-beat-palestinian-bedouin-family-steal-dozens-of-sheep-in-west-bank/",
           "source": "Middle East Monitor",
-          "ts": "Tue, 29 Dec 2026 12:43:04 +0000",
+          "ts": "Tue, 29 Dec 2026 12:53:29 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
