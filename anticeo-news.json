@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:03:23.984844Z",
+  "generated_at": "2026-12-29T22:17:22.019744Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -63,11 +63,35 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "Injuries and Deaths Related to Pedal Bicycles, Electric ... - Centers for Disease Control and Prevention | CDC (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWSkRBMlpNSUpZNnFCMmhPTTNxNVdHMUJzcjFuVXRQdGI0cGEyZkJyWmZKNHJLU1h2bFREUW1nampvX0lqY3JIRm9CdmF0c016OHhINTU3S1FHTkJhbGJNbw?oc=5",
-          "source": "CDC Overdose Data",
-          "ts": "Tue, 29 Dec 2026 21:46:08 GMT",
-          "section": "YOU LIVE IN A SHITHOLE COUNTRY",
+          "title": "Beau Greaves out of World Darts Championship after stunning fightback against Rob Cross",
+          "url": "https://www.thepinknews.com/2026/12/29/beau-greaves-loses-rob-cross-world-darts-championship/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Tue, 29 Dec 2026 22:12:46 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
+          "source": "NPR Topics: Politics",
+          "ts": "Tue, 29 Dec 2026 17:10:55 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+          "source": "NPR Topics: News",
+          "ts": "Tue, 29 Dec 2026 17:08:49 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Tue, 29 Dec 2026 22:06:58 GMT",
+          "section": "",
           "direct": false
         },
         {
@@ -83,14 +107,6 @@
           "url": "https://truthout.org/articles/epa-rollback-of-biden-era-methane-rules-could-cause-8350-deaths-analysis-finds/",
           "source": "Truthout",
           "ts": "Tue, 29 Dec 2026 21:01:15 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Spacewalk to replace faulty pump on ISS successful",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
-          "source": "NPR Topics: News",
-          "ts": "Tue, 29 Dec 2026 15:40:14 -0500",
           "section": "",
           "direct": false
         },
@@ -111,7 +127,7 @@
           "direct": false
         },
         {
-          "title": "A new fence blocks iconic view of L.A. skyline. Is it a good thing?",
+          "title": "A new fence blocks an iconic view of the L.A. skyline. Is it a good thing?",
           "url": "https://www.latimes.com/california/story/2026-12-29/new-fence-blocks-iconic-view-of-la-skyline-is-it-good-thing",
           "source": "California",
           "ts": "Tue, 29 Dec 2026 19:47:58 GMT",
@@ -135,14 +151,6 @@
           "direct": false
         },
         {
-          "title": "Austin Butler and Camila Morrone spotted kissing on a yacht while filming Miami Vice",
-          "url": "https://www.thepinknews.com/2026/12/29/austin-butler-camila-morrone-miami-vice/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Tue, 29 Dec 2026 19:42:05 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Mamdani Is the Mayor of the Year",
           "url": "https://www.realclearpolitics.com/local-elections/links/mamdani-is-the-mayor-of-the-year-2026-12-29",
           "source": "RealClearPolitics - Homepage",
@@ -155,14 +163,6 @@
           "url": "https://www.realclearpolitics.com/history/links/the-island-that-beckons-to-cranks-and-scientists-alike-2026-12-29",
           "source": "RealClearPolitics - Homepage",
           "ts": "Tue, 29 Dec 2026 13:28:46 -0600",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Tue, 29 Dec 2026 18:33:55 GMT",
           "section": "",
           "direct": false
         },
@@ -268,6 +268,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 29 Dec 2026 21:59:52 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Inside our powerful food systems",
           "url": "https://www.vox.com/future-perfect/514442/inside-our-powerful-food-systems",
           "source": "Vox",
@@ -308,26 +316,10 @@
           "direct": false
         },
         {
-          "title": "Three killed as nor’easter hits US east coast while powerful storms target west",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 29 Dec 2026 18:57:36 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
           "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
           "source": "NPR Topics: Politics",
           "ts": "Tue, 29 Dec 2026 10:52:49 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "How regulating Kalshi could actually work",
-          "url": "https://www.vox.com/podcasts/515805/prediction-markets-regulation-new-congress-blumenthal",
-          "source": "Vox",
-          "ts": "2026-12-29T07:30:00-05:00",
           "section": "",
           "direct": false
         },
@@ -344,6 +336,14 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
+          "url": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
+          "source": "TWZ",
+          "ts": "Tue, 29 Dec 2026 17:10:29 -0500",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Ousted Army V Corps commander arrested, charged with DWI",
           "url": "https://www.armytimes.com/news/your-army/2026/12/29/ousted-army-v-corps-commander-arrested-charged-with-dwi/",
@@ -473,6 +473,14 @@
           "direct": false
         },
         {
+          "title": "Iran Open Thread 2026-291",
+          "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-291.html",
+          "source": "Moon of Alabama",
+          "ts": "Sun, 27 Dec 2026 15:48:30 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
           "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
           "source": "Naval News",
@@ -576,18 +584,18 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
-          "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-          "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 29 Dec 2026 21:44:57 +0000",
+          "title": "Trump bombed Cuba. What comes next?",
+          "url": "https://www.vox.com/today-explained-newsletter/515907/cuba-strikes-whats-next",
+          "source": "Vox",
+          "ts": "2026-12-29T17:05:00-05:00",
           "section": "",
           "direct": false
         },
         {
-          "title": "Life goes on in Havana the day after",
-          "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-          "source": "NPR Topics: News",
-          "ts": "Tue, 29 Dec 2026 16:41:24 -0500",
+          "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 29 Dec 2026 21:44:57 +0000",
           "section": "",
           "direct": false
         },
@@ -784,14 +792,6 @@
           "direct": false
         },
         {
-          "title": "No War on Cuba! National Days of Action - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KcjNlVS04NnZ3eFFXVWFreUZBOVQza2x6eXlBSWdneGhHeU5XSG0tOERoOHBzb1lWYTc4VFcxVnozRVJYdDFXSA?oc=5",
-          "source": "CODEPINK",
-          "ts": "Mon, 28 Dec 2026 22:13:36 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
           "title": "Were Cuba’s Drones Really A Threat?",
           "url": "https://www.twz.com/news-features/were-cubas-drones-really-a-threat",
           "source": "TWZ",
@@ -800,10 +800,18 @@
           "direct": false
         },
         {
-          "title": "Everything We Know About The U.S. Strikes On Cuba",
-          "url": "https://www.twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba",
-          "source": "TWZ",
-          "ts": "Mon, 28 Dec 2026 15:22:39 -0500",
+          "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
+          "url": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
+          "source": "Just Security",
+          "ts": "Mon, 28 Dec 2026 18:38:07 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure",
+          "url": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/",
+          "source": "The Intercept",
+          "ts": "Mon, 28 Dec 2026 18:06:53 +0000",
           "section": "",
           "direct": false
         },
@@ -829,14 +837,6 @@
           "source": "Defense One - All Content",
           "ts": "Mon, 28 Dec 2026 11:46:00 -0500",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "Tell Congress: Stop the War on Cuba! - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tV3lIQ1UyU3RQLW5oN3ByY01aa0RJVWtvN3JlN1JFclZvLU9Fd1JSeWNTMDYxVmM3QW5UNHJVWERqRnM5cFZfUXI3NV80UQ?oc=5",
-          "source": "CODEPINK",
-          "ts": "Mon, 28 Dec 2026 16:44:42 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
@@ -917,6 +917,14 @@
           "direct": false
         },
         {
+          "title": "Daily Deal: Headway Premium",
+          "url": "https://www.techdirt.com/2026/12/29/daily-deal-headway-premium-25/",
+          "source": "Techdirt",
+          "ts": "Tue, 29 Dec 2026 19:01:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
           "source": "Deeplinks",
@@ -938,6 +946,14 @@
           "source": "Ken Silva, Author at Headline USA",
           "ts": "Tue, 29 Dec 2026 14:27:10 +0000",
           "section": "PARA POLITICAL INTRIGUE",
+          "direct": false
+        },
+        {
+          "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
+          "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
+          "source": "Deeplinks",
+          "ts": "Mon, 28 Dec 2026 17:31:10 +0000",
+          "section": "",
           "direct": false
         }
       ]
@@ -970,26 +986,18 @@
           "direct": false
         },
         {
+          "title": "We Pay, They Collect: How Washington’s War on Iran Is Enriching Russia, China and Iran, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/we-pay-they-collect-how-washingtons-war-on-iran-is-enriching-russia-china-and-iran/",
+          "source": "The Unz Review:",
+          "ts": "Tue, 29 Dec 2026 05:00:20 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "First the water, now the land: how Israel is slowly strangling a Palestinian herding community in the Jordan Valley",
           "url": "https://mondoweiss.net/2026/12/first-the-water-now-the-land-how-israel-is-slowly-strangling-a-palestinian-herding-community-in-the-jordan-valley/",
           "source": "Mondoweiss",
           "ts": "Mon, 28 Dec 2026 14:17:00 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "Opinion | A state that gouges out people's eyes - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRXZXV3FiSjNHektnaFdaaWRmTk9MY2Iwdklkb01zYjNhYXIwNElGM1hjWUdQbUk1Q2ZTQ2ZWTHF0SkpCTi1qMnRWRFY0Z1k1NmkzdFlfZjI5dkZMLWRibWZjOVBXUDB0dkZyckV5ckx0TDVtNGRESG0yQlJHN0I0cUlDcmxMOE9WSWI4MUhyQXNwTmE5NVB2MjhGdHdyRTFNcWpDT3M3cHJ4MnBYWVRDS0k1VjFreVY1RXBwZXNiVnZDVnp4MXQ2dlhsWEsweVp1b0RlUjdpNEtMV29V?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Sun, 27 Dec 2026 03:45:00 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "A Rare Happy Ending: the Gaza War Tore Them Apart. Four Years Later, Mother and Daughters Reunite - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNdVppRTduODBRNWNLYVBmbVhselhwa014bXV1M0tKb3FWV09mclFrRWQ1VzhXWWZXMXJhU0xhVElIU0Q1UXVXUEROYXNkVlRlaGRMT1c0M0NGakpsdHdEcVFnZmJJSHlOOUNTNVd5WENFb2dpMDUtMDNRY0kyWGRHbzBBbnJtZHY1MXFpaWV2aE9jT2loeVlNQy1BVmU1UzR0VnRmMloya1NVcUNvNTU0YXEwMkdaejRCN0syQ3VOR3BVcGVOZkVUWlU1RDV1YXgteFRDV2EtdUNxYTJzdjZOZXJBQjdnNmVpdkZuel9PR0l6cHZNSDV4VG5TSC1jYXhhMlJ5RGZjOFVnT19OaEtxUFdaVEEzakpjY1ZIeW1EYmVlSW1IUUQzZWtrMA?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Sat, 26 Dec 2026 14:13:00 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
