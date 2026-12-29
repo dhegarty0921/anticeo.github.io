@@ -152,7 +152,7 @@ def render_index(news):
   </a>
   <p class="lead-source" id="lead-source">Via {html.escape(host_name(lead_url))} ↗</p>
   <figure class="lead-art">
-    <img src="./lead-cartoon.webp" alt="Editorial cartoon of Donald Trump pointing toward bombs falling on Cuba while protesters demand release of the Epstein files" width="1200" height="1200" fetchpriority="high" decoding="async">
+    <img src="./lead-narco-rubio.webp" alt="Highlighted excerpt from Granma’s &quot;Narco Rubio&quot; article by Jorge Elbaum about Marco Rubio’s family and Havana casinos" width="1795" height="1495" fetchpriority="high" decoding="async">
   </figure>
   <p class="lead-rotation">Top story updates daily at midnight Pacific</p>
 </section>'''
