@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:41:18.723763Z",
+  "generated_at": "2026-12-29T01:03:58.109700Z",
   "lead_date": "2026-12-28",
   "headline": {
     "title": "Gaza mayor: Available water meets only 30% of city’s needs",
@@ -63,6 +63,22 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Two people killed in separate shootings around MacArthur Park",
+          "url": "https://thelalocal.org/neighborhoods/westlake/macarthur-park-shootings-two-people-killed-december-2026/",
+          "source": "LA Local",
+          "ts": "Tue, 29 Dec 2026 01:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Meet the first Hmong American elected to statewide office in the U.S.",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6089041/meet-the-first-hmong-american-elected-to-statewide-office-in-the-u-s",
+          "source": "NPR Topics: Politics",
+          "ts": "Mon, 28 Dec 2026 19:45:06 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Santa Ana Chinatown plaque swiped by ‘Grinches’ is recovered near scrap business",
           "url": "https://www.latimes.com/california/story/2026-12-28/stolen-santa-ana-chinatown-monument-found-near-scrap-business",
           "source": "California",
@@ -73,7 +89,7 @@
         {
           "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
           "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-          "source": "NPR Topics: Politics",
+          "source": "NPR Topics: News",
           "ts": "Mon, 28 Dec 2026 18:12:47 -0500",
           "section": "",
           "direct": false
@@ -183,14 +199,6 @@
           "direct": false
         },
         {
-          "title": "The K-Town Archive preserves the stories that make a neighborhood",
-          "url": "https://thelalocal.org/los-angeles-city/the-k-town-archive-preserves-the-stories-that-make-a-neighborhood/",
-          "source": "LA Local",
-          "ts": "Mon, 28 Dec 2026 16:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "David Ortiz Claims He Was a Victim in Partnership That Made Him Millions",
           "url": "https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo",
           "source": "ProPublica",
@@ -223,14 +231,6 @@
           "direct": false
         },
         {
-          "title": "Do We Live in a Simulation?, by Edward Dutton",
-          "url": "https://www.unz.com/article/do-we-live-in-a-simulation/",
-          "source": "The Unz Review:",
-          "ts": "Mon, 28 Dec 2026 05:00:56 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "How the Rising Cost of Living Is Changing the Habits of British Families",
           "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/26/how-the-rising-cost-of-living-is-changing-the-habits-of-british-families/",
           "source": "Canary",
@@ -252,6 +252,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "One person killed and others injured in California Sikh temple shooting",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 29 Dec 2026 00:34:30 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Remember the Maine",
           "url": "https://www.theatlantic.com/ideas/2026/12/cuba-maine/689988/?utm_source=feed",
           "source": "The Atlantic",
@@ -264,14 +272,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
           "source": "US news | The Guardian",
           "ts": "Mon, 28 Dec 2026 22:58:25 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "One person killed and others injured in California Sikh temple shooting",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
-          "source": "US news | The Guardian",
-          "ts": "Mon, 28 Dec 2026 22:39:27 GMT",
           "section": "",
           "direct": false
         },
@@ -361,18 +361,10 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "British couple imprisoned in Iran plead for international help",
-          "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+          "title": "Morocco’s Israel ties face public opposition over Gaza war",
+          "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 28 Dec 2026 23:34:13 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-          "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 28 Dec 2026 23:01:08 +0000",
+          "ts": "Tue, 29 Dec 2026 00:11:14 +0000",
           "section": "",
           "direct": false
         },
@@ -587,7 +579,15 @@
           "title": "Cuban president says country won’t be intimidated into talks with US after Trump claims ‘we’re not finished’ – live",
           "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
           "source": "US news | The Guardian",
-          "ts": "Tue, 29 Dec 2026 00:18:19 GMT",
+          "ts": "Tue, 29 Dec 2026 00:33:41 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump blames Cuba for funding Black Lives Matter protests",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 29 Dec 2026 00:18:06 +0000",
           "section": "",
           "direct": false
         },
@@ -596,6 +596,14 @@
           "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Tue, 29 Dec 2026 00:15:50 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Why did the US attack Cuba?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 29 Dec 2026 00:09:28 +0000",
           "section": "",
           "direct": false
         },
@@ -640,11 +648,11 @@
           "direct": false
         },
         {
-          "title": "Why did Trump strike Cuba now?",
-          "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Mon, 28 Dec 2026 22:34:25 +0000",
-          "section": "",
+          "title": "Cuban leaders vow no surrender after US bombing - AFP.com",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fS3BzNXJ1MnB6eVB0eUkwSk9iSWs2ZlBEempYNXJ1UnBrM1NGUDhlQ3VGSWxqOGhSUU9kZlBRYm9wRHpneHlzdDBVYm1DSXVHOUNyOEl4dDAxUHFtOV9NNl9HVXJ3NXVNODN5MldLb0ZCTkhyOU5uZnNR?oc=5",
+          "source": "Latin America News",
+          "ts": "Mon, 28 Dec 2026 23:02:52 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
@@ -672,14 +680,6 @@
           "direct": false
         },
         {
-          "title": "Cuba vows defiance after U.S. military strikes",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-          "source": "NPR Topics: News",
-          "ts": "Mon, 28 Dec 2026 16:59:07 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
           "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -701,6 +701,14 @@
           "source": "BBC News",
           "ts": "Mon, 28 Dec 2026 20:12:48 GMT",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history - NPR",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92T3lkZWV1Qm8wTGdUQkNENHJfSDJvd01IdTg2dTg2OV9WQWZvLWhkWm5USDJWSUJPNDhvWVZjMHRsTlFWUVAtVXB5T09RRTRZZzctb2ZFTDN1eXVMVUtkV3JMS0xkem1Cd05aSWstOUdxVWE1dTl4NW9OMA?oc=5",
+          "source": "Latin America News",
+          "ts": "Mon, 28 Dec 2026 19:34:09 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
@@ -897,14 +905,6 @@
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
           "source": "Deeplinks",
           "ts": "Mon, 28 Dec 2026 17:31:10 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
-          "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
-          "source": "Just Security",
-          "ts": "Sun, 27 Dec 2026 12:52:32 +0000",
           "section": "",
           "direct": false
         },
