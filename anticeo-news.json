@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:47:07.589801Z",
+  "generated_at": "2026-12-29T10:03:35.915469Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -71,6 +71,14 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "10 Stories Behind Our Journalism This Year",
+          "url": "https://www.propublica.org/article/propublica-saturday-story-newsletter-round-up",
+          "source": "ProPublica",
+          "ts": "Tue, 29 Dec 2026 10:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "4 million Americans lack a vote in Congress. Their delegates want change",
           "url": "https://www.npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change",
           "source": "NPR Topics: Politics",
@@ -139,6 +147,14 @@
           "url": "https://www.latimes.com/california/story/2026-12-28/stolen-santa-ana-chinatown-monument-found-near-scrap-business",
           "source": "California",
           "ts": "Tue, 29 Dec 2026 00:26:30 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+          "source": "NPR Topics: Politics",
+          "ts": "Mon, 28 Dec 2026 18:12:47 -0500",
           "section": "",
           "direct": false
         },
@@ -227,14 +243,6 @@
           "url": "https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo",
           "source": "ProPublica",
           "ts": "Mon, 28 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump Promised to “Take Good Care” of Veterans. My Investigation at a VA Hospital Shows Otherwise.",
-          "url": "https://www.propublica.org/article/va-hospital-staff-shortages-propublica-investigation",
-          "source": "ProPublica",
-          "ts": "Mon, 28 Dec 2026 10:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -414,14 +422,6 @@
           "source": "Global Research",
           "ts": "Tue, 29 Dec 2026 07:05:54 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
-          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-          "source": "NPR Topics: News",
-          "ts": "Tue, 29 Dec 2026 01:57:28 -0500",
-          "section": "",
           "direct": false
         },
         {
@@ -922,18 +922,18 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Pakistan tightens restrictions on Iran; closes land crossings, imposes banking curbs",
-          "url": "https://www.middleeastmonitor.com/20261229-pakistan-tightens-restrictions-on-iran-closes-land-crossings-imposes-banking-curbs/",
+          "title": "Syria puts reconstruction cost at $216B, seeks greater participation by Egyptian companies",
+          "url": "https://www.middleeastmonitor.com/20261229-syria-puts-reconstruction-cost-at-216b-seeks-greater-participation-by-egyptian-companies/",
           "source": "Middle East Monitor",
-          "ts": "Tue, 29 Dec 2026 09:23:19 +0000",
+          "ts": "Tue, 29 Dec 2026 10:01:06 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
-          "title": "Democracy behind the wall: Why Arabs are fascinated by Israeli politics",
-          "url": "https://www.middleeastmonitor.com/20261229-democracy-behind-the-wall-why-arabs-are-fascinated-by-israeli-politics/",
+          "title": "When diplomacy becomes a shield for crimes",
+          "url": "https://www.middleeastmonitor.com/20261229-when-diplomacy-becomes-a-shield-for-crimes/",
           "source": "Middle East Monitor",
-          "ts": "Tue, 29 Dec 2026 09:03:07 +0000",
+          "ts": "Tue, 29 Dec 2026 09:52:43 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
