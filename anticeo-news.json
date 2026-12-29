@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T16:04:07.763723Z",
+  "generated_at": "2026-12-29T16:18:57.107545Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -62,6 +62,14 @@
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
+        {
+          "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
+          "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 29 Dec 2026 16:00:04 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "The EPA Is About to Make Decades of Environmental History Vanish",
           "url": "https://www.motherjones.com/environment/2026/12/the-epa-is-about-to-make-decades-of-environmental-history-vanish/",
@@ -143,14 +151,6 @@
           "direct": false
         },
         {
-          "title": "My Interrogation at the Hands of the Chinese Police, by Edward Dutton",
-          "url": "https://www.unz.com/article/my-interrogation-at-the-hands-of-the-chinese-police/",
-          "source": "The Unz Review:",
-          "ts": "Tue, 29 Dec 2026 05:00:27 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
           "url": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
           "source": "NYT > U.S. > Politics",
@@ -171,6 +171,14 @@
           "url": "https://truthout.org/articles/2027-is-virtually-certain-to-become-hottest-year-in-recorded-history-report/",
           "source": "Truthout",
           "ts": "Mon, 28 Dec 2026 22:38:44 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "AI, cryptocurrency, spending bills top pile of unfinished business as Congress changes control",
+          "url": "https://www.washingtontimes.com/news/2026/dec/28/ai-cryptocurrency-spending-bills-top-pile-unfinished-business/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Mon, 28 Dec 2026 16:34:30 -0500",
           "section": "",
           "direct": false
         },
@@ -276,14 +284,6 @@
           "direct": false
         },
         {
-          "title": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 29 Dec 2026 14:19:13 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Can Americans Still Talk About History?",
           "url": "https://www.theatlantic.com/podcasts/2026/12/can-americans-still-talk-about-history/689903/?utm_source=feed",
           "source": "The Atlantic",
@@ -337,6 +337,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Finland boosts air defences after shooting down Russian missile",
+          "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 29 Dec 2026 15:53:32 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "What did Hasina achieve by trying to enter Bangladesh?",
           "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -345,10 +353,10 @@
           "direct": false
         },
         {
-          "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-          "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
+          "title": "Gaza photographer: Wedding photos become reminders of life cut short",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 29 Dec 2026 15:32:13 +0000",
+          "ts": "Tue, 29 Dec 2026 15:50:54 +0000",
           "section": "",
           "direct": false
         },
@@ -568,6 +576,14 @@
           "direct": false
         },
         {
+          "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
+          "url": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 29 Dec 2026 15:52:50 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "UK 'can't support' US strikes on Cuba, says Burnham",
           "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -600,14 +616,6 @@
           "direct": false
         },
         {
-          "title": "Protests erupt across US against attack on Cuba",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 29 Dec 2026 15:07:20 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
           "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -616,10 +624,18 @@
           "direct": false
         },
         {
-          "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-          "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 29 Dec 2026 14:41:51 +0000",
+          "title": "WATCH: Sec. Rubio said the Cuban people deserve to elect their own leaders",
+          "url": "https://www.washingtontimes.com/news/2026/dec/29/sec-marco-rubio-said-cuban-people-deserve-elect-leaders/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Tue, 29 Dec 2026 09:15:39 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "House Democratic leader Jeffries pledges war powers vote on Cuba after Trump orders Havana strike",
+          "url": "https://www.washingtontimes.com/news/2026/dec/29/house-democratic-leader-jeffries-pledges-war-powers-vote-cuba-trump/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Tue, 29 Dec 2026 08:57:15 -0500",
           "section": "",
           "direct": false
         },
@@ -635,7 +651,7 @@
           "title": "US aircraft remain near Cuba after attack - AFP.com",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtUjVRRmpJeEwyRVdwd3NJN2tfZXBXOW91RnV5aE5DUC1RYXBrelpST015TEl4MkN4LTNybmhXdTdkRU5lQTc1QzllNDNEUC0zZFB5RWZXSW96Y3UzM2JSaVhDeGJfNVphdDdvZTk5YnNxUQ?oc=5",
           "source": "Latin America News",
-          "ts": "Tue, 29 Dec 2026 13:03:53 GMT",
+          "ts": "Tue, 29 Dec 2026 12:56:15 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
@@ -716,14 +732,6 @@
           "url": "https://www.currentaffairs.org/news/why-trump-is-determined-to-reverse-the-cuban-revolution",
           "source": "blog",
           "ts": "Tue, 29 Dec 2026 06:00:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Cuba Was Bombed for Committing the Original Sin, by Nate Bear",
-          "url": "https://www.unz.com/article/cuba-was-bombed-for-committing-the-original-sin/",
-          "source": "The Unz Review:",
-          "ts": "Tue, 29 Dec 2026 05:00:26 +0000",
           "section": "",
           "direct": false
         },
@@ -962,11 +970,27 @@
           "direct": false
         },
         {
-          "title": "We Pay, They Collect: How Washington’s War on Iran Is Enriching Russia, China and Iran, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/we-pay-they-collect-how-washingtons-war-on-iran-is-enriching-russia-china-and-iran/",
-          "source": "The Unz Review:",
-          "ts": "Tue, 29 Dec 2026 05:00:20 +0000",
-          "section": "",
+          "title": "Biden’s genocidal hand-holding of Netanyahu worse than we realized",
+          "url": "https://electronicintifada.net/content/bidens-genocidal-hand-holding-netanyahu-worse-we-realized/51831",
+          "source": "The Electronic Intifada",
+          "ts": "Tue, 29 Dec 2026 13:47:40 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Eisenkot battles Netanyahu and woos Democratic leaders",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/eisenkot-battles-netanyahu-and-woos-democratic-leaders",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 28 Dec 2026 23:36:00 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Livestream: Jewish terrorism in America",
+          "url": "https://electronicintifada.net/blogs/eli-gerzon/livestream-jewish-terrorism-america",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 28 Dec 2026 21:45:09 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
