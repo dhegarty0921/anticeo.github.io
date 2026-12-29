@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:47:11.379920Z",
+  "generated_at": "2026-12-29T16:04:07.763723Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -143,14 +143,6 @@
           "direct": false
         },
         {
-          "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-          "source": "NPR Topics: Politics",
-          "ts": "Tue, 29 Dec 2026 05:00:00 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "My Interrogation at the Hands of the Chinese Police, by Edward Dutton",
           "url": "https://www.unz.com/article/my-interrogation-at-the-hands-of-the-chinese-police/",
           "source": "The Unz Review:",
@@ -236,10 +228,34 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Vatican confirms chow chow puppy is part of Pope Leo’s household",
+          "url": "https://religionnews.com/2026/12/29/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household/",
+          "source": "RNS",
+          "ts": "Tue, 29 Dec 2026 15:54:52 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+          "source": "NPR Topics: Politics",
+          "ts": "Tue, 29 Dec 2026 10:52:49 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
           "url": "https://religionnews.com/2026/12/29/gunmen-kill-at-least-8-in-christmas-day-attack-on-mozambique-market-police-say/",
           "source": "RNS",
           "ts": "Tue, 29 Dec 2026 15:42:01 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 29 Dec 2026 15:40:13 GMT",
           "section": "",
           "direct": false
         },
@@ -268,14 +284,6 @@
           "direct": false
         },
         {
-          "title": "‘Attacked from all sides’: inside the pricing tactics that betray American consumers",
-          "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 29 Dec 2026 14:00:54 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Can Americans Still Talk About History?",
           "url": "https://www.theatlantic.com/podcasts/2026/12/can-americans-still-talk-about-history/689903/?utm_source=feed",
           "source": "The Atlantic",
@@ -295,14 +303,6 @@
           "title": "Why seniors are the key to ending HIV",
           "url": "https://www.vox.com/health/515847/hiv-in-seniors-aging-nyc-us-aids-testing",
           "source": "Vox",
-          "ts": "2026-12-29T07:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Hunt for the Next WNBA Commissioner",
-          "url": "https://www.theatlantic.com/culture/2026/12/wnba-next-commissioner/689970/?utm_source=feed",
-          "source": "The Atlantic",
           "ts": "2026-12-29T07:00:00-05:00",
           "section": "",
           "direct": false
@@ -330,14 +330,6 @@
           "ts": "Tue, 29 Dec 2026 11:00:00 +0000",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "In Syria’s Idlib, a Christmas mass signals a village’s comeback after years of dispossession",
-          "url": "https://religionnews.com/2026/12/28/in-syrias-idlib-a-christmas-mass-signals-a-villages-comeback-after-years-of-dispossession/",
-          "source": "RNS",
-          "ts": "Mon, 28 Dec 2026 19:44:31 +0000",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -345,18 +337,34 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Spain's King Felipe asks conservative leader Feijoo to form government",
-          "url": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf",
+          "title": "What did Hasina achieve by trying to enter Bangladesh?",
+          "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
-          "ts": "2026-12-29T15:07:00Z",
+          "ts": "2026-12-29T15:51:00Z",
           "section": "",
           "direct": false
         },
         {
-          "title": "South Africa beat England by 191 runs in second Test to level the series",
-          "url": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
+          "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+          "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 29 Dec 2026 14:39:27 +0000",
+          "ts": "Tue, 29 Dec 2026 15:32:13 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Who decides which African stories gain global visibility?",
+          "url": "https://www.dw.com/en/who-decides-which-african-stories-gain-global-visibility/a-80313074?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-29T15:25:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Spain's King Felipe asks conservative leader Feijoo to form government",
+          "url": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-29T15:07:00Z",
           "section": "",
           "direct": false
         },
@@ -369,27 +377,11 @@
           "direct": false
         },
         {
-          "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
-          "url": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-29T14:14:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "What China Achieved and What Türkiye Forgot",
           "url": "https://www.globalresearch.ca/what-china-achieved-what-turkiye-forgot/5949323",
           "source": "Global Research",
           "ts": "Tue, 29 Dec 2026 13:54:08 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
-          "title": "Hasina's failed return poses a dilemma for India",
-          "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-29T12:24:00Z",
-          "section": "",
           "direct": false
         },
         {
@@ -568,6 +560,30 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+          "url": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Tue, 29 Dec 2026 15:53:48 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+          "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Tue, 29 Dec 2026 15:51:58 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "A Partly Convincing Rationale for the Cuba Attack",
+          "url": "https://www.theatlantic.com/ideas/2026/12/partly-convincing-rationale-cuba-attack/689990/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-29T10:40:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "House Dems plan to curb Trump’s war powers; Polymarket bets on Cuba attack; Saudi strike kills 28 in Yemen",
           "url": "https://www.dropsitenews.com/p/house-democrats-war-powers-polymarket-attack-cuba-saudi-strike-yemen",
           "source": "Drop Site News",
@@ -621,14 +637,6 @@
           "source": "Latin America News",
           "ts": "Tue, 29 Dec 2026 13:03:53 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
-        },
-        {
-          "title": "UK 'can't support' US strikes on Cuba, says Burnham",
-          "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Tue, 29 Dec 2026 12:51:37 GMT",
-          "section": "",
           "direct": false
         },
         {
@@ -728,14 +736,6 @@
           "direct": false
         },
         {
-          "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
-          "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Tue, 29 Dec 2026 03:01:02 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "US prepared for retaliation by Cuba that never came",
           "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/",
           "source": "News - Army Times",
@@ -796,6 +796,14 @@
           "url": "https://www.armytimes.com/news/your-army/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/",
           "source": "News - Army Times",
           "ts": "Mon, 28 Dec 2026 19:08:23 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
+          "url": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
+          "source": "Just Security",
+          "ts": "Mon, 28 Dec 2026 18:38:07 +0000",
           "section": "",
           "direct": false
         },
@@ -930,6 +938,14 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
+          "title": "Iran war drives more than $16B in extra fuel costs for UK drivers, businesses in 2026: Study",
+          "url": "https://www.middleeastmonitor.com/20261229-iran-war-drives-more-than-16b-in-extra-fuel-costs-for-uk-drivers-businesses-in-2026-study/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 29 Dec 2026 15:50:33 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
           "title": "Global Vigils Mark ‘Christmas Call for Justice in  Palestine’ as Coalition Urges Arms Embargo,  Accountability, and Church Action",
           "url": "https://www.middleeastmonitor.com/20261229-global-vigils-mark-christmas-call-for-justice-in-palestine-as-coalition-urges-arms-embargo-accountability-and-church-action/",
           "source": "Middle East Monitor",
@@ -938,18 +954,18 @@
           "direct": false
         },
         {
-          "title": "Israel killed 1,535 Palestinians, including 259 children, in 2026: Rights group",
-          "url": "https://www.middleeastmonitor.com/20261229-israel-killed-1535-palestinians-including-259-children-in-2026-rights-group/",
-          "source": "Middle East Monitor",
-          "ts": "Tue, 29 Dec 2026 15:07:37 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
           "title": "The Pro-Netanyahu Mobs Are Sending a Message to Trump",
           "url": "https://www.theatlantic.com/international/2026/12/israel-netanyahu-trump/689989/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-29T08:59:09-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "We Pay, They Collect: How Washington’s War on Iran Is Enriching Russia, China and Iran, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/we-pay-they-collect-how-washingtons-war-on-iran-is-enriching-russia-china-and-iran/",
+          "source": "The Unz Review:",
+          "ts": "Tue, 29 Dec 2026 05:00:20 +0000",
           "section": "",
           "direct": false
         },
@@ -974,6 +990,14 @@
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRXZXV3FiSjNHektnaFdaaWRmTk9MY2Iwdklkb01zYjNhYXIwNElGM1hjWUdQbUk1Q2ZTQ2ZWTHF0SkpCTi1qMnRWRFY0Z1k1NmkzdFlfZjI5dkZMLWRibWZjOVBXUDB0dkZyckV5ckx0TDVtNGRESG0yQlJHN0I0cUlDcmxMOE9WSWI4MUhyQXNwTmE5NVB2MjhGdHdyRTFNcWpDT3M3cHJ4MnBYWVRDS0k1VjFreVY1RXBwZXNiVnZDVnp4MXQ2dlhsWEsweVp1b0RlUjdpNEtMV29V?oc=5",
           "source": "Gideon Levy (Haaretz)",
           "ts": "Sun, 27 Dec 2026 03:45:00 GMT",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "A Rare Happy Ending: the Gaza War Tore Them Apart. Four Years Later, Mother and Daughters Reunite - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNdVppRTduODBRNWNLYVBmbVhselhwa014bXV1M0tKb3FWV09mclFrRWQ1VzhXWWZXMXJhU0xhVElIU0Q1UXVXUEROYXNkVlRlaGRMT1c0M0NGakpsdHdEcVFnZmJJSHlOOUNTNVd5WENFb2dpMDUtMDNRY0kyWGRHbzBBbnJtZHY1MXFpaWV2aE9jT2loeVlNQy1BVmU1UzR0VnRmMloya1NVcUNvNTU0YXEwMkdaejRCN0syQ3VOR3BVcGVOZkVUWlU1RDV1YXgteFRDV2EtdUNxYTJzdjZOZXJBQjdnNmVpdkZuel9PR0l6cHZNSDV4VG5TSC1jYXhhMlJ5RGZjOFVnT19OaEtxUFdaVEEzakpjY1ZIeW1EYmVlSW1IUUQzZWtrMA?oc=5",
+          "source": "Gideon Levy (Haaretz)",
+          "ts": "Sat, 26 Dec 2026 14:13:00 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
