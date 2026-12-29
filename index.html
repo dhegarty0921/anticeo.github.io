@@ -176,6 +176,18 @@
       letter-spacing: .06em;
       text-transform: uppercase;
     }
+    .lead-art {
+      width: min(100%, 680px);
+      margin: 22px auto 0;
+      border: 1px solid var(--rule);
+      line-height: 0;
+    }
+    .lead-art img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .lead-art + .lead-rotation { margin-top: 12px; }
     .lead-rotation {
       margin-top: 6px;
       color: var(--muted);
@@ -326,6 +338,9 @@
     <h2 id="lead-title">Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t</h2>
   </a>
   <p class="lead-source" id="lead-source">Via ALJAZEERA.COM ↗</p>
+  <figure class="lead-art">
+    <img src="./lead-cartoon.webp" alt="Editorial cartoon of Donald Trump pointing toward bombs falling on Cuba while protesters demand release of the Epstein files" width="1200" height="1200" fetchpriority="high" decoding="async">
+  </figure>
   <p class="lead-rotation">Top story updates daily at midnight Pacific</p>
 </section>
 <!-- STATIC_LEAD_END -->

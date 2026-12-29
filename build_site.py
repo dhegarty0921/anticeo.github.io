@@ -151,6 +151,9 @@ def render_index(news):
     <h2 id="lead-title">{html.escape(lead_title)}</h2>
   </a>
   <p class="lead-source" id="lead-source">Via {html.escape(host_name(lead_url))} ↗</p>
+  <figure class="lead-art">
+    <img src="./lead-cartoon.webp" alt="Editorial cartoon of Donald Trump pointing toward bombs falling on Cuba while protesters demand release of the Epstein files" width="1200" height="1200" fetchpriority="high" decoding="async">
+  </figure>
   <p class="lead-rotation">Top story updates daily at midnight Pacific</p>
 </section>'''
     else:
