@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:48:24.600872Z",
+  "generated_at": "2026-12-29T20:04:15.575573Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -63,26 +63,42 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Bell sued over ‘displacement’ risk in move to sell low-income mobile home park",
+          "url": "https://www.latimes.com/california/story/2026-12-29/bell-sued-mobile-home-park-sale-displacement-risk",
+          "source": "California",
+          "ts": "Tue, 29 Dec 2026 20:00:00 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "A new fence blocks iconic view of L.A. skyline. Is it a good thing?",
+          "url": "https://www.latimes.com/california/story/2026-12-29/new-fence-blocks-iconic-view-of-la-skyline-is-it-good-thing",
+          "source": "California",
+          "ts": "Tue, 29 Dec 2026 19:47:58 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "TJ Holmes and Amy Robach’s exes are married to each other. Here’s how it happened",
+          "url": "https://www.thepinknews.com/2026/12/29/marilee-fiebig-andrew-shue-marriage-essay/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Tue, 29 Dec 2026 19:43:18 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Papoose and Claressa Shields sued over a naked video of rapper Eazy the Block Captain",
+          "url": "https://www.thepinknews.com/2026/12/29/papoose-claressa-shields-lawsuit-eazy-the-block-captain/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Tue, 29 Dec 2026 19:42:26 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Austin Butler and Camila Morrone spotted kissing on a yacht while filming Miami Vice",
           "url": "https://www.thepinknews.com/2026/12/29/austin-butler-camila-morrone-miami-vice/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Tue, 29 Dec 2026 19:42:05 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "RHOSLC’s Seth Marks says sorry for chasing Bronwyn Newport to her car with wet wipes",
-          "url": "https://www.thepinknews.com/2026/12/29/seth-marks-apology-bronwyn-newport/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Tue, 29 Dec 2026 19:41:37 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Real Housewives: Dorit Kemsley ‘took a piano’, says her ex, as divorce gets even messier",
-          "url": "https://www.thepinknews.com/2026/12/29/dorit-kemsley-pk-piano-divorce/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Tue, 29 Dec 2026 19:41:16 +0000",
           "section": "",
           "direct": false
         },
@@ -115,14 +131,6 @@
           "url": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Tue, 29 Dec 2026 19:21:46 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "A guide to preparing for this week's powerful El Niño storms",
-          "url": "https://www.latimes.com/california/story/2026-12-29/guide-to-preparing-for-this-weeks-powerful-el-nino-storms",
-          "source": "California",
-          "ts": "Tue, 29 Dec 2026 18:50:48 GMT",
           "section": "",
           "direct": false
         },
@@ -171,14 +179,6 @@
           "url": "https://www.truthdig.com/articles/two-states-could-finally-raise-their-minimum-wage/?utm_source=rss&utm_medium=rss&utm_campaign=two-states-could-finally-raise-their-minimum-wage",
           "source": "Truthdig",
           "ts": "Tue, 29 Dec 2026 16:17:16 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Why L.A. moms are outsourcing chores to AI",
-          "url": "https://www.latimes.com/california/newsletter/2026-12-29/la-moms-are-outsourcing-chores-to-artificial-intelligence",
-          "source": "California",
-          "ts": "Tue, 29 Dec 2026 14:30:00 GMT",
           "section": "",
           "direct": false
         },
@@ -268,6 +268,22 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Catholic bishops criticize Trump policies",
+          "url": "https://religionnews.com/2026/12/29/catholic-bishops-criticize-trump-policies/",
+          "source": "RNS",
+          "ts": "Tue, 29 Dec 2026 19:55:04 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump Promises Regime Change Without the Hard Parts",
+          "url": "https://www.theatlantic.com/ideas/2026/12/the-contradiction-in-trumps-plans-for-cuba/689986/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-29T14:36:50-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "‘Twas Not the Season for Wind Power",
           "url": "https://www.nationalreview.com/article/twas-not-the-season-for-wind-power",
           "source": "National Review",
@@ -280,14 +296,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
           "source": "US news | The Guardian",
           "ts": "Tue, 29 Dec 2026 18:57:36 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Vatican confirms chow chow puppy is part of Pope Leo’s household",
-          "url": "https://religionnews.com/2026/12/29/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household/",
-          "source": "RNS",
-          "ts": "Tue, 29 Dec 2026 15:54:52 +0000",
           "section": "",
           "direct": false
         },
@@ -422,6 +430,14 @@
           "source": "Deutsche Welle",
           "ts": "2026-12-29T15:51:00Z",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "Confronting the “Ugly Sounds” of Corrupt Politicians. Beethoven’s Ninth Symphony. First Performed in Vienna 200 Years Ago",
+          "url": "https://michelchossudovsky.substack.com/p/confronting-the-ugly-sounds-of-corrupt",
+          "source": "Global Research",
+          "ts": "Tue, 29 Dec 2026 14:26:20 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false
         },
         {
@@ -568,6 +584,14 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "Ataque dos EUA a Cuba revela os planos de Trump para a hegemonia continental",
+          "url": "https://www.globalresearch.ca/ataque-dos-eua-a-cuba-revela-os-planos-de-trump-para-a-hegemonia-continental/5949393",
+          "source": "Global Research",
+          "ts": "Tue, 29 Dec 2026 19:41:28 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
           "title": "UN Security Council members spar over US strike on Cuba, international law",
           "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -616,6 +640,14 @@
           "direct": false
         },
         {
+          "title": "We texted 1,000 Americans about U.S. strikes in Cuba. Here’s what they said. - The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN19pcUZwLVZYUjVKVW43ZjJHQVJiQldUN2JJdGQwRWg5M2kzd3QyT0xCY0JLd2l5Mjh2bkE0eTdZQVppc1BTeEZJd1o3Mzh6WkYwWGpLeE5pNUdvbTlRZDRLZ2U3V2xCY0NfNFQ0MHJnMnhHZ2pCelM0bjg4dFJKZVZsZEFQT3hlNUUxMmRuYnFYUFVsb09vQmZEc1hhWkdMazRoYXowQzBLMVBUNTBtUW53c1ZMbGJhT2xKR2tpTXpXcXh2RmNn?oc=5",
+          "source": "Latin America News",
+          "ts": "Tue, 29 Dec 2026 18:00:00 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false
+        },
+        {
           "title": "Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.",
           "url": "https://www.armytimes.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/",
           "source": "News - Army Times",
@@ -640,14 +672,6 @@
           "direct": false
         },
         {
-          "title": "World powers urge no fresh US attacks on Cuba - AFP.com",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UVVZ6ajAwQU5lMkFUdXJIcXJrSXlndjdKOWpiNXFGR1hxRmhBUWRpY0JZN3lXNkdHMGpsOU9MbkJuVXRTdGgydjhSTXRkTEpkMnhqZlg4dnh5eEFiQUVsUlpUb0RBcFYzMDNKSzV0MnVjSEE?oc=5",
-          "source": "Latin America News",
-          "ts": "Tue, 29 Dec 2026 16:52:30 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
-        },
-        {
           "title": "Trump’s Motives in Cuba Are Obviously Suspect",
           "url": "https://www.theatlantic.com/ideas/2026/12/trump-war-cuba-strikes-justification/689987/?utm_source=feed",
           "source": "The Atlantic",
@@ -661,6 +685,14 @@
           "source": "The Atlantic",
           "ts": "2026-12-29T10:40:00-05:00",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "Economic Coercion and the Limits of Liberty: US Sanctions and Cuba’s Tourism Sector",
+          "url": "https://www.globalresearch.ca/economic-coercion-limits-liberty-us-sanctions-cuba-tourism-sector/5939814",
+          "source": "Global Research",
+          "ts": "Tue, 29 Dec 2026 15:26:11 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false
         },
         {
@@ -744,10 +776,10 @@
           "direct": false
         },
         {
-          "title": "DURHAM - Emergency Action: Stop the War on Cuba - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TTXY2V0FrN0VzbGZfeGFVNUtSQmVIcWIyWTJMMTd0S2s5X0pLdm5ZcFppWUtua2NUbW9Qc19XT3N6aHk5aWR6Rw?oc=5",
+          "title": "No War on Cuba! National Days of Action - CODEPINK - Women for Peace",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KcjNlVS04NnZ3eFFXVWFreUZBOVQza2x6eXlBSWdneGhHeU5XSG0tOERoOHBzb1lWYTc4VFcxVnozRVJYdDFXSA?oc=5",
           "source": "CODEPINK",
-          "ts": "Mon, 28 Dec 2026 23:00:00 GMT",
+          "ts": "Mon, 28 Dec 2026 22:13:36 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -764,22 +796,6 @@
           "url": "https://www.twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba",
           "source": "TWZ",
           "ts": "Mon, 28 Dec 2026 15:22:39 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
-          "url": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
-          "source": "Just Security",
-          "ts": "Mon, 28 Dec 2026 18:38:07 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Top Democrats Respond to Trump’s Cuba Attack by Arguing About Procedure",
-          "url": "https://theintercept.com/2026/12/28/trump-cuba-airstrikes-democrats-congress/",
-          "source": "The Intercept",
-          "ts": "Mon, 28 Dec 2026 18:06:53 +0000",
           "section": "",
           "direct": false
         },
@@ -877,6 +893,14 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "Iranian Smuggled 17 of His Countrymen into the US, DOJ Says",
+          "url": "https://headlineusa.com/iranian-smuggled-17-of-his-countrymen-into-the-us-doj-says/",
+          "source": "Ken Silva, Author at Headline USA",
+          "ts": "Tue, 29 Dec 2026 19:51:33 +0000",
+          "section": "PARA POLITICAL INTRIGUE",
+          "direct": false
+        },
+        {
           "title": "UK Prime Minister Frets Over Exposed Passport Data While Preparing To Make Teens Hand Over Their IDs",
           "url": "https://www.techdirt.com/2026/12/29/uk-prime-minister-frets-over-exposed-passport-data-while-preparing-to-make-teens-hand-over-their-ids/",
           "source": "Techdirt",
@@ -922,6 +946,22 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
+          "title": "US vice president to meet Israeli security adviser for talks on renewed war against Iran: Report",
+          "url": "https://www.middleeastmonitor.com/20261229-us-vice-president-to-meet-israeli-security-adviser-for-talks-on-renewed-war-against-iran-report/",
+          "source": "Middle East Monitor",
+          "ts": "Tue, 29 Dec 2026 19:53:33 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Israeli military kills 11-year-old girl on her way home from school in Gaza",
+          "url": "https://mondoweiss.net/2026/12/israeli-military-kills-11-year-old-girl-on-her-way-home-from-school-in-gaza/",
+          "source": "Mondoweiss",
+          "ts": "Tue, 29 Dec 2026 19:51:08 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
           "title": "Hezbollah supporters block Beirut’s Ring Bridge with burning tires in fresh protest",
           "url": "https://www.middleeastmonitor.com/20261229-hezbollah-supporters-block-beiruts-ring-bridge-with-burning-tires-in-fresh-protest/",
           "source": "Middle East Monitor",
@@ -930,42 +970,10 @@
           "direct": false
         },
         {
-          "title": "Yemeni army claims 863 Houthis ‘neutralised’ in 1,237 military operations",
-          "url": "https://www.middleeastmonitor.com/20261229-yemeni-army-claims-863-houthis-neutralized-in-1237-military-operations/",
-          "source": "Middle East Monitor",
-          "ts": "Tue, 29 Dec 2026 16:52:39 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "The Pro-Netanyahu Mobs Are Sending a Message to Trump",
-          "url": "https://www.theatlantic.com/international/2026/12/israel-netanyahu-trump/689989/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-29T08:59:09-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "We Pay, They Collect: How Washington’s War on Iran Is Enriching Russia, China and Iran, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/we-pay-they-collect-how-washingtons-war-on-iran-is-enriching-russia-china-and-iran/",
-          "source": "The Unz Review:",
-          "ts": "Tue, 29 Dec 2026 05:00:20 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "First the water, now the land: how Israel is slowly strangling a Palestinian herding community in the Jordan Valley",
           "url": "https://mondoweiss.net/2026/12/first-the-water-now-the-land-how-israel-is-slowly-strangling-a-palestinian-herding-community-in-the-jordan-valley/",
           "source": "Mondoweiss",
           "ts": "Mon, 28 Dec 2026 14:17:00 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "Eisenkot’s ‘government of change’ is off to a dangerously good start in Washington",
-          "url": "https://mondoweiss.net/2026/12/eisenkots-government-of-change-is-off-to-a-dangerously-good-start-in-washington/",
-          "source": "Mondoweiss",
-          "ts": "Sun, 27 Dec 2026 14:00:00 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -999,7 +1007,7 @@
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
         {
-          "title": "Judge Overturns Cases of Washington ICE Protesters",
+          "title": "Another Trump Prosecution of ICE Protesters Has Collapsed",
           "url": "https://www.motherjones.com/politics/2026/12/spokane-3-washington-ice-protest-cases-convictions-overturned-protest/",
           "source": "Mother Jones",
           "ts": "Tue, 29 Dec 2026 19:44:27 +0000",
