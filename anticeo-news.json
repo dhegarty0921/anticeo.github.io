@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:47:33.637760Z",
+  "generated_at": "2026-12-30T15:03:29.763604Z",
   "lead_date": "2026-12-30",
   "headline": {
     "title": "Will Lewis Cope return to Emmerdale? He’s just dropped his biggest hint yet",
@@ -54,6 +54,14 @@
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
+        {
+          "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Wed, 30 Dec 2026 14:46:48 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Rain on the Rose Parade for the second year in a row",
           "url": "https://www.latimes.com/california/newsletter/2026-12-30/rain-on-rose-parade-for-second-year-in-row",
@@ -155,14 +163,6 @@
           "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Wed, 30 Dec 2026 10:18:27 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "After Senate Win, Adam Hamilton Prepares for Swearing-In and Says He Aims to Unite Americans",
-          "url": "https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Wed, 30 Dec 2026 10:01:53 +0000",
           "section": "",
           "direct": false
         },
@@ -292,7 +292,7 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Everything Works Differently Than It Used To",
+          "title": "I Don’t Know How to Use My New Car",
           "url": "https://www.theatlantic.com/newsletters/2026/12/technology-changes-machinery-aging/689977/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-30T08:00:00-05:00",
@@ -401,6 +401,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Gaza: First They Destroyed Their Homes. Now the Rubble Turning Into a Commodity.",
+          "url": "https://www.globalresearch.ca/gaza-first-they-destroyed-homes-now-rubble-turning-commodity/5949346",
+          "source": "Global Research",
+          "ts": "Wed, 30 Dec 2026 14:51:36 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
           "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
           "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -438,14 +446,6 @@
           "source": "Defense One - All Content",
           "ts": "Wed, 30 Dec 2026 04:19:23 -0500",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "European Central Bank Chief Madame Christine Lagarde to Be the Next WEF CEO",
-          "url": "https://www.globalresearch.ca/european-central-bank-chief-ms-christine-lagarde-next-wef-ceo/5947793",
-          "source": "Global Research",
-          "ts": "Wed, 30 Dec 2026 03:39:19 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false
         },
         {
@@ -587,6 +587,14 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
+          "title": "Britain Influences Ukraine’s Future Through Rival Puppets Zelensky and Zaluzhny",
+          "url": "https://www.globalresearch.ca/britain-influences-ukraine-future-through-rival-puppets-zelensky-zaluzhny/5949376",
+          "source": "Global Research",
+          "ts": "Wed, 30 Dec 2026 14:53:17 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
           "title": "Trump has 'strong feeling' Putin wants to end war in Ukraine",
           "url": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -648,6 +656,14 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "Grifter Trump Moves to Privatize Cuba’s Wealth",
+          "url": "https://www.globalresearch.ca/grifter-trump-moves-privatize-cuba-wealth/5949367",
+          "source": "Global Research",
+          "ts": "Wed, 30 Dec 2026 14:55:27 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
           "title": "Which countries support US aggression towards Cuba, and why?",
           "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -672,22 +688,6 @@
           "direct": false
         },
         {
-          "title": "The Uncommitted and Craven: US Allies React to Trump’s Attack on Cuba",
-          "url": "https://www.globalresearch.ca/us-allies-react-trump-attack-cuba/5949438",
-          "source": "Global Research",
-          "ts": "Wed, 30 Dec 2026 13:17:56 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
-          "title": "Donald Trump Strikes Again, This Time It’s Cuba",
-          "url": "https://www.globalresearch.ca/donald-trump-strikes-again-cuba/5949429",
-          "source": "Global Research",
-          "ts": "Wed, 30 Dec 2026 13:16:47 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
-        },
-        {
           "title": "First Thing: UN security council members denounce US attack on Cuba",
           "url": "https://www.theguardian.com/us-news/2026/dec/30/first-thing-un-security-council-members-denounce-us-attack-on-cuba",
           "source": "US news | The Guardian",
@@ -696,19 +696,19 @@
           "direct": false
         },
         {
+          "title": "Cuban Americans in Miami optimistic after US attack: ‘A free Cuba will start new businesses’ - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRDFsOFZEQ1BsZGQ1NURqMkdobTNOTmdNVmM1a0R1aWRwT0h0U2c4UU16VENMd2Joc1NKTWJENnE3bGVPeWJtQnRFTUlVeVZDbEhxTmdudmJCeDBrSjhzM1BKNnN2RWFsTjRqN3VCeHVteXA3ZklMVkpvWDlIcEFkblhfem91NUdCRS01Qm1IQm9nM3daU1JVSQ?oc=5",
+          "source": "Latin America News",
+          "ts": "Wed, 30 Dec 2026 13:12:00 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false
+        },
+        {
           "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
           "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
           "source": "NPR Topics: News",
           "ts": "Wed, 30 Dec 2026 07:46:19 -0500",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
-          "source": "Latin America News",
-          "ts": "Wed, 30 Dec 2026 12:30:30 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
@@ -872,14 +872,6 @@
           "direct": false
         },
         {
-          "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
-          "url": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
-          "source": "Just Security",
-          "ts": "Mon, 28 Dec 2026 18:38:07 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Left in Europe condemns US bombing of Cuba: ‘Morally and politically wrong’",
           "url": "https://breakthroughnews.org/2026/12/28/left-in-europe-condemns-us-bombing-of-cuba-morally-and-politically-wrong/",
           "source": "BreakThrough News",
@@ -969,14 +961,6 @@
           "url": "https://www.techdirt.com/2026/12/29/2026-the-year-the-measles-ran-wild-in-america/",
           "source": "Techdirt",
           "ts": "Wed, 30 Dec 2026 04:12:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Selling Access to Trump’s Truth Social Appears Unconstitutional, Judge Finds",
-          "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/",
-          "source": "The Intercept",
-          "ts": "Tue, 29 Dec 2026 23:29:28 +0000",
           "section": "",
           "direct": false
         },
