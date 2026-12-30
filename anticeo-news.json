@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:33:11.124293Z",
+  "generated_at": "2026-12-30T11:47:22.842263Z",
   "lead_date": "2026-12-30",
   "headline": {
     "title": "Will Lewis Cope return to Emmerdale? He’s just dropped his biggest hint yet",
@@ -151,8 +151,8 @@
           "direct": false
         },
         {
-          "title": "How the social safety net has shrunk under Trump",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+          "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
           "source": "NPR Topics: Politics",
           "ts": "Wed, 30 Dec 2026 05:00:00 -0500",
           "section": "",
@@ -175,8 +175,8 @@
           "direct": false
         },
         {
-          "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+          "title": "How the social safety net has shrunk under Trump",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
           "source": "NPR Topics: Politics",
           "ts": "Wed, 30 Dec 2026 05:00:00 -0500",
           "section": "",
@@ -324,18 +324,18 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "We’re forgetting one of the most important lessons of the HIV epidemic",
-          "url": "https://www.vox.com/future-perfect/515995/needle-syringe-exchanges-hiv-prevention-drug-death-aids",
-          "source": "Vox",
-          "ts": "2026-12-30T06:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "António Guterres Leaves a Diminished U.N.",
           "url": "https://www.nationalreview.com/article/ant-nio-guterres-leaves-a-diminished-u-n",
           "source": "National Review",
           "ts": "Wed, 30 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "We’re forgetting one of the most important lessons of the HIV epidemic",
+          "url": "https://www.vox.com/future-perfect/515995/needle-syringe-exchanges-hiv-prevention-drug-death-aids",
+          "source": "Vox",
+          "ts": "2026-12-30T06:00:00-05:00",
           "section": "",
           "direct": false
         },
@@ -425,6 +425,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Germany news: Most expect far-right AfD support to grow",
+          "url": "https://www.dw.com/en/germany-news-most-expect-far-right-afd-support-to-grow/live-80319715?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-30T11:38:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Germany: Federal prosecutors take over Russia-linked arson plot probe",
           "url": "https://www.dw.com/en/germany-federal-prosecutors-take-over-russia-linked-arson-plot-probe/a-80319659?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -477,14 +485,6 @@
           "url": "https://www.dw.com/en/the-battles-of-a-female-hijab-wearing-referee-in-germany/a-80316027?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-30T10:46:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Dune: Part Three to screen in China after delay due to Dali Lama row",
-          "url": "https://www.dw.com/en/dune-part-three-to-screen-in-china-after-delay-due-to-dali-lama-row/a-80319130?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-30T10:24:00Z",
           "section": "",
           "direct": false
         },
@@ -696,6 +696,14 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "Is this the reason Trump chose to strike Cuba now?",
+          "url": "https://www.vox.com/podcasts/515935/trump-cuba-strikes-why-now-explained",
+          "source": "Vox",
+          "ts": "2026-12-30T06:30:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "How Marco Rubio’s ‘house organ’ introduced the Cuban drone threat",
           "url": "https://thegrayzone.com/2026/12/30/marco-rubios-house-organ-cuban-drone-threat/",
           "source": "The Grayzone",
@@ -804,14 +812,6 @@
           "url": "https://www.theatlantic.com/national-security/2026/12/russia-cuba-trump-putin/689991/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-29T17:01:12-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "What Trump’s Cuba strikes are really about",
-          "url": "https://www.vox.com/politics/515957/why-trump-bombed-cuba-war-strikes",
-          "source": "Vox",
-          "ts": "2026-12-29T16:10:00-05:00",
           "section": "",
           "direct": false
         },
@@ -928,6 +928,14 @@
           "direct": false
         },
         {
+          "title": "U.S. strikes Cuba; Israel has killed at least 75,000 Palestinians in Gaza; Congo tops 7,000 Ebola deaths",
+          "url": "https://www.dropsitenews.com/p/us-attacks-cuba-israeli-genocide-75000-dead-democratic-republic-congo-ebola",
+          "source": "Drop Site News",
+          "ts": "Mon, 28 Dec 2026 15:24:45 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "The U.S. Assault on Cuba Is the Latest Act in a Long, Dark History of Aggression",
           "url": "https://inthesetimes.com/article/assault-cuba-trump-castro-hegseth",
           "source": "In These Times",
@@ -989,6 +997,22 @@
           "direct": false
         },
         {
+          "title": "Selling Access to Trump’s Truth Social Appears Unconstitutional, Judge Finds",
+          "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/",
+          "source": "The Intercept",
+          "ts": "Tue, 29 Dec 2026 23:29:28 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Veteran Software Programmer Decides To Quit An Industry Robbed Of Joy By AI. Who’s Next?",
+          "url": "https://www.techdirt.com/2026/12/29/veteran-software-programmer-decides-to-quit-an-industry-robbed-of-joy-by-ai-whos-next/",
+          "source": "Techdirt",
+          "ts": "Tue, 29 Dec 2026 21:12:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Iranian Smuggled 17 of His Countrymen into the US, DOJ Says",
           "url": "https://headlineusa.com/iranian-smuggled-17-of-his-countrymen-into-the-us-doj-says/",
           "source": "Ken Silva, Author at Headline USA",
@@ -1019,6 +1043,14 @@
           "ts": "Tue, 29 Dec 2026 14:27:10 +0000",
           "section": "PARA POLITICAL INTRIGUE",
           "direct": false
+        },
+        {
+          "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
+          "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
+          "source": "Deeplinks",
+          "ts": "Mon, 28 Dec 2026 17:31:10 +0000",
+          "section": "",
+          "direct": false
         }
       ]
     },
@@ -1026,18 +1058,18 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Peace Now: Eisenkot government continues settlement expansion in the occupied West Bank",
-          "url": "https://www.middleeastmonitor.com/20261230-peace-now-eisenkot-government-continues-settlement-expansion-in-the-occupied-west-bank/",
+          "title": "Arab League Condemns Ethiopian aggression against Sudan, reaffirms support for Its sovereignty",
+          "url": "https://www.middleeastmonitor.com/20261230-arab-league-condemns-ethiopian-aggression-against-sudan-reaffirms-support-for-its-sovereignty/",
           "source": "Middle East Monitor",
-          "ts": "Wed, 30 Dec 2026 11:30:43 +0000",
+          "ts": "Wed, 30 Dec 2026 11:41:43 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
-          "title": "Lebanese internal security forces deny involvement in assassination of senior Hezbollah commander",
-          "url": "https://www.middleeastmonitor.com/20261230-lebanese-internal-security-forces-deny-involvement-in-assassination-of-senior-hezbollah-commander/",
+          "title": "Peace Now: Eisenkot government continues settlement expansion in the occupied West Bank",
+          "url": "https://www.middleeastmonitor.com/20261230-peace-now-eisenkot-government-continues-settlement-expansion-in-the-occupied-west-bank/",
           "source": "Middle East Monitor",
-          "ts": "Wed, 30 Dec 2026 11:10:53 +0000",
+          "ts": "Wed, 30 Dec 2026 11:30:43 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -1062,14 +1094,6 @@
           "url": "https://mondoweiss.net/2026/12/first-the-water-now-the-land-how-israel-is-slowly-strangling-a-palestinian-herding-community-in-the-jordan-valley/",
           "source": "Mondoweiss",
           "ts": "Mon, 28 Dec 2026 14:17:00 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "Opinion | A state that gouges out people's eyes - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRXZXV3FiSjNHektnaFdaaWRmTk9MY2Iwdklkb01zYjNhYXIwNElGM1hjWUdQbUk1Q2ZTQ2ZWTHF0SkpCTi1qMnRWRFY0Z1k1NmkzdFlfZjI5dkZMLWRibWZjOVBXUDB0dkZyckV5ckx0TDVtNGRESG0yQlJHN0I0cUlDcmxMOE9WSWI4MUhyQXNwTmE5NVB2MjhGdHdyRTFNcWpDT3M3cHJ4MnBYWVRDS0k1VjFreVY1RXBwZXNiVnZDVnp4MXQ2dlhsWEsweVp1b0RlUjdpNEtMV29V?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Sun, 27 Dec 2026 03:45:00 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
