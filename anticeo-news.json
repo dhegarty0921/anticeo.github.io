@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:18:39.141899Z",
+  "generated_at": "2026-12-30T07:32:44.058264Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -75,6 +75,14 @@
           "url": "https://www.currentaffairs.org/news/bari-weiss-and-the-debasement-of-american-intellectual-life",
           "source": "blog",
           "ts": "Wed, 30 Dec 2026 06:00:00 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Washington Built the Dollar’s Rivals, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/washington-built-the-dollars-rivals/",
+          "source": "The Unz Review:",
+          "ts": "Wed, 30 Dec 2026 05:00:02 +0000",
           "section": "",
           "direct": false
         },
@@ -239,14 +247,6 @@
           "direct": false
         },
         {
-          "title": "Waiting for the Apocalypse, by Chris Hedges",
-          "url": "https://www.unz.com/article/waiting-for-the-apocalypse/",
-          "source": "The Unz Review:",
-          "ts": "Tue, 29 Dec 2026 05:00:42 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "How Canada is turning its cultural hits into a soft power play",
           "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -369,6 +369,22 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Leverkusen collapse kills eight as police investigate blast",
+          "url": "https://www.dw.com/en/leverkusen-collapse-kills-eight-as-police-investigate-blast/a-79708217?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-30T07:18:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "New Zealand denied historic Test series win over Australia by rain",
+          "url": "https://www.aljazeera.com/sports/2026/12/30/new-zealand-australia-third-test-drawn-rain-melbourne-cricket?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 30 Dec 2026 06:56:51 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
           "url": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -381,14 +397,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Wed, 30 Dec 2026 06:05:55 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Google says hackers stole code from Gemini AI models",
-          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 30 Dec 2026 06:03:52 +0000",
           "section": "",
           "direct": false
         },
@@ -437,14 +445,6 @@
           "url": "https://www.armytimes.com/news/your-army/2026/12/29/ousted-army-v-corps-commander-arrested-charged-with-dwi/",
           "source": "News - Army Times",
           "ts": "Tue, 29 Dec 2026 21:45:42 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Nigeria: ADC appeals ruling against presidential candidate",
-          "url": "https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-29T21:22:00Z",
           "section": "",
           "direct": false
         },
@@ -501,14 +501,6 @@
           "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
           "source": "Naval News",
           "ts": "Sun, 27 Dec 2026 09:29:28 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5",
-          "source": "via Google News",
-          "ts": "Sun, 27 Dec 2026 06:07:44 GMT",
           "section": "",
           "direct": false
         }
@@ -808,6 +800,14 @@
           "direct": false
         },
         {
+          "title": "The Island that Stood with the Oppressed: Why the World Stands with Cuba Today - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQnNNbGNoSnRqcWhtNlZpVUJWbE5rMjBIVzAxSk5mY2FlNlYtcV8xZ2pSVHBzTlNSNHJjR0VGSXk3YmxHblozUUJjMzBlN281cmRXSkFxMlRrRW10ZkV1WGxFdlRJVjdQWWVvSnp3QW5LYlZjaUlENjJ6UDVOWGU1c0pzMEJhUGhDaFA3U3hDU3JFbnlFRk5SNjllb2o1SU9JOHVRR1pLNE9GNW5xMHVXVnV6cw?oc=5",
+          "source": "via Google News",
+          "ts": "Mon, 28 Dec 2026 23:22:01 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "DURHAM - Emergency Action: Stop the War on Cuba - CODEPINK - Women for Peace",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TTXY2V0FrN0VzbGZfeGFVNUtSQmVIcWIyWTJMMTd0S2s5X0pLdm5ZcFppWUtua2NUbW9Qc19XT3N6aHk5aWR6Rw?oc=5",
           "source": "CODEPINK",
@@ -954,18 +954,18 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Turkish municipality names street after Mohamed Salah in Trabzon",
-          "url": "https://www.middleeastmonitor.com/20261230-turkish-municipality-names-street-after-mohamed-salah-in-trabzon/",
+          "title": "Israeli military court sentences Palestinian girl, 16, to 10 months in prison",
+          "url": "https://www.middleeastmonitor.com/20261230-israeli-military-court-sentences-palestinian-girl-16-to-10-months-in-prison/",
           "source": "Middle East Monitor",
-          "ts": "Wed, 30 Dec 2026 07:10:43 +0000",
+          "ts": "Wed, 30 Dec 2026 07:23:32 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
-          "title": "Palestinian Christian leaders urge EU to halt illegal Israeli settlement expansion around Bethlehem",
-          "url": "https://www.middleeastmonitor.com/20261229-palestinian-christian-leaders-urge-eu-to-halt-illegal-israeli-settlement-expansion-around-bethlehem/",
+          "title": "Turkish municipality names street after Mohamed Salah in Trabzon",
+          "url": "https://www.middleeastmonitor.com/20261230-turkish-municipality-names-street-after-mohamed-salah-in-trabzon/",
           "source": "Middle East Monitor",
-          "ts": "Tue, 29 Dec 2026 21:26:43 +0000",
+          "ts": "Wed, 30 Dec 2026 07:10:43 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
