@@ -138,6 +138,17 @@ RULES = [
             "guatemala","guatemalan","el salvador","salvadoran","costa rica","costa rican",
             "panama","panamanian","dominican republic","haiti","haitian",
             "puerto rico","puerto rican"]},
+    {"title":"MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS",
+     "domains":[],
+     "keyword_first":True,
+     "any":["police brutality lawsuit","police brutality lawsuits",
+            "police misconduct lawsuit","police misconduct lawsuits",
+            "police lawsuit","police lawsuits","police settlement","police settlements",
+            "police payout","police payouts","police liability","police liability costs",
+            "police misconduct settlement","police misconduct settlements",
+            "police brutality settlement","police brutality settlements",
+            "bankruptcy due to police","police misconduct bankruptcy",
+            "police lawsuit bankruptcy","police settlement bankruptcy"]},
     {"title":"YOU LIVE IN A SHITHOLE COUNTRY",
      "domains":[],
      "any":[
@@ -147,13 +158,7 @@ RULES = [
             "officer-involved shooting","officer involved shooting",
             "police misconduct","police abuse","excessive force","police accountability",
             "death in police custody","deaths in police custody",
-            # Police lawsuits and municipal financial collapse
-            "police brutality lawsuit","police brutality lawsuits",
-            "police misconduct lawsuit","police misconduct lawsuits",
-            "police lawsuit","police lawsuits","police settlement","police settlements",
-            "police payout","police payouts","police liability","police liability costs",
-            "police misconduct settlement","police misconduct settlements",
-            "police brutality settlement","police brutality settlements",
+            # Municipal financial collapse
             "municipal bankruptcy","municipal bankruptcies","municipal insolvency",
             "city bankruptcy","city bankruptcies","city goes bankrupt","cities going bankrupt",
             "town bankruptcy","town bankruptcies",
@@ -258,7 +263,7 @@ RULES = [
      "domains":["lawfaremedia.org","eff.org","techdirt.com","justsecurity.org","theintercept.com","scheerpost.com","unlimitedhangout.com","dropsitenews.com"],
      "any":["cia","fbi","nsa","surveillance","whistleblower","leak","foia","espionage","spying","spy agency","informant","homeland security","doj","dhs","patriot act","9/11","oklahoma city","okc bombing"]}
 ]
-ORDER = ["CHUDS VS SHITLIBS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MILITARY INDUSTRIAL COMPLEX",
+ORDER = ["CHUDS VS SHITLIBS","MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS","YOU LIVE IN A SHITHOLE COUNTRY","CULTURE WAR","MILITARY INDUSTRIAL COMPLEX",
          "PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY","URKANAZI NIGHTMARES","WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES","PARA POLITICAL INTRIGUE","SETTLER COLONIAL STATE GENOCIDE",
          "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION","EPSTEIN"]
 

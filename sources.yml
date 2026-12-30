@@ -80,6 +80,9 @@ feeds:
  # --- WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES ---
   - https://news.google.com/rss/search?q=%28Cuba%20OR%20Cuban%20OR%20Venezuela%20OR%20Venezuelan%20OR%20%22Latin%20America%22%20OR%20%22Latin%20American%22%29&hl=en-US&gl=US&ceid=US:en # Cuba, Venezuela, and regional Latin America coverage
 
+ # --- MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS ---
+  - https://news.google.com/rss/search?q=%22police%20misconduct%20lawsuit%22%20OR%20%22police%20brutality%20lawsuit%22%20OR%20%22police%20misconduct%20settlement%22%20OR%20%22police%20liability%20costs%22%20OR%20%22bankruptcy%20due%20to%20police%22%20OR%20%22police%20misconduct%20bankruptcy%22%20OR%20%22police%20lawsuit%20bankruptcy%22%20OR%20%22police%20settlement%20bankruptcy%22&hl=en-US&gl=US&ceid=US:en # Police lawsuits, settlements, and related municipal financial distress
+
  # --- General wires / balance (helps fill gaps & dedupe logic handles repeats) ---
   - https://truthdig.com/feed/
   - https://truthout.org/feed/ # Truthout (progressive wire; replaces The Forward)

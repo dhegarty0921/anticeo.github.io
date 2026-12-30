@@ -190,6 +190,29 @@ categories:
       - haitian
       - puerto rico
       - puerto rican
+  - key: MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS
+    max_items: 40
+    any:
+      - police brutality lawsuit
+      - police brutality lawsuits
+      - police misconduct lawsuit
+      - police misconduct lawsuits
+      - police lawsuit
+      - police lawsuits
+      - police settlement
+      - police settlements
+      - police payout
+      - police payouts
+      - police liability
+      - police liability costs
+      - police misconduct settlement
+      - police misconduct settlements
+      - police brutality settlement
+      - police brutality settlements
+      - bankruptcy due to police
+      - police misconduct bankruptcy
+      - police lawsuit bankruptcy
+      - police settlement bankruptcy
   - key: YOU LIVE IN A SHITHOLE COUNTRY
     max_items: 40
     fallback: true
@@ -211,23 +234,7 @@ categories:
       - police accountability
       - death in police custody
       - deaths in police custody
-      # Police lawsuits and municipal financial collapse
-      - police brutality lawsuit
-      - police brutality lawsuits
-      - police misconduct lawsuit
-      - police misconduct lawsuits
-      - police lawsuit
-      - police lawsuits
-      - police settlement
-      - police settlements
-      - police payout
-      - police payouts
-      - police liability
-      - police liability costs
-      - police misconduct settlement
-      - police misconduct settlements
-      - police brutality settlement
-      - police brutality settlements
+      # Municipal financial collapse
       - municipal bankruptcy
       - municipal bankruptcies
       - municipal insolvency

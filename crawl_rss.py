@@ -69,6 +69,7 @@ SECTION_HINT = {
     "https://immigrationimpact.com/feed/": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
     "https://news.google.com/rss/search?q=site:nipnlg.org&hl=en-US&gl=US&ceid=US:en": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
     "https://www.aclu.org/publications/feed": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
+    "https://news.google.com/rss/search?q=%22police%20misconduct%20lawsuit%22%20OR%20%22police%20brutality%20lawsuit%22%20OR%20%22police%20misconduct%20settlement%22%20OR%20%22police%20liability%20costs%22%20OR%20%22bankruptcy%20due%20to%20police%22%20OR%20%22police%20misconduct%20bankruptcy%22%20OR%20%22police%20lawsuit%20bankruptcy%22%20OR%20%22police%20settlement%20bankruptcy%22&hl=en-US&gl=US&ceid=US:en": "MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS",
     # YOU LIVE IN A SHITHOLE COUNTRY: US police oversight, social decay, and corruption.
     "https://filmthepolicela.com/feed/": "YOU LIVE IN A SHITHOLE COUNTRY",
     "https://endhomelessness.org/feed/": "YOU LIVE IN A SHITHOLE COUNTRY",
@@ -87,6 +88,7 @@ SOURCE_LABEL = {
     "https://www.aclu.org/publications/feed": "ACLU Reports",
     "https://news.google.com/rss/search?q=site:codepink.org&hl=en-US&gl=US&ceid=US:en": "CODEPINK",
     "https://news.google.com/rss/search?q=site:cdc.gov%20overdose%20deaths&hl=en-US&gl=US&ceid=US:en": "CDC Overdose Data",
+    "https://news.google.com/rss/search?q=%22police%20misconduct%20lawsuit%22%20OR%20%22police%20brutality%20lawsuit%22%20OR%20%22police%20misconduct%20settlement%22%20OR%20%22police%20liability%20costs%22%20OR%20%22bankruptcy%20due%20to%20police%22%20OR%20%22police%20misconduct%20bankruptcy%22%20OR%20%22police%20lawsuit%20bankruptcy%22%20OR%20%22police%20settlement%20bankruptcy%22&hl=en-US&gl=US&ceid=US:en": "Police Misconduct & Municipal Finance",
     "https://publictrusttracker.org/feed.xml": "Public Trust Tracker",
     "https://breakthroughnews.org/feed/": "BreakThrough News",
     "https://venezuelanalysis.com/feed/": "Venezuelanalysis",
