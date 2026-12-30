@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:04:50.273752Z",
+  "generated_at": "2026-12-30T12:22:23.599928Z",
   "lead_date": "2026-12-30",
   "headline": {
     "title": "Will Lewis Cope return to Emmerdale? He’s just dropped his biggest hint yet",
@@ -159,14 +159,6 @@
           "direct": false
         },
         {
-          "title": "How the social safety net has shrunk under Trump",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-          "source": "NPR Topics: Politics",
-          "ts": "Wed, 30 Dec 2026 05:00:00 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Vida después de Dilley: una madre y su hija pasaron 50 días detenidas. Al volver a casa seguían sin sentirse libres.",
           "url": "https://www.propublica.org/article/vida-despues-dilley-ariana-velasquez",
           "source": "ProPublica",
@@ -175,8 +167,8 @@
           "direct": false
         },
         {
-          "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+          "title": "How the social safety net has shrunk under Trump",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
           "source": "NPR Topics: Politics",
           "ts": "Wed, 30 Dec 2026 05:00:00 -0500",
           "section": "",
@@ -191,10 +183,10 @@
           "direct": false
         },
         {
-          "title": "Judge blocks Trump's sale of Truth Social access for $100,000",
-          "url": "https://www.washingtontimes.com/news/2026/dec/29/judge-blocks-trumps-sale-truth-social-access-100000/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 29 Dec 2026 18:43:55 -0500",
+          "title": "Washington Built the Dollar’s Rivals, by Larry C. Johnson",
+          "url": "https://www.unz.com/article/washington-built-the-dollars-rivals/",
+          "source": "The Unz Review:",
+          "ts": "Wed, 30 Dec 2026 05:00:02 +0000",
           "section": "",
           "direct": false
         },
@@ -271,6 +263,22 @@
           "direct": false
         },
         {
+          "title": "Introduction to Hans Blüher, Secessio Judaica (1922), by Alexander Jacob",
+          "url": "https://www.unz.com/article/introduction-to-hans-bluher-secessio-judaica-1922/",
+          "source": "The Unz Review:",
+          "ts": "Tue, 29 Dec 2026 05:00:46 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Waiting for the Apocalypse, by Chris Hedges",
+          "url": "https://www.unz.com/article/waiting-for-the-apocalypse/",
+          "source": "The Unz Review:",
+          "ts": "Tue, 29 Dec 2026 05:00:42 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "DNC Taps Strategist Who Helped Run Harris Dark Money Group to Oversee Presidential Primary Debates",
           "url": "https://readsludge.com/2026/12/28/dnc-taps-harris-dark-money-group-director-to-oversee-presidential-primary-debates/",
           "source": "Sludge",
@@ -293,14 +301,6 @@
           "ts": "Mon, 28 Dec 2026 12:09:44 GMT",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "How the Rising Cost of Living Is Changing the Habits of British Families",
-          "url": "https://www.thecanary.co/discovery/lifestyle/2026/12/26/how-the-rising-cost-of-living-is-changing-the-habits-of-british-families/",
-          "source": "Canary",
-          "ts": "Sat, 26 Dec 2026 12:06:16 +0000",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -308,8 +308,56 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "New York on the Potomac: Big Apple politicians will have outsize role in DC",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/new-york-schumer-jeffries-trump-washington",
+          "source": "US news | The Guardian",
+          "ts": "Wed, 30 Dec 2026 12:00:20 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Confessions of an AI-Obsessed CEO",
+          "url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-30T07:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "We had 26 predictions for 2026. Here’s how we did.",
+          "url": "https://www.vox.com/future-perfect/515812/fp-annual-predictions-2026-revisited",
+          "source": "Vox",
+          "ts": "2026-12-30T07:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The AfD Aren’t Actually Nazis",
+          "url": "https://www.theatlantic.com/international/2026/12/german-far-right-not-nazis/689946/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-30T07:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "A U.S. Debt Crisis Isn’t Coming—It’s Here",
+          "url": "https://www.theatlantic.com/ideas/2026/12/us-debt-crisis-arrival/689899/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-30T07:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "António Guterres Leaves a Diminished U.N.",
           "url": "https://www.nationalreview.com/article/ant-nio-guterres-leaves-a-diminished-u-n",
+          "source": "National Review",
+          "ts": "Wed, 30 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "William Barclay Allen, R.I.P.",
+          "url": "https://www.nationalreview.com/article/william-barclay-allen-r-i-p",
           "source": "National Review",
           "ts": "Wed, 30 Dec 2026 11:00:00 +0000",
           "section": "",
@@ -320,14 +368,6 @@
           "url": "https://www.vox.com/future-perfect/515995/needle-syringe-exchanges-hiv-prevention-drug-death-aids",
           "source": "Vox",
           "ts": "2026-12-30T06:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "William Barclay Allen, R.I.P.",
-          "url": "https://www.nationalreview.com/article/william-barclay-allen-r-i-p",
-          "source": "National Review",
-          "ts": "Wed, 30 Dec 2026 11:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -376,30 +416,6 @@
           "url": "https://religionnews.com/2026/12/29/reflections-on-the-deadly-shooting-at-a-california-sikh-gurdwara/",
           "source": "RNS",
           "ts": "Tue, 29 Dec 2026 22:27:22 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "15 <em>Atlantic</em> Stories You Might Have Missed",
-          "url": "https://www.theatlantic.com/newsletters/2026/12/15-atlantic-stories-you-might-have-missed/689951/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-29T17:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 29 Dec 2026 21:59:52 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump Promises Regime Change Without the Hard Parts",
-          "url": "https://www.theatlantic.com/ideas/2026/12/the-contradiction-in-trumps-plans-for-cuba/689986/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-29T14:36:50-05:00",
           "section": "",
           "direct": false
         }
@@ -473,6 +489,22 @@
           "direct": false
         },
         {
+          "title": "European Central Bank Chief Madame Christine Lagarde to Be the Next WEF CEO",
+          "url": "https://www.globalresearch.ca/european-central-bank-chief-ms-christine-lagarde-next-wef-ceo/5947793",
+          "source": "Global Research",
+          "ts": "Wed, 30 Dec 2026 03:39:19 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
+          "title": "PEACE – A Present for Shared Humanity",
+          "url": "https://www.globalresearch.ca/peace-present-shared-humanity/5948839",
+          "source": "Global Research",
+          "ts": "Wed, 30 Dec 2026 03:38:39 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
           "title": "This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army",
           "url": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
           "source": "TWZ",
@@ -529,10 +561,34 @@
           "direct": false
         },
         {
+          "title": "Denmark Orders Two ReconCraft Combatant Craft Medium Boats",
+          "url": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
+          "source": "Naval News",
+          "ts": "Tue, 29 Dec 2026 09:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Philippine Navy Tests Minelaying Off Subic Bay",
+          "url": "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/",
+          "source": "Naval News",
+          "ts": "Mon, 28 Dec 2026 09:28:37 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Iran Open Thread 2026-291",
           "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-291.html",
           "source": "Moon of Alabama",
           "ts": "Sun, 27 Dec 2026 15:48:30 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
+          "url": "https://www.navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial/",
+          "source": "Naval News",
+          "ts": "Sun, 27 Dec 2026 09:29:28 +0000",
           "section": "",
           "direct": false
         },
@@ -587,6 +643,14 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
+          "title": "Ucrânia está se tornando um polo de pedofilia",
+          "url": "https://www.globalresearch.ca/ucrania-esta-se-tornando-um-polo-de-pedofilia/5949412",
+          "source": "Global Research",
+          "ts": "Tue, 29 Dec 2026 20:13:06 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
           "title": "How the U.S. Used Ukraine",
           "url": "https://www.currentaffairs.org/news/how-the-u.s.-used-ukraine",
           "source": "blog",
@@ -624,6 +688,14 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+          "source": "NPR Topics: News",
+          "ts": "Wed, 30 Dec 2026 07:19:32 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Giant hailstones pelt Argentina during severe storm",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -632,7 +704,7 @@
           "direct": false
         },
         {
-          "title": "What reasons are US leaders giving for Cuba strike? - BBC",
+          "title": "What reasons are US leaders giving for Cuba strikes? - BBC",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOFhlaUQyNHBWS01lSmk5OUNNdjNza1dMc1BfLVJwOU02Yk1fWmhDZkQ0UzlSXzNOZERaOXB6TXlacHVyNU81Qm50WXFSQVpQRlFxVFVlNDQzOU0?oc=5",
           "source": "Latin America News",
           "ts": "Wed, 30 Dec 2026 11:43:44 GMT",
@@ -672,6 +744,14 @@
           "direct": false
         },
         {
+          "title": "Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
+          "source": "Latin America News",
+          "ts": "Wed, 30 Dec 2026 07:37:31 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false
+        },
+        {
           "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
           "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -688,14 +768,6 @@
           "direct": false
         },
         {
-          "title": "Trump hails 'extremely good' Cuba talks as world warns against more strikes - AFP.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1N4SUxLWkJTX010VTNQZGU0R00zQTY5OTFTVlNZUkJJUVdyeEpWaUlvVEQwSk5jTllIUnVCVnRUeTVIeGVKMExfcUY1aWVXODhYaFdZVGdGamN0UE5aZWF4TFVCTWVIY0l3MUJldzVnaE1TUTVDb3NBaHoyZDJLQmdJTnlYN1JuekM1QUhsSnVhak1IN0NWUg?oc=5",
-          "source": "Latin America News",
-          "ts": "Wed, 30 Dec 2026 02:23:05 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
-        },
-        {
           "title": "Cuba backlash at UN meeting puts distance between US and European allies",
           "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -708,14 +780,6 @@
           "url": "https://news.antiwar.com/2026/12/29/trump-was-briefed-on-uncorroborated-israeli-intelligence-about-alleged-iranian-drone-threat-from-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=trump-was-briefed-on-uncorroborated-israeli-intelligence-about-alleged-iranian-drone-threat-from-cuba",
           "source": "News From Antiwar.com",
           "ts": "Wed, 30 Dec 2026 01:01:07 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump, his team, push back on Cuba criticism as Democrats float impeachment over strikes",
-          "url": "https://www.washingtontimes.com/news/2026/dec/29/trump-team-pushes-back-cuba-criticism-democrats-float-impeachment/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 29 Dec 2026 18:39:08 -0500",
           "section": "",
           "direct": false
         },
@@ -740,22 +804,6 @@
           "url": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
           "source": "TWZ",
           "ts": "Tue, 29 Dec 2026 17:36:41 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump bombed Cuba. What comes next?",
-          "url": "https://www.vox.com/today-explained-newsletter/515907/cuba-strikes-whats-next",
-          "source": "Vox",
-          "ts": "2026-12-29T17:05:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Russia-Size Hole in Trump’s Cuba Strategy",
-          "url": "https://www.theatlantic.com/national-security/2026/12/russia-cuba-trump-putin/689991/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-29T17:01:12-05:00",
           "section": "",
           "direct": false
         },
@@ -824,14 +872,6 @@
           "direct": false
         },
         {
-          "title": "DURHAM - Emergency Action: Stop the War on Cuba - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TTXY2V0FrN0VzbGZfeGFVNUtSQmVIcWIyWTJMMTd0S2s5X0pLdm5ZcFppWUtua2NUbW9Qc19XT3N6aHk5aWR6Rw?oc=5",
-          "source": "CODEPINK",
-          "ts": "Mon, 28 Dec 2026 23:00:00 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
           "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
           "url": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
           "source": "Just Security",
@@ -856,26 +896,10 @@
           "direct": false
         },
         {
-          "title": "Tell Congress: Stop the War on Cuba! - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tV3lIQ1UyU3RQLW5oN3ByY01aa0RJVWtvN3JlN1JFclZvLU9Fd1JSeWNTMDYxVmM3QW5UNHJVWERqRnM5cFZfUXI3NV80UQ?oc=5",
-          "source": "CODEPINK",
-          "ts": "Mon, 28 Dec 2026 16:44:42 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
           "title": "Surprise! Trump Can’t Explain Why We’re Bombing Cuba",
           "url": "https://www.rollingstone.com/politics/politics-news/trump-explains-why-were-bombing-cuba-1235684063/",
           "source": "Rolling Stone",
           "ts": "Mon, 28 Dec 2026 16:33:02 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "U.S. strikes Cuba; Israel has killed at least 75,000 Palestinians in Gaza; Congo tops 7,000 Ebola deaths",
-          "url": "https://www.dropsitenews.com/p/us-attacks-cuba-israeli-genocide-75000-dead-democratic-republic-congo-ebola",
-          "source": "Drop Site News",
-          "ts": "Mon, 28 Dec 2026 15:24:45 GMT",
           "section": "",
           "direct": false
         },
@@ -957,6 +981,14 @@
           "direct": false
         },
         {
+          "title": "Iranian Smuggled 17 of His Countrymen into the US, DOJ Says",
+          "url": "https://headlineusa.com/iranian-smuggled-17-of-his-countrymen-into-the-us-doj-says/",
+          "source": "Ken Silva, Author at Headline USA",
+          "ts": "Tue, 29 Dec 2026 19:51:33 +0000",
+          "section": "PARA POLITICAL INTRIGUE",
+          "direct": false
+        },
+        {
           "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
           "source": "Deeplinks",
@@ -973,11 +1005,11 @@
           "direct": false
         },
         {
-          "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
-          "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
-          "source": "Deeplinks",
-          "ts": "Mon, 28 Dec 2026 17:31:10 +0000",
-          "section": "",
+          "title": "Bill Gates Injects $10 Billion into Group That Will Influence Global Affairs",
+          "url": "https://headlineusa.com/bill-gates-injects-10-billion-into-group-that-will-influence-global-affairs/",
+          "source": "Ken Silva, Author at Headline USA",
+          "ts": "Tue, 29 Dec 2026 14:27:10 +0000",
+          "section": "PARA POLITICAL INTRIGUE",
           "direct": false
         }
       ]
@@ -986,18 +1018,18 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Iraq reaches new understandings to consolidate arms under state control and integrate armed factions",
-          "url": "https://www.middleeastmonitor.com/20261230-iraq-reaches-new-understandings-to-consolidate-arms-under-state-control-and-integrate-armed-factions/",
+          "title": "Anadolu Agency buries evidence of Israeli crimes in Gaza at 15 secret locations worldwide",
+          "url": "https://www.middleeastmonitor.com/20261230-anadolu-agency-buries-evidence-of-israeli-crimes-in-gaza-at-15-secret-locations-worldwide/",
           "source": "Middle East Monitor",
-          "ts": "Wed, 30 Dec 2026 11:50:02 +0000",
+          "ts": "Wed, 30 Dec 2026 12:11:59 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
-          "title": "Arab League Condemns Ethiopian aggression against Sudan, reaffirms support for Its sovereignty",
-          "url": "https://www.middleeastmonitor.com/20261230-arab-league-condemns-ethiopian-aggression-against-sudan-reaffirms-support-for-its-sovereignty/",
+          "title": "Iraq reaches new understandings to consolidate arms under state control and integrate armed factions",
+          "url": "https://www.middleeastmonitor.com/20261230-iraq-reaches-new-understandings-to-consolidate-arms-under-state-control-and-integrate-armed-factions/",
           "source": "Middle East Monitor",
-          "ts": "Wed, 30 Dec 2026 11:41:43 +0000",
+          "ts": "Wed, 30 Dec 2026 11:50:02 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -1014,30 +1046,6 @@
           "url": "https://mondoweiss.net/2026/12/israeli-military-kills-11-year-old-girl-on-her-way-home-from-school-in-gaza/",
           "source": "Mondoweiss",
           "ts": "Tue, 29 Dec 2026 19:51:08 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "Biden’s genocidal hand-holding of Netanyahu worse than we realized",
-          "url": "https://electronicintifada.net/content/bidens-genocidal-hand-holding-netanyahu-worse-we-realized/51831",
-          "source": "The Electronic Intifada",
-          "ts": "Tue, 29 Dec 2026 13:47:40 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "Eisenkot battles Netanyahu and woos Democratic leaders",
-          "url": "https://electronicintifada.net/blogs/michael-f-brown/eisenkot-battles-netanyahu-and-woos-democratic-leaders",
-          "source": "The Electronic Intifada",
-          "ts": "Mon, 28 Dec 2026 23:36:00 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
-        },
-        {
-          "title": "Livestream: Jewish terrorism in America",
-          "url": "https://electronicintifada.net/blogs/eli-gerzon/livestream-jewish-terrorism-america",
-          "source": "The Electronic Intifada",
-          "ts": "Mon, 28 Dec 2026 21:45:09 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -1083,14 +1091,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees",
           "source": "US news | The Guardian",
           "ts": "Wed, 30 Dec 2026 11:00:19 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
-          "url": "https://www.washingtontimes.com/news/2026/dec/29/man-shot-ice-officer-san-antonio-recently-suffered-stroke-attorney/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Tue, 29 Dec 2026 19:24:56 -0500",
           "section": "",
           "direct": false
         },
