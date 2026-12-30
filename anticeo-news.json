@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:47:37.359557Z",
+  "generated_at": "2026-12-30T00:07:52.501863Z",
   "lead_date": "2026-12-29",
   "headline": {
     "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
@@ -54,6 +54,14 @@
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
+        {
+          "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Tue, 29 Dec 2026 23:46:29 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "New Year's Eve celebration in Downtown L.A. canceled because of incoming storms",
           "url": "https://www.latimes.com/california/story/2026-12-29/downtown-la-new-years-celebration-canceled-due-to-incoming-storms",
@@ -123,14 +131,6 @@
           "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
           "source": "NPR Topics: News",
           "ts": "Tue, 29 Dec 2026 17:08:49 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Tue, 29 Dec 2026 22:06:58 GMT",
           "section": "",
           "direct": false
         },
@@ -223,10 +223,18 @@
           "direct": false
         },
         {
-          "title": "My Interrogation at the Hands of the Chinese Police, by Edward Dutton",
-          "url": "https://www.unz.com/article/my-interrogation-at-the-hands-of-the-chinese-police/",
+          "title": "Introduction to Hans Blüher, Secessio Judaica (1922), by Alexander Jacob",
+          "url": "https://www.unz.com/article/introduction-to-hans-bluher-secessio-judaica-1922/",
           "source": "The Unz Review:",
-          "ts": "Tue, 29 Dec 2026 05:00:27 +0000",
+          "ts": "Tue, 29 Dec 2026 05:00:46 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Waiting for the Apocalypse, by Chris Hedges",
+          "url": "https://www.unz.com/article/waiting-for-the-apocalypse/",
+          "source": "The Unz Review:",
+          "ts": "Tue, 29 Dec 2026 05:00:42 +0000",
           "section": "",
           "direct": false
         },
@@ -275,14 +283,6 @@
     {
       "title": "CULTURE WAR",
       "items": [
-        {
-          "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
-          "source": "US news | The Guardian",
-          "ts": "Tue, 29 Dec 2026 22:34:50 GMT",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "Reflections on the deadly shooting at a California Sikh gurdwara",
           "url": "https://religionnews.com/2026/12/29/reflections-on-the-deadly-shooting-at-a-california-sikh-gurdwara/",
@@ -369,18 +369,26 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-          "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+          "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+          "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 29 Dec 2026 23:42:03 +0000",
+          "ts": "Wed, 30 Dec 2026 00:01:08 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+          "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 29 Dec 2026 23:12:08 +0000",
+          "ts": "Wed, 30 Dec 2026 00:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Astronauts complete spacewalk to repair ISS cooling system",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Tue, 29 Dec 2026 23:58:34 +0000",
           "section": "",
           "direct": false
         },
@@ -538,14 +546,6 @@
     {
       "title": "URKANAZI NIGHTMARES",
       "items": [
-        {
-          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-          "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Tue, 29 Dec 2026 23:24:49 +0000",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "Ucrânia está se tornando um polo de pedofilia",
           "url": "https://www.globalresearch.ca/ucrania-esta-se-tornando-um-polo-de-pedofilia/5949412",
@@ -772,14 +772,6 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGFqQ2p3a2VxMVN4NWpIMXRWSVhScWxrd1VUaGUtQ19SQUJoMzl1TWlkck5qZGszNFlnTFRtWk04amRVNXZGT1pQdG9RUzBtUUNjSFZ0aERHMF9VeFdnWXRGV1JObmtORndnRkJFa29ZSmxkWThkUnYyNDIxYjVhUkd1YkpOMnR5cFg5cUd4VjdXdmpz?oc=5",
           "source": "Venezuelanalysis (via Google News)",
           "ts": "Tue, 29 Dec 2026 05:44:51 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Cuba Was Bombed for Committing the Original Sin, by Nate Bear",
-          "url": "https://www.unz.com/article/cuba-was-bombed-for-committing-the-original-sin/",
-          "source": "The Unz Review:",
-          "ts": "Tue, 29 Dec 2026 05:00:26 +0000",
           "section": "",
           "direct": false
         },
@@ -1035,6 +1027,14 @@
           "url": "https://truthout.org/articles/trump-threatens-to-ban-remittances-to-somalia-after-judge-pauses-deportations/",
           "source": "Truthout",
           "ts": "Tue, 29 Dec 2026 19:43:14 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "San Francisco officials release autopsy of educator fatally shot by off-duty CBP officer",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer",
+          "source": "US news | The Guardian",
+          "ts": "Tue, 29 Dec 2026 19:33:41 GMT",
           "section": "",
           "direct": false
         },
