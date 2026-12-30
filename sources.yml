@@ -49,7 +49,7 @@ feeds:
   - https://mikopeled.com/feed/ # Miko Peled (blog)
   - https://news.google.com/rss/search?q=site:davidsheen.com&hl=en-US&gl=US&ceid=US:en # David Sheen (via Google News mirror; no native feed)
   - https://news.google.com/rss/search?q=site:haaretz.com+%22Gideon+Levy%22&hl=en-US&gl=US&ceid=US:en # Gideon Levy @ Haaretz (via Google News mirror; Haaretz blocks bots)
-  - https://news.google.com/rss/search?q=site:nybooks.com+%22Wallace+Shawn%22&hl=en-US&gl=US&ceid=US:en # Wallace Shawn @ NYRB (via Google News mirror; no author feed)
+  - https://news.google.com/rss/search?q=site:nybooks.com+%22Wallace+Shawn%22&hl=en-US&gl=US&ceid=US:en # Wallace Shawn @ NYRB (via Google News mirror; unpinned - keyword routing)
   - https://news.google.com/rss/search?q=%22Ben+Cohen%22+%22Ben+%26+Jerry%27s%22&hl=en-US&gl=US&ceid=US:en # Ben Cohen (Ben & Jerry's co-founder, via Google News mirror; unpinned - keyword routing)
   - https://thegrayzone.com/feed/ # The Grayzone (Israel lobby/censorship investigations)
   - https://mondoweiss.net/feed/ # Mondoweiss
@@ -62,7 +62,7 @@ feeds:
   - https://latinorebels.com/feed/ # Latino Rebels (immigration/ICE beat, pinned)
   - https://documentedny.com/feed/ # Documented NY (immigrant communities NYC, pinned)
   - https://borderlessmag.org/feed/ # Borderless Magazine (immigration, pinned)
-  - https://immigrationimpact.com/feed/ # Immigration Impact (American Immigration Council)
+  - https://immigrationimpact.org/feed/ # Immigration Impact (American Immigration Council)
   - https://www.motherjones.com/feed/ # Mother Jones (ICE/deportation investigations)
   - https://www.propublica.org/feed/ # ProPublica (immigration investigations)
   - https://inthesetimes.com/feed # In These Times (immigration/labor)
@@ -73,8 +73,8 @@ feeds:
   - https://newsroom.ucla.edu/rss.xml # UCLA newsroom (Behind Bars ICE-custody-deaths dataset & research; routes by keyword)
   - https://www.themarshallproject.org/rss/recent # Marshall Project (criminal justice/ICE accountability; routes by keyword)
   - https://thelalocal.org/feed/ # LA Local (replaces L.A. TACO for LA immigration/ICE surge coverage; routes by keyword)
-  - https://lapublicpress.org/feed/ # LA Public Press (nonprofit LA journalism; ICE raids/DHS surge coverage, routes by keyword)
-  - https://www.latimes.com/california.rss # LA Times California section (ICE-surge/voter-intimidation coverage; routes by keyword)
+  - https://lapublicpress.org/feed/ # LA Public Press (nonprofit LA journalism, ICE raids/DHS surge coverage, pinned)
+  - https://www.latimes.com/california.rss # LA Times California section (ICE-surge/voter-intimidation coverage, pinned)
   - https://filmthepolicela.com/feed/ # Film The Police LA (police oversight/accountability, pinned)
 
  # --- WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES ---
@@ -100,6 +100,11 @@ feeds:
 # Direct-link pages without RSS feeds. Optional publication dates are
 # preserved; undated resources are not labeled as new stories.
 pages:
+  - url: https://www.wsws.org/en/articles/2026/12/30/xkoz-d30.html
+    title: "Oregon state continues to conceal bodycam footage of police killing of Katherine “Katie” Timmerman"
+    source: World Socialist Web Site
+    section: YOU LIVE IN A SHITHOLE COUNTRY
+    published: "2026-12-30"
   - url: https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews
     title: "Arab bus driver attacked by group of yeshiva Jews"
     source: Al Jazeera
