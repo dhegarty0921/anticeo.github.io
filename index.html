@@ -181,7 +181,7 @@
       grid-template-columns: 1fr;
       gap: 14px;
       align-items: center;
-      width: min(100%, 1100px);
+      width: min(100%, 680px);
       margin: 22px auto 0;
       line-height: 0;
     }
@@ -295,7 +295,6 @@
       .site-shell { width: min(100% - 56px, 1380px); }
       .masthead { padding-top: 24px; }
       .lead { padding: 34px 22px 32px; }
-      .lead-art { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .news-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       .news-column { padding-inline: 20px; }
       .news-column:first-child { padding-left: 0; }
@@ -304,6 +303,10 @@
       .story-link { font-size: 14px; }
     }
     @media (min-width: 1100px) {
+      .lead-art {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        width: min(100%, 1200px);
+      }
       .news-column { padding-inline: 28px; }
       .story-link { font-size: 15px; }
     }
@@ -348,10 +351,13 @@
   <p class="lead-source" id="lead-source">Via THEPINKNEWS.COM ↗</p>
   <div class="lead-art">
     <figure class="lead-art-item">
-      <img src="./lead-cartoon.webp" alt="Editorial cartoon of Donald Trump pointing toward bombs falling on Cuba while protesters demand release of the Epstein files" width="1200" height="1200" fetchpriority="high" decoding="async">
+      <img src="./lead-fascism.webp" alt="Meme contrasting &quot;How liberals think fascism works&quot; with &quot;How fascism actually works&quot; using voting and political-portrait panels" width="1065" height="1369" fetchpriority="high" decoding="async">
     </figure>
     <figure class="lead-art-item">
-      <img src="./lead-narco-rubio.webp" alt="Highlighted excerpt from Granma’s &quot;Narco Rubio&quot; article by Jorge Elbaum about Marco Rubio’s family and Havana casinos" width="1795" height="1495" decoding="async">
+      <img src="./lead-buttons.webp" alt="Cartoon of Donald Trump sweating while choosing between buttons labeled &quot;Bomb kids&quot; and &quot;Rape kids&quot;" width="544" height="680" decoding="async">
+    </figure>
+    <figure class="lead-art-item">
+      <img src="./lead-class-war.webp" alt="Cartoon of a wealthy man watching two people argue in a glass enclosure, captioned &quot;They got you fighting a culture war to stop you from fighting a class war&quot;" width="546" height="680" decoding="async">
     </figure>
   </div>
   <p class="lead-rotation">Top story updates daily at midnight Pacific</p>

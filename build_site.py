@@ -153,10 +153,13 @@ def render_index(news):
   <p class="lead-source" id="lead-source">Via {html.escape(host_name(lead_url))} ↗</p>
   <div class="lead-art">
     <figure class="lead-art-item">
-      <img src="./lead-cartoon.webp" alt="Editorial cartoon of Donald Trump pointing toward bombs falling on Cuba while protesters demand release of the Epstein files" width="1200" height="1200" fetchpriority="high" decoding="async">
+      <img src="./lead-fascism.webp" alt="Meme contrasting &quot;How liberals think fascism works&quot; with &quot;How fascism actually works&quot; using voting and political-portrait panels" width="1065" height="1369" fetchpriority="high" decoding="async">
     </figure>
     <figure class="lead-art-item">
-      <img src="./lead-narco-rubio.webp" alt="Highlighted excerpt from Granma’s &quot;Narco Rubio&quot; article by Jorge Elbaum about Marco Rubio’s family and Havana casinos" width="1795" height="1495" decoding="async">
+      <img src="./lead-buttons.webp" alt="Cartoon of Donald Trump sweating while choosing between buttons labeled &quot;Bomb kids&quot; and &quot;Rape kids&quot;" width="544" height="680" decoding="async">
+    </figure>
+    <figure class="lead-art-item">
+      <img src="./lead-class-war.webp" alt="Cartoon of a wealthy man watching two people argue in a glass enclosure, captioned &quot;They got you fighting a culture war to stop you from fighting a class war&quot;" width="546" height="680" decoding="async">
     </figure>
   </div>
   <p class="lead-rotation">Top story updates daily at midnight Pacific</p>
