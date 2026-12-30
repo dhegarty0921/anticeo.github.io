@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:32:50.881008Z",
+  "generated_at": "2026-12-30T16:47:26.625244Z",
   "lead_date": "2026-12-30",
   "headline": {
     "title": "Will Lewis Cope return to Emmerdale? He’s just dropped his biggest hint yet",
@@ -54,6 +54,30 @@
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
+        {
+          "title": "Catastrophic rain feared as L.A. New Year's storm forecast worsens considerably",
+          "url": "https://www.latimes.com/california/story/2026-12-30/catastrophic-new-years-rain-california",
+          "source": "California",
+          "ts": "Wed, 30 Dec 2026 16:36:12 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Hochul Is a Surprising Model for Dem Governance",
+          "url": "https://www.realclearpolitics.com/state-elections/links/hochul-is-a-surprising-model-for-dem-governance-2026-12-30",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Wed, 30 Dec 2026 10:36:04 -0600",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Grinches Who Stole U.S. Manufacturing",
+          "url": "https://www.realclearpolitics.com/trade/links/the-grinches-who-stole-us-manufacturing-2026-12-30",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Wed, 30 Dec 2026 10:36:04 -0600",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "GK Barry makes quiet return to social media after Ella Rutherford split",
           "url": "https://www.thepinknews.com/2026/12/30/gk-barry-instagram-ella-rutherford/",
@@ -119,38 +143,6 @@
           "direct": false
         },
         {
-          "title": "Rain on the Rose Parade for the second year in a row",
-          "url": "https://www.latimes.com/california/newsletter/2026-12-30/rain-on-rose-parade-for-second-year-in-row",
-          "source": "California",
-          "ts": "Wed, 30 Dec 2026 14:30:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "My Year of Grieving My Son in Front of Millions",
-          "url": "https://www.realclearpolitics.com/cultural-issues/links/my-year-of-grieving-my-son-in-front-of-millions-2026-12-30",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Wed, 30 Dec 2026 07:49:09 -0600",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "New York City Is Thriving Under Mamdani",
-          "url": "https://www.realclearpolitics.com/uncategorized/links/new-york-city-is-thriving-under-mamdani-2026-12-30",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Wed, 30 Dec 2026 07:48:37 -0600",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Why 1176 BC Was the Best Year in History",
-          "url": "https://www.realclearpolitics.com/uncategorized/links/why-1176bc-was-the-best-year-in-history-2026-12-30",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Wed, 30 Dec 2026 07:43:48 -0600",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "She Led the Fight to Ban Discrimination in Organ Transplants—And Finally Won",
           "url": "https://www.motherjones.com/politics/2026/12/she-led-the-fight-to-ban-discrimination-in-organ-transplants-and-finally-won/",
           "source": "Mother Jones",
@@ -207,10 +199,10 @@
           "direct": false
         },
         {
-          "title": "Washington Built the Dollar’s Rivals, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/washington-built-the-dollars-rivals/",
+          "title": "'Those Who Foolishly Seek Power…', by Jeffrey D. Sachs",
+          "url": "https://www.unz.com/article/those-who-foolishly-seek-power/",
           "source": "The Unz Review:",
-          "ts": "Wed, 30 Dec 2026 05:00:02 +0000",
+          "ts": "Wed, 30 Dec 2026 05:00:15 +0000",
           "section": "",
           "direct": false
         },
@@ -318,14 +310,6 @@
         {
           "title": "António Guterres Leaves a Diminished U.N.",
           "url": "https://www.nationalreview.com/article/ant-nio-guterres-leaves-a-diminished-u-n",
-          "source": "National Review",
-          "ts": "Wed, 30 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "William Barclay Allen, R.I.P.",
-          "url": "https://www.nationalreview.com/article/william-barclay-allen-r-i-p",
           "source": "National Review",
           "ts": "Wed, 30 Dec 2026 11:00:00 +0000",
           "section": "",
@@ -457,18 +441,18 @@
           "direct": false
         },
         {
-          "title": "Taiwan Is Not China",
-          "url": "https://www.nationalreview.com/article/taiwan-is-not-china",
-          "source": "National Review",
-          "ts": "Wed, 30 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "2026 in review: Marine Corps",
           "url": "https://www.defenseone.com/policy/2026/12/2026-review-marine-corps/417994/",
           "source": "Defense One - All Content",
           "ts": "Wed, 30 Dec 2026 06:00:00 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Taiwan Is Not China",
+          "url": "https://www.nationalreview.com/article/taiwan-is-not-china",
+          "source": "National Review",
+          "ts": "Wed, 30 Dec 2026 11:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -664,6 +648,22 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "The Cuba Attack’s Opponents Are as Unpersuasive as Its Advocates",
+          "url": "https://www.nationalreview.com/article/the-cuba-attack-s-opponents-are-as-unpersuasive-as-its-advocates",
+          "source": "National Review",
+          "ts": "Wed, 30 Dec 2026 16:44:12 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Questions Congress Should Ask About the Cuba Strike",
+          "url": "https://www.realclearpolitics.com/caribbean/links/questions-congress-should-ask-about-the-cuba-strike-2026-12-30",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Wed, 30 Dec 2026 10:36:00 -0600",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "“Slow genocide” in Israeli prisons; U.S. grounds flights in Thailand, targeting Iranians abroad; Ivory Coast to deploy troops to Haiti",
           "url": "https://www.dropsitenews.com/p/israel-prisons-united-states-thailand-iran-ivory-coast-haiti",
           "source": "Drop Site News",
@@ -693,6 +693,14 @@
           "source": "Global Research",
           "ts": "Wed, 30 Dec 2026 15:53:25 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
+          "title": "Statement on President Trump’s latest attack on Cuba - Center for Arms Control and Non-Proliferation",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLURmN1BYb3dYcnp1aW5ZLUxYeW0zWGhRVXc4R0hfQmZnUU84VDFlUkhtR0dLT2pKS2tCNzRENk5YLWFuZFFHQXBVclNSLWRqS0VfQjd4RUtHMEw0cU5RdzdBQl9uRkhEWnhuQnhOWlkzaU1pRFF6OGhPTDFTM0ZwdkRPcll2TF9DM0E?oc=5",
+          "source": "Latin America News",
+          "ts": "Wed, 30 Dec 2026 15:47:24 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
@@ -741,14 +749,6 @@
           "source": "NPR Topics: Politics",
           "ts": "Wed, 30 Dec 2026 07:19:32 -0500",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies - NPR",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdTV4enNsSEpqRGl2ZGVoMHlJSFZGWXVWb0I5WmJtQUxjMy1sRzBwOURlYU5SWG85NmllQnlwODd1OEthWmJwZXZzb1g0UzFPMWF1VUltalk1SlFhbGpOTDlvbUZVbE5kNWMteXkwWVN0Z2djSFg2alhPQTMzNUpBdXJXNG1mYmhPMHVEalFR?oc=5",
-          "source": "Latin America News",
-          "ts": "Wed, 30 Dec 2026 12:19:32 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
@@ -864,6 +864,14 @@
           "direct": false
         },
         {
+          "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
+          "url": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
+          "source": "Just Security",
+          "ts": "Mon, 28 Dec 2026 18:38:07 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Left in Europe condemns US bombing of Cuba: ‘Morally and politically wrong’",
           "url": "https://breakthroughnews.org/2026/12/28/left-in-europe-condemns-us-bombing-of-cuba-morally-and-politically-wrong/",
           "source": "BreakThrough News",
@@ -965,6 +973,14 @@
           "direct": false
         },
         {
+          "title": "Selling Access to Trump’s Truth Social Appears Unconstitutional, Judge Finds",
+          "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/",
+          "source": "The Intercept",
+          "ts": "Tue, 29 Dec 2026 23:29:28 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Iranian Smuggled 17 of His Countrymen into the US, DOJ Says",
           "url": "https://headlineusa.com/iranian-smuggled-17-of-his-countrymen-into-the-us-doj-says/",
           "source": "Ken Silva, Author at Headline USA",
@@ -985,6 +1001,14 @@
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online",
           "source": "Deeplinks",
           "ts": "Tue, 29 Dec 2026 17:26:53 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
+          "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
+          "source": "Deeplinks",
+          "ts": "Mon, 28 Dec 2026 17:31:10 +0000",
           "section": "",
           "direct": false
         }
@@ -1092,6 +1116,14 @@
           "source": "Documented",
           "ts": "Wed, 30 Dec 2026 12:00:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
+          "direct": false
+        },
+        {
+          "title": "Judge Springs Woman Arrested By ICE In A Seattle Airport; Highlights ICE’s Generally Shitty Behavior",
+          "url": "https://www.techdirt.com/2026/12/29/judge-springs-woman-arrested-by-ice-in-a-seattle-airport-highlights-ices-generally-shitty-behavior/",
+          "source": "Techdirt",
+          "ts": "Tue, 29 Dec 2026 23:11:00 +0000",
+          "section": "",
           "direct": false
         },
         {
