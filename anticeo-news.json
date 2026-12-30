@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:17:25.913472Z",
+  "generated_at": "2026-12-30T19:32:43.017478Z",
   "lead_date": "2026-12-30",
   "headline": {
     "title": "Will Lewis Cope return to Emmerdale? He’s just dropped his biggest hint yet",
@@ -54,6 +54,14 @@
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
+        {
+          "title": "Ahead of major storm, LA increases its emergency shelter beds. More open by Wednesday",
+          "url": "https://thelalocal.org/public-safety/la-emergency-shelter-beds-winter-storm/",
+          "source": "LA Local",
+          "ts": "Wed, 30 Dec 2026 19:23:43 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "A huge El Niño-fueled storm system is moving in SoCal. Here’s the latest",
           "url": "https://thelalocal.org/los-angeles-county/el-nino-storm-los-angeles/",
@@ -135,10 +143,18 @@
           "direct": false
         },
         {
-          "title": "Koreatown’s skate plaza is a worldwide destination for skaters",
-          "url": "https://thelalocal.org/neighborhoods/koreatown/jkwon-skateboard-plaza-sundays-koreatown-december-2026/",
-          "source": "LA Local",
-          "ts": "Wed, 30 Dec 2026 17:00:00 +0000",
+          "title": "Marjorie Taylor Greene: 'Narcissist' Trump has ruined GOP's chances in 2028",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/marjorie-taylor-greene-narcissist-trump-ruined-gops-chances-2028/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 30 Dec 2026 11:47:56 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Congress punts Los Angeles' $3.52B Olympic funding request to new year",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/congress-punts-los-angeles-352b-olympic-funding-request-new-year/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 30 Dec 2026 11:40:00 -0500",
           "section": "",
           "direct": false
         },
@@ -203,30 +219,6 @@
           "url": "https://www.currentaffairs.org/news/bari-weiss-and-the-debasement-of-american-intellectual-life",
           "source": "blog",
           "ts": "Wed, 30 Dec 2026 06:00:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Paint Ain’t Quaint, by Tobias Langdon",
-          "url": "https://www.unz.com/article/paint-aint-quaint/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 30 Dec 2026 05:00:54 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Rep. Luna and Witnesses Spill RFK Assassination Secrets, by Kevin Barrett",
-          "url": "https://www.unz.com/kbarrett/rep-luna-and-witnesses-spill-rfk-assassination-secrets/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 30 Dec 2026 05:00:45 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "A Lifetime of Watching Civilization Transition Into Barbarism, by Paul Craig Roberts",
-          "url": "https://www.unz.com/proberts/a-lifetime-of-watching-civilization-transition-into-barbarism/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 30 Dec 2026 05:00:19 +0000",
           "section": "",
           "direct": false
         },
@@ -348,6 +340,14 @@
           "direct": false
         },
         {
+          "title": "Blue wave ushers in most LGBT members in Congress ever",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/blue-wave-ushers-lgbt-members-congress-ever/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 30 Dec 2026 11:26:24 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "I Don’t Know How to Use My New Car",
           "url": "https://www.theatlantic.com/newsletters/2026/12/technology-changes-machinery-aging/689977/?utm_source=feed",
           "source": "The Atlantic",
@@ -417,6 +417,30 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "China Eying Sixth-Generation Naval Fighter: Pentagon Report",
+          "url": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report",
+          "source": "TWZ",
+          "ts": "Wed, 30 Dec 2026 14:24:50 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 30 Dec 2026 19:21:54 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 30 Dec 2026 19:21:53 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "US Army accepts first M1E3 Abrams prototype",
           "url": "https://www.armytimes.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/",
           "source": "News - Army Times",
@@ -437,14 +461,6 @@
           "url": "https://news.antiwar.com/2026/12/30/saudi-airstrike-in-yemen-massacres-family-of-10-including-eight-children-health-ministry/?utm_source=rss&utm_medium=rss&utm_campaign=saudi-airstrike-in-yemen-massacres-family-of-10-including-eight-children-health-ministry",
           "source": "News From Antiwar.com",
           "ts": "Wed, 30 Dec 2026 17:48:46 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
-          "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 30 Dec 2026 17:42:11 +0000",
           "section": "",
           "direct": false
         },
@@ -473,14 +489,6 @@
           "direct": false
         },
         {
-          "title": "Aston Villa vs Liverpool LIVE: Premier League",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 30 Dec 2026 17:15:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "US soldier the third to die this month in ‘non-combat vehicle accident’ in Jordan",
           "url": "https://www.armytimes.com/news/your-army/2026/12/30/us-soldier-the-third-to-die-this-month-in-non-combat-vehicle-accident-in-jordan/",
           "source": "News - Army Times",
@@ -493,14 +501,6 @@
           "url": "https://www.dw.com/en/gucci-apologizes-for-leaked-cow-comments-about-customers/a-80320430?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-30T16:22:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
-          "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
-          "source": "Naval News",
-          "ts": "Wed, 30 Dec 2026 15:59:38 +0000",
           "section": "",
           "direct": false
         },
@@ -545,14 +545,6 @@
           "direct": false
         },
         {
-          "title": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
-          "url": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
-          "source": "TWZ",
-          "ts": "Tue, 29 Dec 2026 17:10:29 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Ousted Army V Corps commander arrested, charged with DWI",
           "url": "https://www.armytimes.com/news/your-army/2026/12/29/ousted-army-v-corps-commander-arrested-charged-with-dwi/",
           "source": "News - Army Times",
@@ -581,22 +573,6 @@
           "url": "https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/",
           "source": "War on the Rocks",
           "ts": "Tue, 29 Dec 2026 09:00:28 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Denmark Orders Two ReconCraft Combatant Craft Medium Boats",
-          "url": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
-          "source": "Naval News",
-          "ts": "Tue, 29 Dec 2026 09:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Philippine Navy Tests Minelaying Off Subic Bay",
-          "url": "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/",
-          "source": "Naval News",
-          "ts": "Mon, 28 Dec 2026 09:28:37 +0000",
           "section": "",
           "direct": false
         }
@@ -688,18 +664,34 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
-          "title": "‘Symbolic Opposition’: Democrats Plan Vote on Cuba War Powers Resolution They Expect Trump To Veto",
-          "url": "https://news.antiwar.com/2026/12/30/symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto/?utm_source=rss&utm_medium=rss&utm_campaign=symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto",
-          "source": "News From Antiwar.com",
-          "ts": "Wed, 30 Dec 2026 18:57:25 +0000",
+          "title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Lots Of Options",
+          "url": "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options",
+          "source": "TWZ",
+          "ts": "Wed, 30 Dec 2026 14:27:05 -0500",
           "section": "",
           "direct": false
         },
         {
-          "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
-          "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
+          "title": "Mexico Seems Determined To Repeat The Mistakes Of France’s ‘Three Strikes’ Hadopi Law",
+          "url": "https://www.techdirt.com/2026/12/30/mexico-seems-determined-to-repeat-the-mistakes-of-frances-three-strikes-hadopi-law/",
+          "source": "Techdirt",
+          "ts": "Wed, 30 Dec 2026 19:20:33 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 30 Dec 2026 18:56:01 +0000",
+          "ts": "Wed, 30 Dec 2026 19:08:05 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "‘Symbolic Opposition’: Democrats Plan Vote on Cuba War Powers Resolution They Expect Trump To Veto",
+          "url": "https://news.antiwar.com/2026/12/30/symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto/?utm_source=rss&utm_medium=rss&utm_campaign=symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto",
+          "source": "News From Antiwar.com",
+          "ts": "Wed, 30 Dec 2026 18:57:25 +0000",
           "section": "",
           "direct": false
         },
@@ -744,6 +736,14 @@
           "direct": false
         },
         {
+          "title": "Selected Articles: Cuba – Victim or Else?",
+          "url": "https://www.globalresearch.ca/selected-articles-cuba-victim-or-else/5949495",
+          "source": "Global Research",
+          "ts": "Wed, 30 Dec 2026 16:54:57 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
           "title": "The Cuba Attack’s Opponents Are as Unpersuasive as Its Advocates",
           "url": "https://www.nationalreview.com/article/the-cuba-attack-s-opponents-are-as-unpersuasive-as-its-advocates",
           "source": "National Review",
@@ -773,6 +773,22 @@
           "source": "BBC News",
           "ts": "Wed, 30 Dec 2026 16:12:12 GMT",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "US Attack on Cuba Reveals Trump’s Plans for Continental Hegemony",
+          "url": "https://www.globalresearch.ca/us-attack-cuba-reveals-trump-plans-continental-hegemony/5949382",
+          "source": "Global Research",
+          "ts": "Wed, 30 Dec 2026 15:54:43 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false
+        },
+        {
+          "title": "U.S. Military Interventions in Venezuela and Cuba: Secure Regional Coercion and the Appropriation of Wealth",
+          "url": "https://www.globalresearch.ca/us-military-interventions-venezuela-cuba-secure-resources/5949446",
+          "source": "Global Research",
+          "ts": "Wed, 30 Dec 2026 15:53:25 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false
         },
         {
@@ -828,14 +844,6 @@
           "url": "https://theintercept.com/2026/12/29/guantanamo-bay-cuba-troops-living-conditions-squalor/",
           "source": "The Intercept",
           "ts": "Tue, 29 Dec 2026 23:30:48 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It",
-          "url": "https://www.twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
-          "source": "TWZ",
-          "ts": "Tue, 29 Dec 2026 17:36:41 -0500",
           "section": "",
           "direct": false
         },
@@ -957,14 +965,6 @@
           "direct": false
         },
         {
-          "title": "Oh Look, ‘Smart’ TVs Found Spying On Users, Again",
-          "url": "https://www.techdirt.com/2026/12/30/oh-look-smart-tvs-found-spying-on-users-again/",
-          "source": "Techdirt",
-          "ts": "Wed, 30 Dec 2026 13:31:59 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "The Millionaire Workers at the Heart of the Country’s Highest-Profile Labor Battle",
           "url": "https://theintercept.com/2026/12/30/mlb-lockout-union-2027-season/",
           "source": "The Intercept",
@@ -1054,6 +1054,30 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GXzE2MERQemIxNHg3cUV4VDFKX3drRjR4VWh0UXN4bEZMWXhoQnFvNk96OF9waktEVzJvd0dsYnlONkR0RTJOYzdacVZrQkd6Z2JGTWpSLUNqZk1sVXRvWnVTcjNTR0pXWUE?oc=5",
           "source": "+972 Magazine (via Google News)",
           "ts": "Tue, 29 Dec 2026 19:56:16 GMT",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Biden’s genocidal hand-holding of Netanyahu worse than we realized",
+          "url": "https://electronicintifada.net/content/bidens-genocidal-hand-holding-netanyahu-worse-we-realized/51831",
+          "source": "The Electronic Intifada",
+          "ts": "Tue, 29 Dec 2026 13:47:40 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Eisenkot battles Netanyahu and woos Democratic leaders",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/eisenkot-battles-netanyahu-and-woos-democratic-leaders",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 28 Dec 2026 23:36:00 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Livestream: Jewish terrorism in America",
+          "url": "https://electronicintifada.net/blogs/eli-gerzon/livestream-jewish-terrorism-america",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 28 Dec 2026 21:45:09 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
