@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:32:38.038970Z",
+  "generated_at": "2026-12-30T23:47:13.888529Z",
   "lead_date": "2026-12-30",
   "headline": {
     "title": "Will Lewis Cope return to Emmerdale? He’s just dropped his biggest hint yet",
@@ -58,6 +58,14 @@
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
+        {
+          "title": "Justice Department sues to block more California laws aimed at reining in federal agents",
+          "url": "https://www.latimes.com/california/story/2026-12-30/justice-department-sues-to-block-more-california-laws-aimed-at-reining-in-federal-agents",
+          "source": "California",
+          "ts": "Wed, 30 Dec 2026 23:31:39 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Zach Bryan and wife Samantha Leonard are expecting their first baby",
           "url": "https://www.thepinknews.com/2026/12/30/zach-bryan-wife-samantha-leonard-pregnant/",
@@ -187,14 +195,6 @@
           "direct": false
         },
         {
-          "title": "Catastrophic rain feared as L.A. New Year's storm forecast worsens considerably",
-          "url": "https://www.latimes.com/california/story/2026-12-30/catastrophic-new-years-rain-california",
-          "source": "California",
-          "ts": "Wed, 30 Dec 2026 16:36:12 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "How BAAJA Weakens State and Tribal Water Protection Powers",
           "url": "https://www.truthdig.com/articles/how-baaja-weakens-state-and-tribal-water-protection-powers/?utm_source=rss&utm_medium=rss&utm_campaign=how-baaja-weakens-state-and-tribal-water-protection-powers",
           "source": "Truthdig",
@@ -243,7 +243,7 @@
           "direct": false
         },
         {
-          "title": "Injuries and Deaths Related to Pedal Bicycles, Electric ... - Centers for Disease Control and Prevention | CDC (.gov)",
+          "title": "Injuries and Deaths Related to Pedal Bicycles, Electric Bicycles, and Electric Scooters — Washington, 2020–2025 - Centers for Disease Control and Prevention | CDC (.gov)",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWSkRBMlpNSUpZNnFCMmhPTTNxNVdHMUJzcjFuVXRQdGI0cGEyZkJyWmZKNHJLU1h2bFREUW1nampvX0lqY3JIRm9CdmF0c016OHhINTU3S1FHTkJhbGJNbw?oc=5",
           "source": "CDC Overdose Data",
           "ts": "Tue, 29 Dec 2026 21:46:08 GMT",
@@ -421,6 +421,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 30 Dec 2026 23:29:19 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "India sets up commission to redraw country's electoral map",
           "url": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -481,14 +489,6 @@
           "url": "https://theintercept.com/2026/12/30/fetterman-schumer-senate-foreign-relations-israel-iran-war/",
           "source": "The Intercept",
           "ts": "Wed, 30 Dec 2026 22:10:27 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 30 Dec 2026 21:48:32 +0000",
           "section": "",
           "direct": false
         },
@@ -597,14 +597,6 @@
           "direct": false
         },
         {
-          "title": "Israel Detains Palestinian-American Father, Denies Him Access to Lawyer - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTERzT3h4OUY3ZlYwTzdxbFBuQzVPQ05QbzU3a3hkZnZmWHVZQWV6WURaMWFhdVlXTklOZjNLTTVsSFNnWFRqLWI4LW5CdGpFeFktNnMzMzZwaERvSHlWWWJlRmJpYl8wTVZfMXJzbXhJZVZibzA0N085NUp3QzI5cC1XRF9mUGlPaFZwc0NNTEpuSFc4Rk5WZm5SeXRjeV9iY1dlN3A1cmpYUQ?oc=5",
-          "source": "via Google News",
-          "ts": "Wed, 30 Dec 2026 02:07:49 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army (Updated)",
           "url": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
           "source": "TWZ",
@@ -641,6 +633,14 @@
           "url": "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/",
           "source": "Naval News",
           "ts": "Mon, 28 Dec 2026 09:28:37 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5",
+          "source": "via Google News",
+          "ts": "Sun, 27 Dec 2026 06:07:44 GMT",
           "section": "",
           "direct": false
         }
