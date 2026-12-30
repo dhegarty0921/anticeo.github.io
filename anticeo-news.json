@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:32:37.803237Z",
+  "generated_at": "2026-12-30T14:47:33.637760Z",
   "lead_date": "2026-12-30",
   "headline": {
     "title": "Will Lewis Cope return to Emmerdale? He’s just dropped his biggest hint yet",
@@ -54,6 +54,14 @@
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
+        {
+          "title": "Rain on the Rose Parade for the second year in a row",
+          "url": "https://www.latimes.com/california/newsletter/2026-12-30/rain-on-rose-parade-for-second-year-in-row",
+          "source": "California",
+          "ts": "Wed, 30 Dec 2026 14:30:00 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "26 Queer Venues That Shaped Pop Culture",
           "url": "https://www.thepinknews.com/2026/12/30/queer-venues-pop-music/",
@@ -139,14 +147,6 @@
           "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies",
           "source": "ProPublica",
           "ts": "Wed, 30 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "These books about Black L.A.'s past explain the community today",
-          "url": "https://www.latimes.com/california/story/2026-12-30/books-about-black-los-angeles-2026",
-          "source": "California",
-          "ts": "Wed, 30 Dec 2026 11:00:00 GMT",
           "section": "",
           "direct": false
         },
@@ -401,18 +401,18 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Israel joining UNICEF board despite killing more than 20,000 children",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
+          "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 30 Dec 2026 13:56:46 +0000",
+          "ts": "Wed, 30 Dec 2026 14:26:40 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Train crashes into SUV stuck on railway tracks in New York",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
+          "title": "Tourist bypasses security and parachutes from Tower of Pisa",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tourist-bypasses-security-and-parachutes-from-tower-of-pisa?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 30 Dec 2026 13:13:07 +0000",
+          "ts": "Wed, 30 Dec 2026 14:05:55 +0000",
           "section": "",
           "direct": false
         },
@@ -587,6 +587,14 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
+          "title": "Trump has 'strong feeling' Putin wants to end war in Ukraine",
+          "url": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-30T14:33:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Russia and Ukraine POW exchange underway in Belarus",
           "url": "https://www.dw.com/en/russia-and-ukraine-pow-exchange-underway-in-belarus/a-80320855?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -640,18 +648,18 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
-          "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
-          "url": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Wed, 30 Dec 2026 13:54:41 +0000",
+          "title": "Which countries support US aggression towards Cuba, and why?",
+          "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Wed, 30 Dec 2026 14:02:56 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
-          "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 30 Dec 2026 13:51:50 +0000",
+          "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Wed, 30 Dec 2026 13:54:41 +0000",
           "section": "",
           "direct": false
         },
@@ -688,27 +696,19 @@
           "direct": false
         },
         {
-          "title": "Cuban Americans in Miami optimistic after US attack: ‘A free Cuba will start new businesses’ - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRDFsOFZEQ1BsZGQ1NURqMkdobTNOTmdNVmM1a0R1aWRwT0h0U2c4UU16VENMd2Joc1NKTWJENnE3bGVPeWJtQnRFTUlVeVZDbEhxTmdudmJCeDBrSjhzM1BKNnN2RWFsTjRqN3VCeHVteXA3ZklMVkpvWDlIcEFkblhfem91NUdCRS01Qm1IQm9nM3daU1JVSQ?oc=5",
-          "source": "Latin America News",
-          "ts": "Wed, 30 Dec 2026 13:12:00 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
-        },
-        {
-          "title": "Pope Leo urges US and Cuba to end conflict through dialogue",
-          "url": "https://www.dw.com/en/pope-leo-urges-us-and-cuba-to-end-conflict-through-dialogue/a-80320657?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-30T12:58:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
           "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
           "source": "NPR Topics: News",
           "ts": "Wed, 30 Dec 2026 07:46:19 -0500",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+          "source": "Latin America News",
+          "ts": "Wed, 30 Dec 2026 12:30:30 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
@@ -872,6 +872,14 @@
           "direct": false
         },
         {
+          "title": "Expert Q & A: The U.S. Strikes on Cuba Clearly Violate International Law",
+          "url": "https://www.justsecurity.org/180639/cuba-us-military-international-law/?utm_source=rss&utm_medium=rss&utm_campaign=cuba-us-military-international-law",
+          "source": "Just Security",
+          "ts": "Mon, 28 Dec 2026 18:38:07 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Left in Europe condemns US bombing of Cuba: ‘Morally and politically wrong’",
           "url": "https://breakthroughnews.org/2026/12/28/left-in-europe-condemns-us-bombing-of-cuba-morally-and-politically-wrong/",
           "source": "BreakThrough News",
@@ -961,6 +969,14 @@
           "url": "https://www.techdirt.com/2026/12/29/2026-the-year-the-measles-ran-wild-in-america/",
           "source": "Techdirt",
           "ts": "Wed, 30 Dec 2026 04:12:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Selling Access to Trump’s Truth Social Appears Unconstitutional, Judge Finds",
+          "url": "https://theintercept.com/2026/12/29/trump-truth-social-lawsuit-intercept/",
+          "source": "The Intercept",
+          "ts": "Tue, 29 Dec 2026 23:29:28 +0000",
           "section": "",
           "direct": false
         },
