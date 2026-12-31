@@ -103,6 +103,11 @@ feeds:
 # Direct-link pages without RSS feeds. Optional publication dates are
 # preserved; undated resources are not labeled as new stories.
 pages:
+  - url: https://www.kron4.com/news/bay-area/sf-police-used-excessive-force-in-wrongful-2024-arrest-watchdog-agency-finds/
+    title: "SF police used excessive force in wrongful 2024 arrest, watchdog agency finds"
+    source: KRON4
+    section: MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS
+    pinned: true
   - url: https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html
     title: "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting"
     source: The New York Times
