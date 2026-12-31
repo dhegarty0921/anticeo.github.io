@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:20:26.042108Z",
+  "generated_at": "2026-12-31T04:32:44.153691Z",
   "lead_date": "2026-12-30",
   "headline": {
     "title": "Will Lewis Cope return to Emmerdale? He’s just dropped his biggest hint yet",
@@ -107,6 +107,14 @@
           "direct": false
         },
         {
+          "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/planning-commission-meeting-allowed-judge-move-forward-approve-trump/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 30 Dec 2026 18:21:05 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Zach Bryan and wife Samantha Leonard are expecting their first baby",
           "url": "https://www.thepinknews.com/2026/12/30/zach-bryan-wife-samantha-leonard-pregnant/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -135,6 +143,14 @@
           "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Wed, 30 Dec 2026 23:00:58 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump flexes veto power, rejecting three bills",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/trump-flexes-veto-power-rejecting-three-bills/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 30 Dec 2026 17:38:22 -0500",
           "section": "",
           "direct": false
         },
@@ -223,22 +239,6 @@
           "url": "https://www.currentaffairs.org/news/bari-weiss-and-the-debasement-of-american-intellectual-life",
           "source": "blog",
           "ts": "Wed, 30 Dec 2026 06:00:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "'Those Who Foolishly Seek Power…', by Jeffrey D. Sachs",
-          "url": "https://www.unz.com/article/those-who-foolishly-seek-power/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 30 Dec 2026 05:05:15 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Year-End Reflections, by Caitlin Johnstone",
-          "url": "https://www.unz.com/cjohnstone/year-end-reflections/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 30 Dec 2026 05:00:54 +0000",
           "section": "",
           "direct": false
         },
@@ -416,7 +416,7 @@
           "title": "Trump Weighs New Round of Major Strikes Against Iran",
           "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 31 Dec 2026 03:12:59 +0000",
+          "ts": "Thu, 31 Dec 2026 03:13:00 +0000",
           "section": "",
           "direct": false
         },
@@ -687,6 +687,14 @@
           "direct": false
         },
         {
+          "title": "Open (Not Ukraine or Iran) Thread 2026-292",
+          "url": "https://www.moonofalabama.org/2026/12/open-not-ukraine-or-iran-thread-2026-292.html",
+          "source": "Moon of Alabama",
+          "ts": "Wed, 30 Dec 2026 18:30:22 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
           "url": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
           "source": "War on the Rocks",
@@ -737,6 +745,14 @@
           "source": "Latin America News",
           "ts": "Thu, 31 Dec 2026 00:47:30 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false
+        },
+        {
+          "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/donald-trump-formally-notified-congress-cuba-strikes-calls-attack/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 30 Dec 2026 17:41:30 -0500",
+          "section": "",
           "direct": false
         },
         {
@@ -1042,6 +1058,30 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GXzE2MERQemIxNHg3cUV4VDFKX3drRjR4VWh0UXN4bEZMWXhoQnFvNk96OF9waktEVzJvd0dsYnlONkR0RTJOYzdacVZrQkd6Z2JGTWpSLUNqZk1sVXRvWnVTcjNTR0pXWUE?oc=5",
           "source": "+972 Magazine (via Google News)",
           "ts": "Tue, 29 Dec 2026 19:56:16 GMT",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Biden’s genocidal hand-holding of Netanyahu worse than we realized",
+          "url": "https://electronicintifada.net/content/bidens-genocidal-hand-holding-netanyahu-worse-we-realized/51831",
+          "source": "The Electronic Intifada",
+          "ts": "Tue, 29 Dec 2026 13:47:40 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Eisenkot battles Netanyahu and woos Democratic leaders",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/eisenkot-battles-netanyahu-and-woos-democratic-leaders",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 28 Dec 2026 23:36:00 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Livestream: Jewish terrorism in America",
+          "url": "https://electronicintifada.net/blogs/eli-gerzon/livestream-jewish-terrorism-america",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 28 Dec 2026 21:45:09 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
