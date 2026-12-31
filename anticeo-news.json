@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:47:24.211448Z",
+  "generated_at": "2026-12-31T17:03:32.271112Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -53,11 +53,44 @@
     },
     {
       "title": "MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS",
-      "items": []
+      "items": [
+        {
+          "title": "Chicago to pay largest-ever police misconduct settlement to 17 people",
+          "url": "https://www.independent.co.uk/bulletin/news/chicago-police-misconduct-settlement-detective-b3105323.html",
+          "source": "The Independent",
+          "ts": "2026-12-18",
+          "section": "MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS",
+          "direct": true
+        },
+        {
+          "title": "Plaintiffs' attorney calls for an independent investigation following Bloomington police misconduct settlement",
+          "url": "https://www.wglt.org/local-news/2026-10-21/plaintiffs-attorney-calls-for-an-independent-investigation-following-bloomington-police-misconduct-settlement",
+          "source": "WGLT",
+          "ts": "2026-10-21",
+          "section": "MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS",
+          "direct": true
+        },
+        {
+          "title": "Minneapolis to pay $2M to gas station owners over police misconduct",
+          "url": "https://www.startribune.com/minneapolis-judgement-swat-team-2020/601900651",
+          "source": "The Minnesota Star Tribune",
+          "ts": "2026-10-13",
+          "section": "MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS",
+          "direct": true
+        }
+      ]
     },
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
+        {
+          "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
+          "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Thu, 31 Dec 2026 17:01:14 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Dangerous storm arrives in SoCal, triggering road closures, flash flood warnings",
           "url": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm",
@@ -119,14 +152,6 @@
           "url": "https://www.moonofalabama.org/2026/12/happy-new-year-2.html",
           "source": "Moon of Alabama",
           "ts": "Thu, 31 Dec 2026 16:00:59 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "El Niño Is Scrambling the Animal Kingdom",
-          "url": "https://truthout.org/articles/el-nino-is-scrambling-the-animal-kingdom/",
-          "source": "Truthout",
-          "ts": "Thu, 31 Dec 2026 15:26:43 +0000",
           "section": "",
           "direct": false
         },
@@ -199,14 +224,6 @@
           "url": "https://www.motherjones.com/environment/2026/12/seven-good-things-that-happened-to-the-planet-in-2026-yes-really/",
           "source": "Mother Jones",
           "ts": "Thu, 31 Dec 2026 12:30:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
-          "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Thu, 31 Dec 2026 11:37:27 GMT",
           "section": "",
           "direct": false
         },
@@ -493,6 +510,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Iran Is Prepared to “Confront Any New Aggression” as Trump Weighs New Attacks",
+          "url": "https://truthout.org/articles/iran-is-prepared-to-confront-any-new-aggression-as-trump-weighs-new-attacks/",
+          "source": "Truthout",
+          "ts": "Thu, 31 Dec 2026 16:53:39 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "US: Trump signs aviation safety bill after deadly midair collision",
           "url": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -546,14 +571,6 @@
           "source": "Naval News",
           "ts": "Thu, 31 Dec 2026 09:32:58 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "Most Popular Articles on Global Research in 2026",
-          "url": "https://www.globalresearch.ca/most-popular-articles-global-research-2026/5949530",
-          "source": "Global Research",
-          "ts": "Thu, 31 Dec 2026 08:25:54 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false
         },
         {
@@ -788,6 +805,14 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.",
+          "url": "https://theintercept.com/2026/12/31/trump-cuba-attack-popularity-lame-duck/",
+          "source": "The Intercept",
+          "ts": "Thu, 31 Dec 2026 16:53:55 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Why Did Western Liberals Respond to Trump’s Cuba Attack by Condemning Cuba?",
           "url": "https://www.truthdig.com/articles/why-did-western-liberals-respond-to-trumps-cuba-attack-by-condemning-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=why-did-western-liberals-respond-to-trumps-cuba-attack-by-condemning-cuba",
           "source": "Truthdig",
@@ -804,10 +829,10 @@
           "direct": false
         },
         {
-          "title": "Pope Leo calls Cuba and US to dialogue for the good of the Cuban people - Vatican News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRmJ6Wk9JdW5qRG80VFZWa3JpQ2ZhSWtpOXYwYmNOb3JDaUNXRkJDY1BJbENZZEFjZmNhQnNvWmRXWWhMdXlkS0NhZmNkQXpXSHA0N0lkeV9aMUV4TVVTaFVkNmRjNUpabWZoS29XZlBCaXljR0xJenNvVmNMNGRkdzRJYnNPTzY1NVR4bnVScWVNaFFqQ0NLVmVENUJTc0pTV0p6T2QtZzVjbDRmZlpfWHljaw?oc=5",
+          "title": "Trump's Cuba strikes open new chapter with no clear endgame - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5",
           "source": "Latin America News",
-          "ts": "Thu, 31 Dec 2026 16:13:51 GMT",
+          "ts": "Thu, 31 Dec 2026 16:12:45 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
@@ -825,14 +850,6 @@
           "source": "National Review",
           "ts": "Thu, 31 Dec 2026 13:41:53 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Empire of Lies, Cuba Edition",
-          "url": "https://www.globalresearch.ca/empire-lies-cuba-edition/5949492",
-          "source": "Global Research",
-          "ts": "Thu, 31 Dec 2026 13:01:00 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false
         },
         {
@@ -857,14 +874,6 @@
           "source": "Latin America News",
           "ts": "Thu, 31 Dec 2026 10:03:34 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
-        },
-        {
-          "title": "The 67th Anniversary of the Cuban Revolution: An Unprecedented Chapter in World History",
-          "url": "https://www.globalresearch.ca/the-60th-anniversary-of-the-cuban-revolution-an-unprecedented-chapter-in-world-history/5664387",
-          "source": "Global Research",
-          "ts": "Thu, 31 Dec 2026 06:10:17 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false
         },
         {
@@ -940,6 +949,14 @@
           "direct": false
         },
         {
+          "title": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful",
+          "url": "https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=100-internatonal-law-experts-cuba",
+          "source": "Just Security",
+          "ts": "Tue, 29 Dec 2026 12:21:47 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Why Trump Is Determined to Reverse the Cuban Revolution",
           "url": "https://www.currentaffairs.org/news/why-trump-is-determined-to-reverse-the-cuban-revolution",
           "source": "blog",
@@ -1001,11 +1018,19 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
-          "title": "SCOOP: FBI Determined in 2022 that Brian Cole Jr. Probably Wasn’t the Jan. 6 Pipe Bomber",
-          "url": "https://headlineusa.com/fbi-determined-in-2022-that-brian-cole-jr-probably-wasnt-the-jan-6-pipe-bomber/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Thu, 31 Dec 2026 15:47:45 +0000",
-          "section": "PARA POLITICAL INTRIGUE",
+          "title": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why",
+          "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/",
+          "source": "The Intercept",
+          "ts": "Thu, 31 Dec 2026 17:02:08 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "New Year’s Message: Stop Waiting For Big Tech To Fix The Internet. We’re Already Building Something Better",
+          "url": "https://www.techdirt.com/2026/12/31/new-years-message-stop-waiting-for-big-tech-to-fix-the-internet-were-already-building-something-better/",
+          "source": "Techdirt",
+          "ts": "Thu, 31 Dec 2026 17:00:00 +0000",
+          "section": "",
           "direct": false
         },
         {
@@ -1017,27 +1042,11 @@
           "direct": false
         },
         {
-          "title": "Trump’s Red Scare Suffers Another Defeat. Let’s Make 2027 the Year of Many More.",
-          "url": "https://theintercept.com/2026/12/31/spokane-prairieland-trump-antifa-ice-protest/",
-          "source": "The Intercept",
-          "ts": "Thu, 31 Dec 2026 10:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Dr. Peter Hotez: Expect A ‘Massive Surge’ Of Measles Cases In 2027",
           "url": "https://www.techdirt.com/2026/12/30/dr-peter-hotez-expect-a-massive-surge-of-measles-cases-in-2027/",
           "source": "Techdirt",
           "ts": "Thu, 31 Dec 2026 03:39:00 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "Report: Top U.S. Law Firm Employed a Chinese Honeypot",
-          "url": "https://headlineusa.com/report-top-u-s-law-firm-employed-a-chinese-honeypot/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Wed, 30 Dec 2026 20:07:01 +0000",
-          "section": "PARA POLITICAL INTRIGUE",
           "direct": false
         },
         {
@@ -1062,18 +1071,18 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Israeli violations of Palestinian rights continued unabated through end of 2026: UN",
-          "url": "https://www.middleeastmonitor.com/20261231-israeli-violations-of-palestinian-rights-continued-unabated-through-end-of-2026-un/",
+          "title": "Podcast by Jasim Al-Azzawi with Col. William T. Keegan: No War, No Peace: Will Trump Strike Iran After Jan 3?",
+          "url": "https://www.middleeastmonitor.com/20261231-podcast-by-jasim-al-azzawi-with-col-william-t-keegan-no-war-no-peace-will-trump-strike-iran-after-jan-3/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 31 Dec 2026 16:37:45 +0000",
+          "ts": "Thu, 31 Dec 2026 16:54:47 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
-          "title": "Trump envoy Kushner expected to visit Israel next week for Gaza talks: Report",
-          "url": "https://www.middleeastmonitor.com/20261231-trump-envoy-kushner-expected-to-visit-israel-next-week-for-gaza-talks-report/",
+          "title": "Israeli violations of Palestinian rights continued unabated through end of 2026: UN",
+          "url": "https://www.middleeastmonitor.com/20261231-israeli-violations-of-palestinian-rights-continued-unabated-through-end-of-2026-un/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 31 Dec 2026 16:03:32 +0000",
+          "ts": "Thu, 31 Dec 2026 16:37:45 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -1159,14 +1168,6 @@
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0NlRJZTY2WTl1Vmc3M2NxaTN5cWxxVTNUaEYzYjJGZXV2eXJzM3o1VE9pc0lfc0gzN2Z0aTRrYXdYbDR3Rk9ZQXc4elpCcGx1X0JfdnhnR0Nta19ac1Zfbjc0N1VlRmRDMWRhWmhPeGR3Q0Jp?oc=5",
           "source": "Ben Cohen (Ben & Jerry's)",
           "ts": "Thu, 31 Dec 2026 02:29:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "DOJ Anti-Trust Lawyers Make It Clear They’d Rather Quit Than Defend Trump’s Immigration Policies",
-          "url": "https://www.techdirt.com/2026/12/30/doj-anti-trust-lawyers-make-it-clear-theyd-rather-quit-than-defend-trumps-immigration-policies/",
-          "source": "Techdirt",
-          "ts": "Wed, 30 Dec 2026 23:15:52 +0000",
           "section": "",
           "direct": false
         },
