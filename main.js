@@ -106,10 +106,23 @@ function makeStory(item, referenceDate) {
 }
 
 function makeSectionMedia(title) {
-  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR', 'YOU LIVE IN A SHITHOLE COUNTRY', 'WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES', 'MILITARY INDUSTRIAL COMPLEX', 'PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY'].includes(title)) return null;
+  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR', 'YOU LIVE IN A SHITHOLE COUNTRY', 'WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES', 'MILITARY INDUSTRIAL COMPLEX', 'PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY', 'SETTLER COLONIAL STATE GENOCIDE'].includes(title)) return null;
 
   const container = document.createElement('div');
   container.className = 'section-media';
+
+  if (title === 'SETTLER COLONIAL STATE GENOCIDE') {
+    container.classList.add('section-media-single');
+    const image = document.createElement('img');
+    image.src = './settler-colonial-meme.png';
+    image.alt = 'Social media post reading: I read somewhere that if you repeat a lie enough times, it becomes Israel.';
+    image.width = 680;
+    image.height = 529;
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    container.append(image);
+    return container;
+  }
 
   if (title === 'PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY') {
     container.classList.add('section-media-single');

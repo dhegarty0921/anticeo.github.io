@@ -109,6 +109,10 @@ def story_html(item, reference_date):
 
 
 def section_media_html(title):
+    if title == "SETTLER COLONIAL STATE GENOCIDE":
+        return '''<div class="section-media section-media-single">
+  <img src="./settler-colonial-meme.png" alt="Social media post reading: I read somewhere that if you repeat a lie enough times, it becomes Israel." width="680" height="529" loading="lazy" decoding="async">
+</div>'''
     if title == "PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY":
         return '''<div class="section-media section-media-single">
   <img src="./hegseth-meme.png" alt="Two-panel image of Pete Hegseth drinking from a bottle and speaking" width="796" height="796" loading="lazy" decoding="async">
