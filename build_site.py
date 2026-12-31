@@ -109,6 +109,13 @@ def story_html(item, reference_date):
 
 
 def section_media_html(title):
+    if title == "MILITARY INDUSTRIAL COMPLEX":
+        return '''<div class="section-media section-media-single">
+  <video autoplay muted loop controls playsinline preload="auto" width="720" height="824" aria-label="Autoplaying Military Industrial Complex video meme">
+    <source src="./military-industrial-complex.mp4" type="video/mp4">
+    <a href="./military-industrial-complex.mp4">Watch the video</a>
+  </video>
+</div>'''
     if title == "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES":
         return '''<div class="section-media section-media-single">
   <img src="./cuba-meme.webp" alt="Meme for the War on Cuba - Because DJT Is in the Epstein Files section" width="972" height="965" loading="lazy" decoding="async">

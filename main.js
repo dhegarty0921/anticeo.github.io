@@ -106,10 +106,36 @@ function makeStory(item, referenceDate) {
 }
 
 function makeSectionMedia(title) {
-  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR', 'YOU LIVE IN A SHITHOLE COUNTRY', 'WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES'].includes(title)) return null;
+  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR', 'YOU LIVE IN A SHITHOLE COUNTRY', 'WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES', 'MILITARY INDUSTRIAL COMPLEX'].includes(title)) return null;
 
   const container = document.createElement('div');
   container.className = 'section-media';
+
+  if (title === 'MILITARY INDUSTRIAL COMPLEX') {
+    container.classList.add('section-media-single');
+    const video = document.createElement('video');
+    video.autoplay = true;
+    video.muted = true;
+    video.loop = true;
+    video.controls = true;
+    video.playsInline = true;
+    video.preload = 'auto';
+    video.width = 720;
+    video.height = 824;
+    video.setAttribute('aria-label', 'Autoplaying Military Industrial Complex video meme');
+
+    const source = document.createElement('source');
+    source.src = './military-industrial-complex.mp4';
+    source.type = 'video/mp4';
+    video.append(source);
+
+    const fallback = document.createElement('a');
+    fallback.href = './military-industrial-complex.mp4';
+    fallback.textContent = 'Watch the video';
+    video.append(fallback);
+    container.append(video);
+    return container;
+  }
 
   if (title === 'WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES') {
     container.classList.add('section-media-single');
