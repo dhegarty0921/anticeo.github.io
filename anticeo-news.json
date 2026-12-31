@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:05:07.909030Z",
+  "generated_at": "2026-12-31T02:21:38.184005Z",
   "lead_date": "2026-12-30",
   "headline": {
     "title": "Will Lewis Cope return to Emmerdale? He’s just dropped his biggest hint yet",
@@ -59,6 +59,14 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "2 women are killed as 3 family members are hit by alleged DUI driver after Christmas gathering",
+          "url": "https://www.latimes.com/california/story/2026-12-30/driver-charged-with-hit-and-run-felonies-in-two-deaths",
+          "source": "California",
+          "ts": "Thu, 31 Dec 2026 02:06:16 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "L.A. fire survivors prepare for evacuations again, as major storm descends",
           "url": "https://www.latimes.com/california/story/2026-12-30/l-a-s-fire-survivors-for-evacuations-again-as-major-storm-descends",
           "source": "California",
@@ -67,18 +75,18 @@
           "direct": false
         },
         {
-          "title": "Authorities confirm link between WeHo pipe attack suspect, assaults in Santa Monica",
-          "url": "https://www.latimes.com/california/story/2026-12-30/west-hollywood-pipe-attack-suspect-confirmed-in-santa-monica-attacks",
-          "source": "California",
-          "ts": "Thu, 31 Dec 2026 00:13:57 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
           "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Wed, 30 Dec 2026 23:56:58 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/planning-commission-meeting-allowed-judge-move-forward-approve-trump/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 30 Dec 2026 18:21:05 -0500",
           "section": "",
           "direct": false
         },
@@ -111,6 +119,14 @@
           "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Wed, 30 Dec 2026 23:00:58 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump flexes veto power, rejecting three bills",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/trump-flexes-veto-power-rejecting-three-bills/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 30 Dec 2026 17:38:22 -0500",
           "section": "",
           "direct": false
         },
@@ -231,22 +247,6 @@
           "url": "https://www.currentaffairs.org/news/bari-weiss-and-the-debasement-of-american-intellectual-life",
           "source": "blog",
           "ts": "Wed, 30 Dec 2026 06:00:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "'Those Who Foolishly Seek Power…', by Jeffrey D. Sachs",
-          "url": "https://www.unz.com/article/those-who-foolishly-seek-power/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 30 Dec 2026 05:05:15 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Paint Ain’t Quaint, by Tobias Langdon",
-          "url": "https://www.unz.com/article/paint-aint-quaint/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 30 Dec 2026 05:00:54 +0000",
           "section": "",
           "direct": false
         },
@@ -413,6 +413,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Trump Weighing New Round of Major Strikes Against Iran",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Thu, 31 Dec 2026 02:16:17 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
           "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -433,14 +441,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 31 Dec 2026 00:40:46 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump Weighing New Round of Major Strikes Against Iran",
-          "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 31 Dec 2026 00:28:42 +0000",
           "section": "",
           "direct": false
         },
@@ -549,14 +549,6 @@
           "direct": false
         },
         {
-          "title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
-          "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
-          "source": "Naval News",
-          "ts": "Wed, 30 Dec 2026 15:59:38 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "2026 in review: Marine Corps",
           "url": "https://www.defenseone.com/policy/2026/12/2026-review-marine-corps/417994/",
           "source": "Defense One - All Content",
@@ -609,22 +601,6 @@
           "url": "https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/",
           "source": "War on the Rocks",
           "ts": "Tue, 29 Dec 2026 09:00:28 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Denmark Orders Two ReconCraft Combatant Craft Medium Boats",
-          "url": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
-          "source": "Naval News",
-          "ts": "Tue, 29 Dec 2026 09:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Philippine Navy Tests Minelaying Off Subic Bay",
-          "url": "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/",
-          "source": "Naval News",
-          "ts": "Mon, 28 Dec 2026 09:28:37 +0000",
           "section": "",
           "direct": false
         }
@@ -687,6 +663,14 @@
           "direct": false
         },
         {
+          "title": "Open (Not Ukraine or Iran) Thread 2026-292",
+          "url": "https://www.moonofalabama.org/2026/12/open-not-ukraine-or-iran-thread-2026-292.html",
+          "source": "Moon of Alabama",
+          "ts": "Wed, 30 Dec 2026 18:30:22 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
           "url": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
           "source": "War on the Rocks",
@@ -732,19 +716,19 @@
           "direct": false
         },
         {
+          "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/donald-trump-formally-notified-congress-cuba-strikes-calls-attack/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 30 Dec 2026 17:41:30 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Regime Change in Cuba Just Got Harder",
           "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-diplomacy/689994/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-30T17:22:42-05:00",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "Regime Change in Cuba Just Got Harder - The Atlantic",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KQ1VVT3JUeWJTWV90TGszUmQySGdYUER2QzRXX2I5UzFzZFc5QzhFNWFuNkJMSVVZclhmTHZ3aFhIQ25DZlF1R1RORjZwY3hiR09OenFiUHR1UDgwRmJLX21EcGZKbkhPaVM4OUp5WGZ1Ykh6THF6b0R3?oc=5",
-          "source": "Latin America News",
-          "ts": "Wed, 30 Dec 2026 22:22:42 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
@@ -772,6 +756,14 @@
           "direct": false
         },
         {
+          "title": "Mexico Seems Determined To Repeat The Mistakes Of France’s ‘Three Strikes’ Hadopi Law",
+          "url": "https://www.techdirt.com/2026/12/30/mexico-seems-determined-to-repeat-the-mistakes-of-frances-three-strikes-hadopi-law/",
+          "source": "Techdirt",
+          "ts": "Wed, 30 Dec 2026 19:20:33 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Americans Oppose Trump’s Cuba Strikes 2 to 1",
           "url": "https://www.motherjones.com/politics/2026/12/americans-oppose-trumps-cuba-strikes-2-to-1/",
           "source": "Mother Jones",
@@ -793,6 +785,14 @@
           "source": "BreakThrough News",
           "ts": "Wed, 30 Dec 2026 18:18:15 +0000",
           "section": "",
+          "direct": false
+        },
+        {
+          "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba - The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3BzbThYSXZCaXRLdFNGR0dBQXAxY3RsdUVBS1B2YXRWYzgzN3BYRkF6TXBQUlg1WGoyRlFyRWJmbkEyY1F6WXNzQnN2ZmZMYm5yWTJMRWpLSlFaVzNTY0xPeU92bmxabUN0NTJLVTlZLUtObV9IVy01WmNhRnZLWGdn?oc=5",
+          "source": "Latin America News",
+          "ts": "Wed, 30 Dec 2026 17:43:00 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false
         },
         {
@@ -880,6 +880,14 @@
           "url": "https://www.justsecurity.org/180716/expertos-ataque-cuba-manifiestamente-ilicito/?utm_source=rss&utm_medium=rss&utm_campaign=expertos-ataque-cuba-manifiestamente-ilicito",
           "source": "Just Security",
           "ts": "Tue, 29 Dec 2026 12:31:55 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful",
+          "url": "https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=100-internatonal-law-experts-cuba",
+          "source": "Just Security",
+          "ts": "Tue, 29 Dec 2026 12:21:47 +0000",
           "section": "",
           "direct": false
         },
@@ -993,6 +1001,14 @@
           "direct": false
         },
         {
+          "title": "The Millionaire Workers at the Heart of the Country’s Highest-Profile Labor Battle",
+          "url": "https://theintercept.com/2026/12/30/mlb-lockout-union-2027-season/",
+          "source": "The Intercept",
+          "ts": "Wed, 30 Dec 2026 11:00:00 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
           "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-better-internet-not-smaller-one",
           "source": "Deeplinks",
@@ -1042,6 +1058,30 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GXzE2MERQemIxNHg3cUV4VDFKX3drRjR4VWh0UXN4bEZMWXhoQnFvNk96OF9waktEVzJvd0dsYnlONkR0RTJOYzdacVZrQkd6Z2JGTWpSLUNqZk1sVXRvWnVTcjNTR0pXWUE?oc=5",
           "source": "+972 Magazine (via Google News)",
           "ts": "Tue, 29 Dec 2026 19:56:16 GMT",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Biden’s genocidal hand-holding of Netanyahu worse than we realized",
+          "url": "https://electronicintifada.net/content/bidens-genocidal-hand-holding-netanyahu-worse-we-realized/51831",
+          "source": "The Electronic Intifada",
+          "ts": "Tue, 29 Dec 2026 13:47:40 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Eisenkot battles Netanyahu and woos Democratic leaders",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/eisenkot-battles-netanyahu-and-woos-democratic-leaders",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 28 Dec 2026 23:36:00 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Livestream: Jewish terrorism in America",
+          "url": "https://electronicintifada.net/blogs/eli-gerzon/livestream-jewish-terrorism-america",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 28 Dec 2026 21:45:09 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
