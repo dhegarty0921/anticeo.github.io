@@ -106,10 +106,23 @@ function makeStory(item, referenceDate) {
 }
 
 function makeSectionMedia(title) {
-  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR', 'YOU LIVE IN A SHITHOLE COUNTRY', 'WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES', 'MILITARY INDUSTRIAL COMPLEX'].includes(title)) return null;
+  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR', 'YOU LIVE IN A SHITHOLE COUNTRY', 'WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES', 'MILITARY INDUSTRIAL COMPLEX', 'PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY'].includes(title)) return null;
 
   const container = document.createElement('div');
   container.className = 'section-media';
+
+  if (title === 'PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY') {
+    container.classList.add('section-media-single');
+    const image = document.createElement('img');
+    image.src = './hegseth-meme.png';
+    image.alt = 'Two-panel image of Pete Hegseth drinking from a bottle and speaking';
+    image.width = 796;
+    image.height = 796;
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    container.append(image);
+    return container;
+  }
 
   if (title === 'MILITARY INDUSTRIAL COMPLEX') {
     container.classList.add('section-media-single');

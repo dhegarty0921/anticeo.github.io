@@ -109,6 +109,10 @@ def story_html(item, reference_date):
 
 
 def section_media_html(title):
+    if title == "PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY":
+        return '''<div class="section-media section-media-single">
+  <img src="./hegseth-meme.png" alt="Two-panel image of Pete Hegseth drinking from a bottle and speaking" width="796" height="796" loading="lazy" decoding="async">
+</div>'''
     if title == "MILITARY INDUSTRIAL COMPLEX":
         return '''<div class="section-media section-media-single">
   <video autoplay muted loop controls playsinline preload="auto" width="720" height="824" aria-label="Autoplaying Military Industrial Complex video meme">
