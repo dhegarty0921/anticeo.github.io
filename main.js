@@ -105,6 +105,42 @@ function makeStory(item, referenceDate) {
   return listItem;
 }
 
+function makeSectionMedia(title) {
+  if (title !== 'CHUDS VS SHITLIBS') return null;
+
+  const container = document.createElement('div');
+  container.className = 'section-media';
+
+  const image = document.createElement('img');
+  image.src = './chuds-meme.webp';
+  image.alt = 'Three caricatured men gathered around a basement computer, one wearing a red Make America Great Again cap';
+  image.width = 1080;
+  image.height = 810;
+  image.loading = 'lazy';
+  image.decoding = 'async';
+  container.append(image);
+
+  const video = document.createElement('video');
+  video.controls = true;
+  video.playsInline = true;
+  video.preload = 'metadata';
+  video.width = 1280;
+  video.height = 720;
+  video.setAttribute('aria-label', 'Play video: Shitlibs all over the world today');
+
+  const source = document.createElement('source');
+  source.src = './shitlibs-today.mp4';
+  source.type = 'video/mp4';
+  video.append(source);
+
+  const fallback = document.createElement('a');
+  fallback.href = './shitlibs-today.mp4';
+  fallback.textContent = 'Watch the video';
+  video.append(fallback);
+  container.append(video);
+  return container;
+}
+
 function makeSection(section, referenceDate) {
   const sectionElement = document.createElement('section');
   sectionElement.className = 'news-section';
@@ -113,6 +149,9 @@ function makeSection(section, referenceDate) {
   heading.className = 'section-title';
   heading.textContent = cleanText(section?.title, 'LATEST HEADLINES');
   sectionElement.append(heading);
+
+  const media = makeSectionMedia(heading.textContent);
+  if (media) sectionElement.append(media);
 
   const list = document.createElement('ul');
   list.className = 'story-list';

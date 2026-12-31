@@ -224,6 +224,21 @@
       text-transform: uppercase;
       text-wrap: balance;
     }
+    .section-media {
+      display: grid;
+      gap: 12px;
+      margin: 12px 4px 0;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .section-media img,
+    .section-media video {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--rule);
+    }
+    .section-media video { background: #000; }
     .story-list { list-style: none; }
     .story { position: relative; padding: 11px 4px 10px; text-align: center; }
     .story + .story { border-top: 1px dotted var(--soft-rule); }
@@ -367,6 +382,13 @@
       <!-- STATIC_NEWS_START -->
 <div class="news-grid" id="news-grid" aria-label="Latest headlines"><div class="news-column"><section class="news-section">
   <h2 class="section-title">CHUDS VS SHITLIBS</h2>
+  <div class="section-media">
+    <img src="./chuds-meme.webp" alt="Three caricatured men gathered around a basement computer, one wearing a red Make America Great Again cap" width="1080" height="810" loading="lazy" decoding="async">
+    <video controls playsinline preload="metadata" width="1280" height="720" aria-label="Play video: Shitlibs all over the world today">
+      <source src="./shitlibs-today.mp4" type="video/mp4">
+      <a href="./shitlibs-today.mp4">Watch the video</a>
+    </video>
+  </div>
   <ul class="story-list"><li class="story">
   <a class="story-link" href="https://www.wsj.com/politics/elections/a-29-year-old-democratic-socialist-shook-colorado-politics-now-she-has-to-govern-aec88e19" target="_blank" rel="noopener noreferrer">A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.</a>
   <div class="story-meta"><span>The Wall Street Journal</span></div>

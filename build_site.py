@@ -108,6 +108,18 @@ def story_html(item, reference_date):
 </li>'''
 
 
+def section_media_html(title):
+    if title != "CHUDS VS SHITLIBS":
+        return ""
+    return '''<div class="section-media">
+  <img src="./chuds-meme.webp" alt="Three caricatured men gathered around a basement computer, one wearing a red Make America Great Again cap" width="1080" height="810" loading="lazy" decoding="async">
+  <video controls playsinline preload="metadata" width="1280" height="720" aria-label="Play video: Shitlibs all over the world today">
+    <source src="./shitlibs-today.mp4" type="video/mp4">
+    <a href="./shitlibs-today.mp4">Watch the video</a>
+  </video>
+</div>'''
+
+
 def section_html(section, reference_date):
     items = section.get("items") if isinstance(section, dict) else None
     if not isinstance(items, list):
@@ -117,9 +129,12 @@ def section_html(section, reference_date):
     if not stories:
         return "", 0
     title = clean_text(section.get("title"), "LATEST HEADLINES")
+    media = section_media_html(title)
+    if media:
+        media = "\n".join(f"  {line}" for line in media.splitlines()) + "\n"
     markup = f'''<section class="news-section">
   <h2 class="section-title">{html.escape(title)}</h2>
-  <ul class="story-list">{''.join(stories)}</ul>
+{media}  <ul class="story-list">{''.join(stories)}</ul>
 </section>'''
     return markup, len(stories)
 
