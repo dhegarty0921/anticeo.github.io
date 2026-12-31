@@ -103,6 +103,21 @@ feeds:
 # Direct-link pages without RSS feeds. Optional publication dates are
 # preserved; undated resources are not labeled as new stories.
 pages:
+  - url: https://www.independent.co.uk/bulletin/news/chicago-police-misconduct-settlement-detective-b3105323.html
+    title: "Chicago to pay largest-ever police misconduct settlement to 17 people"
+    source: The Independent
+    section: MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS
+    published: "2026-12-18"
+  - url: https://www.wglt.org/local-news/2026-10-21/plaintiffs-attorney-calls-for-an-independent-investigation-following-bloomington-police-misconduct-settlement
+    title: "Plaintiffs' attorney calls for an independent investigation following Bloomington police misconduct settlement"
+    source: WGLT
+    section: MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS
+    published: "2026-10-21"
+  - url: https://www.startribune.com/minneapolis-judgement-swat-team-2020/601900651
+    title: "Minneapolis to pay $2M to gas station owners over police misconduct"
+    source: The Minnesota Star Tribune
+    section: MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS
+    published: "2026-10-13"
   - url: https://www.wsws.org/en/articles/2026/12/30/xkoz-d30.html
     title: "Oregon state continues to conceal bodycam footage of police killing of Katherine “Katie” Timmerman"
     source: World Socialist Web Site
