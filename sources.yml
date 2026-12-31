@@ -103,6 +103,12 @@ feeds:
 # Direct-link pages without RSS feeds. Optional publication dates are
 # preserved; undated resources are not labeled as new stories.
 pages:
+  - url: https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html
+    title: "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting"
+    source: The New York Times
+    section: MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS
+    published: "2026-12-30"
+    pinned: true
   - url: https://www.independent.co.uk/bulletin/news/chicago-police-misconduct-settlement-detective-b3105323.html
     title: "Chicago to pay largest-ever police misconduct settlement to 17 people"
     source: The Independent

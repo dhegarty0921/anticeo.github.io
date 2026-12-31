@@ -339,6 +339,7 @@ if NDJSON.exists():
             "section": rec.get("section") or "",
             "summary": rec.get("summary") or "",
             "direct": bool(rec.get("direct")),
+            "pinned": bool(rec.get("pinned")),
         })
 
 # ---------- Dedupe, classify, cap ----------
@@ -357,6 +358,11 @@ def _ts_key(it):
     t = parse_ts(it.get("ts"))
     return t.timestamp() if t else _now().timestamp() + 86400  # unparseable last
 
+
+def _section_sort_key(it):
+    return (bool(it.get("pinned")), _ts_key(it))
+
+
 sections_map = {t: [] for t in ORDER}
 for it in items:
     bucket = (classify_priority(it.get("title",""), it.get("summary",""), it.get("url",""))
@@ -368,13 +374,13 @@ for it in items:
 sections = []
 for title in ORDER:
     lst = sections_map.get(title, [])
-    lst.sort(key=_ts_key, reverse=True)        # freshest first, so the cap keeps news
+    lst.sort(key=_section_sort_key, reverse=True)        # freshest first, so the cap keeps news
     lst = cap_per_domain(lst, per_domain_cap)  # cap inside each section
     sections.append({"title": title, "items": lst})
 
 sections = cap_per_domain_global(sections, per_domain_cap)  # global cap
 for sec in sections:
-    sec["items"].sort(key=_ts_key, reverse=True)  # re-sort after global cap
+    sec["items"].sort(key=_section_sort_key, reverse=True)  # re-sort after global cap
 
 # ---------- Headline & write ----------
 lead_date = _now().astimezone(LEAD_TIMEZONE).date().isoformat()

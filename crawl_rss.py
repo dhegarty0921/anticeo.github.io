@@ -112,6 +112,7 @@ for page in src.get("pages", []):
         "ts": str(page.get("published") or "").strip(),
         "section": str(page.get("section") or "").strip(),
         "direct": True,
+        "pinned": bool(page.get("pinned")),
     }])
 
 for url in src.get("feeds", []):
