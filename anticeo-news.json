@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:47:29.554044Z",
+  "generated_at": "2026-12-31T18:04:05.231969Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -15,7 +15,8 @@
           "source": "The Wall Street Journal",
           "ts": "",
           "section": "CHUDS VS SHITLIBS",
-          "direct": true
+          "direct": true,
+          "pinned": false
         },
         {
           "title": "MAGA voters split over what kind of candidate to vote for in 2028",
@@ -23,7 +24,8 @@
           "source": "The Independent",
           "ts": "2026-12-24T14:58:32Z",
           "section": "CHUDS VS SHITLIBS",
-          "direct": true
+          "direct": true,
+          "pinned": false
         },
         {
           "title": "A Year in Zohran Mamdani’s New York",
@@ -31,7 +33,8 @@
           "source": "The New Yorker",
           "ts": "2026-12-23T11:00:00Z",
           "section": "CHUDS VS SHITLIBS",
-          "direct": true
+          "direct": true,
+          "pinned": false
         },
         {
           "title": "'It's a dire situation right now': Raman's Hollywood challenge",
@@ -39,7 +42,8 @@
           "source": "Politico",
           "ts": "2026-12-26",
           "section": "CHUDS VS SHITLIBS",
-          "direct": true
+          "direct": true,
+          "pinned": false
         },
         {
           "title": "Democrats, DSA join Republicans to escalate trade war against China",
@@ -47,7 +51,8 @@
           "source": "World Socialist Web Site",
           "ts": "2026-12-23",
           "section": "CHUDS VS SHITLIBS",
-          "direct": true
+          "direct": true,
+          "pinned": false
         }
       ]
     },
@@ -59,6 +64,7 @@
           "url": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
           "source": "The New York Times",
           "ts": "2026-12-30",
+          "section": "MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS",
           "direct": true,
           "pinned": true
         },
@@ -68,7 +74,8 @@
           "source": "The Independent",
           "ts": "2026-12-18",
           "section": "MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS",
-          "direct": true
+          "direct": true,
+          "pinned": false
         },
         {
           "title": "Plaintiffs' attorney calls for an independent investigation following Bloomington police misconduct settlement",
@@ -76,7 +83,8 @@
           "source": "WGLT",
           "ts": "2026-10-21",
           "section": "MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS",
-          "direct": true
+          "direct": true,
+          "pinned": false
         },
         {
           "title": "Minneapolis to pay $2M to gas station owners over police misconduct",
@@ -84,7 +92,8 @@
           "source": "The Minnesota Star Tribune",
           "ts": "2026-10-13",
           "section": "MUNICIPAL BANKRUPTCY DUE TO POLICE MISCONDUCT LAWSUITS",
-          "direct": true
+          "direct": true,
+          "pinned": false
         }
       ]
     },
@@ -92,12 +101,22 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Thu, 31 Dec 2026 17:53:40 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "8 Celebrity Couples Who Split Up And Got Back Together",
           "url": "https://www.thepinknews.com/2026/12/31/celebrity-couples-who-got-back-together/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Thu, 31 Dec 2026 17:35:04 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "2026 was the year that AI became impossible to ignore",
@@ -105,7 +124,8 @@
           "source": "NPR Topics: Politics",
           "ts": "Thu, 31 Dec 2026 12:31:03 -0500",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
@@ -113,7 +133,8 @@
           "source": "NPR Topics: News",
           "ts": "Thu, 31 Dec 2026 12:24:51 -0500",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
@@ -121,7 +142,8 @@
           "source": "BBC News",
           "ts": "Thu, 31 Dec 2026 17:09:55 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "19 Full House Cast Stories: Who Came Back For Fuller House?",
@@ -129,7 +151,8 @@
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Thu, 31 Dec 2026 17:05:04 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Dangerous storm arrives in SoCal, triggering road closures, flash flood warnings",
@@ -137,7 +160,8 @@
           "source": "California",
           "ts": "Thu, 31 Dec 2026 16:40:00 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Law Enforcement Officers Racked Up Over 400 Sex Crime Charges This Year",
@@ -145,7 +169,8 @@
           "source": "Mother Jones",
           "ts": "Thu, 31 Dec 2026 16:37:25 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "The Buffy The Vampire Slayer Cast: Where Are They Now?",
@@ -153,7 +178,8 @@
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Thu, 31 Dec 2026 16:35:04 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Here’s How the Trump Administration Has Impacted Health in the US",
@@ -161,7 +187,8 @@
           "source": "Truthout",
           "ts": "Thu, 31 Dec 2026 16:28:42 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
@@ -169,7 +196,8 @@
           "source": "NYT > U.S. > Politics",
           "ts": "Thu, 31 Dec 2026 16:10:28 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Happy New Year",
@@ -177,7 +205,8 @@
           "source": "Moon of Alabama",
           "ts": "Thu, 31 Dec 2026 16:00:59 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "From fire recovery to historic elections: The L.A. Times’ most-read stories of 2026",
@@ -185,7 +214,8 @@
           "source": "California",
           "ts": "Thu, 31 Dec 2026 14:30:00 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Nevada or Nowhere",
@@ -193,7 +223,8 @@
           "source": "RealClearPolitics - Homepage",
           "ts": "Thu, 31 Dec 2026 08:06:09 -0600",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Everyone Still Wants a Boyfriend",
@@ -201,7 +232,8 @@
           "source": "RealClearPolitics - Homepage",
           "ts": "Thu, 31 Dec 2026 08:06:00 -0600",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "I've Never Been So Proud of a President in My Life",
@@ -209,7 +241,8 @@
           "source": "RealClearPolitics - Homepage",
           "ts": "Thu, 31 Dec 2026 08:05:59 -0600",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "We kept a close eye on these 6 Inglewood and South LA stories in 2026. Here’s what we learned.",
@@ -217,15 +250,8 @@
           "source": "LA Local",
           "ts": "Thu, 31 Dec 2026 14:00:00 +0000",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Thu, 31 Dec 2026 13:29:33 GMT",
-          "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Seven Good Things That Happened to the Planet in 2026 (Yes, Really)",
@@ -233,7 +259,8 @@
           "source": "Mother Jones",
           "ts": "Thu, 31 Dec 2026 12:30:00 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Trump signs legislation to ban Chinese cars from US market",
@@ -241,7 +268,8 @@
           "source": "BBC News",
           "ts": "Thu, 31 Dec 2026 07:20:23 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "AI Officially Renames Humans \"Homo Retardus\", by Kevin Barrett",
@@ -249,7 +277,8 @@
           "source": "The Unz Review:",
           "ts": "Thu, 31 Dec 2026 05:00:32 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "The Ghost of Che, by Chris Hedges",
@@ -257,7 +286,8 @@
           "source": "The Unz Review:",
           "ts": "Thu, 31 Dec 2026 05:00:28 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "No-bid Reflecting Pool contracts and cost growth: 31 Dec 2026",
@@ -265,7 +295,8 @@
           "source": "Public Trust Tracker",
           "ts": "2026-12-31T00:00:00Z",
           "section": "YOU LIVE IN A SHITHOLE COUNTRY",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "With few federal or state rules on kratom, counties make their own",
@@ -273,7 +304,8 @@
           "source": "NPR Topics: Politics",
           "ts": "Wed, 30 Dec 2026 17:16:49 -0500",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Local art and theater spaces worth visiting in South LA and Inglewood",
@@ -281,7 +313,8 @@
           "source": "LA Local",
           "ts": "Wed, 30 Dec 2026 21:00:00 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "A Year-End Message From The Editor in Chief",
@@ -289,7 +322,8 @@
           "source": "blog",
           "ts": "Wed, 30 Dec 2026 18:12:09 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars.",
@@ -297,7 +331,8 @@
           "source": "ProPublica",
           "ts": "Wed, 30 Dec 2026 11:00:00 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Bari Weiss and the Debasement of American Intellectual Life",
@@ -305,7 +340,8 @@
           "source": "blog",
           "ts": "Wed, 30 Dec 2026 06:00:00 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "East Potomac golf course: park-fee money and a court inquiry into government candor: 30 Dec 2026",
@@ -313,15 +349,8 @@
           "source": "Public Trust Tracker",
           "ts": "2026-12-30T00:00:00Z",
           "section": "YOU LIVE IN A SHITHOLE COUNTRY",
-          "direct": false
-        },
-        {
-          "title": "Injuries and Deaths Related to Pedal Bicycles, Electric Bicycles, and Electric Scooters — Washington, 2020–2025 - Centers for Disease Control and Prevention | CDC (.gov)",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWSkRBMlpNSUpZNnFCMmhPTTNxNVdHMUJzcjFuVXRQdGI0cGEyZkJyWmZKNHJLU1h2bFREUW1nampvX0lqY3JIRm9CdmF0c016OHhINTU3S1FHTkJhbGJNbw?oc=5",
-          "source": "CDC Overdose Data",
-          "ts": "Tue, 29 Dec 2026 21:46:08 GMT",
-          "section": "YOU LIVE IN A SHITHOLE COUNTRY",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "MERIP’s 2026 Year in Review",
@@ -329,7 +358,8 @@
           "source": "Middle East Research and Information Project",
           "ts": "Tue, 29 Dec 2026 14:00:00 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "DNC Taps Strategist Who Helped Run Harris Dark Money Group to Oversee Presidential Primary Debates",
@@ -337,7 +367,8 @@
           "source": "Sludge",
           "ts": "Mon, 28 Dec 2026 20:25:04 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Prison Guards Recorded Her During Childbirth. She’s Not the Only One.",
@@ -345,7 +376,8 @@
           "source": "The Appeal",
           "ts": "Mon, 28 Dec 2026 18:57:50 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Israeli Soldiers Use Palestinian Girl as Human Shield, Raid West Bank - Palestine Chronicle",
@@ -353,7 +385,8 @@
           "source": "via Google News",
           "ts": "Mon, 28 Dec 2026 12:09:44 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Oregon state continues to conceal bodycam footage of police killing of Katherine “Katie” Timmerman",
@@ -361,7 +394,8 @@
           "source": "World Socialist Web Site",
           "ts": "2026-12-30",
           "section": "YOU LIVE IN A SHITHOLE COUNTRY",
-          "direct": true
+          "direct": true,
+          "pinned": false
         }
       ]
     },
@@ -374,7 +408,8 @@
           "source": "NYT > U.S. > Politics",
           "ts": "Thu, 31 Dec 2026 17:10:42 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Did the Middle Ages have the answer to AI?",
@@ -382,7 +417,8 @@
           "source": "RNS",
           "ts": "Thu, 31 Dec 2026 15:51:42 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Potentially catastrophic New Year’s storm threatens southern California",
@@ -390,7 +426,8 @@
           "source": "US news | The Guardian",
           "ts": "Thu, 31 Dec 2026 15:24:22 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "‘The most important job you’ve never heard of’: the political outsider taking on California’s powerful insurance industry",
@@ -398,7 +435,8 @@
           "source": "US news | The Guardian",
           "ts": "Thu, 31 Dec 2026 15:00:52 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
@@ -406,7 +444,8 @@
           "source": "US news | The Guardian",
           "ts": "Thu, 31 Dec 2026 14:43:00 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "How Trump’s Interventions Are Worse Than Iraq",
@@ -414,7 +453,8 @@
           "source": "National Review",
           "ts": "Thu, 31 Dec 2026 14:41:52 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Religion in 2027: RNS reporters on what they expect to cover in the coming year",
@@ -422,7 +462,8 @@
           "source": "RNS",
           "ts": "Thu, 31 Dec 2026 12:47:54 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "How the South Swallowed Higher Education",
@@ -430,7 +471,8 @@
           "source": "The Atlantic",
           "ts": "2026-12-31T07:00:00-05:00",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Can AI solve the HIV problems humans haven’t been able to?",
@@ -438,7 +480,8 @@
           "source": "Vox",
           "ts": "2026-12-31T06:30:00-05:00",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "27 things we think will happen in 2027",
@@ -446,7 +489,8 @@
           "source": "Vox",
           "ts": "2026-12-31T06:00:00-05:00",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Wishing for a Moon Base",
@@ -454,7 +498,8 @@
           "source": "National Review",
           "ts": "Thu, 31 Dec 2026 11:00:00 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "I Investigated Child Deaths in a Faith-Healing Sect. Oregon Offers One Way to Prevent Them.",
@@ -462,7 +507,8 @@
           "source": "ProPublica",
           "ts": "Thu, 31 Dec 2026 10:00:00 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Religion-related deaths in 2026: Preachers, scholars and advocates",
@@ -470,7 +516,8 @@
           "source": "RNS",
           "ts": "Thu, 31 Dec 2026 08:00:56 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "26 weird and incredible things we learned in 2026",
@@ -478,7 +525,8 @@
           "source": "Vox",
           "ts": "2026-12-30T16:30:00-05:00",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "The Mission Hospital Love Boat",
@@ -486,7 +534,8 @@
           "source": "Christianity Today",
           "ts": "Wed, 30 Dec 2026 09:00:00 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Evangelist to Furries and Frat Bros Alike",
@@ -494,7 +543,8 @@
           "source": "Christianity Today",
           "ts": "Wed, 30 Dec 2026 09:00:00 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "The Disappearance of Dorothy Arnold",
@@ -502,7 +552,8 @@
           "source": "Christianity Today",
           "ts": "Wed, 30 Dec 2026 09:00:00 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         }
       ]
     },
@@ -510,12 +561,22 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
+          "url": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why",
+          "source": "TWZ",
+          "ts": "Thu, 31 Dec 2026 13:00:53 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "What’s next for the global economy in 2027?",
           "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 31 Dec 2026 17:00:00 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Iran Is Prepared to “Confront Any New Aggression” as Trump Weighs New Attacks",
@@ -523,7 +584,8 @@
           "source": "Truthout",
           "ts": "Thu, 31 Dec 2026 16:53:39 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "US: Trump signs aviation safety bill after deadly midair collision",
@@ -531,7 +593,8 @@
           "source": "Deutsche Welle",
           "ts": "2026-12-31T16:18:00Z",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "U.S. weighs new attacks on Iran; Israel to join UN Children’s Fund after killing 21,000+ Palestinian children; Al Jazeera journalist killed in Sudan",
@@ -539,7 +602,8 @@
           "source": "Drop Site News",
           "ts": "Thu, 31 Dec 2026 15:30:43 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Some civilians, contractors to lose commissary privileges after Jan. 1",
@@ -547,7 +611,8 @@
           "source": "News - Army Times",
           "ts": "Thu, 31 Dec 2026 15:23:16 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "The world celebrates Beethoven's bicentennial",
@@ -555,7 +620,8 @@
           "source": "Deutsche Welle",
           "ts": "2026-12-31T14:45:00Z",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "In a Washington Suburb, an End to a War Over Décor",
@@ -563,7 +629,8 @@
           "source": "NYT > U.S. > Politics",
           "ts": "Thu, 31 Dec 2026 10:00:10 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "U.S. Marine Corps F-35B Loads LRASM in Japan",
@@ -571,7 +638,8 @@
           "source": "Naval News",
           "ts": "Thu, 31 Dec 2026 09:32:58 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Most Popular Articles on Global Research in 2026",
@@ -579,7 +647,8 @@
           "source": "Global Research",
           "ts": "Thu, 31 Dec 2026 08:25:54 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Trump Could Restart Major Strikes Against Iran Within Days: Reports",
@@ -587,7 +656,8 @@
           "source": "News From Antiwar.com",
           "ts": "Wed, 30 Dec 2026 23:12:04 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Defense Business Brief: Pentagon investments + 2026 recap",
@@ -595,7 +665,8 @@
           "source": "Defense One - All Content",
           "ts": "Wed, 30 Dec 2026 17:30:00 -0500",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Israeli Helicopter Strike on Home in Central Gaza Kills Two, Wounds Nine",
@@ -603,7 +674,8 @@
           "source": "News From Antiwar.com",
           "ts": "Wed, 30 Dec 2026 22:18:54 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Army wants to break ground on first base data center in 2027, top installations official says",
@@ -611,7 +683,8 @@
           "source": "News - Army Times",
           "ts": "Wed, 30 Dec 2026 20:46:26 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
@@ -619,7 +692,8 @@
           "source": "News - Army Times",
           "ts": "Wed, 30 Dec 2026 19:36:07 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "China Eying Sixth-Generation Naval Fighter: Pentagon Report",
@@ -627,7 +701,8 @@
           "source": "TWZ",
           "ts": "Wed, 30 Dec 2026 14:24:50 -0500",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Iran Open Thread 2026-294",
@@ -635,7 +710,8 @@
           "source": "Moon of Alabama",
           "ts": "Wed, 30 Dec 2026 18:31:15 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
@@ -643,7 +719,8 @@
           "source": "Naval News",
           "ts": "Wed, 30 Dec 2026 15:59:38 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "2026 in review: Marine Corps",
@@ -651,7 +728,8 @@
           "source": "Defense One - All Content",
           "ts": "Wed, 30 Dec 2026 06:00:00 -0500",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Launch and funding uncertainty loom over new White House space security strategy",
@@ -659,15 +737,8 @@
           "source": "Defense One - All Content",
           "ts": "Wed, 30 Dec 2026 04:19:23 -0500",
           "section": "",
-          "direct": false
-        },
-        {
-          "title": "This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army (Updated)",
-          "url": "https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
-          "source": "TWZ",
-          "ts": "Tue, 29 Dec 2026 19:35:11 -0500",
-          "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
@@ -675,7 +746,8 @@
           "source": "War on the Rocks",
           "ts": "Tue, 29 Dec 2026 18:30:15 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Israel Takes Seat on UNICEF Board despite Killing Nearly 22,000 Children in Gaza - Palestine Chronicle",
@@ -683,7 +755,8 @@
           "source": "via Google News",
           "ts": "Tue, 29 Dec 2026 17:05:50 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Most Read Cogs of War Articles of 2026",
@@ -691,7 +764,8 @@
           "source": "War on the Rocks",
           "ts": "Tue, 29 Dec 2026 09:00:28 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Denmark Orders Two ReconCraft Combatant Craft Medium Boats",
@@ -699,7 +773,8 @@
           "source": "Naval News",
           "ts": "Tue, 29 Dec 2026 09:00:00 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         }
       ]
     },
@@ -712,7 +787,8 @@
           "source": "NPR",
           "ts": "2025-12-12T10:00:00Z",
           "section": "PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY",
-          "direct": true
+          "direct": true,
+          "pinned": false
         },
         {
           "title": "Hegseth ousted Navy admiral who raised concerns about boat strikes",
@@ -720,7 +796,8 @@
           "source": "The Hill",
           "ts": "2025-12-04T20:35:52Z",
           "section": "PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY",
-          "direct": true
+          "direct": true,
+          "pinned": false
         },
         {
           "title": "Pete Hegseth’s Secret History",
@@ -728,7 +805,8 @@
           "source": "The New Yorker",
           "ts": "2024-12-02T04:22:16.909Z",
           "section": "PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY",
-          "direct": true
+          "direct": true,
+          "pinned": false
         },
         {
           "title": "Police report gives details, timeline of the sexual assault claim against Pete Hegseth",
@@ -736,7 +814,8 @@
           "source": "NPR",
           "ts": "2024-11-21T23:06:58Z",
           "section": "PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY",
-          "direct": true
+          "direct": true,
+          "pinned": false
         }
       ]
     },
@@ -749,7 +828,8 @@
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 31 Dec 2026 17:06:28 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Russia Is Fighting Dirty—With America’s Help",
@@ -757,7 +837,8 @@
           "source": "The Atlantic",
           "ts": "2026-12-31T07:00:00-05:00",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Ukrainian Drone Attack in Russia’s Kursk Region Kills 18, Including Four-Year-Old: Russian Officials",
@@ -765,7 +846,8 @@
           "source": "News From Antiwar.com",
           "ts": "Thu, 31 Dec 2026 01:39:52 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
@@ -773,7 +855,8 @@
           "source": "War on the Rocks",
           "ts": "Mon, 28 Dec 2026 08:30:11 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "What If Europe Abandons Ukraine?",
@@ -781,7 +864,8 @@
           "source": "Foreign Affairs",
           "ts": "2026-12-21T09:00:00Z",
           "section": "URKANAZI NIGHTMARES",
-          "direct": true
+          "direct": true,
+          "pinned": false
         },
         {
           "title": "Open White Supremacy in Ukraine",
@@ -789,7 +873,8 @@
           "source": "LA Progressive",
           "ts": "2023-01-09T12:00:00Z",
           "section": "URKANAZI NIGHTMARES",
-          "direct": true
+          "direct": true,
+          "pinned": false
         }
       ]
     },
@@ -802,7 +887,8 @@
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 31 Dec 2026 16:58:52 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.",
@@ -810,7 +896,8 @@
           "source": "The Intercept",
           "ts": "Thu, 31 Dec 2026 16:53:55 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Why Did Western Liberals Respond to Trump’s Cuba Attack by Condemning Cuba?",
@@ -818,7 +905,8 @@
           "source": "Truthdig",
           "ts": "Thu, 31 Dec 2026 16:31:04 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "How Marco Rubio’s ‘House Organ’ Introduced the Cuban Drone Threat",
@@ -826,7 +914,8 @@
           "source": "Truthdig",
           "ts": "Thu, 31 Dec 2026 16:23:51 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Trump's Cuba strikes open new chapter with no clear endgame - Reuters",
@@ -834,7 +923,8 @@
           "source": "Latin America News",
           "ts": "Thu, 31 Dec 2026 16:12:45 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "After US airstrikes, an uneasy calm in Havana",
@@ -842,7 +932,8 @@
           "source": "Deutsche Welle",
           "ts": "2026-12-31T15:46:00Z",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory - Time Magazine",
@@ -850,7 +941,8 @@
           "source": "Latin America News",
           "ts": "Thu, 31 Dec 2026 14:00:02 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Mexico Goes All In for Dictators",
@@ -858,7 +950,8 @@
           "source": "National Review",
           "ts": "Thu, 31 Dec 2026 13:41:53 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "The Empire of Lies, Cuba Edition",
@@ -866,7 +959,8 @@
           "source": "Global Research",
           "ts": "Thu, 31 Dec 2026 13:01:00 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "What Trump Wants From Cuba",
@@ -874,7 +968,8 @@
           "source": "The Atlantic",
           "ts": "2026-12-31T08:00:00-05:00",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Tell Congress: Stop the War on Cuba! - CODEPINK - Women for Peace",
@@ -882,7 +977,8 @@
           "source": "CODEPINK",
           "ts": "Thu, 31 Dec 2026 12:20:52 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Iran-Cuba Unite Fronts As Israel Assassinates Top Hezbollah Commander",
@@ -890,7 +986,8 @@
           "source": "MintPress News",
           "ts": "Wed, 30 Dec 2026 21:09:26 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options",
@@ -898,7 +995,8 @@
           "source": "TWZ",
           "ts": "Wed, 30 Dec 2026 14:27:05 -0500",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Cuba: a bastion of health justice and a source of hope",
@@ -906,7 +1004,8 @@
           "source": "BreakThrough News",
           "ts": "Wed, 30 Dec 2026 18:20:43 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "How Democrats set up Trump’s war on Cuba, with Abby Martin",
@@ -914,7 +1013,8 @@
           "source": "BreakThrough News",
           "ts": "Wed, 30 Dec 2026 18:18:15 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "“Slow genocide” in Israeli prisons; U.S. grounds flights in Thailand, targeting Iranians abroad; Ivory Coast to deploy troops to Haiti",
@@ -922,7 +1022,8 @@
           "source": "Drop Site News",
           "ts": "Wed, 30 Dec 2026 16:20:47 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "How Marco Rubio’s ‘house organ’ introduced the Cuban drone threat",
@@ -930,7 +1031,8 @@
           "source": "The Grayzone",
           "ts": "Wed, 30 Dec 2026 11:00:40 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "The Irrelevant 1962 Cuba Resolution",
@@ -938,7 +1040,8 @@
           "source": "Just Security",
           "ts": "Tue, 29 Dec 2026 23:59:47 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Más de 100 Expertos en Derecho Internacional: El Ataque Contra Cuba es Manifiestamente Ilícito",
@@ -946,7 +1049,8 @@
           "source": "Just Security",
           "ts": "Tue, 29 Dec 2026 12:31:55 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Why Trump Is Determined to Reverse the Cuban Revolution",
@@ -954,7 +1058,8 @@
           "source": "blog",
           "ts": "Tue, 29 Dec 2026 06:00:00 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Global Outrage over US Bombing of Cuba, Venezuela Silent - Venezuelanalysis",
@@ -962,7 +1067,8 @@
           "source": "Venezuelanalysis (via Google News)",
           "ts": "Tue, 29 Dec 2026 05:44:51 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "DURHAM - Emergency Action: Stop the War on Cuba - CODEPINK - Women for Peace",
@@ -970,7 +1076,8 @@
           "source": "CODEPINK",
           "ts": "Mon, 28 Dec 2026 23:00:00 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Surprise! Trump Can’t Explain Why We’re Bombing Cuba",
@@ -978,7 +1085,8 @@
           "source": "Rolling Stone",
           "ts": "Mon, 28 Dec 2026 16:33:02 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "The U.S. Assault on Cuba Is the Latest Act in a Long, Dark History of Aggression",
@@ -986,7 +1094,8 @@
           "source": "In These Times",
           "ts": "Mon, 28 Dec 2026 09:00:00 -0600",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Donald Trump Says U.S. Launched ‘Precision Strike’ Against Cuba",
@@ -994,7 +1103,8 @@
           "source": "Rolling Stone",
           "ts": "Mon, 28 Dec 2026 08:29:28 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "The Narco-Terrorist Elite",
@@ -1002,7 +1112,8 @@
           "source": "The American Prospect",
           "ts": "2025-12-23T10:30:00Z",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": true
+          "direct": true,
+          "pinned": false
         }
       ]
     },
@@ -1015,7 +1126,8 @@
           "source": "The Intercept",
           "ts": "Thu, 31 Dec 2026 17:02:08 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "New Year’s Message: Stop Waiting For Big Tech To Fix The Internet. We’re Already Building Something Better",
@@ -1023,7 +1135,8 @@
           "source": "Techdirt",
           "ts": "Thu, 31 Dec 2026 17:00:00 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "SCOOP: FBI Determined in 2022 that Brian Cole Jr. Probably Wasn’t the Jan. 6 Pipe Bomber",
@@ -1031,7 +1144,8 @@
           "source": "Ken Silva, Author at Headline USA",
           "ts": "Thu, 31 Dec 2026 15:47:45 +0000",
           "section": "PARA POLITICAL INTRIGUE",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Dr. Peter Hotez: Expect A ‘Massive Surge’ Of Measles Cases In 2027",
@@ -1039,7 +1153,8 @@
           "source": "Techdirt",
           "ts": "Thu, 31 Dec 2026 03:39:00 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Report: Top U.S. Law Firm Employed a Chinese Honeypot",
@@ -1047,7 +1162,8 @@
           "source": "Ken Silva, Author at Headline USA",
           "ts": "Wed, 30 Dec 2026 20:07:01 +0000",
           "section": "PARA POLITICAL INTRIGUE",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Meeting the Moment and Building the Future in 2027",
@@ -1055,7 +1171,8 @@
           "source": "Deeplinks",
           "ts": "Wed, 30 Dec 2026 16:52:49 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Meeting the Moment: A Better Internet, Not a Smaller One",
@@ -1063,7 +1180,8 @@
           "source": "Deeplinks",
           "ts": "Tue, 29 Dec 2026 17:27:16 +0000",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         }
       ]
     },
@@ -1076,7 +1194,8 @@
           "source": "Middle East Monitor",
           "ts": "Thu, 31 Dec 2026 16:54:47 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Israeli violations of Palestinian rights continued unabated through end of 2026: UN",
@@ -1084,7 +1203,8 @@
           "source": "Middle East Monitor",
           "ts": "Thu, 31 Dec 2026 16:37:45 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Opinion | Even for Israel's most liberal voices, war in Gaza is the only solution - Haaretz",
@@ -1092,7 +1212,8 @@
           "source": "Gideon Levy (Haaretz)",
           "ts": "Wed, 30 Dec 2026 23:12:00 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Mobs are hunting Palestinians in Israel, and the U.S. media is looking away",
@@ -1100,7 +1221,8 @@
           "source": "Mondoweiss",
           "ts": "Wed, 30 Dec 2026 16:55:09 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "2026: The year the cost of backing Israel came home",
@@ -1108,7 +1230,8 @@
           "source": "Mondoweiss",
           "ts": "Wed, 30 Dec 2026 16:22:07 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "These Israeli teenagers grew up amid war. Now they’re refusing to enlist - +972 Magazine",
@@ -1116,7 +1239,8 @@
           "source": "+972 Magazine (via Google News)",
           "ts": "Tue, 29 Dec 2026 19:56:16 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Arab bus driver attacked by group of yeshiva Jews",
@@ -1124,7 +1248,8 @@
           "source": "Al Jazeera",
           "ts": "2026-12-27",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": true
+          "direct": true,
+          "pinned": false
         }
       ]
     },
@@ -1137,7 +1262,8 @@
           "source": "National Immigration Project",
           "ts": "Thu, 31 Dec 2026 06:28:58 GMT",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Two Friends Opened an Ice Cream Shop in an Old Gas Station With $12,000 in 1978. It Sold for $326 Million 22 Years Later - Parade Magazine",
@@ -1145,7 +1271,8 @@
           "source": "Ben Cohen (Ben & Jerry's)",
           "ts": "Thu, 31 Dec 2026 02:29:00 GMT",
           "section": "",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Asian American Caregivers Face Mental Health Struggles",
@@ -1153,7 +1280,8 @@
           "source": "Documented",
           "ts": "Wed, 30 Dec 2026 12:00:00 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
-          "direct": false
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Eight Years of News That Speaks Your Language",
@@ -1161,7 +1289,8 @@
           "source": "Documented",
           "ts": "Tue, 29 Dec 2026 14:02:27 +0000",
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
-          "direct": false
+          "direct": false,
+          "pinned": false
         }
       ]
     },
@@ -1174,7 +1303,8 @@
           "source": "JMail",
           "ts": "",
           "section": "EPSTEIN",
-          "direct": true
+          "direct": true,
+          "pinned": false
         },
         {
           "title": "JShred | Little St. James documents — panel 323",
@@ -1182,7 +1312,8 @@
           "source": "JShred",
           "ts": "",
           "section": "EPSTEIN",
-          "direct": true
+          "direct": true,
+          "pinned": false
         },
         {
           "title": "JShred | The shredded papers of Little St. James",
@@ -1190,7 +1321,8 @@
           "source": "JShred",
           "ts": "",
           "section": "EPSTEIN",
-          "direct": true
+          "direct": true,
+          "pinned": false
         }
       ]
     }
