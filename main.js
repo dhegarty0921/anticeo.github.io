@@ -106,10 +106,23 @@ function makeStory(item, referenceDate) {
 }
 
 function makeSectionMedia(title) {
-  if (title !== 'CHUDS VS SHITLIBS') return null;
+  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR'].includes(title)) return null;
 
   const container = document.createElement('div');
   container.className = 'section-media';
+
+  if (title === 'CULTURE WAR') {
+    container.classList.add('section-media-single');
+    const image = document.createElement('img');
+    image.src = './culture-war-meme.webp';
+    image.alt = 'Cartoon of a wealthy man watching two people argue in a glass enclosure, captioned "They got you fighting a culture war to stop you from fighting a class war"';
+    image.width = 546;
+    image.height = 680;
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    container.append(image);
+    return container;
+  }
 
   const image = document.createElement('img');
   image.src = './chuds-meme.webp';

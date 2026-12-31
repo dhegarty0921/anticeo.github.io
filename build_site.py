@@ -109,6 +109,10 @@ def story_html(item, reference_date):
 
 
 def section_media_html(title):
+    if title == "CULTURE WAR":
+        return '''<div class="section-media section-media-single">
+  <img src="./culture-war-meme.webp" alt="Cartoon of a wealthy man watching two people argue in a glass enclosure, captioned &quot;They got you fighting a culture war to stop you from fighting a class war&quot;" width="546" height="680" loading="lazy" decoding="async">
+</div>'''
     if title != "CHUDS VS SHITLIBS":
         return ""
     return '''<div class="section-media">
