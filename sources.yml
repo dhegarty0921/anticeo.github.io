@@ -158,6 +158,12 @@ pages:
     source: World Socialist Web Site
     section: CHUDS VS SHITLIBS
     published: "2026-12-23"
+  - url: https://www.bbc.com/news/articles/c39ww88kpjpro
+    title: "UK woman trafficked to Epstein ranch, New Mexico investigation alleges"
+    source: BBC
+    section: EPSTEIN
+    published: "2026-12-31"
+    pinned: true
   - url: https://jmail.world/
     title: "JMail | Jeffrey Epstein document archive"
     source: JMail
