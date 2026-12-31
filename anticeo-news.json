@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:32:42.084445Z",
+  "generated_at": "2026-12-31T09:47:29.146773Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -62,7 +62,7 @@
           "title": "Dozens feared dead after avalanche buries Kashmir village",
           "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "ts": "Thu, 31 Dec 2026 09:29:00 GMT",
+          "ts": "Thu, 31 Dec 2026 09:34:08 GMT",
           "section": "",
           "direct": false
         },
@@ -413,18 +413,26 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 09:03:59 +0000",
+          "title": "India news: Scores feared dead after avalanche buries Kashmir village",
+          "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-31T09:38:00Z",
           "section": "",
           "direct": false
         },
         {
-          "title": "Hezbollah protesters block roads near Lebanon’s central bank",
-          "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+          "title": "U.S. Marine Corps F-35B Loads LRASM in Japan",
+          "url": "https://www.navalnews.com/naval-news/2026/12/u-s-marine-corps-f-35b-loads-lrasm-in-japan/",
+          "source": "Naval News",
+          "ts": "Thu, 31 Dec 2026 09:32:58 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 08:36:54 +0000",
+          "ts": "Thu, 31 Dec 2026 09:03:59 +0000",
           "section": "",
           "direct": false
         },
@@ -449,14 +457,6 @@
           "url": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-31T08:22:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "New Year's Eve live: World ushers in 2027",
-          "url": "https://www.dw.com/en/new-year-s-eve-live-world-ushers-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-31T07:40:00Z",
           "section": "",
           "direct": false
         },
@@ -627,14 +627,6 @@
           "ts": "Tue, 29 Dec 2026 09:00:00 +0000",
           "section": "",
           "direct": false
-        },
-        {
-          "title": "Philippine Navy Tests Minelaying Off Subic Bay",
-          "url": "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/",
-          "source": "Naval News",
-          "ts": "Mon, 28 Dec 2026 09:28:37 +0000",
-          "section": "",
-          "direct": false
         }
       ]
     },
@@ -723,6 +715,14 @@
     {
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
+        {
+          "title": "Guatemala receives final US deportees as 73,000 return in 2026",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 09:14:17 +0000",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "Trump's Cuba strikes open new chapter with no clear endgame - Reuters",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5",
