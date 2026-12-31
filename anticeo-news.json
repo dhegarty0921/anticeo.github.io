@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:03:35.012885Z",
+  "generated_at": "2026-12-31T20:17:19.671244Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -128,15 +128,6 @@
           "pinned": false
         },
         {
-          "title": "Child killer Mary Bell has died, BBC understands",
-          "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Thu, 31 Dec 2026 19:47:56 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
           "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
           "source": "NYT > U.S. > Politics",
@@ -150,6 +141,15 @@
           "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Thu, 31 Dec 2026 17:53:40 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "'This is no way to live': Cubans call for change after US strikes",
+          "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Thu, 31 Dec 2026 17:51:20 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -412,6 +412,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Hello Muslim wants to answer your ‘wild questions’ about Islam",
+          "url": "https://religionnews.com/2026/12/31/hello-muslim-wants-to-answer-your-wild-questions-about-islam/",
+          "source": "RNS",
+          "ts": "Thu, 31 Dec 2026 20:14:34 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Potentially catastrophic New Year’s storm threatens southern California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 31 Dec 2026 19:56:16 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "The Best Exercise Machine Ever Invented",
           "url": "https://www.theatlantic.com/newsletters/2026/12/the-case-for-a-squeaky-exercise-machine-from-the-80s/689976/?utm_source=feed",
           "source": "The Atlantic",
@@ -448,15 +466,6 @@
           "pinned": false
         },
         {
-          "title": "Potentially catastrophic New Year’s storm threatens southern California",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 31 Dec 2026 15:24:22 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "‘The most important job you’ve never heard of’: the political outsider taking on California’s powerful insurance industry",
           "url": "https://www.theguardian.com/us-news/2026/dec/31/california-insurance-commissioner-jane-kim",
           "source": "US news | The Guardian",
@@ -479,15 +488,6 @@
           "url": "https://www.nationalreview.com/article/how-trump-s-interventions-are-worse-than-iraq",
           "source": "National Review",
           "ts": "Thu, 31 Dec 2026 14:41:52 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Religion in 2027: RNS reporters on what they expect to cover in the coming year",
-          "url": "https://religionnews.com/2026/12/31/religion-in-2027-rns-reporters-on-what-they-expect-to-cover-in-the-coming-year/",
-          "source": "RNS",
-          "ts": "Thu, 31 Dec 2026 12:47:54 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -570,19 +570,28 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-          "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 19:25:01 +0000",
+          "title": "Most Read War on the Rocks Articles of 2026",
+          "url": "https://warontherocks.com/most-read-war-on-the-rocks-articles-of-2026/",
+          "source": "War on the Rocks",
+          "ts": "Thu, 31 Dec 2026 20:15:38 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Could the war in Sudan spread beyond its borders?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+          "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 19:24:50 +0000",
+          "ts": "Thu, 31 Dec 2026 19:53:38 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+          "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 19:25:01 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -850,15 +859,6 @@
           "pinned": false
         },
         {
-          "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
-          "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 19:18:22 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Zelensky Has News for Trump’s Negotiators",
           "url": "https://www.theatlantic.com/ideas/2026/12/how-zelensky-knows-that-putin-doesnt-want-peace/689995/?utm_source=feed",
           "source": "The Atlantic",
@@ -872,15 +872,6 @@
           "url": "https://news.antiwar.com/2026/12/30/ukrainian-drone-attack-in-russias-kursk-region-kills-18-including-four-year-old-russian-officials/?utm_source=rss&utm_medium=rss&utm_campaign=ukrainian-drone-attack-in-russias-kursk-region-kills-18-including-four-year-old-russian-officials",
           "source": "News From Antiwar.com",
           "ts": "Thu, 31 Dec 2026 01:39:52 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
-          "url": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
-          "source": "War on the Rocks",
-          "ts": "Mon, 28 Dec 2026 08:30:11 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -913,6 +904,15 @@
           "url": "https://breakthroughnews.org/2026/12/31/attacks-on-cuba-met-with-overwhelming-rejection-across-the-us/",
           "source": "BreakThrough News",
           "ts": "Thu, 31 Dec 2026 19:44:15 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+          "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 19:42:42 +0000",
           "section": "",
           "direct": false,
           "pinned": false
