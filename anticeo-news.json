@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:17:35.076202Z",
+  "generated_at": "2026-12-31T19:33:03.095773Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -173,7 +173,7 @@
           "pinned": false
         },
         {
-          "title": "Dangerous storm arrives in SoCal, triggering road closures, flash flood warnings",
+          "title": "El Niño-fueled storm triggers evacuation orders in Southern California",
           "url": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm",
           "source": "California",
           "ts": "Thu, 31 Dec 2026 16:40:00 GMT",
@@ -412,7 +412,7 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "The Case for a Squeaky Exercise Machine From the ’80s",
+          "title": "The Best Exercise Machine Ever Invented",
           "url": "https://www.theatlantic.com/newsletters/2026/12/the-case-for-a-squeaky-exercise-machine-from-the-80s/689976/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-31T14:00:00-05:00",
@@ -570,10 +570,28 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Could the war in Sudan spread beyond its borders?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 19:24:50 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Trump Mulls More Strikes in Iran to Start New Year With More Death",
           "url": "https://www.rollingstone.com/politics/politics-news/trump-iran-considers-strikes-new-years-1235685891/",
           "source": "Rolling Stone",
           "ts": "Thu, 31 Dec 2026 19:14:27 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "FCC approves second US data centre project in space",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 19:05:20 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -588,28 +606,10 @@
           "pinned": false
         },
         {
-          "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-          "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 18:20:35 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Hezbollah Says Israeli Allegations of Weapons Smuggling on Bus ‘Baseless’",
           "url": "https://news.antiwar.com/2026/12/31/hezbollah-says-israeli-allegations-of-weapons-smuggling-on-bus-baseless/?utm_source=rss&utm_medium=rss&utm_campaign=hezbollah-says-israeli-allegations-of-weapons-smuggling-on-bus-baseless",
           "source": "News From Antiwar.com",
           "ts": "Thu, 31 Dec 2026 18:14:19 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-          "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 18:13:52 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -683,15 +683,6 @@
           "source": "Global Research",
           "ts": "Thu, 31 Dec 2026 08:25:54 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump Could Restart Major Strikes Against Iran Within Days: Reports",
-          "url": "https://news.antiwar.com/2026/12/30/trump-could-restart-major-strikes-against-iran-within-days-reports/?utm_source=rss&utm_medium=rss&utm_campaign=trump-could-restart-major-strikes-against-iran-within-days-reports",
-          "source": "News From Antiwar.com",
-          "ts": "Wed, 30 Dec 2026 23:12:04 +0000",
-          "section": "",
           "direct": false,
           "pinned": false
         },
@@ -850,7 +841,25 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
-          "title": "How Zelensky Knows That Putin Doesn’t Want Peace",
+          "title": "Ukrainian Soldiers Helped Sudan’s RSF Capture El Fasher Before Massacre of Thousands of Civilians: Report",
+          "url": "https://news.antiwar.com/2026/12/31/ukrainian-soldiers-helped-sudans-rsf-capture-el-fasher-before-massacre-of-thousands-of-civilians-report/?utm_source=rss&utm_medium=rss&utm_campaign=ukrainian-soldiers-helped-sudans-rsf-capture-el-fasher-before-massacre-of-thousands-of-civilians-report",
+          "source": "News From Antiwar.com",
+          "ts": "Thu, 31 Dec 2026 19:25:42 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+          "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 19:18:22 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Zelensky Has News for Trump’s Negotiators",
           "url": "https://www.theatlantic.com/ideas/2026/12/how-zelensky-knows-that-putin-doesnt-want-peace/689995/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-31T14:00:37-05:00",
@@ -900,11 +909,11 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
-          "title": "Cuba deploys military vehicle in Havana after US strike",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 18:16:35 +0000",
-          "section": "",
+          "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+          "source": "Latin America News",
+          "ts": "Thu, 31 Dec 2026 19:19:55 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false,
           "pinned": false
         },
@@ -914,15 +923,6 @@
           "source": "The Intercept",
           "ts": "Thu, 31 Dec 2026 16:53:55 +0000",
           "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump's Cuba strikes open new chapter with no clear endgame - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5",
-          "source": "Latin America News",
-          "ts": "Thu, 31 Dec 2026 16:51:25 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false,
           "pinned": false
         },
@@ -954,6 +954,15 @@
           "pinned": false
         },
         {
+          "title": "Cuban President Vows to ‘Never Surrender’ as U.S. Embassy in Havana Issues Fresh Advisory - Time Magazine",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS2VsRW14Y1BELU40eGdEaFhsMU1qWVdlZlJxUDBUUk5sVDFkSDRvdXBocmp3eEdhV1Q2MFJWSU1WcGhUbFpEYWNrMmdCcFlmQmQxMnkwei1NR2pJeWcyLWJmMDVPekNKSWRGa2xsYUxZMzROOVc2Qy1OcU95TTBkbXFCYmFTZlZBMjFNQ1BMN1kwQjB0b3BYS2tn?oc=5",
+          "source": "Latin America News",
+          "ts": "Thu, 31 Dec 2026 14:00:02 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Mexico Goes All In for Dictators",
           "url": "https://www.nationalreview.com/article/mexico-goes-all-in-for-dictators",
           "source": "National Review",
@@ -968,15 +977,6 @@
           "source": "Global Research",
           "ts": "Thu, 31 Dec 2026 13:01:00 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "What Trump Wants From Cuba - The Atlantic",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSFBiM3UxR0ZZY2pFOVRwT1lVQlJ5bWNqb1R5MmxaWTNaR3p0bW52X0t4SHhjaG91UGlwbENPdW8ydFFvM1YyaFFLZkhyTFZTQ0MybXNGa2UyREMtLTBuNFloNXdLbFY5c2E1X19iZF9lRGxqMG4yWDdDQjJCY29KV1FaV3pEdw?oc=5",
-          "source": "Latin America News",
-          "ts": "Thu, 31 Dec 2026 13:00:00 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false,
           "pinned": false
         },
