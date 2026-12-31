@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:07:40.538487Z",
+  "generated_at": "2026-12-31T00:34:00.152517Z",
   "lead_date": "2026-12-30",
   "headline": {
     "title": "Will Lewis Cope return to Emmerdale? He’s just dropped his biggest hint yet",
@@ -59,26 +59,26 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Authorities confirm link between WeHo pipe attack suspect, other assaults in Santa Monica",
+          "url": "https://www.latimes.com/california/story/2026-12-30/west-hollywood-pipe-attack-suspect-confirmed-in-santa-monica-attacks",
+          "source": "California",
+          "ts": "Thu, 31 Dec 2026 00:13:57 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "For first time ever, the Rose Parade has been postponed due to weather",
+          "url": "https://www.latimes.com/california/story/2026-12-30/rose-parade-postponed",
+          "source": "California",
+          "ts": "Thu, 31 Dec 2026 00:11:53 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
           "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Wed, 30 Dec 2026 23:56:58 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "L.A. now says Valley golf course isn't cougar habitat, could clear way for homes on site",
-          "url": "https://www.latimes.com/california/story/2026-12-30/la-now-says-valley-golf-course-isnt-cougar-habitat-could-clear-way-for-homes-on-site",
-          "source": "California",
-          "ts": "Wed, 30 Dec 2026 23:46:57 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Justice Department sues to block more California laws aimed at reining in federal agents",
-          "url": "https://www.latimes.com/california/story/2026-12-30/justice-department-sues-to-block-more-california-laws-aimed-at-reining-in-federal-agents",
-          "source": "California",
-          "ts": "Wed, 30 Dec 2026 23:31:39 GMT",
           "section": "",
           "direct": false
         },
@@ -312,6 +312,14 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 31 Dec 2026 00:11:28 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "America’s fabled Route 66, which turns 100 this year, wins historic designation",
           "url": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
           "source": "US news | The Guardian",
@@ -332,14 +340,6 @@
           "url": "https://www.vox.com/today-explained-newsletter/515981/26-things-we-learned-in-2026",
           "source": "Vox",
           "ts": "2026-12-30T16:30:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "1921 Tulsa Race Massacre Site Is Named a National Monument",
-          "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Wed, 30 Dec 2026 20:59:28 +0000",
           "section": "",
           "direct": false
         },
@@ -372,14 +372,6 @@
           "url": "https://www.theatlantic.com/national-security/2026/12/cuba-strikes-legality-trump-constraints/689992/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-30T13:31:32-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Trump designates site of Tulsa race massacre as a national monument",
-          "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 30 Dec 2026 18:24:29 GMT",
           "section": "",
           "direct": false
         },
@@ -437,10 +429,34 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-          "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+          "title": "Trump Weighing New Round of Major Strikes Against Iran",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Thu, 31 Dec 2026 00:28:42 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Why does Gadarif matter in Sudan’s war?",
+          "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 30 Dec 2026 23:29:19 +0000",
+          "ts": "Thu, 31 Dec 2026 00:06:23 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Hong Kong lights up skies with its largest-ever drone show",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 00:00:45 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 00:00:00 +0000",
           "section": "",
           "direct": false
         },
@@ -465,14 +481,6 @@
           "url": "https://www.dw.com/en/germany-sticks-together-says-merz-in-new-year-s-address/a-80321570?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-30T23:00:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
-          "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 30 Dec 2026 22:46:57 +0000",
           "section": "",
           "direct": false
         },
@@ -621,6 +629,14 @@
           "direct": false
         },
         {
+          "title": "Israel Takes Seat on UNICEF Board despite Killing Nearly 22,000 Children in Gaza - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeXpRMHJIaVdxNDlQNERIR3BJWmlyUUlWWS1Wc0JGUFlLWkU5YWI3T3dYTEctZWUyaXRxWkJhWWlTTTB3RTFXcDY1a201ODV5NjBTNDBTTy0yemtwazJGZlVXNUZqU2pueFNpSUpKWGpsaWFKT0tuNXZ5dE50UjJBZllLR3I4bFg4RkFOTm52eV90LTd5Q05pdlptVWZZWkplWFgyOGxSRVc2RXJBLTdqRmpzalFBdw?oc=5",
+          "source": "via Google News",
+          "ts": "Tue, 29 Dec 2026 17:05:50 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Most Read Cogs of War Articles of 2026",
           "url": "https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/",
           "source": "War on the Rocks",
@@ -641,14 +657,6 @@
           "url": "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/",
           "source": "Naval News",
           "ts": "Mon, 28 Dec 2026 09:28:37 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Twenty Seconds to Kill: How Israel Uses Artificial Intelligence in Gaza - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY3ZqVTNPcEdZdnh5X0Y5dXJkTTlselIyeUJfQTE5eXFYeUJsRE5wRG1FSWg1ZnJzdG5Oc3dVSUJISDRzXzY0MVJ2NVp1d1pLMVdqUGljVG54VDNYZk56NHRTTHU0OHF5UTUtMUd3Szk4eDVBSjhQdUJkYjUzVFRxdkV5dVJwZ3BldEtsYVZ3d25OODBiNVRLaUgyZjJ2Q2FxWWlBNGNFb1luZw?oc=5",
-          "source": "via Google News",
-          "ts": "Sun, 27 Dec 2026 06:07:44 GMT",
           "section": "",
           "direct": false
         }
@@ -739,14 +747,6 @@
     {
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
-        {
-          "title": "How are Cubans reacting to the US attack on Havana?",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Wed, 30 Dec 2026 22:42:02 +0000",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "Regime Change in Cuba Just Got Harder",
           "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-diplomacy/689994/?utm_source=feed",
@@ -908,18 +908,18 @@
           "direct": false
         },
         {
-          "title": "Why Trump Is Determined to Reverse the Cuban Revolution",
-          "url": "https://www.currentaffairs.org/news/why-trump-is-determined-to-reverse-the-cuban-revolution",
-          "source": "blog",
-          "ts": "Tue, 29 Dec 2026 06:00:00 GMT",
+          "title": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful",
+          "url": "https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=100-internatonal-law-experts-cuba",
+          "source": "Just Security",
+          "ts": "Tue, 29 Dec 2026 12:21:47 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Global Outrage over US Bombing of Cuba, Venezuela Silent - Venezuelanalysis",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGFqQ2p3a2VxMVN4NWpIMXRWSVhScWxrd1VUaGUtQ19SQUJoMzl1TWlkck5qZGszNFlnTFRtWk04amRVNXZGT1pQdG9RUzBtUUNjSFZ0aERHMF9VeFdnWXRGV1JObmtORndnRkJFa29ZSmxkWThkUnYyNDIxYjVhUkd1YkpOMnR5cFg5cUd4VjdXdmpz?oc=5",
-          "source": "Venezuelanalysis (via Google News)",
-          "ts": "Tue, 29 Dec 2026 05:44:51 GMT",
+          "title": "Why Trump Is Determined to Reverse the Cuban Revolution",
+          "url": "https://www.currentaffairs.org/news/why-trump-is-determined-to-reverse-the-cuban-revolution",
+          "source": "blog",
+          "ts": "Tue, 29 Dec 2026 06:00:00 GMT",
           "section": "",
           "direct": false
         },
