@@ -232,7 +232,8 @@
       padding-bottom: 14px;
       border-bottom: 1px solid var(--rule);
     }
-    .section-media img {
+    .section-media img,
+    .section-media video {
       display: block;
       box-sizing: border-box;
       width: 100%;
@@ -367,17 +368,6 @@
     <h2 id="lead-title">Heaviest snowfall in decades kills at least 25 people in Kashmir</h2>
   </a>
   <p class="lead-source" id="lead-source">Via ALJAZEERA.COM ↗</p>
-  <div class="lead-art">
-    <figure class="lead-art-item">
-      <img src="./lead-fascism.webp" alt="Meme contrasting &quot;How liberals think fascism works&quot; with &quot;How fascism actually works&quot; using voting and political-portrait panels" width="1065" height="1369" fetchpriority="high" decoding="async">
-    </figure>
-    <figure class="lead-art-item">
-      <img src="./lead-buttons.webp" alt="Cartoon of Donald Trump sweating while choosing between buttons labeled &quot;Bomb kids&quot; and &quot;Rape kids&quot;" width="544" height="680" decoding="async">
-    </figure>
-    <figure class="lead-art-item">
-      <img src="./lead-class-war.webp" alt="Cartoon of a wealthy man watching two people argue in a glass enclosure, captioned &quot;They got you fighting a culture war to stop you from fighting a class war&quot;" width="546" height="680" decoding="async">
-    </figure>
-  </div>
   <p class="lead-rotation">Top story updates daily at midnight Pacific</p>
 </section>
 <!-- STATIC_LEAD_END -->
@@ -387,7 +377,10 @@
   <h2 class="section-title">CHUDS VS SHITLIBS</h2>
   <div class="section-media">
     <img src="./chuds-meme.webp" alt="Three caricatured men gathered around a basement computer, one wearing a red Make America Great Again cap" width="1080" height="810" loading="lazy" decoding="async">
-    <img src="./shitlibs-today.gif" alt="Animated collage of people crying, shouting, and reacting in vertical phone clips" width="320" height="180" loading="lazy" decoding="async">
+    <video autoplay muted loop controls playsinline preload="auto" width="1280" height="720" aria-label="Autoplaying video: Shitlibs all over the world today">
+      <source src="./shitlibs-today.mp4" type="video/mp4">
+      <a href="./shitlibs-today.mp4">Watch the video</a>
+    </video>
   </div>
   <ul class="story-list"><li class="story">
   <a class="story-link" href="https://www.wsj.com/politics/elections/a-29-year-old-democratic-socialist-shook-colorado-politics-now-she-has-to-govern-aec88e19" target="_blank" rel="noopener noreferrer">A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.</a>
@@ -862,7 +855,7 @@
       <a class="back-to-top" href="#top">Back to top ↑</a>
     </footer>
   </div>
-  <script type="module" src="./main.js?v=20261231-gif"></script>
+  <script type="module" src="./main.js?v=20261231-autoplay"></script>
   <script data-goatcounter="https://anticeo.goatcounter.com/count"
           async src="https://gc.zgo.at/count.js"></script>
   <script>

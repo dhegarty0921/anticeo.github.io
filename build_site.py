@@ -113,7 +113,10 @@ def section_media_html(title):
         return ""
     return '''<div class="section-media">
   <img src="./chuds-meme.webp" alt="Three caricatured men gathered around a basement computer, one wearing a red Make America Great Again cap" width="1080" height="810" loading="lazy" decoding="async">
-  <img src="./shitlibs-today.gif" alt="Animated collage of people crying, shouting, and reacting in vertical phone clips" width="320" height="180" loading="lazy" decoding="async">
+  <video autoplay muted loop controls playsinline preload="auto" width="1280" height="720" aria-label="Autoplaying video: Shitlibs all over the world today">
+    <source src="./shitlibs-today.mp4" type="video/mp4">
+    <a href="./shitlibs-today.mp4">Watch the video</a>
+  </video>
 </div>'''
 
 
@@ -163,17 +166,6 @@ def render_index(news):
     <h2 id="lead-title">{html.escape(lead_title)}</h2>
   </a>
   <p class="lead-source" id="lead-source">Via {html.escape(host_name(lead_url))} ↗</p>
-  <div class="lead-art">
-    <figure class="lead-art-item">
-      <img src="./lead-fascism.webp" alt="Meme contrasting &quot;How liberals think fascism works&quot; with &quot;How fascism actually works&quot; using voting and political-portrait panels" width="1065" height="1369" fetchpriority="high" decoding="async">
-    </figure>
-    <figure class="lead-art-item">
-      <img src="./lead-buttons.webp" alt="Cartoon of Donald Trump sweating while choosing between buttons labeled &quot;Bomb kids&quot; and &quot;Rape kids&quot;" width="544" height="680" decoding="async">
-    </figure>
-    <figure class="lead-art-item">
-      <img src="./lead-class-war.webp" alt="Cartoon of a wealthy man watching two people argue in a glass enclosure, captioned &quot;They got you fighting a culture war to stop you from fighting a class war&quot;" width="546" height="680" decoding="async">
-    </figure>
-  </div>
   <p class="lead-rotation">Top story updates daily at midnight Pacific</p>
 </section>'''
     else:

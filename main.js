@@ -120,14 +120,27 @@ function makeSectionMedia(title) {
   image.decoding = 'async';
   container.append(image);
 
-  const gif = document.createElement('img');
-  gif.src = './shitlibs-today.gif';
-  gif.alt = 'Animated collage of people crying, shouting, and reacting in vertical phone clips';
-  gif.width = 320;
-  gif.height = 180;
-  gif.loading = 'lazy';
-  gif.decoding = 'async';
-  container.append(gif);
+  const video = document.createElement('video');
+  video.autoplay = true;
+  video.muted = true;
+  video.loop = true;
+  video.controls = true;
+  video.playsInline = true;
+  video.preload = 'auto';
+  video.width = 1280;
+  video.height = 720;
+  video.setAttribute('aria-label', 'Autoplaying video: Shitlibs all over the world today');
+
+  const source = document.createElement('source');
+  source.src = './shitlibs-today.mp4';
+  source.type = 'video/mp4';
+  video.append(source);
+
+  const fallback = document.createElement('a');
+  fallback.href = './shitlibs-today.mp4';
+  fallback.textContent = 'Watch the video';
+  video.append(fallback);
+  container.append(video);
   return container;
 }
 
