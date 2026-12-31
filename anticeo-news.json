@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T06:25:53.824961Z",
+  "generated_at": "2026-12-31T06:41:00.992165Z",
   "lead_date": "2026-12-30",
   "headline": {
     "title": "Will Lewis Cope return to Emmerdale? He’s just dropped his biggest hint yet",
@@ -59,6 +59,14 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Thu, 31 Dec 2026 06:23:13 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Magnitude 3.2 earthquake strikes in the ocean off El Segundo",
           "url": "https://www.latimes.com/california/story/2026-12-30/earthquake-magnitude-3-2-quake-strikes-off-el-segundo",
           "source": "California",
@@ -103,14 +111,6 @@
           "url": "https://www.thepinknews.com/2026/12/30/tv-shows-ending-in-2027/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Wed, 30 Dec 2026 23:10:57 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
-          "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Wed, 30 Dec 2026 23:00:58 +0000",
           "section": "",
           "direct": false
         },
@@ -243,6 +243,14 @@
           "direct": false
         },
         {
+          "title": "Paint Ain’t Quaint, by Tobias Langdon",
+          "url": "https://www.unz.com/article/paint-aint-quaint/",
+          "source": "The Unz Review:",
+          "ts": "Wed, 30 Dec 2026 05:00:54 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Injuries and Deaths Related to Pedal Bicycles, Electric Bicycles, and Electric Scooters — Washington, 2020–2025 - Centers for Disease Control and Prevention | CDC (.gov)",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWSkRBMlpNSUpZNnFCMmhPTTNxNVdHMUJzcjFuVXRQdGI0cGEyZkJyWmZKNHJLU1h2bFREUW1nampvX0lqY3JIRm9CdmF0c016OHhINTU3S1FHTkJhbGJNbw?oc=5",
           "source": "CDC Overdose Data",
@@ -296,18 +304,18 @@
       "title": "CULTURE WAR",
       "items": [
         {
-          "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
-          "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+          "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
           "source": "US news | The Guardian",
-          "ts": "Thu, 31 Dec 2026 00:11:28 GMT",
+          "ts": "Thu, 31 Dec 2026 06:18:30 GMT",
           "section": "",
           "direct": false
         },
         {
-          "title": "America’s fabled Route 66, which turns 100 this year, wins historic designation",
-          "url": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
+          "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
           "source": "US news | The Guardian",
-          "ts": "Wed, 30 Dec 2026 22:11:39 GMT",
+          "ts": "Thu, 31 Dec 2026 00:11:28 GMT",
           "section": "",
           "direct": false
         },
@@ -413,6 +421,22 @@
           "direct": false
         },
         {
+          "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
+          "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 06:01:34 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "AI in 2027: What experts and investment banks predict",
+          "url": "https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 05:52:50 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Germany 2027: A fateful year for Chancellor Merz?",
           "url": "https://www.dw.com/en/germany-2027-a-fateful-year-for-chancellor-merz/a-80320295?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -433,14 +457,6 @@
           "url": "https://www.dw.com/en/india-news-severe-cold-wave-disrupt-northern-india-s-new-year-plans/live-80323748?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-31T05:38:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Inside the US exit from UNESCO and the $757m left unpaid",
-          "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 05:07:34 +0000",
           "section": "",
           "direct": false
         },
@@ -679,6 +695,14 @@
           "direct": false
         },
         {
+          "title": "Open (Not Ukraine or Iran) Thread 2026-292",
+          "url": "https://www.moonofalabama.org/2026/12/open-not-ukraine-or-iran-thread-2026-292.html",
+          "source": "Moon of Alabama",
+          "ts": "Wed, 30 Dec 2026 18:30:22 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
           "url": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
           "source": "War on the Rocks",
@@ -707,14 +731,6 @@
     {
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
-        {
-          "title": "Brazilian footballer Diogenes dies in speedboat accident",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_brazilian-footballer-diogenes-dies-in-speedboat-311226?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 05:17:32 +0000",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "US Unprovoked Aggression against Cuba: Extensive Cobalt Reserves, Donroe Geopolitics. Economic Warfare?",
           "url": "https://www.globalresearch.ca/us-aggression-against-cuba-extensive-cobalt-reserves-and-donroe-geopolitics/5949500",
