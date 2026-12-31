@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:18:10.744060Z",
+  "generated_at": "2026-12-31T07:32:59.071651Z",
   "lead_date": "2026-12-30",
   "headline": {
     "title": "Will Lewis Cope return to Emmerdale? He’s just dropped his biggest hint yet",
@@ -62,7 +62,7 @@
           "title": "Trump Signs Bill Banning Chinese Cars From the U.S. for Next 15 Years",
           "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 31 Dec 2026 06:23:13 +0000",
+          "ts": "Thu, 31 Dec 2026 07:25:54 +0000",
           "section": "",
           "direct": false
         },
@@ -91,6 +91,14 @@
           "direct": false
         },
         {
+          "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/planning-commission-meeting-allowed-judge-move-forward-approve-trump/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 30 Dec 2026 18:21:05 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Zach Bryan and wife Samantha Leonard are expecting their first baby",
           "url": "https://www.thepinknews.com/2026/12/30/zach-bryan-wife-samantha-leonard-pregnant/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -115,7 +123,15 @@
           "direct": false
         },
         {
-          "title": "Mums who pushed for online safety changes get honours",
+          "title": "Trump flexes veto power, rejecting three bills",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/trump-flexes-veto-power-rejecting-three-bills/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 30 Dec 2026 17:38:22 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Mums who campaigned for social media age restrictions get honours",
           "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Wed, 30 Dec 2026 22:32:39 GMT",
@@ -223,22 +239,6 @@
           "url": "https://www.currentaffairs.org/news/bari-weiss-and-the-debasement-of-american-intellectual-life",
           "source": "blog",
           "ts": "Wed, 30 Dec 2026 06:00:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "'Those Who Foolishly Seek Power…', by Jeffrey D. Sachs",
-          "url": "https://www.unz.com/article/those-who-foolishly-seek-power/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 30 Dec 2026 05:05:15 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Year-End Reflections, by Caitlin Johnstone",
-          "url": "https://www.unz.com/cjohnstone/year-end-reflections/",
-          "source": "The Unz Review:",
-          "ts": "Wed, 30 Dec 2026 05:00:54 +0000",
           "section": "",
           "direct": false
         },
@@ -405,26 +405,34 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Less sugar at an early age reduces risk of cancer",
+          "url": "https://www.dw.com/en/less-sugar-at-an-early-age-reduces-risk-of-cancer/a-80263498?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-31T07:16:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
+          "url": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 06:56:22 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump signs order banning money transfers to Somalia from or through US",
+          "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 06:53:03 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
           "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 31 Dec 2026 06:48:30 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Why is Palestine uniting football’s fiercest rivals?",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 06:44:51 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "I study war for a living. Here’s why I’m hopeful about 2027",
-          "url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 06:35:08 +0000",
           "section": "",
           "direct": false
         },
@@ -441,14 +449,6 @@
           "url": "https://www.dw.com/en/germany-2027-a-fateful-year-for-chancellor-merz/a-80320295?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2026-12-31T05:52:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "India news: Severe cold wave disrupt northern India's New Year plans",
-          "url": "https://www.dw.com/en/india-news-severe-cold-wave-disrupt-northern-india-s-new-year-plans/live-80323748?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-31T05:38:00Z",
           "section": "",
           "direct": false
         },
@@ -549,14 +549,6 @@
           "direct": false
         },
         {
-          "title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
-          "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
-          "source": "Naval News",
-          "ts": "Wed, 30 Dec 2026 15:59:38 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "2026 in review: Marine Corps",
           "url": "https://www.defenseone.com/policy/2026/12/2026-review-marine-corps/417994/",
           "source": "Defense One - All Content",
@@ -609,22 +601,6 @@
           "url": "https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/",
           "source": "War on the Rocks",
           "ts": "Tue, 29 Dec 2026 09:00:28 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Denmark Orders Two ReconCraft Combatant Craft Medium Boats",
-          "url": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
-          "source": "Naval News",
-          "ts": "Tue, 29 Dec 2026 09:00:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Philippine Navy Tests Minelaying Off Subic Bay",
-          "url": "https://www.navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay/",
-          "source": "Naval News",
-          "ts": "Mon, 28 Dec 2026 09:28:37 +0000",
           "section": "",
           "direct": false
         }
@@ -687,6 +663,14 @@
           "direct": false
         },
         {
+          "title": "Open (Not Ukraine or Iran) Thread 2026-292",
+          "url": "https://www.moonofalabama.org/2026/12/open-not-ukraine-or-iran-thread-2026-292.html",
+          "source": "Moon of Alabama",
+          "ts": "Wed, 30 Dec 2026 18:30:22 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
           "url": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
           "source": "War on the Rocks",
@@ -745,6 +729,14 @@
           "source": "Latin America News",
           "ts": "Thu, 31 Dec 2026 00:47:30 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false
+        },
+        {
+          "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/donald-trump-formally-notified-congress-cuba-strikes-calls-attack/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 30 Dec 2026 17:41:30 -0500",
+          "section": "",
           "direct": false
         },
         {
@@ -884,6 +876,14 @@
           "direct": false
         },
         {
+          "title": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful",
+          "url": "https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=100-internatonal-law-experts-cuba",
+          "source": "Just Security",
+          "ts": "Tue, 29 Dec 2026 12:21:47 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Why Trump Is Determined to Reverse the Cuban Revolution",
           "url": "https://www.currentaffairs.org/news/why-trump-is-determined-to-reverse-the-cuban-revolution",
           "source": "blog",
@@ -969,6 +969,14 @@
           "direct": false
         },
         {
+          "title": "Ctrl-Alt-Speech: Hopes & Fears For 2027 (Teaser)",
+          "url": "https://www.techdirt.com/2026/12/30/ctrl-alt-speech-hopes-fears-for-2027-teaser/",
+          "source": "Techdirt",
+          "ts": "Wed, 30 Dec 2026 21:11:52 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Report: Top U.S. Law Firm Employed a Chinese Honeypot",
           "url": "https://headlineusa.com/report-top-u-s-law-firm-employed-a-chinese-honeypot/",
           "source": "Ken Silva, Author at Headline USA",
@@ -990,6 +998,14 @@
           "source": "Ken Silva, Author at Headline USA",
           "ts": "Wed, 30 Dec 2026 16:04:55 +0000",
           "section": "PARA POLITICAL INTRIGUE",
+          "direct": false
+        },
+        {
+          "title": "The Millionaire Workers at the Heart of the Country’s Highest-Profile Labor Battle",
+          "url": "https://theintercept.com/2026/12/30/mlb-lockout-union-2027-season/",
+          "source": "The Intercept",
+          "ts": "Wed, 30 Dec 2026 11:00:00 +0000",
+          "section": "",
           "direct": false
         },
         {
@@ -1050,6 +1066,30 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GXzE2MERQemIxNHg3cUV4VDFKX3drRjR4VWh0UXN4bEZMWXhoQnFvNk96OF9waktEVzJvd0dsYnlONkR0RTJOYzdacVZrQkd6Z2JGTWpSLUNqZk1sVXRvWnVTcjNTR0pXWUE?oc=5",
           "source": "+972 Magazine (via Google News)",
           "ts": "Tue, 29 Dec 2026 19:56:16 GMT",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Biden’s genocidal hand-holding of Netanyahu worse than we realized",
+          "url": "https://electronicintifada.net/content/bidens-genocidal-hand-holding-netanyahu-worse-we-realized/51831",
+          "source": "The Electronic Intifada",
+          "ts": "Tue, 29 Dec 2026 13:47:40 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Eisenkot battles Netanyahu and woos Democratic leaders",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/eisenkot-battles-netanyahu-and-woos-democratic-leaders",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 28 Dec 2026 23:36:00 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Livestream: Jewish terrorism in America",
+          "url": "https://electronicintifada.net/blogs/eli-gerzon/livestream-jewish-terrorism-america",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 28 Dec 2026 21:45:09 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
