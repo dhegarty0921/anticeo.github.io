@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:32:41.645159Z",
+  "generated_at": "2026-12-31T16:47:24.211448Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -59,6 +59,30 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Dangerous storm arrives in SoCal, triggering road closures, flash flood warnings",
+          "url": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm",
+          "source": "California",
+          "ts": "Thu, 31 Dec 2026 16:40:00 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Law Enforcement Officers Racked Up Over 400 Sex Crime Charges This Year",
+          "url": "https://www.motherjones.com/politics/2026/12/police-officer-sexual-assault-2026-consent-loophole/",
+          "source": "Mother Jones",
+          "ts": "Thu, 31 Dec 2026 16:37:25 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "The Buffy The Vampire Slayer Cast: Where Are They Now?",
+          "url": "https://www.thepinknews.com/2026/12/31/buffy-cast-where-are-they/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Thu, 31 Dec 2026 16:35:04 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Here’s How the Trump Administration Has Impacted Health in the US",
           "url": "https://truthout.org/articles/heres-how-the-trump-administration-has-impacted-health-in-the-us/",
           "source": "Truthout",
@@ -91,10 +115,10 @@
           "direct": false
         },
         {
-          "title": "15 Celebrity Proposals With A Plot Twist, From Taylor Swift To Tom Daley",
-          "url": "https://www.thepinknews.com/2026/12/31/celebrity-proposal-stories/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Thu, 31 Dec 2026 15:35:04 +0000",
+          "title": "Happy New Year",
+          "url": "https://www.moonofalabama.org/2026/12/happy-new-year-2.html",
+          "source": "Moon of Alabama",
+          "ts": "Thu, 31 Dec 2026 16:00:59 +0000",
           "section": "",
           "direct": false
         },
@@ -111,6 +135,22 @@
           "url": "https://www.latimes.com/california/newsletter/2026-12-31/la-times-stories-that-defined-2026",
           "source": "California",
           "ts": "Thu, 31 Dec 2026 14:30:00 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump signs aviation safety bill. What does the ROTOR Act require after Potomac midair collision?",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/trump-signs-rotor-act-requiring-collision-avoidance-technology/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Thu, 31 Dec 2026 09:19:57 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Report card: The first year of Zohran Mamdani's socialist revolution in New York City",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/report-card-first-year-zohran-mamdanis-socialist-revolution-new-york/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Thu, 31 Dec 2026 09:07:35 -0500",
           "section": "",
           "direct": false
         },
@@ -163,14 +203,6 @@
           "direct": false
         },
         {
-          "title": "Hero of 2026: East Potomac Park’s Guerrilla Golfers",
-          "url": "https://www.motherjones.com/politics/2026/12/heroes-east-potomac-parks-guerilla-golfers/",
-          "source": "Mother Jones",
-          "ts": "Thu, 31 Dec 2026 12:30:00 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
           "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -183,14 +215,6 @@
           "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
           "source": "NPR Topics: News",
           "ts": "Thu, 31 Dec 2026 06:13:35 -0500",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The most-read Los Angeles Times stories of 2026",
-          "url": "https://www.latimes.com/california/story/2026-12-31/most-read-stories-of-2026",
-          "source": "California",
-          "ts": "Thu, 31 Dec 2026 11:00:00 GMT",
           "section": "",
           "direct": false
         },
@@ -211,22 +235,6 @@
           "direct": false
         },
         {
-          "title": "AI Officially Renames Humans \"Homo Retardus\", by Kevin Barrett",
-          "url": "https://www.unz.com/kbarrett/ai-officially-renames-humans-homo-retardus/",
-          "source": "The Unz Review:",
-          "ts": "Thu, 31 Dec 2026 05:00:32 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "The Ghost of Che, by Chris Hedges",
-          "url": "https://www.unz.com/article/the-ghost-of-che/",
-          "source": "The Unz Review:",
-          "ts": "Thu, 31 Dec 2026 05:00:28 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "No-bid Reflecting Pool contracts and cost growth: 31 Dec 2026",
           "url": "https://publictrusttracker.org/case/inv-061-no-bid-reflecting-pool-contracts-and-cost-growth/",
           "source": "Public Trust Tracker",
@@ -235,7 +243,15 @@
           "direct": false
         },
         {
-          "title": "With few federal or state rules on Kratom, counties make their own",
+          "title": "Judge allows planning commission meeting to move forward to approve Trump-supported projects",
+          "url": "https://www.washingtontimes.com/news/2026/dec/30/planning-commission-meeting-allowed-judge-move-forward-approve-trump/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Wed, 30 Dec 2026 18:21:05 -0500",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "With few federal or state rules on kratom, counties make their own",
           "url": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
           "source": "NPR Topics: Politics",
           "ts": "Wed, 30 Dec 2026 17:16:49 -0500",
@@ -485,10 +501,10 @@
           "direct": false
         },
         {
-          "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-          "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
+          "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 15:49:08 +0000",
+          "ts": "Thu, 31 Dec 2026 16:12:15 +0000",
           "section": "",
           "direct": false
         },
@@ -772,18 +788,18 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
-          "title": "One Year After the US Bombing: Who Will Hold Power in Venezuela?",
-          "url": "https://www.truthdig.com/articles/one-year-after-the-us-bombing-who-will-hold-power-in-venezuela/?utm_source=rss&utm_medium=rss&utm_campaign=one-year-after-the-us-bombing-who-will-hold-power-in-venezuela",
+          "title": "Why Did Western Liberals Respond to Trump’s Cuba Attack by Condemning Cuba?",
+          "url": "https://www.truthdig.com/articles/why-did-western-liberals-respond-to-trumps-cuba-attack-by-condemning-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=why-did-western-liberals-respond-to-trumps-cuba-attack-by-condemning-cuba",
           "source": "Truthdig",
-          "ts": "Thu, 31 Dec 2026 16:15:41 +0000",
+          "ts": "Thu, 31 Dec 2026 16:31:04 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "Un año después del bombardeo: ¿quién tiene y tendrá el poder en Venezuela?",
-          "url": "https://www.truthdig.com/articles/un-ano-despues-del-bombardeo-quien-tiene-y-tendra-el-poder-en-venezuela/?utm_source=rss&utm_medium=rss&utm_campaign=un-ano-despues-del-bombardeo-quien-tiene-y-tendra-el-poder-en-venezuela",
+          "title": "How Marco Rubio’s ‘House Organ’ Introduced the Cuban Drone Threat",
+          "url": "https://www.truthdig.com/articles/how-marco-rubios-house-organ-introduced-the-cuban-drone-threat/?utm_source=rss&utm_medium=rss&utm_campaign=how-marco-rubios-house-organ-introduced-the-cuban-drone-threat",
           "source": "Truthdig",
-          "ts": "Thu, 31 Dec 2026 16:15:27 +0000",
+          "ts": "Thu, 31 Dec 2026 16:23:51 +0000",
           "section": "",
           "direct": false
         },
@@ -1046,18 +1062,18 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Trump envoy Kushner expected to visit Israel next week for Gaza talks: Report",
-          "url": "https://www.middleeastmonitor.com/20261231-trump-envoy-kushner-expected-to-visit-israel-next-week-for-gaza-talks-report/",
+          "title": "Israeli violations of Palestinian rights continued unabated through end of 2026: UN",
+          "url": "https://www.middleeastmonitor.com/20261231-israeli-violations-of-palestinian-rights-continued-unabated-through-end-of-2026-un/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 31 Dec 2026 16:03:32 +0000",
+          "ts": "Thu, 31 Dec 2026 16:37:45 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
-          "title": "B’Tselem documents Israel’s year in review",
-          "url": "https://www.middleeastmonitor.com/20261231-btselem-documents-israels-year-in-review/",
+          "title": "Trump envoy Kushner expected to visit Israel next week for Gaza talks: Report",
+          "url": "https://www.middleeastmonitor.com/20261231-trump-envoy-kushner-expected-to-visit-israel-next-week-for-gaza-talks-report/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 31 Dec 2026 15:55:43 +0000",
+          "ts": "Thu, 31 Dec 2026 16:03:32 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -1090,6 +1106,30 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GXzE2MERQemIxNHg3cUV4VDFKX3drRjR4VWh0UXN4bEZMWXhoQnFvNk96OF9waktEVzJvd0dsYnlONkR0RTJOYzdacVZrQkd6Z2JGTWpSLUNqZk1sVXRvWnVTcjNTR0pXWUE?oc=5",
           "source": "+972 Magazine (via Google News)",
           "ts": "Tue, 29 Dec 2026 19:56:16 GMT",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Biden’s genocidal hand-holding of Netanyahu worse than we realized",
+          "url": "https://electronicintifada.net/content/bidens-genocidal-hand-holding-netanyahu-worse-we-realized/51831",
+          "source": "The Electronic Intifada",
+          "ts": "Tue, 29 Dec 2026 13:47:40 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Eisenkot battles Netanyahu and woos Democratic leaders",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/eisenkot-battles-netanyahu-and-woos-democratic-leaders",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 28 Dec 2026 23:36:00 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false
+        },
+        {
+          "title": "Livestream: Jewish terrorism in America",
+          "url": "https://electronicintifada.net/blogs/eli-gerzon/livestream-jewish-terrorism-america",
+          "source": "The Electronic Intifada",
+          "ts": "Mon, 28 Dec 2026 21:45:09 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
