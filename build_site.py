@@ -109,6 +109,10 @@ def story_html(item, reference_date):
 
 
 def section_media_html(title):
+    if title == "YOU LIVE IN A SHITHOLE COUNTRY":
+        return '''<div class="section-media section-media-single">
+  <img src="./country-meme.webp" alt="Meme for the You Live in a Shithole Country section" width="482" height="427" loading="lazy" decoding="async">
+</div>'''
     if title == "CULTURE WAR":
         return '''<div class="section-media section-media-single">
   <img src="./culture-war-meme.webp" alt="Cartoon of a wealthy man watching two people argue in a glass enclosure, captioned &quot;They got you fighting a culture war to stop you from fighting a class war&quot;" width="546" height="680" loading="lazy" decoding="async">

@@ -106,10 +106,23 @@ function makeStory(item, referenceDate) {
 }
 
 function makeSectionMedia(title) {
-  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR'].includes(title)) return null;
+  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR', 'YOU LIVE IN A SHITHOLE COUNTRY'].includes(title)) return null;
 
   const container = document.createElement('div');
   container.className = 'section-media';
+
+  if (title === 'YOU LIVE IN A SHITHOLE COUNTRY') {
+    container.classList.add('section-media-single');
+    const image = document.createElement('img');
+    image.src = './country-meme.webp';
+    image.alt = 'Meme for the You Live in a Shithole Country section';
+    image.width = 482;
+    image.height = 427;
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    container.append(image);
+    return container;
+  }
 
   if (title === 'CULTURE WAR') {
     container.classList.add('section-media-single');
