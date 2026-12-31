@@ -113,10 +113,7 @@ def section_media_html(title):
         return ""
     return '''<div class="section-media">
   <img src="./chuds-meme.webp" alt="Three caricatured men gathered around a basement computer, one wearing a red Make America Great Again cap" width="1080" height="810" loading="lazy" decoding="async">
-  <video controls playsinline preload="metadata" width="1280" height="720" aria-label="Play video: Shitlibs all over the world today">
-    <source src="./shitlibs-today.mp4" type="video/mp4">
-    <a href="./shitlibs-today.mp4">Watch the video</a>
-  </video>
+  <img src="./shitlibs-today.gif" alt="Animated collage of people crying, shouting, and reacting in vertical phone clips" width="320" height="180" loading="lazy" decoding="async">
 </div>'''
 
 

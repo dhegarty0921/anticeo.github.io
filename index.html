@@ -226,19 +226,22 @@
     }
     .section-media {
       display: grid;
-      gap: 12px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
       margin: 12px 4px 0;
       padding-bottom: 14px;
       border-bottom: 1px solid var(--rule);
     }
-    .section-media img,
-    .section-media video {
+    .section-media img {
       display: block;
+      box-sizing: border-box;
       width: 100%;
       height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: contain;
+      background: #000;
       border: 1px solid var(--rule);
     }
-    .section-media video { background: #000; }
     .story-list { list-style: none; }
     .story { position: relative; padding: 11px 4px 10px; text-align: center; }
     .story + .story { border-top: 1px dotted var(--soft-rule); }
@@ -384,10 +387,7 @@
   <h2 class="section-title">CHUDS VS SHITLIBS</h2>
   <div class="section-media">
     <img src="./chuds-meme.webp" alt="Three caricatured men gathered around a basement computer, one wearing a red Make America Great Again cap" width="1080" height="810" loading="lazy" decoding="async">
-    <video controls playsinline preload="metadata" width="1280" height="720" aria-label="Play video: Shitlibs all over the world today">
-      <source src="./shitlibs-today.mp4" type="video/mp4">
-      <a href="./shitlibs-today.mp4">Watch the video</a>
-    </video>
+    <img src="./shitlibs-today.gif" alt="Animated collage of people crying, shouting, and reacting in vertical phone clips" width="320" height="180" loading="lazy" decoding="async">
   </div>
   <ul class="story-list"><li class="story">
   <a class="story-link" href="https://www.wsj.com/politics/elections/a-29-year-old-democratic-socialist-shook-colorado-politics-now-she-has-to-govern-aec88e19" target="_blank" rel="noopener noreferrer">A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.</a>
@@ -871,7 +871,7 @@
       <a class="back-to-top" href="#top">Back to top ↑</a>
     </footer>
   </div>
-  <script type="module" src="./main.js?v=20261231-memes"></script>
+  <script type="module" src="./main.js?v=20261231-gif"></script>
   <script data-goatcounter="https://anticeo.goatcounter.com/count"
           async src="https://gc.zgo.at/count.js"></script>
   <script>
