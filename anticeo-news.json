@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:05:05.372454Z",
+  "generated_at": "2026-12-31T12:22:11.823769Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -59,18 +59,34 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "Judge Allows Federal Planning Board to Meet on Trump’s Construction Projects",
-          "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 31 Dec 2026 11:54:54 +0000",
+          "title": "‘I can’t remember crying so much’: John Legend’s father dies aged 77",
+          "url": "https://www.thepinknews.com/2026/12/31/john-legend-father-ronald-stephens-dies/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Thu, 31 Dec 2026 12:21:15 +0000",
           "section": "",
           "direct": false
         },
         {
-          "title": "13 Things To Know About Dominic McLaughlin, HBO’s New Harry Potter",
-          "url": "https://www.thepinknews.com/2026/12/31/dominic-mclaughlin-harry-potter/",
+          "title": "‘Every pointing finger is dipped in poo’: Robbie Williams defends Justin Timberlake",
+          "url": "https://www.thepinknews.com/2026/12/31/robbie-williams-defends-justin-timberlake/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Thu, 31 Dec 2026 11:25:04 +0000",
+          "ts": "Thu, 31 Dec 2026 12:20:43 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "‘You had your Wallace out’: Gregg Wallace deletes video after eagle-eyed fans check the kettle",
+          "url": "https://www.thepinknews.com/2026/12/31/gregg-wallace-kettle-video-deleted/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Thu, 31 Dec 2026 12:20:27 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Judge Allows Federal Planning Board to Meet on Trump’s Construction Projects",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Thu, 31 Dec 2026 12:00:13 +0000",
           "section": "",
           "direct": false
         },
@@ -99,18 +115,10 @@
           "direct": false
         },
         {
-          "title": "Burbank becomes first U.S. city with council majority backed by democratic socialists",
-          "url": "https://www.latimes.com/california/story/2026-12-31/burbank-becomes-first-u-s-city-with-dsa-backed-council-majority",
+          "title": "Soaring payments, servicing chaos: Borrowers face hardship in Trump’s student loan overhaul",
+          "url": "https://www.latimes.com/california/story/2026-12-31/federal-student-loans-trump-save-plan-biden",
           "source": "California",
           "ts": "Thu, 31 Dec 2026 11:00:00 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "11 Real British Places You’ve Seen In Harry Potter",
-          "url": "https://www.thepinknews.com/2026/12/31/harry-potter-filming-locations-uk/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Thu, 31 Dec 2026 10:45:04 +0000",
           "section": "",
           "direct": false
         },
@@ -119,14 +127,6 @@
           "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Thu, 31 Dec 2026 10:33:41 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "LGBTQ+ pop culture moments to look out for in 2027, from Heated Rivalry to Coachella",
-          "url": "https://www.thepinknews.com/2026/12/31/lgbtq-pop-culture-moments-to-look-out-for-in-2027-from-heated-rivalry-to-coachella/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Thu, 31 Dec 2026 10:30:00 +0000",
           "section": "",
           "direct": false
         },
@@ -328,6 +328,22 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "How the South Swallowed Higher Education",
+          "url": "https://www.theatlantic.com/ideas/2026/12/southern-public-universities-enrollment/689937/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-31T07:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "In 2027, Try Being Better to Others",
+          "url": "https://www.theatlantic.com/health/2026/12/new-years-resolution-about-someone-else/689926/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-31T07:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Can AI solve the HIV problems humans haven’t been able to?",
           "url": "https://www.vox.com/future-perfect/516145/ai-hiv-care-chatbot-treatment-sean-young",
           "source": "Vox",
@@ -400,14 +416,6 @@
           "direct": false
         },
         {
-          "title": "How to Spend 18 Days on a Ship With the Same People (and Limited Wi-Fi)",
-          "url": "https://www.theatlantic.com/newsletters/2026/12/how-to-spend-18-days-at-sea-with-the-same-people/689948/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-30T17:00:00-05:00",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "26 weird and incredible things we learned in 2026",
           "url": "https://www.vox.com/today-explained-newsletter/515981/26-things-we-learned-in-2026",
           "source": "Vox",
@@ -420,14 +428,6 @@
           "url": "https://religionnews.com/2026/12/30/this-year-pope-leo-xiv-stepped-into-his-own-but-major-tests-await-in-2027/",
           "source": "RNS",
           "ts": "Wed, 30 Dec 2026 20:22:55 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Likely Illegal, Hard to Stop",
-          "url": "https://www.theatlantic.com/national-security/2026/12/cuba-strikes-legality-trump-constraints/689992/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-30T13:31:32-05:00",
           "section": "",
           "direct": false
         },
@@ -461,6 +461,14 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Iran says scientists assassinated: How Israel carried out killings in Iran",
+          "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 12:12:55 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
           "url": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -473,14 +481,6 @@
           "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 31 Dec 2026 11:29:04 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
-          "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 11:28:13 +0000",
           "section": "",
           "direct": false
         },
@@ -719,6 +719,14 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
+          "title": "The U.S. Has Doomed Ukraine to a Dark Winter",
+          "url": "https://www.theatlantic.com/ideas/2026/12/us-aid-ukraine-russia-war/689930/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2026-12-31T07:00:00-05:00",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Ukrainian Drone Attack in Russia’s Kursk Region Kills 18, Including Four-Year-Old: Russian Officials",
           "url": "https://news.antiwar.com/2026/12/30/ukrainian-drone-attack-in-russias-kursk-region-kills-18-including-four-year-old-russian-officials/?utm_source=rss&utm_medium=rss&utm_campaign=ukrainian-drone-attack-in-russias-kursk-region-kills-18-including-four-year-old-russian-officials",
           "source": "News From Antiwar.com",
@@ -731,6 +739,14 @@
           "url": "https://www.moonofalabama.org/2026/12/ukraine-open-thread-2026-293.html",
           "source": "Moon of Alabama",
           "ts": "Wed, 30 Dec 2026 18:30:50 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Open (Not Ukraine or Iran) Thread 2026-292",
+          "url": "https://www.moonofalabama.org/2026/12/open-not-ukraine-or-iran-thread-2026-292.html",
+          "source": "Moon of Alabama",
+          "ts": "Wed, 30 Dec 2026 18:30:22 +0000",
           "section": "",
           "direct": false
         },
@@ -764,6 +780,22 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+          "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 31 Dec 2026 11:56:18 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Trump's Cuba strikes open new chapter with no clear endgame - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5",
+          "source": "Latin America News",
+          "ts": "Thu, 31 Dec 2026 08:33:53 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false
+        },
+        {
           "title": "Cuba is no Venezuela - Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LUnE4NG15V1lXWU5OWVp0UDdkVWxfWUZ1aWQwaHlkcWJxbG1DY2NnS2llbHdieVUtdnFYNmVYWDNxQlc4V1FMSFpGd0M0ckpGSVo4LTB3b0ktU2g0WEN3SDYzTlVReWdxUXpjUXM2MjJHVzRx0gF6QVVfeXFMTlpJRF9iQnhGMzNkXzZhYms0ZEZsVExjWERheS1OZGlPZUpuSE9OLW1oV2hBQUhhUlpndUpuN1lRYkxNUkJfOUpEajlTcjBTM0g0Z2VOdHFlSWpFMktoTWVMSGNWdDNJQjlxSnNIVlJtcTFqb0dxQllMZ2c?oc=5",
           "source": "Latin America News",
@@ -780,19 +812,11 @@
           "direct": false
         },
         {
-          "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress - PBS",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONS1vVnFzd1VNMkZ5OVhoZnI3OTQ4Rlo0S2JsVm1yalBDakVReE9LaWJXYmVjS2NhYW14ZHNHN1NKS0tmR2c5WWZ5T3hWbWtyZEZ1RDNyUHpRcG41LXFPN0JES09GTXcxV2c0eWt5b1NZTG1SWFBHa3RkMGhlUFYxS2RxVy1mdi1RMXZxRHNfUWx2U0JXS0NQUTdqRXFySUhQNndlZGRrMl80R0Y5YTAybms0WmUzMzI5emV0dlRCbw?oc=5",
-          "source": "Latin America News",
-          "ts": "Thu, 31 Dec 2026 00:47:30 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false
-        },
-        {
-          "title": "Regime Change in Cuba Just Got Harder",
-          "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba-diplomacy/689994/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-30T17:22:42-05:00",
-          "section": "",
+          "title": "US Unprovoked Aggression against Cuba: Extensive Cobalt Reserves, Donroe Geopolitics. Economic Warfare?",
+          "url": "https://www.globalresearch.ca/us-aggression-against-cuba-extensive-cobalt-reserves-and-donroe-geopolitics/5949500",
+          "source": "Global Research",
+          "ts": "Thu, 31 Dec 2026 03:33:47 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false
         },
         {
@@ -1022,18 +1046,18 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Al-Zaidi: Four Iraqi armed groups pledge to put weapons under state control",
-          "url": "https://www.middleeastmonitor.com/20261231-al-zaidi-four-iraqi-armed-groups-pledge-to-put-weapons-under-state-control/",
+          "title": "Israeli forces invade southern Syria, establish military checkpoint in Quneitra countryside",
+          "url": "https://www.middleeastmonitor.com/20261231-israeli-forces-invade-southern-syria-establish-military-checkpoint-in-quneitra-countryside/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 31 Dec 2026 11:46:16 +0000",
+          "ts": "Thu, 31 Dec 2026 12:11:14 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
-          "title": "Israel forces Jerusalem Palestinian to leave home where he lived for more than 50 years",
-          "url": "https://www.middleeastmonitor.com/20261231-israel-forces-jerusalem-palestinian-to-leave-home-where-he-lived-for-more-than-50-years/",
+          "title": "Al-Zaidi: Four Iraqi armed groups pledge to put weapons under state control",
+          "url": "https://www.middleeastmonitor.com/20261231-al-zaidi-four-iraqi-armed-groups-pledge-to-put-weapons-under-state-control/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 31 Dec 2026 11:36:08 +0000",
+          "ts": "Thu, 31 Dec 2026 11:46:16 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
@@ -1135,14 +1159,6 @@
     {
       "title": "EPSTEIN",
       "items": [
-        {
-          "title": "Epstein allegedly trafficked woman from UK to New Mexico ranch, report says",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/epstein-allegedly-trafficked-woman-from-uk-to-new-mexico-ranch-report-says",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 31 Dec 2026 10:47:07 GMT",
-          "section": "",
-          "direct": false
-        },
         {
           "title": "JMail | Jeffrey Epstein document archive",
           "url": "https://jmail.world/",
