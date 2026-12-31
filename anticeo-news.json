@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:32:34.786818Z",
+  "generated_at": "2026-12-31T20:47:22.755537Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -101,6 +101,15 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Tornadoes, flooding, mudslides, wind: Why forecasters are so alarmed by this L.A. storm",
+          "url": "https://www.latimes.com/california/story/2026-12-31/tornadoes-flooding-mudslides-wind-forecasters-alarmed-by-la-storm",
+          "source": "California",
+          "ts": "Thu, 31 Dec 2026 20:38:51 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "The Year of Tenant Power",
           "url": "https://inthesetimes.com/article/the-year-of-tenant-power-housing-rent-strikes",
           "source": "In These Times",
@@ -191,7 +200,7 @@
           "pinned": false
         },
         {
-          "title": "El Niño-fueled storm triggers evacuation orders in Southern California",
+          "title": "Homes evacuated near SoCal burn scar amid dangerous rainstorm. 'We've been inundated here'",
           "url": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm",
           "source": "California",
           "ts": "Thu, 31 Dec 2026 16:40:00 GMT",
@@ -222,15 +231,6 @@
           "url": "https://www.moonofalabama.org/2026/12/happy-new-year-2.html",
           "source": "Moon of Alabama",
           "ts": "Thu, 31 Dec 2026 16:00:59 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "From fire recovery to historic elections: The L.A. Times’ most-read stories of 2026",
-          "url": "https://www.latimes.com/california/newsletter/2026-12-31/la-times-stories-that-defined-2026",
-          "source": "California",
-          "ts": "Thu, 31 Dec 2026 14:30:00 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -421,6 +421,15 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Mailing Abortion Pills Is Akin to Starting a War, Three States Say",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Thu, 31 Dec 2026 20:33:34 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Hello Muslim wants to answer your ‘wild questions’ about Islam",
           "url": "https://religionnews.com/2026/12/31/hello-muslim-wants-to-answer-your-wild-questions-about-islam/",
           "source": "RNS",
@@ -452,15 +461,6 @@
           "url": "https://religionnews.com/2026/12/31/how-to-make-new-years-resolutions-you-can-keep-3-lessons-from-jain-vows/",
           "source": "RNS",
           "ts": "Thu, 31 Dec 2026 18:24:34 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Mailing Abortion Pills Is Akin to Starting a War, Three States Say",
-          "url": "https://www.nytimes.com/2026/12/31/us/politics/the-docket-original-action-abortion.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 31 Dec 2026 17:10:42 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -597,15 +597,6 @@
           "pinned": false
         },
         {
-          "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 19:53:38 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Trump Mulls More Strikes in Iran to Start New Year With More Death",
           "url": "https://www.rollingstone.com/politics/politics-news/trump-iran-considers-strikes-new-years-1235685891/",
           "source": "Rolling Stone",
@@ -718,15 +709,6 @@
           "url": "https://www.armytimes.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
           "source": "News - Army Times",
           "ts": "Wed, 30 Dec 2026 19:36:07 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "China Eying Sixth-Generation Naval Fighter: Pentagon Report",
-          "url": "https://www.twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report",
-          "source": "TWZ",
-          "ts": "Wed, 30 Dec 2026 14:24:50 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -909,6 +891,24 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba",
+          "url": "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
+          "source": "TWZ",
+          "ts": "Thu, 31 Dec 2026 15:38:29 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+          "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 20:34:16 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Trump says US working to get stranded Americans out of Cuba",
           "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
           "source": "US news | The Guardian",
@@ -927,10 +927,10 @@
           "pinned": false
         },
         {
-          "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+          "title": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026 - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlA5cTFMNlkwcXdxZ1BIRnB5aEI1N3RYWWtBcmFxaGhWekczaTAzTjk1UTZLQjNXRWlhaVhMQml0dXFzUGY1VzlvN1RIY0tYWERkclloYlltaG1XUE05aHc2Y21HaXRLcFNiYzRnRWtoYUlqeW0tSnlwYkt0MmpVajBZZTVvQlJGZHBXMUxUZ09oWWY3STQ3OE9XWDQxTnRYS2xjbU5B?oc=5",
           "source": "Latin America News",
-          "ts": "Thu, 31 Dec 2026 19:19:55 GMT",
+          "ts": "Thu, 31 Dec 2026 18:35:02 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false,
           "pinned": false
@@ -1139,6 +1139,15 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
+          "title": "NSA Warns That Traditional Encryption is Vulnerable to AI Hacking",
+          "url": "https://headlineusa.com/nsa-warns-that-traditional-encryption-is-vulnerable-to-ai-hacking/",
+          "source": "Ken Silva, Author at Headline USA",
+          "ts": "Thu, 31 Dec 2026 20:45:20 +0000",
+          "section": "PARA POLITICAL INTRIGUE",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why",
           "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/",
           "source": "The Intercept",
@@ -1171,15 +1180,6 @@
           "source": "Techdirt",
           "ts": "Thu, 31 Dec 2026 03:39:00 +0000",
           "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Report: Top U.S. Law Firm Employed a Chinese Honeypot",
-          "url": "https://headlineusa.com/report-top-u-s-law-firm-employed-a-chinese-honeypot/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Wed, 30 Dec 2026 20:07:01 +0000",
-          "section": "PARA POLITICAL INTRIGUE",
           "direct": false,
           "pinned": false
         },
