@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:03:51.490998Z",
+  "generated_at": "2026-12-31T01:18:10.207440Z",
   "lead_date": "2026-12-30",
   "headline": {
     "title": "Will Lewis Cope return to Emmerdale? He’s just dropped his biggest hint yet",
@@ -352,14 +352,6 @@
           "direct": false
         },
         {
-          "title": "Huge storm slams California, flooding towns and prompting Yosemite to close",
-          "url": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
-          "source": "US news | The Guardian",
-          "ts": "Wed, 30 Dec 2026 18:51:58 GMT",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Likely Illegal, Hard to Stop",
           "url": "https://www.theatlantic.com/national-security/2026/12/cuba-strikes-legality-trump-constraints/689992/?utm_source=feed",
           "source": "The Atlantic",
@@ -421,6 +413,22 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 00:45:45 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 00:40:46 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "California hit with record breaking storm, impacting millions",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -433,22 +441,6 @@
           "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Thu, 31 Dec 2026 00:28:42 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Why does Gadarif matter in Sudan’s war?",
-          "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 00:06:23 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Hong Kong lights up skies with its largest-ever drone show",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 00:00:45 +0000",
           "section": "",
           "direct": false
         },
@@ -1111,6 +1103,14 @@
     {
       "title": "EPSTEIN",
       "items": [
+        {
+          "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+          "url": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+          "source": "US news | The Guardian",
+          "ts": "Thu, 31 Dec 2026 01:09:30 GMT",
+          "section": "",
+          "direct": false
+        },
         {
           "title": "JMail | Jeffrey Epstein document archive",
           "url": "https://jmail.world/",
