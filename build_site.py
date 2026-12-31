@@ -109,6 +109,10 @@ def story_html(item, reference_date):
 
 
 def section_media_html(title):
+    if title == "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES":
+        return '''<div class="section-media section-media-single">
+  <img src="./cuba-meme.webp" alt="Meme for the War on Cuba - Because DJT Is in the Epstein Files section" width="972" height="965" loading="lazy" decoding="async">
+</div>'''
     if title == "YOU LIVE IN A SHITHOLE COUNTRY":
         return '''<div class="section-media section-media-single">
   <img src="./country-meme.webp" alt="Meme for the You Live in a Shithole Country section" width="482" height="427" loading="lazy" decoding="async">

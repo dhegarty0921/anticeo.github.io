@@ -106,10 +106,23 @@ function makeStory(item, referenceDate) {
 }
 
 function makeSectionMedia(title) {
-  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR', 'YOU LIVE IN A SHITHOLE COUNTRY'].includes(title)) return null;
+  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR', 'YOU LIVE IN A SHITHOLE COUNTRY', 'WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES'].includes(title)) return null;
 
   const container = document.createElement('div');
   container.className = 'section-media';
+
+  if (title === 'WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES') {
+    container.classList.add('section-media-single');
+    const image = document.createElement('img');
+    image.src = './cuba-meme.webp';
+    image.alt = 'Meme for the War on Cuba - Because DJT Is in the Epstein Files section';
+    image.width = 972;
+    image.height = 965;
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    container.append(image);
+    return container;
+  }
 
   if (title === 'YOU LIVE IN A SHITHOLE COUNTRY') {
     container.classList.add('section-media-single');
