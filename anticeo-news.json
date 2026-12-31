@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:17:33.573665Z",
+  "generated_at": "2026-12-31T13:32:55.986539Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -59,6 +59,22 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Thu, 31 Dec 2026 13:29:33 GMT",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "16 Stars Of HBO’s Harry Potter Cast And Where You’ve Seen Them Before",
+          "url": "https://www.thepinknews.com/2026/12/31/hbo-harry-potter-cast/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Thu, 31 Dec 2026 13:25:03 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "13 Things To Know About Paapa Essiedu, HBO’s New Severus Snape",
           "url": "https://www.thepinknews.com/2026/12/31/paapa-essiedu-severus-snape/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -115,26 +131,10 @@
           "direct": false
         },
         {
-          "title": "The new Dursleys had a whole fake wedding for Harry Potter, and there are photos",
-          "url": "https://www.thepinknews.com/2026/12/31/harry-potter-dursleys-wedding-photos-bel-powley/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Thu, 31 Dec 2026 12:26:25 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "Judge Allows Federal Planning Board to Meet on Trump’s Construction Projects",
           "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Thu, 31 Dec 2026 12:00:13 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
-          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Thu, 31 Dec 2026 11:19:18 GMT",
           "section": "",
           "direct": false
         },
@@ -461,26 +461,18 @@
           "direct": false
         },
         {
+          "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+          "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 12:59:41 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
           "url": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 31 Dec 2026 12:29:02 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
-          "url": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 12:12:55 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
-          "url": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 11:31:33 +0000",
           "section": "",
           "direct": false
         },
@@ -764,6 +756,14 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
+          "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 13:19:06 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Can Turkiye’s floating power plants help revive Venezuela’s oil industry?",
           "url": "https://www.middleeastmonitor.com/20261231-can-turkiyes-floating-power-plants-help-revive-venezuelas-oil-industry/",
           "source": "Middle East Monitor",
@@ -1038,10 +1038,10 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Palestinian ministry: More than 12,500 women Killed in Gaza since October 2023",
-          "url": "https://www.middleeastmonitor.com/20261231-palestinian-ministry-more-than-12500-women-killed-in-gaza-since-october-2023/",
+          "title": "Israeli settlers welcome Lieberman’s appointments to key defence ministry positions",
+          "url": "https://www.middleeastmonitor.com/20261231-israeli-settlers-welcome-liebermans-appointments-to-key-defence-ministry-positions/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 31 Dec 2026 12:41:37 +0000",
+          "ts": "Thu, 31 Dec 2026 13:20:10 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
