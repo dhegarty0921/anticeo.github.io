@@ -106,10 +106,23 @@ function makeStory(item, referenceDate) {
 }
 
 function makeSectionMedia(title) {
-  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR', 'YOU LIVE IN A SHITHOLE COUNTRY', 'WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES', 'MILITARY INDUSTRIAL COMPLEX', 'PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY', 'SETTLER COLONIAL STATE GENOCIDE'].includes(title)) return null;
+  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR', 'YOU LIVE IN A SHITHOLE COUNTRY', 'WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES', 'MILITARY INDUSTRIAL COMPLEX', 'PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY', 'SETTLER COLONIAL STATE GENOCIDE', 'EPSTEIN'].includes(title)) return null;
 
   const container = document.createElement('div');
   container.className = 'section-media';
+
+  if (title === 'EPSTEIN') {
+    container.classList.add('section-media-single');
+    const image = document.createElement('img');
+    image.src = './epstein-meme.png';
+    image.alt = 'Photograph of Jeffrey Epstein and Donald Trump standing together';
+    image.width = 860;
+    image.height = 573;
+    image.loading = 'lazy';
+    image.decoding = 'async';
+    container.append(image);
+    return container;
+  }
 
   if (title === 'SETTLER COLONIAL STATE GENOCIDE') {
     container.classList.add('section-media-single');

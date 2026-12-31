@@ -109,6 +109,10 @@ def story_html(item, reference_date):
 
 
 def section_media_html(title):
+    if title == "EPSTEIN":
+        return '''<div class="section-media section-media-single">
+  <img src="./epstein-meme.png" alt="Photograph of Jeffrey Epstein and Donald Trump standing together" width="860" height="573" loading="lazy" decoding="async">
+</div>'''
     if title == "SETTLER COLONIAL STATE GENOCIDE":
         return '''<div class="section-media section-media-single">
   <img src="./settler-colonial-meme.png" alt="Social media post reading: I read somewhere that if you repeat a lie enough times, it becomes Israel." width="680" height="529" loading="lazy" decoding="async">
