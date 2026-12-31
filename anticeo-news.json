@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:17:50.281201Z",
+  "generated_at": "2026-12-31T10:33:07.835594Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -59,6 +59,14 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Gavin & Stacey: Where The Cast Are Now, From Nessa To Neil The Baby",
+          "url": "https://www.thepinknews.com/2026/12/31/gavin-stacey-cast-now/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Thu, 31 Dec 2026 10:15:04 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "Top Atlanta Police Official Resigns Under Cloud of Corruption Probe",
           "url": "https://theintercept.com/2026/12/31/top-atlanta-police-official-resigns-under-cloud-of-corruption-probe/",
           "source": "The Intercept",
@@ -103,14 +111,6 @@
           "url": "https://www.thepinknews.com/2026/12/31/eric-ripert-gordon-ramsay-shameful/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Thu, 31 Dec 2026 08:31:07 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Vanderpump Rules’ Jax Taylor and Brittany Cartwright are officially no longer married",
-          "url": "https://www.thepinknews.com/2026/12/31/jax-taylor-brittany-cartwright-legally-single/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Thu, 31 Dec 2026 08:30:41 +0000",
           "section": "",
           "direct": false
         },
@@ -429,6 +429,22 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+          "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-31T10:23:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Germany's Bundeswehr races to rearm — but at what cost?",
+          "url": "https://www.dw.com/en/germany-s-bundeswehr-races-to-rearm-but-at-what-cost/a-80314143?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2026-12-31T10:16:00Z",
+          "section": "",
+          "direct": false
+        },
+        {
           "title": "In a Washington Suburb, an End to a War Over Décor",
           "url": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
           "source": "NYT > U.S. > Politics",
@@ -469,26 +485,10 @@
           "direct": false
         },
         {
-          "title": "India news: Scores feared dead after avalanche buries Kashmir village",
-          "url": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-31T09:38:00Z",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "U.S. Marine Corps F-35B Loads LRASM in Japan",
           "url": "https://www.navalnews.com/naval-news/2026/12/u-s-marine-corps-f-35b-loads-lrasm-in-japan/",
           "source": "Naval News",
           "ts": "Thu, 31 Dec 2026 09:32:58 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
-          "title": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
-          "url": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2026-12-31T08:31:00Z",
           "section": "",
           "direct": false
         },
@@ -1006,18 +1006,18 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Unemployment affects half of Palestinians as economic crisis deepens",
-          "url": "https://www.middleeastmonitor.com/20261231-unemployment-affects-half-of-palestinians-as-economic-crisis-deepens/",
+          "title": "Herzog condemns rising racist attacks against Arab citizens of Israel",
+          "url": "https://www.middleeastmonitor.com/20261231-herzog-condemns-rising-racist-attacks-against-arab-citizens-of-israel/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 31 Dec 2026 10:15:01 +0000",
+          "ts": "Thu, 31 Dec 2026 10:31:20 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
         {
-          "title": "Eisenkot’s war on Gaza: How the international community is enabling Israel",
-          "url": "https://www.middleeastmonitor.com/20261231-eisenkots-war-on-gaza-how-the-international-community-is-enabling-israel/",
+          "title": "Unemployment affects half of Palestinians as economic crisis deepens",
+          "url": "https://www.middleeastmonitor.com/20261231-unemployment-affects-half-of-palestinians-as-economic-crisis-deepens/",
           "source": "Middle East Monitor",
-          "ts": "Thu, 31 Dec 2026 09:55:02 +0000",
+          "ts": "Thu, 31 Dec 2026 10:15:01 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false
         },
