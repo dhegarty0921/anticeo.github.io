@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:50:50.398957Z",
+  "generated_at": "2026-12-31T01:03:51.490998Z",
   "lead_date": "2026-12-30",
   "headline": {
     "title": "Will Lewis Cope return to Emmerdale? He’s just dropped his biggest hint yet",
@@ -421,14 +421,6 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-          "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Thu, 31 Dec 2026 00:40:46 +0000",
-          "section": "",
-          "direct": false
-        },
-        {
           "title": "California hit with record breaking storm, impacting millions",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -449,6 +441,14 @@
           "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Thu, 31 Dec 2026 00:06:23 +0000",
+          "section": "",
+          "direct": false
+        },
+        {
+          "title": "Hong Kong lights up skies with its largest-ever drone show",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Thu, 31 Dec 2026 00:00:45 +0000",
           "section": "",
           "direct": false
         },
