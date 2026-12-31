@@ -106,10 +106,30 @@ function makeStory(item, referenceDate) {
 }
 
 function makeSectionMedia(title) {
-  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR', 'YOU LIVE IN A SHITHOLE COUNTRY', 'WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES', 'MILITARY INDUSTRIAL COMPLEX', 'PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY', 'SETTLER COLONIAL STATE GENOCIDE', 'EPSTEIN'].includes(title)) return null;
+  if (!['CHUDS VS SHITLIBS', 'CULTURE WAR', 'YOU LIVE IN A SHITHOLE COUNTRY', 'WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES', 'MILITARY INDUSTRIAL COMPLEX', 'PETE HEGSETH: REPORTED DRUNKENNESS, RAPE ALLEGATION & MILITARY LEGALITY', 'SETTLER COLONIAL STATE GENOCIDE', 'EPSTEIN', 'ICE IS A DRESS REHEARSAL FOR STATE REPRESSION'].includes(title)) return null;
 
   const container = document.createElement('div');
   container.className = 'section-media';
+
+  if (title === 'ICE IS A DRESS REHEARSAL FOR STATE REPRESSION') {
+    container.classList.add('section-media-trio');
+    const images = [
+      ['./ice-1-square.png', 'Person in a knit cap and red scarf seated behind the wheel of a car', 205],
+      ['./ice-2-square.png', 'Smiling bearded person with glasses in blue medical scrubs beside an American flag', 403],
+      ['./ice-3-square.png', 'Smiling person wearing a backward turquoise cap and matching hoodie', 475],
+    ];
+    for (const [src, alt, size] of images) {
+      const image = document.createElement('img');
+      image.src = src;
+      image.alt = alt;
+      image.width = size;
+      image.height = size;
+      image.loading = 'lazy';
+      image.decoding = 'async';
+      container.append(image);
+    }
+    return container;
+  }
 
   if (title === 'EPSTEIN') {
     container.classList.add('section-media-single');

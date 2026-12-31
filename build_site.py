@@ -109,6 +109,12 @@ def story_html(item, reference_date):
 
 
 def section_media_html(title):
+    if title == "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION":
+        return '''<div class="section-media section-media-trio">
+  <img src="./ice-1-square.png" alt="Person in a knit cap and red scarf seated behind the wheel of a car" width="205" height="205" loading="lazy" decoding="async">
+  <img src="./ice-2-square.png" alt="Smiling bearded person with glasses in blue medical scrubs beside an American flag" width="403" height="403" loading="lazy" decoding="async">
+  <img src="./ice-3-square.png" alt="Smiling person wearing a backward turquoise cap and matching hoodie" width="475" height="475" loading="lazy" decoding="async">
+</div>'''
     if title == "EPSTEIN":
         return '''<div class="section-media section-media-single">
   <img src="./epstein-meme.png" alt="Photograph of Jeffrey Epstein and Donald Trump standing together" width="860" height="573" loading="lazy" decoding="async">
