@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:03:41.147928Z",
+  "generated_at": "2027-01-01T20:17:27.192760Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -236,8 +236,8 @@
           "pinned": false
         },
         {
-          "title": "Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families",
-          "url": "https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread",
+          "title": "Amid lax federal oversight, California sued a slate of big companies in 2026",
+          "url": "https://www.latimes.com/california/story/2027-01-01/amid-lax-federal-oversight-california-sued-slew-of-firms-in-2026",
           "source": "California",
           "ts": "Fri, 01 Jan 2027 11:00:00 GMT",
           "section": "",
@@ -272,19 +272,19 @@
           "pinned": false
         },
         {
-          "title": "\"Why Go On When Everything Seems Hopeless?\", by Caitlin Johnstone",
-          "url": "https://www.unz.com/cjohnstone/why-go-on-when-everything-seems-hopeless/",
+          "title": "The Dagger Men of Judea and Their Long Shadow, by Jose Alberto Nino",
+          "url": "https://www.unz.com/jnino/the-dagger-men-of-judea-and-their-long-shadow/",
           "source": "The Unz Review:",
-          "ts": "Fri, 01 Jan 2027 05:00:34 +0000",
+          "ts": "Fri, 01 Jan 2027 05:00:51 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Some Needed New Year Resolutions, by Paul Craig Roberts",
-          "url": "https://www.unz.com/proberts/some-needed-new-year-resolutions/",
+          "title": "\"Why Go On When Everything Seems Hopeless?\", by Caitlin Johnstone",
+          "url": "https://www.unz.com/cjohnstone/why-go-on-when-everything-seems-hopeless/",
           "source": "The Unz Review:",
-          "ts": "Fri, 01 Jan 2027 05:00:26 +0000",
+          "ts": "Fri, 01 Jan 2027 05:00:34 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -606,6 +606,24 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Storm Eric disrupts New Year travel, cuts power across France",
+          "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2027-01-01T20:04:00Z",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Murder of 9-year-old Roma girl shocks Hungary",
+          "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2027-01-01T20:03:00Z",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
           "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -628,24 +646,6 @@
           "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Fri, 01 Jan 2027 18:37:02 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Pope Leo calls for peace and salvation in New Year's message",
-          "url": "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2027-01-01T16:24:00Z",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Europe's crucial elections: What to expect in 2027",
-          "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2027-01-01T16:14:00Z",
           "section": "",
           "direct": false,
           "pinned": false
