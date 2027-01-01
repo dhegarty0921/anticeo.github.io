@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:22:20.970838Z",
+  "generated_at": "2027-01-01T12:35:34.652547Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -110,6 +110,24 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Hero of 2026: Rasputin Dance Every Day",
+          "url": "https://www.motherjones.com/media/2027/01/hero-of-2026-rasputin-dance-every-day-athena-davis/",
+          "source": "Mother Jones",
+          "ts": "Fri, 01 Jan 2027 12:30:00 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "18 Behind-The-Scenes Stories From Dirty Dancing",
+          "url": "https://www.thepinknews.com/2027/01/01/dirty-dancing-set-secrets/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Fri, 01 Jan 2027 12:25:04 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
           "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
           "source": "NPR Topics: News",
@@ -182,15 +200,6 @@
           "pinned": false
         },
         {
-          "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
-          "source": "NPR Topics: News",
-          "ts": "Fri, 01 Jan 2027 04:17:40 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
           "source": "NPR Topics: Politics",
@@ -200,10 +209,10 @@
           "pinned": false
         },
         {
-          "title": "\"Why Go On When Everything Seems Hopeless?\", by Caitlin Johnstone",
-          "url": "https://www.unz.com/cjohnstone/why-go-on-when-everything-seems-hopeless/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 01 Jan 2027 05:00:34 +0000",
+          "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+          "source": "NPR Topics: Politics",
+          "ts": "Fri, 01 Jan 2027 00:22:10 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -227,6 +236,15 @@
           "pinned": false
         },
         {
+          "title": "Newsom opts California into federal school choice program dividing Democrats",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/newsom-opts-california-federal-school-choice-program-dividing/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Thu, 31 Dec 2026 19:22:52 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
           "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
           "source": "NYT > U.S. > Politics",
@@ -236,10 +254,37 @@
           "pinned": false
         },
         {
+          "title": "Trump Acknowledges Failure of His Somalia Bombing Campaign in Order Banning Remittances",
+          "url": "https://news.antiwar.com/2026/12/31/trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances/?utm_source=rss&utm_medium=rss&utm_campaign=trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances",
+          "source": "News From Antiwar.com",
+          "ts": "Thu, 31 Dec 2026 22:46:25 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Rose Parade is on for Saturday after massive storm postpones it for first time in history",
           "url": "https://thelalocal.org/art-and-culture/food/community/rose-parade-rescheduled-january-2/",
           "source": "LA Local",
           "ts": "Thu, 31 Dec 2026 22:21:25 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Lee Zeldin to become acting U.S. ambassador to the U.N. on top of leading the EPA",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/lee-zeldin-become-acting-us-ambassador-un-top-leading-epa/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Thu, 31 Dec 2026 16:27:46 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Trump says EPA's Lee Zeldin will serve as acting U.S. ambassador to the U.N., replacing Mike Waltz",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/trump-says-epas-lee-zeldin-serve-acting-us-ambassador-un-replacing/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Thu, 31 Dec 2026 16:18:26 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -312,15 +357,6 @@
           "url": "https://thelalocal.org/neighborhoods/inglewood-south-la-2026-recap/",
           "source": "LA Local",
           "ts": "Thu, 31 Dec 2026 14:00:00 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Seven Good Things That Happened to the Planet in 2026 (Yes, Really)",
-          "url": "https://www.motherjones.com/environment/2026/12/seven-good-things-that-happened-to-the-planet-in-2026-yes-really/",
-          "source": "Mother Jones",
-          "ts": "Thu, 31 Dec 2026 12:30:00 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -633,15 +669,6 @@
           "pinned": false
         },
         {
-          "title": "Heart’s Fia Tarrant goes public with Royal Navy girlfriend: ‘Turns out it was a date’",
-          "url": "https://www.thepinknews.com/2027/01/01/fia-tarrant-girlfriend-mel-haslam-royal-navy/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Fri, 01 Jan 2027 11:23:23 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
           "url": "https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -664,15 +691,6 @@
           "url": "https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/",
           "source": "War on the Rocks",
           "ts": "Fri, 01 Jan 2027 09:00:09 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump Thinking of Attacking Iran Again?, by Kevin Barrett",
-          "url": "https://www.unz.com/kbarrett/trump-thinking-of-attacking-iran-again/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 01 Jan 2027 05:00:15 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -732,15 +750,6 @@
           "pinned": false
         },
         {
-          "title": "U.S. Marine Corps F-35B Loads LRASM in Japan",
-          "url": "https://www.navalnews.com/naval-news/2026/12/u-s-marine-corps-f-35b-loads-lrasm-in-japan/",
-          "source": "Naval News",
-          "ts": "Thu, 31 Dec 2026 09:32:58 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Most Popular Articles on Global Research in 2026",
           "url": "https://www.globalresearch.ca/most-popular-articles-global-research-2026/5949530",
           "source": "Global Research",
@@ -777,15 +786,6 @@
           "pinned": false
         },
         {
-          "title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
-          "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
-          "source": "Naval News",
-          "ts": "Wed, 30 Dec 2026 15:59:38 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "2026 in review: Marine Corps",
           "url": "https://www.defenseone.com/policy/2026/12/2026-review-marine-corps/417994/",
           "source": "Defense One - All Content",
@@ -795,10 +795,28 @@
           "pinned": false
         },
         {
+          "title": "Launch and funding uncertainty loom over new White House space security strategy",
+          "url": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
+          "source": "Defense One - All Content",
+          "ts": "Wed, 30 Dec 2026 04:19:23 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Putting the Fox in Charge of the Nursery: Israel’s Seat on UNICEF Board Must Be Overturned - Palestine Chronicle",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVVoaDN0MEU3REVqanZobFdrVU9aV21HZ3VaRnJxUzRNaHNkN1JZb2pqWTdQZG9CN0dRSEVHTlFIRUFLVXJHX2RrOENrRy0yYzNFSnVpVHQ0V2tLOXFrTFBxMnZuQ2Q0VDNMTDJoSmprd3NGeVZ2M3J4OFF1a1BxYW9JSjNyZlk3RGFHaGtWbkU2RllYUmE5bUxSWTl4VUQyLVdjd1N5QXkyTWlySU11WTVHUmY3c1V1LWhqVlNrVHZGUQ?oc=5",
           "source": "via Google News",
           "ts": "Wed, 30 Dec 2026 08:09:03 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+          "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+          "source": "War on the Rocks",
+          "ts": "Tue, 29 Dec 2026 18:30:15 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1166,6 +1184,24 @@
           "url": "https://www.middleeastmonitor.com/20270101-hamas-chief-tells-abbas-restoring-palestinian-unity-is-a-historic-responsibility/",
           "source": "Middle East Monitor",
           "ts": "Fri, 01 Jan 2027 11:44:20 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/schumer-lifts-genocide-denier-fetterman-over-el-sayed-key-senate-committee",
+          "source": "The Electronic Intifada",
+          "ts": "Thu, 31 Dec 2026 22:08:31 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Livestream: Soldiers aim for Gaza children's heads",
+          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/livestream-soldiers-aim-gaza-childrens-heads",
+          "source": "The Electronic Intifada",
+          "ts": "Thu, 31 Dec 2026 20:47:09 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
