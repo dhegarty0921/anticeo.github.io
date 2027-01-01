@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:17:47.569132Z",
+  "generated_at": "2027-01-01T15:32:36.446465Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -146,15 +146,6 @@
           "pinned": false
         },
         {
-          "title": "The US Had Free Higher Education Before. Let’s Demand It Again in 2027.",
-          "url": "https://truthout.org/articles/the-us-had-free-higher-education-before-lets-demand-it-again-in-2027/",
-          "source": "Truthout",
-          "ts": "Fri, 01 Jan 2027 14:20:44 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Catch up quick on these new California laws taking effect in 2027",
           "url": "https://thelalocal.org/california/new-california-laws-2027/",
           "source": "LA Local",
@@ -191,8 +182,8 @@
           "pinned": false
         },
         {
-          "title": "Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families",
-          "url": "https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread",
+          "title": "Spencer Pratt leaves L.A., AI unionizes and other can't-miss 2027 predictions",
+          "url": "https://www.latimes.com/california/story/2027-01-01/2027-predictions-gustadramus",
           "source": "California",
           "ts": "Fri, 01 Jan 2027 11:00:00 GMT",
           "section": "",
@@ -200,8 +191,8 @@
           "pinned": false
         },
         {
-          "title": "AI crackdowns and controversial car seat restrictions: Here are California’s new laws",
-          "url": "https://www.latimes.com/california/story/2027-01-01/ai-crackdowns-car-seat-restrictions-new-california-laws-to-know",
+          "title": "Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families",
+          "url": "https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread",
           "source": "California",
           "ts": "Fri, 01 Jan 2027 11:00:00 GMT",
           "section": "",
@@ -276,6 +267,15 @@
           "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Thu, 31 Dec 2026 23:09:09 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Trump Acknowledges Failure of His Somalia Bombing Campaign in Order Banning Remittances",
+          "url": "https://news.antiwar.com/2026/12/31/trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances/?utm_source=rss&utm_medium=rss&utm_campaign=trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances",
+          "source": "News From Antiwar.com",
+          "ts": "Thu, 31 Dec 2026 22:46:25 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -430,6 +430,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Schumer Puts Anti-Trans Democrats on Senate Health and Education Committee",
+          "url": "https://truthout.org/articles/schumer-puts-anti-trans-democrats-on-senate-health-and-education-committee/",
+          "source": "Truthout",
+          "ts": "Fri, 01 Jan 2027 15:28:49 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "John Roberts warns of dangers of threats to judges in end-of-year message",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
+          "source": "US news | The Guardian",
+          "ts": "Fri, 01 Jan 2027 15:01:16 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Mamdani’s first year: what the New York mayor delivered on – and where he stumbled",
           "url": "https://www.theguardian.com/us-news/2027/jan/01/zohran-mamdani-first-year-mayor",
           "source": "US news | The Guardian",
@@ -524,15 +542,6 @@
           "url": "https://www.nationalreview.com/article/club-kid-a-broken-family-movie",
           "source": "National Review",
           "ts": "Fri, 01 Jan 2027 11:00:00 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Democrats won the states. Now, they have a chance to rewrite the US’s voting rules",
-          "url": "https://www.theguardian.com/us-news/2027/jan/01/democrats-voting-electoral-college",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 01 Jan 2027 05:00:11 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -795,6 +804,15 @@
           "pinned": false
         },
         {
+          "title": "Launch and funding uncertainty loom over new White House space security strategy",
+          "url": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
+          "source": "Defense One - All Content",
+          "ts": "Wed, 30 Dec 2026 04:19:23 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Putting the Fox in Charge of the Nursery: Israel’s Seat on UNICEF Board Must Be Overturned - Palestine Chronicle",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVVoaDN0MEU3REVqanZobFdrVU9aV21HZ3VaRnJxUzRNaHNkN1JZb2pqWTdQZG9CN0dRSEVHTlFIRUFLVXJHX2RrOENrRy0yYzNFSnVpVHQ0V2tLOXFrTFBxMnZuQ2Q0VDNMTDJoSmprd3NGeVZ2M3J4OFF1a1BxYW9JSjNyZlk3RGFHaGtWbkU2RllYUmE5bUxSWTl4VUQyLVdjd1N5QXkyTWlySU11WTVHUmY3c1V1LWhqVlNrVHZGUQ?oc=5",
           "source": "via Google News",
@@ -881,6 +899,15 @@
     {
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
+        {
+          "title": "Podcast by Jasim Al-Azzawi with Mark Kimmitt: Cuba Strike, Iraq Raids & Targeted Killings: Who’s Next?",
+          "url": "https://www.middleeastmonitor.com/20270101-podcast-by-jasim-al-azzawi-with-mark-kimmitt-cuba-strike-iraq-raids-targeted-killings-whos-next/",
+          "source": "Middle East Monitor",
+          "ts": "Fri, 01 Jan 2027 15:22:59 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
         {
           "title": "Tell Congress: Stop the War on Cuba! - CODEPINK - Women for Peace",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tV3lIQ1UyU3RQLW5oN3ByY01aa0RJVWtvN3JlN1JFclZvLU9Fd1JSeWNTMDYxVmM3QW5UNHJVWERqRnM5cFZfUXI3NV80UQ?oc=5",
@@ -1144,19 +1171,10 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Yemeni army says 593 Houthis ‘neutralized’ in 2,101 military operations",
-          "url": "https://www.middleeastmonitor.com/20270101-yemeni-army-says-593-houthis-neutralized-in-2101-military-operations/",
+          "title": "Why Israel’s flag keeps appearing in Papua",
+          "url": "https://www.middleeastmonitor.com/20270101-why-israels-flag-keeps-appearing-in-papua/",
           "source": "Middle East Monitor",
-          "ts": "Fri, 01 Jan 2027 15:14:37 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Israelis fear internal violence more than war with Iran: Poll",
-          "url": "https://www.middleeastmonitor.com/20270101-israelis-fear-internal-violence-more-than-war-with-iran-poll/",
-          "source": "Middle East Monitor",
-          "ts": "Fri, 01 Jan 2027 15:01:58 +0000",
+          "ts": "Fri, 01 Jan 2027 15:31:53 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
