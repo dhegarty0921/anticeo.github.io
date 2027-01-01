@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:32:43.149806Z",
+  "generated_at": "2027-01-01T18:47:22.132501Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -110,6 +110,15 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+          "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Fri, 01 Jan 2027 18:37:27 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Who’s in the Christmas University Challenge final tonight?",
           "url": "https://www.thepinknews.com/2027/01/01/christmas-university-challenge-2026-final-teams-time/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -182,15 +191,6 @@
           "pinned": false
         },
         {
-          "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
-          "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Fri, 01 Jan 2027 16:06:53 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
           "source": "NPR Topics: News",
@@ -236,8 +236,8 @@
           "pinned": false
         },
         {
-          "title": "Amid lax federal oversight, California sued a slate of big companies in 2026",
-          "url": "https://www.latimes.com/california/story/2027-01-01/amid-lax-federal-oversight-california-sued-slew-of-firms-in-2026",
+          "title": "Altadena resident who survived Eaton fire is swept up by tornado: 'You just deal with it'",
+          "url": "https://www.latimes.com/california/story/2027-01-01/altadena-resident-who-survived-eaton-fire-is-swept-up-by-tornado",
           "source": "California",
           "ts": "Fri, 01 Jan 2027 11:00:00 GMT",
           "section": "",
@@ -430,6 +430,15 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Three people injured as truck explodes on Manhattan street",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+          "source": "US news | The Guardian",
+          "ts": "Fri, 01 Jan 2027 18:40:05 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "California starts new year drenched by powerful winter storm",
           "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
           "source": "US news | The Guardian",
@@ -615,28 +624,19 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-          "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+          "title": "What might happen if the global cost of living crisis continues?",
+          "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 17:33:51 +0000",
+          "ts": "Fri, 01 Jan 2027 18:37:02 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "New Year floods and landslides hit Indonesia",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
+          "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+          "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 17:11:11 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
-          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 01 Jan 2027 16:36:22 GMT",
+          "ts": "Fri, 01 Jan 2027 18:19:04 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -741,15 +741,6 @@
           "pinned": false
         },
         {
-          "title": "Most Popular Articles on Global Research in 2026",
-          "url": "https://www.globalresearch.ca/most-popular-articles-global-research-2026/5949530",
-          "source": "Global Research",
-          "ts": "Thu, 31 Dec 2026 08:25:54 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Defense Business Brief: Pentagon investments + 2026 recap",
           "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/",
           "source": "Defense One - All Content",
@@ -763,6 +754,15 @@
           "url": "https://www.armytimes.com/industry/techwatch/2026/12/30/army-wants-to-break-ground-on-first-base-data-center-in-2027-top-installations-official-says/",
           "source": "News - Army Times",
           "ts": "Wed, 30 Dec 2026 20:46:26 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+          "url": "https://www.armytimes.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+          "source": "News - Army Times",
+          "ts": "Wed, 30 Dec 2026 19:36:07 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -786,10 +786,28 @@
           "pinned": false
         },
         {
+          "title": "Launch and funding uncertainty loom over new White House space security strategy",
+          "url": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
+          "source": "Defense One - All Content",
+          "ts": "Wed, 30 Dec 2026 04:19:23 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Putting the Fox in Charge of the Nursery: Israel’s Seat on UNICEF Board Must Be Overturned - Palestine Chronicle",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVVoaDN0MEU3REVqanZobFdrVU9aV21HZ3VaRnJxUzRNaHNkN1JZb2pqWTdQZG9CN0dRSEVHTlFIRUFLVXJHX2RrOENrRy0yYzNFSnVpVHQ0V2tLOXFrTFBxMnZuQ2Q0VDNMTDJoSmprd3NGeVZ2M3J4OFF1a1BxYW9JSjNyZlk3RGFHaGtWbkU2RllYUmE5bUxSWTl4VUQyLVdjd1N5QXkyTWlySU11WTVHUmY3c1V1LWhqVlNrVHZGUQ?oc=5",
           "source": "via Google News",
           "ts": "Wed, 30 Dec 2026 08:09:03 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+          "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+          "source": "War on the Rocks",
+          "ts": "Tue, 29 Dec 2026 18:30:15 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -972,20 +990,20 @@
           "pinned": false
         },
         {
-          "title": "The Empire of Lies, Cuba Edition",
-          "url": "https://www.globalresearch.ca/empire-lies-cuba-edition/5949492",
-          "source": "Global Research",
-          "ts": "Thu, 31 Dec 2026 13:01:00 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Iran-Cuba Unite Fronts As Israel Assassinates Top Hezbollah Commander",
           "url": "https://www.mintpressnews.com/iran-cuba-unite-fronts-as-israel-assassinates-top-hezbollah-commander/291396/",
           "source": "MintPress News",
           "ts": "Wed, 30 Dec 2026 21:09:26 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options",
+          "url": "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options",
+          "source": "TWZ",
+          "ts": "Wed, 30 Dec 2026 14:27:05 -0500",
+          "section": "",
           "direct": false,
           "pinned": false
         },
@@ -1103,29 +1121,11 @@
           "pinned": false
         },
         {
-          "title": "NSA Warns That Traditional Encryption is Vulnerable to AI Hacking",
-          "url": "https://headlineusa.com/nsa-warns-that-traditional-encryption-is-vulnerable-to-ai-hacking/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Thu, 31 Dec 2026 20:45:20 +0000",
-          "section": "PARA POLITICAL INTRIGUE",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "New Year’s Message: Stop Waiting For Big Tech To Fix The Internet. We’re Already Building Something Better",
           "url": "https://www.techdirt.com/2026/12/31/new-years-message-stop-waiting-for-big-tech-to-fix-the-internet-were-already-building-something-better/",
           "source": "Techdirt",
           "ts": "Thu, 31 Dec 2026 17:00:00 +0000",
           "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "SCOOP: FBI Determined in 2022 that Brian Cole Jr. Probably Wasn’t the Jan. 6 Pipe Bomber",
-          "url": "https://headlineusa.com/fbi-determined-in-2022-that-brian-cole-jr-probably-wasnt-the-jan-6-pipe-bomber/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Thu, 31 Dec 2026 15:47:45 +0000",
-          "section": "PARA POLITICAL INTRIGUE",
           "direct": false,
           "pinned": false
         },
