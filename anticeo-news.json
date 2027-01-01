@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:32:43.221825Z",
+  "generated_at": "2027-01-01T07:47:27.298320Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -110,19 +110,28 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "21 Sets Of Simpsons Characters Who Share A Voice Actor",
-          "url": "https://www.thepinknews.com/2027/01/01/simpsons-characters-same-voice/",
+          "title": "Why people wear diapers in Times Square on New Year’s Eve (and yes, they really do)",
+          "url": "https://www.thepinknews.com/2027/01/01/why-people-wear-diapers-times-square-new-years-eve/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Fri, 01 Jan 2027 07:05:05 +0000",
+          "ts": "Fri, 01 Jan 2027 07:41:44 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "‘MAGA is dead’: Andy Cohen goes off live on CNN as Anderson Cooper tries to stop him",
-          "url": "https://www.thepinknews.com/2027/01/01/andy-cohen-maga-is-dead-cnn-new-years-eve/",
+          "title": "Dave Chappelle tells newly engaged Andy Cohen ‘I thought you was a wife’ live on CNN",
+          "url": "https://www.thepinknews.com/2027/01/01/dave-chappelle-andy-cohen-wife-joke-cnn/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Fri, 01 Jan 2027 05:57:30 +0000",
+          "ts": "Fri, 01 Jan 2027 07:32:51 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Who were the voices in the London fireworks? Every clip and song from New Year’s Eve",
+          "url": "https://www.thepinknews.com/2027/01/01/london-fireworks-2027-voices-songs-list/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Fri, 01 Jan 2027 07:32:47 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -438,15 +447,6 @@
     {
       "title": "CULTURE WAR",
       "items": [
-        {
-          "title": "Furry festival says sorry after trans man is kicked out of its pool party over chest tape",
-          "url": "https://www.thepinknews.com/2027/01/01/furry-festival-trans-man-pool-trans-tape-apology/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Fri, 01 Jan 2027 06:15:01 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
         {
           "title": "Democrats won the states. Now, they have a chance to rewrite the US’s voting rules",
           "url": "https://www.theguardian.com/us-news/2027/jan/01/democrats-voting-electoral-college",
@@ -1211,6 +1211,15 @@
           "url": "https://mondoweiss.net/2026/12/2026-the-year-the-cost-of-backing-israel-came-home/",
           "source": "Mondoweiss",
           "ts": "Wed, 30 Dec 2026 16:22:07 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "The sheikh putting a price on the murder of Palestinians in Israel - +972 Magazine",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1saGhFNGtVc095bHV5V3VycjJYYmNCSDdzb3NJTXpmNTFFZWNuaWpGU09GNGlJX25uWmduVzBVUDdGcnRhdm11TTRmbHIzcm44TVI4aUUzR0JYS0dXZUlKQXoxOUF3VjFkclhxQ2tZUFM?oc=5",
+          "source": "+972 Magazine (via Google News)",
+          "ts": "Wed, 30 Dec 2026 15:45:15 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
