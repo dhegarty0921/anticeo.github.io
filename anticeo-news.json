@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:20:22.924890Z",
+  "generated_at": "2027-01-01T07:32:43.221825Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -182,15 +182,6 @@
           "pinned": false
         },
         {
-          "title": "Newsom opts California into federal school choice program dividing Democrats",
-          "url": "https://www.washingtontimes.com/news/2026/dec/31/newsom-opts-california-federal-school-choice-program-dividing/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Thu, 31 Dec 2026 19:22:52 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Energy bills rise for millions as new price cap kicks in",
           "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -240,24 +231,6 @@
           "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Thu, 31 Dec 2026 22:01:34 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Lee Zeldin to become acting U.S. ambassador to the U.N. on top of leading the EPA",
-          "url": "https://www.washingtontimes.com/news/2026/dec/31/lee-zeldin-become-acting-us-ambassador-un-top-leading-epa/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Thu, 31 Dec 2026 16:27:46 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump says EPA's Lee Zeldin will serve as acting U.S. ambassador to the U.N., replacing Mike Waltz",
-          "url": "https://www.washingtontimes.com/news/2026/dec/31/trump-says-epas-lee-zeldin-serve-acting-us-ambassador-un-replacing/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Thu, 31 Dec 2026 16:18:26 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -344,8 +317,35 @@
           "pinned": false
         },
         {
+          "title": "Another Work of Black Genius, by Anastasia Katz",
+          "url": "https://www.unz.com/article/another-work-of-black-genius/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 31 Dec 2026 05:00:57 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "AI Officially Renames Humans \"Homo Retardus\", by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/ai-officially-renames-humans-homo-retardus/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 31 Dec 2026 05:00:32 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "No-bid Reflecting Pool contracts and cost growth: 31 Dec 2026",
           "url": "https://publictrusttracker.org/case/inv-061-no-bid-reflecting-pool-contracts-and-cost-growth/",
+          "source": "Public Trust Tracker",
+          "ts": "2026-12-31T00:00:00Z",
+          "section": "YOU LIVE IN A SHITHOLE COUNTRY",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "East Potomac golf course: park-fee money and a court inquiry into government candor: 31 Dec 2026",
+          "url": "https://publictrusttracker.org/case/inv-070-east-potomac-golf-course-park-fee-money-and-a-court-inquiry/",
           "source": "Public Trust Tracker",
           "ts": "2026-12-31T00:00:00Z",
           "section": "YOU LIVE IN A SHITHOLE COUNTRY",
@@ -376,15 +376,6 @@
           "source": "blog",
           "ts": "Wed, 30 Dec 2026 06:00:00 GMT",
           "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "East Potomac golf course: park-fee money and a court inquiry into government candor: 30 Dec 2026",
-          "url": "https://publictrusttracker.org/case/inv-070-east-potomac-golf-course-park-fee-money-and-a-court-inquiry/",
-          "source": "Public Trust Tracker",
-          "ts": "2026-12-30T00:00:00Z",
-          "section": "YOU LIVE IN A SHITHOLE COUNTRY",
           "direct": false,
           "pinned": false
         },
@@ -597,10 +588,19 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss",
+          "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+          "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 06:48:22 +0000",
+          "ts": "Fri, 01 Jan 2027 07:19:03 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+          "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 01 Jan 2027 07:10:27 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -610,15 +610,6 @@
           "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law-to/a-80329581?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2027-01-01T06:10:00Z",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-          "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 06:02:08 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -841,15 +832,6 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
-          "title": "Putin hails war effort as Russians wish for peace",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 06:01:15 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Germany's foreign policy bets on Ukraine and new alliances",
           "url": "https://www.dw.com/en/germany-s-foreign-policy-bets-on-ukraine-and-new-alliances/a-80314125?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -1026,15 +1008,6 @@
           "pinned": false
         },
         {
-          "title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options",
-          "url": "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options",
-          "source": "TWZ",
-          "ts": "Wed, 30 Dec 2026 14:27:05 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Cuba: a bastion of health justice and a source of hope",
           "url": "https://breakthroughnews.org/2026/12/30/cuba-a-bastion-of-health-justice-and-a-source-of-hope/",
           "source": "BreakThrough News",
@@ -1189,20 +1162,20 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee",
-          "url": "https://electronicintifada.net/blogs/michael-f-brown/schumer-lifts-genocide-denier-fetterman-over-el-sayed-key-senate-committee",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 31 Dec 2026 22:08:31 +0000",
+          "title": "7,700 Palestinians arrested in West Bank in 2026",
+          "url": "https://www.middleeastmonitor.com/20270101-7700-palestinians-arrested-in-west-bank-in-2026/",
+          "source": "Middle East Monitor",
+          "ts": "Fri, 01 Jan 2027 07:20:29 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Livestream: Soldiers aim for Gaza children's heads",
-          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/livestream-soldiers-aim-gaza-childrens-heads",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 31 Dec 2026 20:47:09 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "title": "Eisenkot is carrying on Netanyahu’s settlement project",
+          "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 01 Jan 2027 07:10:41 +0000",
+          "section": "",
           "direct": false,
           "pinned": false
         },
@@ -1211,15 +1184,6 @@
           "url": "https://www.middleeastmonitor.com/20261231-the-uaes-exit-from-the-sudan-quad-exposes-a-wider-problem-with-international-diplomacy/",
           "source": "Middle East Monitor",
           "ts": "Thu, 31 Dec 2026 20:00:16 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Justice buried: The Algerian Genocide",
-          "url": "https://www.middleeastmonitor.com/20261231-justice-buried-the-algerian-genocide/",
-          "source": "Middle East Monitor",
-          "ts": "Thu, 31 Dec 2026 18:49:21 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
