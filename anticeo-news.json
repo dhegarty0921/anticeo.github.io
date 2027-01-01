@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:47:14.424348Z",
+  "generated_at": "2027-01-01T10:03:38.144633Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -110,7 +110,25 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "Energy bills rise for millions as higher prices kick in",
+          "title": "Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row?",
+          "url": "https://www.propublica.org/article/death-penalty-future-florida-california",
+          "source": "ProPublica",
+          "ts": "Fri, 01 Jan 2027 10:00:00 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "28 Celebrities Who Didn’t Get Their Big Break Until After 40",
+          "url": "https://www.thepinknews.com/2027/01/01/celebrities-found-fame-after-40/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Fri, 01 Jan 2027 09:45:04 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Energy bills rise for millions as price cap jumps by 26%",
           "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Fri, 01 Jan 2027 09:24:42 GMT",
@@ -150,15 +168,6 @@
           "url": "https://www.thepinknews.com/2027/01/01/matilda-1996-cast-reunion/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Fri, 01 Jan 2027 08:25:03 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "When do schools go back after Christmas? January 2027 dates for England, Scotland, Wales and NI",
-          "url": "https://www.thepinknews.com/2027/01/01/when-do-schools-go-back-january-2027-after-christmas/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Fri, 01 Jan 2027 08:00:25 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -371,15 +380,6 @@
           "pinned": false
         },
         {
-          "title": "A Private School Network Created Its Own Accreditor. It’s Now Unlocked Millions in Taxpayer Dollars.",
-          "url": "https://www.propublica.org/article/private-schools-accreditation-conflicts-acton-academies",
-          "source": "ProPublica",
-          "ts": "Wed, 30 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Bari Weiss and the Debasement of American Intellectual Life",
           "url": "https://www.currentaffairs.org/news/bari-weiss-and-the-debasement-of-american-intellectual-life",
           "source": "blog",
@@ -587,6 +587,15 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "A Treaty to Ban Nuclear Weapons Takes on the Threat of Artificial Intelligence",
+          "url": "https://theintercept.com/2027/01/01/nuclear-weapons-ban-treaty-ican/",
+          "source": "The Intercept",
+          "ts": "Fri, 01 Jan 2027 10:00:00 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
         {
           "title": "Old Advice on Technology for a New Year",
           "url": "https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/",
@@ -945,15 +954,6 @@
           "pinned": false
         },
         {
-          "title": "Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.",
-          "url": "https://theintercept.com/2026/12/31/trump-cuba-attack-popularity-lame-duck/",
-          "source": "The Intercept",
-          "ts": "Thu, 31 Dec 2026 16:53:55 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Why Did Western Liberals Respond to Trump’s Cuba Attack by Condemning Cuba?",
           "url": "https://www.truthdig.com/articles/why-did-western-liberals-respond-to-trumps-cuba-attack-by-condemning-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=why-did-western-liberals-respond-to-trumps-cuba-attack-by-condemning-cuba",
           "source": "Truthdig",
@@ -1180,10 +1180,10 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Egypt steps up diplomatic efforts amid Horn of Africa tensions",
-          "url": "https://www.middleeastmonitor.com/20270101-egypt-steps-up-diplomatic-efforts-amid-horn-of-africa-tensions/",
+          "title": "Israel begins the new year by killing 15 Palestinians in Gaza",
+          "url": "https://www.middleeastmonitor.com/20270101-israel-begins-the-new-year-by-killing-15-palestinians-in-gaza/",
           "source": "Middle East Monitor",
-          "ts": "Fri, 01 Jan 2027 08:14:57 +0000",
+          "ts": "Fri, 01 Jan 2027 09:56:24 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
