@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:18:08.074714Z",
+  "generated_at": "2027-01-01T01:33:39.111633Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -615,15 +615,6 @@
           "pinned": false
         },
         {
-          "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
-          "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 00:16:17 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Pakistan: Dozens killed as Baloch rebels target army post",
           "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -913,6 +904,15 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
           "source": "US news | The Guardian",
           "ts": "Fri, 01 Jan 2027 01:02:27 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Betting on the Cuba strike: What we know",
+          "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 01 Jan 2027 00:58:06 +0000",
           "section": "",
           "direct": false,
           "pinned": false
