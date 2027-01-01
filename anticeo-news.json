@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:17:27.092519Z",
+  "generated_at": "2027-01-01T23:32:23.655341Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -114,15 +114,6 @@
           "url": "https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Fri, 01 Jan 2027 23:04:55 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Veteran reporter wants SCOTUS to hear case on protecting confidential sources",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6037730-e1/veteran-reporter-wants-scotus-to-hear-case-on-protecting-confidential-sources",
-          "source": "NPR Topics: Politics",
-          "ts": "Fri, 01 Jan 2027 17:57:26 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -267,6 +258,15 @@
           "url": "https://www.propublica.org/article/death-penalty-future-florida-california",
           "source": "ProPublica",
           "ts": "Fri, 01 Jan 2027 10:00:00 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+          "source": "NPR Topics: Politics",
+          "ts": "Fri, 01 Jan 2027 04:16:06 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -588,6 +588,15 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 01 Jan 2027 23:14:56 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
           "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -610,15 +619,6 @@
           "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2027-01-01T22:38:00Z",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Several injured after truck explodes in New York",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 21:49:52 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -655,15 +655,6 @@
           "url": "https://www.rollingstone.com/politics/politics-news/trump-iran-considers-strikes-new-years-1235685891/",
           "source": "Rolling Stone",
           "ts": "Thu, 31 Dec 2026 19:14:27 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
-          "url": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why",
-          "source": "TWZ",
-          "ts": "Thu, 31 Dec 2026 13:00:53 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1098,6 +1089,15 @@
     {
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
+        {
+          "title": "U.S., Israel Launch New Strikes On Iran",
+          "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
+          "source": "TWZ",
+          "ts": "Fri, 01 Jan 2027 18:29:26 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
         {
           "title": "Israel’s Arab Joint List condemns Gaza ‘massacre,’ demands immediate halt to attacks",
           "url": "https://www.middleeastmonitor.com/20270101-israels-arab-joint-list-condemns-gaza-massacre-demands-immediate-halt-to-attacks/",
