@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:04:43.639132Z",
+  "generated_at": "2027-01-01T03:21:18.738595Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -110,6 +110,15 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "California Supreme Court rejects Newsom's request to commute hundreds of death sentences",
+          "url": "https://www.latimes.com/california/story/2026-12-31/california-supreme-court-newsom-death-penalty-commutations-ruling",
+          "source": "California",
+          "ts": "Fri, 01 Jan 2027 03:07:00 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Ethics Review Faults Nancy Mace Over Charges for Housing Expenses",
           "url": "https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html",
           "source": "NYT > U.S. > Politics",
@@ -150,24 +159,6 @@
           "url": "https://www.latimes.com/california/story/2026-12-31/trump-vetoes-bill-to-return-860-acres-of-land-to-pechanga-tribe",
           "source": "California",
           "ts": "Fri, 01 Jan 2027 00:37:42 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Newsom says yes to Trump's school-choice plan, unlocking a funding windfall for private schools",
-          "url": "https://www.latimes.com/california/story/2026-12-31/newsom-trump-school-choice-plan-education-private-schools",
-          "source": "California",
-          "ts": "Fri, 01 Jan 2027 00:31:22 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Newsom opts California into federal school choice program dividing Democrats",
-          "url": "https://www.washingtontimes.com/news/2026/dec/31/newsom-opts-california-federal-school-choice-program-dividing/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Thu, 31 Dec 2026 19:22:52 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -231,24 +222,6 @@
           "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Thu, 31 Dec 2026 22:01:34 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Lee Zeldin to become acting U.S. ambassador to the U.N. on top of leading the EPA",
-          "url": "https://www.washingtontimes.com/news/2026/dec/31/lee-zeldin-become-acting-us-ambassador-un-top-leading-epa/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Thu, 31 Dec 2026 16:27:46 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump says EPA's Lee Zeldin will serve as acting U.S. ambassador to the U.N., replacing Mike Waltz",
-          "url": "https://www.washingtontimes.com/news/2026/dec/31/trump-says-epas-lee-zeldin-serve-acting-us-ambassador-un-replacing/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Thu, 31 Dec 2026 16:18:26 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -339,6 +312,24 @@
           "url": "https://www.motherjones.com/environment/2026/12/seven-good-things-that-happened-to-the-planet-in-2026-yes-really/",
           "source": "Mother Jones",
           "ts": "Thu, 31 Dec 2026 12:30:00 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Another Work of Black Genius, by Anastasia Katz",
+          "url": "https://www.unz.com/article/another-work-of-black-genius/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 31 Dec 2026 05:00:57 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "AI Officially Renames Humans \"Homo Retardus\", by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/ai-officially-renames-humans-homo-retardus/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 31 Dec 2026 05:00:32 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -705,6 +696,24 @@
           "pinned": false
         },
         {
+          "title": "U.S. Marine Corps F-35B Loads LRASM in Japan",
+          "url": "https://www.navalnews.com/naval-news/2026/12/u-s-marine-corps-f-35b-loads-lrasm-in-japan/",
+          "source": "Naval News",
+          "ts": "Thu, 31 Dec 2026 09:32:58 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Most Popular Articles on Global Research in 2026",
+          "url": "https://www.globalresearch.ca/most-popular-articles-global-research-2026/5949530",
+          "source": "Global Research",
+          "ts": "Thu, 31 Dec 2026 08:25:54 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Defense Business Brief: Pentagon investments + 2026 recap",
           "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/",
           "source": "Defense One - All Content",
@@ -736,6 +745,15 @@
           "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-294.html",
           "source": "Moon of Alabama",
           "ts": "Wed, 30 Dec 2026 18:31:15 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
+          "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
+          "source": "Naval News",
+          "ts": "Wed, 30 Dec 2026 15:59:38 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -781,6 +799,15 @@
           "url": "https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/",
           "source": "War on the Rocks",
           "ts": "Tue, 29 Dec 2026 09:00:28 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Denmark Orders Two ReconCraft Combatant Craft Medium Boats",
+          "url": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
+          "source": "Naval News",
+          "ts": "Tue, 29 Dec 2026 09:00:00 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -954,15 +981,6 @@
           "pinned": false
         },
         {
-          "title": "Tell Congress: Stop the War on Cuba! - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tV3lIQ1UyU3RQLW5oN3ByY01aa0RJVWtvN3JlN1JFclZvLU9Fd1JSeWNTMDYxVmM3QW5UNHJVWERqRnM5cFZfUXI3NV80UQ?oc=5",
-          "source": "CODEPINK",
-          "ts": "Thu, 31 Dec 2026 17:07:57 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Trump Lost in Iran. He’s Trying to Hide It by Starting a New War in Cuba.",
           "url": "https://theintercept.com/2026/12/31/trump-cuba-attack-popularity-lame-duck/",
           "source": "The Intercept",
@@ -999,11 +1017,29 @@
           "pinned": false
         },
         {
+          "title": "The Empire of Lies, Cuba Edition",
+          "url": "https://www.globalresearch.ca/empire-lies-cuba-edition/5949492",
+          "source": "Global Research",
+          "ts": "Thu, 31 Dec 2026 13:01:00 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "What Trump Wants From Cuba",
           "url": "https://www.theatlantic.com/podcasts/2026/12/what-trump-wants-from-cuba/689993/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2026-12-31T08:00:00-05:00",
           "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "The 67th Anniversary of the Cuban Revolution: An Unprecedented Chapter in World History",
+          "url": "https://www.globalresearch.ca/the-60th-anniversary-of-the-cuban-revolution-an-unprecedented-chapter-in-world-history/5664387",
+          "source": "Global Research",
+          "ts": "Thu, 31 Dec 2026 06:10:17 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false,
           "pinned": false
         },
@@ -1062,15 +1098,6 @@
           "pinned": false
         },
         {
-          "title": "Over 100 U.S.-Based International Law Experts: The Attack on Cuba is Manifestly Unlawful",
-          "url": "https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=100-internatonal-law-experts-cuba",
-          "source": "Just Security",
-          "ts": "Tue, 29 Dec 2026 12:21:47 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Why Trump Is Determined to Reverse the Cuban Revolution",
           "url": "https://www.currentaffairs.org/news/why-trump-is-determined-to-reverse-the-cuban-revolution",
           "source": "blog",
@@ -1085,15 +1112,6 @@
           "source": "Venezuelanalysis (via Google News)",
           "ts": "Tue, 29 Dec 2026 05:44:51 GMT",
           "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "DURHAM - Emergency Action: Stop the War on Cuba - CODEPINK - Women for Peace",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TTXY2V0FrN0VzbGZfeGFVNUtSQmVIcWIyWTJMMTd0S2s5X0pLdm5ZcFppWUtua2NUbW9Qc19XT3N6aHk5aWR6Rw?oc=5",
-          "source": "CODEPINK",
-          "ts": "Mon, 28 Dec 2026 23:00:00 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
         },
@@ -1139,6 +1157,15 @@
           "pinned": false
         },
         {
+          "title": "NSA Warns That Traditional Encryption is Vulnerable to AI Hacking",
+          "url": "https://headlineusa.com/nsa-warns-that-traditional-encryption-is-vulnerable-to-ai-hacking/",
+          "source": "Ken Silva, Author at Headline USA",
+          "ts": "Thu, 31 Dec 2026 20:45:20 +0000",
+          "section": "PARA POLITICAL INTRIGUE",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "A Cop Killed an Unarmed Woman in a Parking Lot. Police Still Won’t Say Why.",
           "url": "https://theintercept.com/2026/12/31/katie-timmerman-shooting-burns-oregon-police/",
           "source": "The Intercept",
@@ -1148,29 +1175,11 @@
           "pinned": false
         },
         {
-          "title": "New Year’s Message: Stop Waiting For Big Tech To Fix The Internet. We’re Already Building Something Better",
-          "url": "https://www.techdirt.com/2026/12/31/new-years-message-stop-waiting-for-big-tech-to-fix-the-internet-were-already-building-something-better/",
-          "source": "Techdirt",
-          "ts": "Thu, 31 Dec 2026 17:00:00 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "How a Journalist Covering the Black Panthers Fought for Press Freedom",
-          "url": "https://theintercept.com/2026/12/31/earl-caldwell-press-freedom/",
-          "source": "The Intercept",
-          "ts": "Thu, 31 Dec 2026 11:00:00 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Dr. Peter Hotez: Expect A ‘Massive Surge’ Of Measles Cases In 2027",
-          "url": "https://www.techdirt.com/2026/12/30/dr-peter-hotez-expect-a-massive-surge-of-measles-cases-in-2027/",
-          "source": "Techdirt",
-          "ts": "Thu, 31 Dec 2026 03:39:00 +0000",
-          "section": "",
+          "title": "SCOOP: FBI Determined in 2022 that Brian Cole Jr. Probably Wasn’t the Jan. 6 Pipe Bomber",
+          "url": "https://headlineusa.com/fbi-determined-in-2022-that-brian-cole-jr-probably-wasnt-the-jan-6-pipe-bomber/",
+          "source": "Ken Silva, Author at Headline USA",
+          "ts": "Thu, 31 Dec 2026 15:47:45 +0000",
+          "section": "PARA POLITICAL INTRIGUE",
           "direct": false,
           "pinned": false
         },
@@ -1197,24 +1206,6 @@
     {
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
-        {
-          "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee",
-          "url": "https://electronicintifada.net/blogs/michael-f-brown/schumer-lifts-genocide-denier-fetterman-over-el-sayed-key-senate-committee",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 31 Dec 2026 22:08:31 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Livestream: Soldiers aim for Gaza children's heads",
-          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/livestream-soldiers-aim-gaza-childrens-heads",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 31 Dec 2026 20:47:09 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
         {
           "title": "The UAE’s exit from the Sudan Quad exposes a wider problem with international diplomacy",
           "url": "https://www.middleeastmonitor.com/20261231-the-uaes-exit-from-the-sudan-quad-exposes-a-wider-problem-with-international-diplomacy/",
@@ -1261,24 +1252,6 @@
           "pinned": false
         },
         {
-          "title": "These Israeli teenagers grew up amid war. Now they’re refusing to enlist - +972 Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GXzE2MERQemIxNHg3cUV4VDFKX3drRjR4VWh0UXN4bEZMWXhoQnFvNk96OF9waktEVzJvd0dsYnlONkR0RTJOYzdacVZrQkd6Z2JGTWpSLUNqZk1sVXRvWnVTcjNTR0pXWUE?oc=5",
-          "source": "+972 Magazine (via Google News)",
-          "ts": "Tue, 29 Dec 2026 19:56:16 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Biden’s genocidal hand-holding of Netanyahu worse than we realized",
-          "url": "https://electronicintifada.net/content/bidens-genocidal-hand-holding-netanyahu-worse-we-realized/51831",
-          "source": "The Electronic Intifada",
-          "ts": "Tue, 29 Dec 2026 13:47:40 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Arab bus driver attacked by group of yeshiva Jews",
           "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews",
           "source": "Al Jazeera",
@@ -1293,11 +1266,11 @@
       "title": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
       "items": [
         {
-          "title": "DOJ Anti-Trust Lawyers Make It Clear They’d Rather Quit Than Defend Trump’s Immigration Policies",
-          "url": "https://www.techdirt.com/2026/12/30/doj-anti-trust-lawyers-make-it-clear-theyd-rather-quit-than-defend-trumps-immigration-policies/",
-          "source": "Techdirt",
-          "ts": "Wed, 30 Dec 2026 23:15:52 +0000",
-          "section": "",
+          "title": "Resources - National Immigration Project",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMXVxVmlVSXROQkh1cnFVMXR6Vkh2MWZ6ZnJ4UG1DRlVLbmw0MVVONTVra2JncGdoUUlHc0stRXJxYWhFNXVTMGIwLVJ1bjBYMDJpcFFoVGg5YnhkVjJ1RHhoX0FFSTlNMzFfR0dqZGxRaWM3UFRmUS1XSkpUdTZRNmE5YVJyLXJxaVk1OVJJUHYwU1RCZDlVYUNn?oc=5",
+          "source": "National Immigration Project",
+          "ts": "Thu, 31 Dec 2026 06:28:58 GMT",
+          "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
           "direct": false,
           "pinned": false
         },
