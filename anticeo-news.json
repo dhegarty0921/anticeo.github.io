@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:03:33.264023Z",
+  "generated_at": "2027-01-01T23:17:27.092519Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -110,6 +110,24 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Isolated Guantánamo Starts 2027 With Fireworks, the Celebratory Kind",
+          "url": "https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Fri, 01 Jan 2027 23:04:55 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Veteran reporter wants SCOTUS to hear case on protecting confidential sources",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6037730-e1/veteran-reporter-wants-scotus-to-hear-case-on-protecting-confidential-sources",
+          "source": "NPR Topics: Politics",
+          "ts": "Fri, 01 Jan 2027 17:57:26 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Doctor Foster ending explained: what happened in series 3, episode 1?",
           "url": "https://www.thepinknews.com/2027/01/01/doctor-foster-series-3-episode-1-ending-explained/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -123,15 +141,6 @@
           "url": "https://www.currentaffairs.org/news/why-trump-accounts-are-bullshit",
           "source": "blog",
           "ts": "Fri, 01 Jan 2027 22:37:53 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Isolated Guantánamo Starts 2027 With Fireworks, the Celebratory Kind",
-          "url": "https://www.nytimes.com/2027/01/01/us/politics/guantanamo-bay-cuba.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Fri, 01 Jan 2027 22:30:13 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -254,28 +263,10 @@
           "pinned": false
         },
         {
-          "title": "Energy bills rise for millions as price cap jumps by 26%",
-          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Fri, 01 Jan 2027 10:43:50 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Support for Capital Punishment Is Waning. What Does That Mean for the Prisoners Left on Death Row?",
           "url": "https://www.propublica.org/article/death-penalty-future-florida-california",
           "source": "ProPublica",
           "ts": "Fri, 01 Jan 2027 10:00:00 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
-          "source": "NPR Topics: Politics",
-          "ts": "Fri, 01 Jan 2027 04:16:06 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -597,6 +588,15 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Fri, 01 Jan 2027 23:06:33 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Iran: Explosions hit Tehran, Mashhad — state media",
           "url": "https://www.dw.com/en/iran-explosions-hit-tehran-mashhad-state-media/a-80333203?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -619,15 +619,6 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Fri, 01 Jan 2027 21:49:52 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "New year storm hits California",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 21:46:06 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -873,15 +864,6 @@
           "pinned": false
         },
         {
-          "title": "Cuba confirms it was manufacturing drones at site bombed by U.S. - NBC 6 South Florida",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWlxaXAybmhvRExsU3U1TTJjTFpYak5UZV8zOXZfMUFfT3NUc2xmZlJuVUhvMVBkbmlHcEhYS3czNkdjLVZuU2pvNU9mVWtOVEx4aGFqa3Y2Y3NUbzdVRXRLZ0VqNXN6MHN0NVI2Q0ltTkhBZHJUaV95QkphZG40cDFFNGw2NWV1bVNhUVhWX1NtSm1HUEI2b0FubUxNSExuNjJlcU5SUXdTOEJuMjNGMGFWNNIBuwFBVV95cUxPS3BDNF9IdmFfRm80Rmt0eHR5SEh3M0tBeGh4cS0xOE5DekMzT0lQOEpBTVZzWFNrNmJNdmNIZ2pFdEY4cGdKWE1mQ2doYVpabVRvQUtiMFJZRDZVQW1pb2taWUhVTGJuV2NBeElhSW9xZ3FXZlQwZG1QaHZLWUlCMDBkbkhaN04yampfWlFOTEVtemRlbnZJVUFQYkRobC1vSU94UFJCbXVpN1A5enNXM1FIZzBVZThQbjJr?oc=5",
-          "source": "Latin America News",
-          "ts": "Fri, 01 Jan 2027 18:32:11 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Read what intelligence agencies told Congress about Cuba after U.S. strikes - PBS",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1NWWFFPTXgyWlNJRFZ0SV9rakRwQ3FXQVFCeHpYNWdrdmUyNTdYVUlCQ3N1WV8tOS00Q1VuQ1N1ZUJHc2tlWHkxN3JSNmlySGQ4T1lJbVVCMkN3MURnQk9rM0ZGR3U4NGkwMGZCeVM1VEpQR0Y3Z21yRlNQNDRjV0Vnd1dJdFlpeGwtMWk3T1NhWVZsenpfbkJNOVZVYWpaNno4eHRvdFJpODRsMnZIZHV3?oc=5",
           "source": "Latin America News",
@@ -923,6 +905,15 @@
           "source": "BreakThrough News",
           "ts": "Thu, 31 Dec 2026 19:44:15 +0000",
           "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXRKTTRpVFFYdzlRb25ha29Jd1ZTRGQ5ZVdJUUxFQ0ZrNndoWUJqNVpFblpYblVLeDRwVXh3Z0pkVkJzWHZYakU3ZzJ0ejFvU3ZWWGpyVEZYM2NYQVRMRVlQRjZiRGZDM2hFZ2JRNDl5cEcyTlA2YzFGTnVUbVZtMEVSR3ZZbzhhYU5mSnNid21hNVQ3NFBTcDJJMzNSWEE?oc=5",
+          "source": "Latin America News",
+          "ts": "Thu, 31 Dec 2026 19:11:00 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false,
           "pinned": false
         },
@@ -1126,6 +1117,15 @@
           "pinned": false
         },
         {
+          "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVVoWGZLQ1hBSHREQnQxbDhNRWcxZ3M5NlNFTmRwUGJXd1l2Wjk3c0h4b0xxUFFHV2ItTG9VRVI5N0NJN3BGdExNbUJhdzR4TnJreURiWDhNSUh1Sk1tNDVveVlNYW9WNERILVUzR3Y0OS1WNVJNQ2pnemV3LTJjYklGZC1fT0xoa3lwUXdETVd2OHM4QkJDaEdOVndFRFkwemhXUlk5U1dKaDhmYWtHcC1RR1Y5QXFPeEd1dExnWFFXWjIteHc?oc=5",
+          "source": "via Google News",
+          "ts": "Thu, 31 Dec 2026 22:32:17 GMT",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Opinion | Even for Israel's most liberal voices, war in Gaza is the only solution - Haaretz",
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnMwNWlyeWFaaURtd3VrRDlMeG1FRFVlY2JfSndWdDNCNnNvRU5OSGliX2JqTlBHM1ozakotdUZUVEF2dEdBOXAtYzZsV21KYmVtLU1VVEZDbE5MZHNoQ0xZdDI4UEtOeG1wS0stZXFCZGdJeDNzNGRVaFJzeVI2TG9DcjlSc3FuMHdGcHpWU2pHa01PSVMyRm1WZlhOMVJoMmg2WnVFa18yNU5sQXVFVF9sckx5bjF4TVdpRTFDam10VGdqa25QdkpmaUxNcENvaEJVZTM5ajdfZHhCM1k2WmdqUjRhWTdvVjhFR0xfRmVDdko3OUtWOGx6Y1dNWGtpUUtWY0I4MDM?oc=5",
           "source": "Gideon Levy (Haaretz)",
@@ -1219,6 +1219,15 @@
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
           "direct": true,
           "pinned": true
+        },
+        {
+          "title": "UK migrant crossings fall to lowest level in six years in 2026",
+          "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 01 Jan 2027 22:52:42 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Resources - National Immigration Project",
