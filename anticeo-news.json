@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:47:06.634663Z",
+  "generated_at": "2027-01-01T12:05:02.885609Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -110,6 +110,24 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+          "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+          "source": "NPR Topics: News",
+          "ts": "Fri, 01 Jan 2027 06:50:49 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "27 Behind-The-Scenes Stories From Grease",
+          "url": "https://www.thepinknews.com/2027/01/01/grease-behind-the-scenes-secrets/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Fri, 01 Jan 2027 11:45:03 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Mormon Wives’ Jessi Draper reveals false positive pregnancy test: ‘Booking the IUD now!!’",
           "url": "https://www.thepinknews.com/2027/01/01/jessi-draper-false-positive-pregnancy-test-marciano-brunette/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -119,17 +137,8 @@
           "pinned": false
         },
         {
-          "title": "Louie Pérez, who helped take ‘La Bamba’ to No.1 with Los Lobos, dies aged 73",
-          "url": "https://www.thepinknews.com/2027/01/01/louie-perez-los-lobos-dies-la-bamba/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Fri, 01 Jan 2027 11:23:15 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Spencer Pratt leaves L.A., AI unionizes and other can't-miss 2027 predictions",
-          "url": "https://www.latimes.com/california/story/2027-01-01/2027-predictions-gustadramus",
+          "title": "Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families",
+          "url": "https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread",
           "source": "California",
           "ts": "Fri, 01 Jan 2027 11:00:00 GMT",
           "section": "",
@@ -137,8 +146,8 @@
           "pinned": false
         },
         {
-          "title": "Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families",
-          "url": "https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread",
+          "title": "AI crackdowns and controversial car seat restrictions: Here are California’s new laws",
+          "url": "https://www.latimes.com/california/story/2027-01-01/ai-crackdowns-car-seat-restrictions-new-california-laws-to-know",
           "source": "California",
           "ts": "Fri, 01 Jan 2027 11:00:00 GMT",
           "section": "",
@@ -177,15 +186,6 @@
           "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
           "source": "NPR Topics: News",
           "ts": "Fri, 01 Jan 2027 04:17:40 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "New year, new chapter",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
-          "source": "NPR Topics: News",
-          "ts": "Fri, 01 Jan 2027 04:17:05 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -430,8 +430,53 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Seven Books That Won’t Improve You",
+          "url": "https://www.theatlantic.com/books/2027/01/anti-resolution-reading-list-2027-new-year/689971/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2027-01-01T07:00:00-05:00",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Hate Pap smears? Your insurance now has to pay for an alternative.",
+          "url": "https://www.vox.com/future-perfect/515462/cervical-cancer-screening-insurance-updates",
+          "source": "Vox",
+          "ts": "2027-01-01T07:00:00-05:00",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Exclusive! Like You’ve Never Seen Before!",
+          "url": "https://www.theatlantic.com/politics/2027/01/tmz-dc-washington-pop-politics/689939/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2027-01-01T07:00:00-05:00",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Photographs Do Not Exist Anymore",
+          "url": "https://www.theatlantic.com/ideas/2027/01/iphone-storage-photos-deleting/689927/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2027-01-01T07:00:00-05:00",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "California Promotes a Failing School District",
           "url": "https://www.nationalreview.com/article/california-promotes-a-failing-school-district",
+          "source": "National Review",
+          "ts": "Fri, 01 Jan 2027 11:00:00 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Forrest McDonald and the Sixth Street Redemption",
+          "url": "https://www.nationalreview.com/article/forrest-mcdonald-and-the-sixth-street-redemption",
           "source": "National Review",
           "ts": "Fri, 01 Jan 2027 11:00:00 +0000",
           "section": "",
@@ -443,15 +488,6 @@
           "url": "https://www.vox.com/advice/515464/screen-time-digital-detox-tips",
           "source": "Vox",
           "ts": "2027-01-01T06:00:00-05:00",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Forrest McDonald and the Sixth Street Redemption",
-          "url": "https://www.nationalreview.com/article/forrest-mcdonald-and-the-sixth-street-redemption",
-          "source": "National Review",
-          "ts": "Fri, 01 Jan 2027 11:00:00 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -502,15 +538,6 @@
           "pinned": false
         },
         {
-          "title": "The Best Exercise Machine Ever Invented",
-          "url": "https://www.theatlantic.com/newsletters/2026/12/the-case-for-a-squeaky-exercise-machine-from-the-80s/689976/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-31T14:00:00-05:00",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "How to make New Year’s resolutions you can keep: 3 lessons from Jain vows",
           "url": "https://religionnews.com/2026/12/31/how-to-make-new-years-resolutions-you-can-keep-3-lessons-from-jain-vows/",
           "source": "RNS",
@@ -533,15 +560,6 @@
           "url": "https://www.vox.com/future-perfect/516145/ai-hiv-care-chatbot-treatment-sean-young",
           "source": "Vox",
           "ts": "2026-12-31T06:30:00-05:00",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "27 things we think will happen in 2027",
-          "url": "https://www.vox.com/future-perfect/515817/2027-predictions-presidential-candidates-ai-health-forecasts",
-          "source": "Vox",
-          "ts": "2026-12-31T06:00:00-05:00",
           "section": "",
           "direct": false,
           "pinned": false
@@ -588,10 +606,55 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Can Japan break China's grip on rare earths?",
+          "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2027-01-01T12:00:00Z",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+          "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 01 Jan 2027 11:49:00 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "New Year's Eve: How the world ushered in 2027",
+          "url": "https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2027-01-01T11:43:00Z",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Who did New Year best? The world welcomes 2027",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 01 Jan 2027 11:37:19 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Heart’s Fia Tarrant goes public with Royal Navy girlfriend: ‘Turns out it was a date’",
           "url": "https://www.thepinknews.com/2027/01/01/fia-tarrant-girlfriend-mel-haslam-royal-navy/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Fri, 01 Jan 2027 11:23:23 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+          "url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 01 Jan 2027 11:15:34 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -619,24 +682,6 @@
           "url": "https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/",
           "source": "War on the Rocks",
           "ts": "Fri, 01 Jan 2027 09:00:09 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "US raises tariffs on Canadian vehicles, auto parts",
-          "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2027-01-01T08:37:00Z",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump revives anti-communist Cold War law",
-          "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2027-01-01T06:10:00Z",
           "section": "",
           "direct": false,
           "pinned": false
@@ -814,28 +859,10 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
-          "title": "Ukraine reports six civilians killed during new year truce with Russia",
-          "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 10:43:59 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Ukraine Training Al-Qaeda-Linked Separatist Militants Fighting Russians In Mali",
           "url": "https://news.antiwar.com/2026/12/31/ukraine-training-al-qaeda-linked-separatist-militants-fighting-russians-in-mali/?utm_source=rss&utm_medium=rss&utm_campaign=ukraine-training-al-qaeda-linked-separatist-militants-fighting-russians-in-mali",
           "source": "News From Antiwar.com",
           "ts": "Fri, 01 Jan 2027 00:54:15 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Zelensky Has News for Trump’s Negotiators",
-          "url": "https://www.theatlantic.com/ideas/2026/12/how-zelensky-knows-that-putin-doesnt-want-peace/689995/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-31T14:00:37-05:00",
           "section": "",
           "direct": false,
           "pinned": false
@@ -863,24 +890,6 @@
     {
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
-        {
-          "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
-          "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 10:37:01 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
-          "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 10:31:00 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
         {
           "title": "Latin America’s failure to stand together on Cuba emboldens Trump - Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb0tSaXdydWZSNFgyWXhUZVk1SF95bGZVb3h6dmVSamVBcHEzOTRJLXVtRVFWaDFTWTRYTUotbDEtY3dfQ01KMG9RUm1zSnZqcGwwTzJHMWpfd00wTXFGNmZmQTEwV2VNY3c0ekNRRFdIRjhNSTZNOXZNMXFDVjJ3Yl9qeXdLOTNXU1FmTUt1d0hMOHRndHdwRzNRc3F4VVRsMldBVko4ZV94VlZJ0gGyAUFVX3lxTFBwUEFpUGFGcktaeDgwTU8yckl1S1EyUGZmQnlGY0FjQWNvelpaU2NkcmJIN0NZTUY5bFZ3Y0NfT0o5T2NNTk9fUjVPUXpMWk4zSkVjbW1TbVdlZUZXTHlxNlZxTjhKWGV0OC13TEVVUGVwZFFJc2doVDlodlhobGR2OE5mc0c0Rmg2M2s3MGpWM05pek4tem9RWGRSTDBfeGdnNEVlU184VHZrM3MtdFgyN0E?oc=5",
@@ -968,15 +977,6 @@
           "source": "Global Research",
           "ts": "Thu, 31 Dec 2026 13:01:00 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "What Trump Wants From Cuba",
-          "url": "https://www.theatlantic.com/podcasts/2026/12/what-trump-wants-from-cuba/689993/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2026-12-31T08:00:00-05:00",
-          "section": "",
           "direct": false,
           "pinned": false
         },
