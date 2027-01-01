@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:32:46.682643Z",
+  "generated_at": "2027-01-01T16:47:08.784834Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -209,8 +209,8 @@
           "pinned": false
         },
         {
-          "title": "Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families",
-          "url": "https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread",
+          "title": "Altadena resident who survived Eaton fire is swept up by tornado: 'You just deal with it'",
+          "url": "https://www.latimes.com/california/story/2027-01-01/altadena-resident-who-survived-eaton-fire-is-swept-up-by-tornado",
           "source": "California",
           "ts": "Fri, 01 Jan 2027 11:00:00 GMT",
           "section": "",
@@ -218,8 +218,8 @@
           "pinned": false
         },
         {
-          "title": "Amid lax federal oversight, California sued a slate of big companies in 2026",
-          "url": "https://www.latimes.com/california/story/2027-01-01/amid-lax-federal-oversight-california-sued-slew-of-firms-in-2026",
+          "title": "Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families",
+          "url": "https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread",
           "source": "California",
           "ts": "Fri, 01 Jan 2027 11:00:00 GMT",
           "section": "",
@@ -285,6 +285,15 @@
           "url": "https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Fri, 01 Jan 2027 02:28:27 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Trump Acknowledges Failure of His Somalia Bombing Campaign in Order Banning Remittances",
+          "url": "https://news.antiwar.com/2026/12/31/trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances/?utm_source=rss&utm_medium=rss&utm_campaign=trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances",
+          "source": "News From Antiwar.com",
+          "ts": "Thu, 31 Dec 2026 22:46:25 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -439,6 +448,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Pope Leo XIV opens 2027 with appeals for peace and religious freedom",
+          "url": "https://religionnews.com/2027/01/01/pope-leo-xiv-opens-2027-with-appeals-for-peace-and-religious-freedom/",
+          "source": "RNS",
+          "ts": "Fri, 01 Jan 2027 16:38:47 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "How One Democrat Overcame Attacks on Transgender Issues",
+          "url": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Fri, 01 Jan 2027 16:33:26 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Schumer Puts Anti-Trans Democrats on Senate Health and Education Committee",
           "url": "https://truthout.org/articles/schumer-puts-anti-trans-democrats-on-senate-health-and-education-committee/",
           "source": "Truthout",
@@ -461,15 +488,6 @@
           "url": "https://www.theguardian.com/us-news/2027/jan/01/zohran-mamdani-first-year-mayor",
           "source": "US news | The Guardian",
           "ts": "Fri, 01 Jan 2027 14:00:22 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "How One Democrat Overcame Attacks on Transgender Issues",
-          "url": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Fri, 01 Jan 2027 13:06:55 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -565,15 +583,6 @@
           "pinned": false
         },
         {
-          "title": "Did the Middle Ages have the answer to AI?",
-          "url": "https://religionnews.com/2026/12/31/did-the-middle-ages-have-the-answer-to-a-i/",
-          "source": "RNS",
-          "ts": "Thu, 31 Dec 2026 15:51:42 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Can AI solve the HIV problems humans haven’t been able to?",
           "url": "https://www.vox.com/future-perfect/516145/ai-hiv-care-chatbot-treatment-sean-young",
           "source": "Vox",
@@ -624,6 +633,15 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Chinese astronauts ring in 2027 from orbit",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 01 Jan 2027 16:30:47 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Pope Leo calls for peace and salvation in New Year's message",
           "url": "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -642,10 +660,10 @@
           "pinned": false
         },
         {
-          "title": "Kashmiri man mourns 28 family members killed in avalanche",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+          "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+          "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 15:42:13 +0000",
+          "ts": "Fri, 01 Jan 2027 16:00:13 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -786,6 +804,15 @@
           "pinned": false
         },
         {
+          "title": "Launch and funding uncertainty loom over new White House space security strategy",
+          "url": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
+          "source": "Defense One - All Content",
+          "ts": "Wed, 30 Dec 2026 04:19:23 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Putting the Fox in Charge of the Nursery: Israel’s Seat on UNICEF Board Must Be Overturned - Palestine Chronicle",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVVoaDN0MEU3REVqanZobFdrVU9aV21HZ3VaRnJxUzRNaHNkN1JZb2pqWTdQZG9CN0dRSEVHTlFIRUFLVXJHX2RrOENrRy0yYzNFSnVpVHQ0V2tLOXFrTFBxMnZuQ2Q0VDNMTDJoSmprd3NGeVZ2M3J4OFF1a1BxYW9JSjNyZlk3RGFHaGtWbkU2RllYUmE5bUxSWTl4VUQyLVdjd1N5QXkyTWlySU11WTVHUmY3c1V1LWhqVlNrVHZGUQ?oc=5",
           "source": "via Google News",
@@ -876,17 +903,8 @@
           "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities - Axios",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVNXU3ZZWVpyWVRoNnd3SkI5d1RYNEJadW5BOTJTOGdUektzVUNGRWlNU09laS1oYXh4OTB3ZDE0YzI2SE5jWUwtd2x0aUxvNDhqSkJkbVc0TG9meEhTNXVzNnJLYjUtdVdTWF9kaC1jeWR0YVZEd1A4eHQ2ZHRhWV83WEU5Vl9qNnRvSkln?oc=5",
           "source": "Latin America News",
-          "ts": "Fri, 01 Jan 2027 15:32:20 GMT",
+          "ts": "Fri, 01 Jan 2027 15:30:14 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Cuba’s Castro makes first address since US attack",
-          "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 15:30:23 +0000",
-          "section": "",
           "direct": false,
           "pinned": false
         },
@@ -1040,15 +1058,6 @@
           "source": "CODEPINK",
           "ts": "Mon, 28 Dec 2026 23:00:00 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Surprise! Trump Can’t Explain Why We’re Bombing Cuba",
-          "url": "https://www.rollingstone.com/politics/politics-news/trump-explains-why-were-bombing-cuba-1235684063/",
-          "source": "Rolling Stone",
-          "ts": "Mon, 28 Dec 2026 16:33:02 +0000",
-          "section": "",
           "direct": false,
           "pinned": false
         },
