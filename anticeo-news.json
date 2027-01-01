@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:32:36.678528Z",
+  "generated_at": "2027-01-01T14:47:34.874362Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -110,6 +110,15 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+          "source": "NPR Topics: News",
+          "ts": "Fri, 01 Jan 2027 09:44:40 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Yellowjackets season 4 episode 7 ending explained: what happened to Hannah?",
           "url": "https://www.thepinknews.com/2027/01/01/yellowjackets-season-4-episode-7-ending-explained/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -164,19 +173,19 @@
           "pinned": false
         },
         {
-          "title": "Hero of 2026: Rasputin Dance Every Day",
-          "url": "https://www.motherjones.com/media/2027/01/hero-of-2026-rasputin-dance-every-day-athena-davis/",
-          "source": "Mother Jones",
-          "ts": "Fri, 01 Jan 2027 12:30:00 +0000",
+          "title": "Ohio Rep. Jim Jordan prepares to lead a Republican minority that's looking for a fighter",
+          "url": "https://www.washingtontimes.com/news/2027/jan/1/jim-jordan-ohio-prepares-lead-republican-minority-thats-looking/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 01 Jan 2027 07:49:23 -0500",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-          "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
-          "source": "NPR Topics: News",
-          "ts": "Fri, 01 Jan 2027 06:50:49 -0500",
+          "title": "Hero of 2026: Rasputin Dance Every Day",
+          "url": "https://www.motherjones.com/media/2027/01/hero-of-2026-rasputin-dance-every-day-athena-davis/",
+          "source": "Mother Jones",
+          "ts": "Fri, 01 Jan 2027 12:30:00 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -191,8 +200,8 @@
           "pinned": false
         },
         {
-          "title": "Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families",
-          "url": "https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread",
+          "title": "Spencer Pratt leaves L.A., AI unionizes and other can't-miss 2027 predictions",
+          "url": "https://www.latimes.com/california/story/2027-01-01/2027-predictions-gustadramus",
           "source": "California",
           "ts": "Fri, 01 Jan 2027 11:00:00 GMT",
           "section": "",
@@ -200,8 +209,8 @@
           "pinned": false
         },
         {
-          "title": "AI crackdowns and controversial car seat restrictions: Here are California’s new laws",
-          "url": "https://www.latimes.com/california/story/2027-01-01/ai-crackdowns-car-seat-restrictions-new-california-laws-to-know",
+          "title": "Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families",
+          "url": "https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread",
           "source": "California",
           "ts": "Fri, 01 Jan 2027 11:00:00 GMT",
           "section": "",
@@ -245,24 +254,6 @@
           "pinned": false
         },
         {
-          "title": "\"Why Go On When Everything Seems Hopeless?\", by Caitlin Johnstone",
-          "url": "https://www.unz.com/cjohnstone/why-go-on-when-everything-seems-hopeless/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 01 Jan 2027 05:00:34 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Some Needed New Year Resolutions, by Paul Craig Roberts",
-          "url": "https://www.unz.com/proberts/some-needed-new-year-resolutions/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 01 Jan 2027 05:00:26 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Ethics Review Faults Nancy Mace Over Charges for Housing Expenses",
           "url": "https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html",
           "source": "NYT > U.S. > Politics",
@@ -272,10 +263,28 @@
           "pinned": false
         },
         {
+          "title": "Newsom opts California into federal school choice program dividing Democrats",
+          "url": "https://www.washingtontimes.com/news/2026/dec/31/newsom-opts-california-federal-school-choice-program-dividing/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Thu, 31 Dec 2026 19:22:52 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
           "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Thu, 31 Dec 2026 23:09:09 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Trump Acknowledges Failure of His Somalia Bombing Campaign in Order Banning Remittances",
+          "url": "https://news.antiwar.com/2026/12/31/trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances/?utm_source=rss&utm_medium=rss&utm_campaign=trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances",
+          "source": "News From Antiwar.com",
+          "ts": "Thu, 31 Dec 2026 22:46:25 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -624,28 +633,28 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
-          "url": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
+          "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 13:46:44 +0000",
+          "ts": "Fri, 01 Jan 2027 14:16:47 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Pope Leo warns against ‘worship of power’ in New Year address",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+          "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 13:25:57 +0000",
+          "ts": "Fri, 01 Jan 2027 13:54:17 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
-          "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 13:22:14 +0000",
+          "title": "Pentagon awards $250 million conditional loan for North Carolina advanced battery production plant",
+          "url": "https://www.washingtontimes.com/news/2027/jan/1/pentagon-awards-250-million-conditional-loan-north-carolina-advanced/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 01 Jan 2027 08:52:53 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -890,6 +899,15 @@
     {
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
+        {
+          "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 01 Jan 2027 14:35:31 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
         {
           "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country - BBC",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsZXhDdkxZN2loRUNBRUhlY3VmX20xZXJqMFhOVWplZUZTZ0dUZ0x4TzZ4N2tETkhIRlplcEp4Z2N3MXF0RHFFbzJKRVBwS3NhZnJzWXl6TERHUDQ?oc=5",
@@ -1166,6 +1184,24 @@
           "url": "https://www.middleeastmonitor.com/20270101-lebanese-army-says-24-security-personnel-injured-during-protests-in-beirut/",
           "source": "Middle East Monitor",
           "ts": "Fri, 01 Jan 2027 14:23:03 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/schumer-lifts-genocide-denier-fetterman-over-el-sayed-key-senate-committee",
+          "source": "The Electronic Intifada",
+          "ts": "Thu, 31 Dec 2026 22:08:31 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Livestream: Soldiers aim for Gaza children's heads",
+          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/livestream-soldiers-aim-gaza-childrens-heads",
+          "source": "The Electronic Intifada",
+          "ts": "Thu, 31 Dec 2026 20:47:09 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
