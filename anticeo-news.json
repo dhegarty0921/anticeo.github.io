@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:22:20.145798Z",
+  "generated_at": "2027-01-01T02:33:33.329247Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -110,6 +110,15 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Ethics Review Faults Nancy Mace Over Charges for Housing Expenses",
+          "url": "https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Fri, 01 Jan 2027 02:28:27 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
           "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -177,15 +186,6 @@
           "url": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Thu, 31 Dec 2026 23:09:09 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence",
-          "url": "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Thu, 31 Dec 2026 23:03:12 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -420,6 +420,15 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMEtHVXlmOEdRNlZVcU9YT1dtWElKRnh0STlLazhjSXV1aTNxQU5BcXFCdjJwa0FoZHQ2dHVsQWhENlJOUU9CNEJUY2g2WnlURklDcU1kamN6ZHdEdUphelZqYTlSdzNRTGZ0SEt4cDZSbWxWS2syVGRkLVhpaWVvYzFpQjVqQ3otXy1lLTFvSWcxX1VGS25OYmtOSWxONURpUXlxUWQ0aw?oc=5",
           "source": "via Google News",
           "ts": "Mon, 28 Dec 2026 12:09:44 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Trump Organization civil fraud trial in New York State Supreme Court - Reuters Connect",
+          "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQMTdycFZWakFCSzNsSi1DVFFTX1g3WWtycjJVQXpIU2pQQ2U0dGlEbi1rdzE0MlZOMzRUWjUzTG5qZkI1YnNyX2VfXzFWenE2NURiYlVtRl9hdEpsUi1ROEhhWmNIS2tMd1JuWGp3WjNFX1hCSzEyTWotLWJLbVN0Tk1keXJPbngtX0d2X0tXY1BVXzkzNUEtSTZIQml3WGdsQno4QVpNV3lQWmhoWkRlSkpxbnVFTmpPTmd2eko0RENXZGtEQ3NWY3ZVUjBoUjFtd1NqRk9idnR1cWFuMWxWR29xZHlVc1ZFMjNhdU9DN1dvZTNla2d6UTlwbHpBZTJMRTMwblhWWGkteXoxcWs4NmxTTmttTndKRTRMUjdXMnc4eXd6emdYcHdPNjBkbk1icXJRU1BuNWpPYmJRTjBhbWhpVV9BSXlrNzNTdWh5SmMwNXl5bFNR?oc=5",
+          "source": "\"\"Trump Organization\" fraud\" - Google News",
+          "ts": "Mon, 28 Dec 2026 11:27:19 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -850,15 +859,6 @@
       "title": "URKANAZI NIGHTMARES",
       "items": [
         {
-          "title": "European leaders address war, economic challenges in New Year messages",
-          "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 01:05:39 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Ukraine Training Al-Qaeda-Linked Separatist Militants Fighting Russians In Mali",
           "url": "https://news.antiwar.com/2026/12/31/ukraine-training-al-qaeda-linked-separatist-militants-fighting-russians-in-mali/?utm_source=rss&utm_medium=rss&utm_campaign=ukraine-training-al-qaeda-linked-separatist-militants-fighting-russians-in-mali",
           "source": "News From Antiwar.com",
@@ -900,6 +900,24 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+          "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Fri, 01 Jan 2027 02:18:25 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism - PBS",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjQ2STNsamZITElRR2Nsbk0wdUNVTWhzMWJLR0dkS1JFTGhoNDk2RmdtWDRZNG92RmpydWdMNS1kSnNocFRPMUpJY05nY2Uzd2Ixa09mdmloVGlaOFVLRXhtVGlYNU5PVjZDTWRXTU5BeXdXbS1Ma0FySG1EMEc5cnFPUGRNdWxESU9nX2JpNkJKUXVhR2xuRTRDeXJOU0FqYXo3LU5pOFdUeWV3NnZwNmRsZWdRWGJS?oc=5",
+          "source": "Latin America News",
+          "ts": "Fri, 01 Jan 2027 01:48:42 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Nigeria recalls UN ambassador over Cuba remarks",
           "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -931,15 +949,6 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXRKTTRpVFFYdzlRb25ha29Jd1ZTRGQ5ZVdJUUxFQ0ZrNndoWUJqNVpFblpYblVLeDRwVXh3Z0pkVkJzWHZYakU3ZzJ0ejFvU3ZWWGpyVEZYM2NYQVRMRVlQRjZiRGZDM2hFZ2JRNDl5cEcyTlA2YzFGTnVUbVZtMEVSR3ZZbzhhYU5mSnNid21hNVQ3NFBTcDJJMzNSWEE?oc=5",
           "source": "Latin America News",
           "ts": "Thu, 31 Dec 2026 22:56:49 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump says US working to get stranded Americans out of Cuba - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcDRITkFDLWdpOGJDRkw3QjRyM0thdWFHUndKXzRlVHhvSVc4c3VOLUJvU1pSRXdmYTJDV3JZLXhaZl9zX0JTTmZwME82bzlPYVoyNmVFTzhHRWZNaEtuYXBua3B4ZG1Ub1BUSWNJazVRQ05henp0bEdyZmlDNFVDNEhlWQ?oc=5",
-          "source": "Latin America News",
-          "ts": "Thu, 31 Dec 2026 22:51:00 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false,
           "pinned": false
