@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:04:59.447347Z",
+  "generated_at": "2027-01-01T08:21:15.464280Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -321,6 +321,24 @@
           "url": "https://www.motherjones.com/environment/2026/12/seven-good-things-that-happened-to-the-planet-in-2026-yes-really/",
           "source": "Mother Jones",
           "ts": "Thu, 31 Dec 2026 12:30:00 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Another Work of Black Genius, by Anastasia Katz",
+          "url": "https://www.unz.com/article/another-work-of-black-genius/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 31 Dec 2026 05:00:57 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "AI Officially Renames Humans \"Homo Retardus\", by Kevin Barrett",
+          "url": "https://www.unz.com/kbarrett/ai-officially-renames-humans-homo-retardus/",
+          "source": "The Unz Review:",
+          "ts": "Thu, 31 Dec 2026 05:00:32 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -705,6 +723,15 @@
           "pinned": false
         },
         {
+          "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+          "url": "https://www.armytimes.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
+          "source": "News - Army Times",
+          "ts": "Wed, 30 Dec 2026 19:36:07 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Iran Open Thread 2026-294",
           "url": "https://www.moonofalabama.org/2026/12/iran-open-thread-2026-294.html",
           "source": "Moon of Alabama",
@@ -990,6 +1017,15 @@
           "pinned": false
         },
         {
+          "title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Options",
+          "url": "https://www.twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options",
+          "source": "TWZ",
+          "ts": "Wed, 30 Dec 2026 14:27:05 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Cuba: a bastion of health justice and a source of hope",
           "url": "https://breakthroughnews.org/2026/12/30/cuba-a-bastion-of-health-justice-and-a-source-of-hope/",
           "source": "BreakThrough News",
@@ -1162,19 +1198,19 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
-          "url": "https://www.middleeastmonitor.com/20270101-iran-tightens-control-over-strait-of-hormuz-warns-ships-against-using-unauthorised-routes/",
+          "title": "Egypt steps up diplomatic efforts amid Horn of Africa tensions",
+          "url": "https://www.middleeastmonitor.com/20270101-egypt-steps-up-diplomatic-efforts-amid-horn-of-africa-tensions/",
           "source": "Middle East Monitor",
-          "ts": "Fri, 01 Jan 2027 08:01:14 +0000",
+          "ts": "Fri, 01 Jan 2027 08:14:57 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "7,700 Palestinians arrested in West Bank in 2026",
-          "url": "https://www.middleeastmonitor.com/20270101-7700-palestinians-arrested-in-west-bank-in-2026/",
+          "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
+          "url": "https://www.middleeastmonitor.com/20270101-iran-tightens-control-over-strait-of-hormuz-warns-ships-against-using-unauthorised-routes/",
           "source": "Middle East Monitor",
-          "ts": "Fri, 01 Jan 2027 07:20:29 +0000",
+          "ts": "Fri, 01 Jan 2027 08:01:14 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
