@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:03:49.981301Z",
+  "generated_at": "2027-01-01T05:18:44.689499Z",
   "lead_date": "2026-12-31",
   "headline": {
     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
@@ -109,6 +109,15 @@
     {
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
+        {
+          "title": "The year ahead: What the world can expect in 2027",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+          "source": "NPR Topics: News",
+          "ts": "Fri, 01 Jan 2027 00:00:00 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
         {
           "title": "California Supreme Court rejects Newsom's request to commute hundreds of death sentences",
           "url": "https://www.latimes.com/california/story/2026-12-31/california-supreme-court-newsom-death-penalty-commutations-ruling",
@@ -231,15 +240,6 @@
           "url": "https://inthesetimes.com/article/the-year-of-tenant-power-housing-rent-strikes",
           "source": "In These Times",
           "ts": "Thu, 31 Dec 2026 14:19:00 -0600",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "2026 was the year that AI became impossible to ignore",
-          "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-          "source": "NPR Topics: Politics",
-          "ts": "Thu, 31 Dec 2026 12:31:03 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -448,6 +448,15 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Democrats won the states. Now, they have a chance to rewrite the US’s voting rules",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/democrats-voting-electoral-college",
+          "source": "US news | The Guardian",
+          "ts": "Fri, 01 Jan 2027 05:00:11 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Trans critic pulls Harry Potter review after admitting she hadn’t watched it: ‘That’s the point’",
           "url": "https://www.thepinknews.com/2027/01/01/jessie-gender-harry-potter-review-rotten-tomatoes-removed/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -461,15 +470,6 @@
           "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
           "source": "US news | The Guardian",
           "ts": "Fri, 01 Jan 2027 01:10:05 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
-          "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-          "source": "US news | The Guardian",
-          "ts": "Thu, 31 Dec 2026 22:48:10 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -597,19 +597,19 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
-          "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+          "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+          "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 04:47:57 +0000",
+          "ts": "Fri, 01 Jan 2027 05:00:35 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Gaza families live in dire conditions as world ushers in New Year",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+          "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+          "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 02:45:44 +0000",
+          "ts": "Fri, 01 Jan 2027 04:47:57 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -763,15 +763,6 @@
           "url": "https://www.defenseone.com/policy/2026/12/2026-review-marine-corps/417994/",
           "source": "Defense One - All Content",
           "ts": "Wed, 30 Dec 2026 06:00:00 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Launch and funding uncertainty loom over new White House space security strategy",
-          "url": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
-          "source": "Defense One - All Content",
-          "ts": "Wed, 30 Dec 2026 04:19:23 -0500",
           "section": "",
           "direct": false,
           "pinned": false
