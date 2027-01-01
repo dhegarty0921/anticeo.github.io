@@ -16,6 +16,11 @@ skip_domains = set()
 per_domain_cap = 3
 max_age_days = 4
 
+# Editorial removals that must not return during a later feed refresh.
+EXCLUDED_TITLES = {
+    "two friends opened an ice cream shop in an old gas station with $12,000 in 1978. it sold for $326 million 22 years later - parade magazine",
+}
+
 try:
     import yaml                      # pip install pyyaml
     if CFG.exists():
@@ -207,7 +212,7 @@ RULES = [
             ]},
     {"title":"ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
      "domains":[],
-     "any":["ice","ice agents","abolish ice",
+     "any":["ice agents","abolish ice",
             "immigration and customs enforcement",
             "deportation","deportations","deported","deporting",
             "immigration raid","immigration raids","ice raid","ice raids",
@@ -330,6 +335,8 @@ if NDJSON.exists():
         u = rec.get("url") or ""
         h = _host(u)
         if h and h in skip_domains:
+            continue
+        if (rec.get("title") or "").strip().lower() in EXCLUDED_TITLES:
             continue
         items.append({
             "title": rec.get("title") or "",
