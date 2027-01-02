@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:32:19.657206Z",
+  "generated_at": "2027-01-02T16:47:30.035040Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -9,15 +9,6 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
-        {
-          "title": "Democrats Are Searching for Four GOP Votes",
-          "url": "https://www.theatlantic.com/politics/2027/01/democrats-senate-bipartisan-filibuster/689958/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2027-01-02T06:00:00-05:00",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
         {
           "title": "A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.",
           "url": "https://www.wsj.com/politics/elections/a-29-year-old-democratic-socialist-shook-colorado-politics-now-she-has-to-govern-aec88e19",
@@ -376,6 +367,15 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "How Our Devices Preserve—and Warp—Our Memories",
+          "url": "https://www.theatlantic.com/newsletters/2027/01/devices-cloud-storage-memories/690000/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2027-01-02T11:24:00-05:00",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "California storm washes away roads and floods homes as river levees fail",
           "url": "https://www.theguardian.com/us-news/2027/jan/02/california-storm-flooding",
           "source": "US news | The Guardian",
@@ -547,15 +547,6 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/rubio-says-us-resumed-strikes-after-iran-rejected-diplomacy?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 02 Jan 2027 15:53:22 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Deadly strikes hit Iraq amid renewed US-Israeli attacks on Iran",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/deadly-strikes-hit-iraq-amid-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 15:40:39 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -759,15 +750,6 @@
           "pinned": false
         },
         {
-          "title": "Some civilians, contractors to lose commissary privileges after Jan. 1",
-          "url": "https://www.armytimes.com/news/your-army/2026/12/31/some-civilians-contractors-to-lose-commissary-privileges-after-jan-1/",
-          "source": "News - Army Times",
-          "ts": "Thu, 31 Dec 2026 15:23:16 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "2026 in review: Space Force",
           "url": "https://www.defenseone.com/policy/2026/12/2026-review-space-force/417995/",
           "source": "Defense One - All Content",
@@ -900,29 +882,11 @@
           "pinned": false
         },
         {
-          "title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZkZ1VTBVQzBUcnJ1bUE5OVZkR3IzSmpPbXozWmZFdlg1STFJaWozMFRMR1NTOXNJNXk2LTliT0hDSWdXR0hUTk5VeVpTWEliQXZROWIyLVZjdVctSEJHN1M4S0tac09kbnE4cWtsM0dJRGE2T1Q1TFJxaXRGMC1fMUJ5VE13MmRZbEV3azRFMjRBOVNDM1k5VGQ1XzQtVWtKRHZPRWNRN3BfZXFKcVBJ?oc=5",
-          "source": "Latin America News",
-          "ts": "Sat, 02 Jan 2027 15:30:08 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Video: Cuba. The Weapon is the U.S. Dollar",
           "url": "https://www.globalresearch.ca/video-cuba-the-weapon-is-the-u-s-dollar/5949537",
           "source": "Global Research",
           "ts": "Sat, 02 Jan 2027 14:39:12 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment - NPR",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLVVTUm03a2RsUWVDMlg3UTlKamxQclp6elY4QUdpSndSS3I0Q09laUlpNVU1S3N0bGtUd05COWU1X0FLbTd5di1BR2kybFNfOWNpY2o0aXFEakdKMzNrT29qNUhfU0xCbkNQQ3lQMlpBZVdGc2w5WTBQN1prQUpHSml0M05UbVNUZG41RXliX3FiNUVZaXNzVXBOVjRrdw?oc=5",
-          "source": "Latin America News",
-          "ts": "Sat, 02 Jan 2027 03:38:24 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false,
           "pinned": false
         },
@@ -1090,6 +1054,24 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
+          "title": "UK says it was ‘not involved’ in US, Israeli strikes on Iran, does not support them",
+          "url": "https://www.middleeastmonitor.com/20270102-uk-says-it-was-not-involved-in-us-israeli-strikes-on-iran-does-not-support-them/",
+          "source": "Middle East Monitor",
+          "ts": "Sat, 02 Jan 2027 16:44:06 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes",
+          "url": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 16:28:14 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Why did Trump bomb Iran again? His reasons, and how much evidence there is",
           "url": "https://www.thepinknews.com/2027/01/02/why-did-trump-bomb-iran-again-january-2027/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -1117,28 +1099,10 @@
           "pinned": false
         },
         {
-          "title": "Trump says US will continue strikes until Iran’s military capabilities are destroyed",
-          "url": "https://www.middleeastmonitor.com/20270102-trump-says-us-will-continue-strikes-until-irans-military-capabilities-are-destroyed/",
-          "source": "Middle East Monitor",
-          "ts": "Sat, 02 Jan 2027 15:58:58 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "War On Iran – Chapter ??",
           "url": "https://www.moonofalabama.org/2027/01/war-on-iran-chapter.html",
           "source": "Moon of Alabama",
           "ts": "Sat, 02 Jan 2027 06:40:09 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
-          "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
-          "source": "TWZ",
-          "ts": "Fri, 01 Jan 2027 18:29:26 -0500",
           "section": "",
           "direct": false,
           "pinned": false
