@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:47:18.570732Z",
+  "generated_at": "2027-01-02T09:03:30.490096Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -110,6 +110,15 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "What time is the darts on tonight? World Championship semi-finals",
+          "url": "https://www.thepinknews.com/2027/01/02/what-time-is-the-darts-on-tonight-semi-finals-2027/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 09:00:17 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "The Weakest Link Traitors special: who are the eight players, and where are they now?",
           "url": "https://www.thepinknews.com/2027/01/02/weakest-link-traitors-special-players-where-are-they-now/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -123,15 +132,6 @@
           "url": "https://www.thepinknews.com/2027/01/02/netflix-pride-prejudice-cast/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Sat, 02 Jan 2027 08:25:04 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
-          "url": "https://www.thepinknews.com/2027/01/02/whats-on-tv-tonight-saturday-2-january-2027/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 08:00:18 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -525,6 +525,15 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+          "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 08:42:48 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Iranians take to streets in show of defiance following US-Israel strikes",
           "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -538,15 +547,6 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 02 Jan 2027 08:32:40 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "US-Israeli strikes hit cities across Iran as casualties mount",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 08:13:06 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1126,15 +1126,6 @@
           "pinned": false
         },
         {
-          "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
-          "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2027-01-01T22:46:00Z",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee - The Electronic Intifada",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVVoWGZLQ1hBSHREQnQxbDhNRWcxZ3M5NlNFTmRwUGJXd1l2Wjk3c0h4b0xxUFFHV2ItTG9VRVI5N0NJN3BGdExNbUJhdzR4TnJreURiWDhNSUh1Sk1tNDVveVlNYW9WNERILVUzR3Y0OS1WNVJNQ2pnemV3LTJjYklGZC1fT0xoa3lwUXdETVd2OHM4QkJDaEdOVndFRFkwemhXUlk5U1dKaDhmYWtHcC1RR1Y5QXFPeEd1dExnWFFXWjIteHc?oc=5",
           "source": "via Google News",
@@ -1237,6 +1228,15 @@
           "section": "ICE IS A DRESS REHEARSAL FOR STATE REPRESSION",
           "direct": true,
           "pinned": true
+        },
+        {
+          "title": "From asylum rules to citizenship: How Europe has changed for migrants",
+          "url": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2027-01-02T08:52:00Z",
+          "section": "",
+          "direct": false,
+          "pinned": false
         },
         {
           "title": "Resources - National Immigration Project",
