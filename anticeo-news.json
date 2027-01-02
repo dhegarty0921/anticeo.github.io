@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:03:32.788919Z",
+  "generated_at": "2027-01-02T16:17:09.942800Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -128,6 +128,24 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Epic cleanup begins as historic storm floods communities, destroys roads and homes",
+          "url": "https://www.latimes.com/california/story/2027-01-02/epic-cleanup-begins-as-historic-storm-floods-communities-destroys-roads-homes",
+          "source": "California",
+          "ts": "Sat, 02 Jan 2027 16:04:23 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Is David Boreanaz married? The Rockford Files star’s wife and children",
+          "url": "https://www.thepinknews.com/2027/01/02/is-david-boreanaz-married-wife-children-rockford-files/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 16:03:20 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Why did Cassie leave Unforgotten? What happened to Nicola Walker’s character",
           "url": "https://www.thepinknews.com/2027/01/02/why-did-cassie-leave-unforgotten-nicola-walker/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -173,16 +191,7 @@
           "pinned": false
         },
         {
-          "title": "Tyrese says James Franco really punched him while they were filming Annapolis",
-          "url": "https://www.thepinknews.com/2027/01/02/tyrese-gibson-james-franco-annapolis-punches/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 15:03:19 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Rose Parade to march Saturday in rain-soaked Pasadena after historic storm postponement",
+          "title": "Rose Parade kicks off Saturday in rain-soaked Pasadena after historic storm postponement",
           "url": "https://www.latimes.com/california/story/2027-01-02/la-me-rose-parade-delayed-rain-pasadena",
           "source": "California",
           "ts": "Sat, 02 Jan 2027 14:41:22 GMT",
@@ -195,15 +204,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Sat, 02 Jan 2027 13:33:15 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Dinner is on me. All you have to do is ace this quiz, and dessert is included",
-          "url": "https://www.latimes.com/california/story/2027-01-02/dinner-is-on-me-all-you-have-to-do-is-ace-this-quiz-dessert-is-included",
-          "source": "California",
-          "ts": "Sat, 02 Jan 2027 13:00:00 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -385,6 +385,15 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "California storm washes away roads and floods homes as river levees fail",
+          "url": "https://www.theguardian.com/us-news/2027/jan/02/california-storm-flooding",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 02 Jan 2027 15:53:22 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Trans Communities Showed Resilience This Year — But They Need Our Support",
           "url": "https://truthout.org/articles/trans-communities-showed-resilience-this-year-but-they-need-our-support/",
           "source": "Truthout",
@@ -525,6 +534,15 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sat, 02 Jan 2027 16:03:14 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Rubio says US resumed strikes after Iran rejected diplomacy",
           "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/rubio-says-us-resumed-strikes-after-iran-rejected-diplomacy?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -597,15 +615,6 @@
           "pinned": false
         },
         {
-          "title": "White House intelligence release offers little to back Trump justification for Iran attack",
-          "url": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
-          "source": "US news | The Guardian",
-          "ts": "Sat, 02 Jan 2027 13:15:23 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Trump holds news conference on renewed attacks on Iran",
           "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
           "source": "NPR Topics: Politics",
@@ -673,15 +682,6 @@
           "url": "https://news.antiwar.com/2027/01/01/us-and-israel-attempt-to-kill-iranian-supreme-leader-parliament-speaker-reports/?utm_source=rss&utm_medium=rss&utm_campaign=us-and-israel-attempt-to-kill-iranian-supreme-leader-parliament-speaker-reports",
           "source": "News From Antiwar.com",
           "ts": "Sat, 02 Jan 2027 03:58:16 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Sat, 02 Jan 2027 03:28:53 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -768,6 +768,15 @@
           "pinned": false
         },
         {
+          "title": "2026 in review: Space Force",
+          "url": "https://www.defenseone.com/policy/2026/12/2026-review-space-force/417995/",
+          "source": "Defense One - All Content",
+          "ts": "Thu, 31 Dec 2026 06:00:00 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "U.S. Marine Corps F-35B Loads LRASM in Japan",
           "url": "https://www.navalnews.com/naval-news/2026/12/u-s-marine-corps-f-35b-loads-lrasm-in-japan/",
           "source": "Naval News",
@@ -781,6 +790,15 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVVoaDN0MEU3REVqanZobFdrVU9aV21HZ3VaRnJxUzRNaHNkN1JZb2pqWTdQZG9CN0dRSEVHTlFIRUFLVXJHX2RrOENrRy0yYzNFSnVpVHQ0V2tLOXFrTFBxMnZuQ2Q0VDNMTDJoSmprd3NGeVZ2M3J4OFF1a1BxYW9JSjNyZlk3RGFHaGtWbkU2RllYUmE5bUxSWTl4VUQyLVdjd1N5QXkyTWlySU11WTVHUmY3c1V1LWhqVlNrVHZGUQ?oc=5",
           "source": "via Google News",
           "ts": "Wed, 30 Dec 2026 08:09:03 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+          "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+          "source": "War on the Rocks",
+          "ts": "Tue, 29 Dec 2026 18:30:15 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -995,10 +1013,10 @@
       "title": "PARA POLITICAL INTRIGUE",
       "items": [
         {
-          "title": "Trump Aims McCarthy-Era Law at America’s Political Left",
-          "url": "https://theintercept.com/2027/01/01/trump-communist-control-act-left-dsa-nspm7/",
+          "title": "Congress Can Make It Easier for the Public to Criticize the Powerful",
+          "url": "https://theintercept.com/2027/01/02/new-york-times-sullivan-congress-defamation/",
           "source": "The Intercept",
-          "ts": "Fri, 01 Jan 2027 17:18:42 +0000",
+          "ts": "Sat, 02 Jan 2027 16:08:19 +0000",
           "section": "",
           "direct": false,
           "pinned": false
