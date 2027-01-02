@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:47:09.219071Z",
+  "generated_at": "2027-01-02T12:04:25.216468Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -110,6 +110,15 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Before Gavin Newsom Runs on Climate, Check the Math",
+          "url": "https://www.motherjones.com/politics/2027/01/before-gavin-newsom-runs-on-climate-check-the-math/",
+          "source": "Mother Jones",
+          "ts": "Sat, 02 Jan 2027 12:00:00 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Who are Arch Manning’s parents, and does he have a girlfriend?",
           "url": "https://www.thepinknews.com/2027/01/02/arch-manning-parents-girlfriend-family-texas/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -164,8 +173,8 @@
           "pinned": false
         },
         {
-          "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
-          "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+          "title": "What to do if you're having trouble getting your estrogen patch",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
           "source": "NPR Topics: News",
           "ts": "Sat, 02 Jan 2027 05:00:00 -0500",
           "section": "",
@@ -173,8 +182,8 @@
           "pinned": false
         },
         {
-          "title": "What to do if you're having trouble getting your estrogen patch",
-          "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+          "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
           "source": "NPR Topics: News",
           "ts": "Sat, 02 Jan 2027 05:00:00 -0500",
           "section": "",
@@ -258,15 +267,6 @@
           "url": "https://thelalocal.org/california/new-california-laws-2027/",
           "source": "LA Local",
           "ts": "Fri, 01 Jan 2027 14:01:00 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Hero of 2026: Rasputin Dance Every Day",
-          "url": "https://www.motherjones.com/media/2027/01/hero-of-2026-rasputin-dance-every-day-athena-davis/",
-          "source": "Mother Jones",
-          "ts": "Fri, 01 Jan 2027 12:30:00 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -552,7 +552,16 @@
           "pinned": false
         },
         {
-          "title": "How fresh attacks on Iran by US and Israel have unfolded",
+          "title": "World reacts to renewed US-Israeli attacks on Iran",
+          "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 11:19:59 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Watch: How fresh attacks on Iran by US and Israel have unfolded",
           "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Sat, 02 Jan 2027 11:15:04 GMT",
@@ -1104,15 +1113,6 @@
           "source": "Middle East Monitor",
           "ts": "Sat, 02 Jan 2027 10:49:50 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "As US, Israel resume strikes on Iran, what happens next?",
-          "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 10:00:45 +0000",
-          "section": "",
           "direct": false,
           "pinned": false
         },
