@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:47:02.806185Z",
+  "generated_at": "2027-01-02T15:03:23.601937Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -128,7 +128,7 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "Rose Parade, after historic rain delay, to march Saturday in rain-soaked Pasadena",
+          "title": "Rose Parade to march Saturday in rain-soaked Pasadena after historic storm postponement",
           "url": "https://www.latimes.com/california/story/2027-01-02/la-me-rose-parade-delayed-rain-pasadena",
           "source": "California",
           "ts": "Sat, 02 Jan 2027 14:41:22 GMT",
@@ -394,7 +394,7 @@
           "pinned": false
         },
         {
-          "title": "It’s Not You. It’s Your Politics.",
+          "title": "He’s a 10, But He Voted for Trump",
           "url": "https://www.theatlantic.com/ideas/2027/01/young-people-political-breakups/688742/?utm_source=feed",
           "source": "The Atlantic",
           "ts": "2027-01-02T07:00:00-05:00",
@@ -516,28 +516,46 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Trump says the Iran war would be ‘over in a week’ if Democrats got behind him",
-          "url": "https://www.thepinknews.com/2027/01/02/trump-iran-war-over-in-a-week-democrats/",
+          "title": "Rubio compares Iran to Nazis for attacking boats. The US has killed more than 250 people doing it",
+          "url": "https://www.thepinknews.com/2027/01/02/rubio-nazis-boats-iran-us-boat-strikes/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 14:42:35 +0000",
+          "ts": "Sat, 02 Jan 2027 14:58:46 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "What did Trump say about Iran? The key points from his news conference",
-          "url": "https://www.thepinknews.com/2027/01/02/trump-iran-news-conference-key-points-mar-a-lago/",
+          "title": "Trump struggles to keep his eyes open at his own Iran war news conference",
+          "url": "https://www.thepinknews.com/2027/01/02/trump-eyes-closing-rubio-iran-news-conference/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 14:38:02 +0000",
+          "ts": "Sat, 02 Jan 2027 14:58:46 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Trump opens Iran war news conference by boasting ‘we have Greenland’. He doesn’t",
-          "url": "https://www.thepinknews.com/2027/01/02/trump-we-have-greenland-iran-news-conference/",
+          "title": "Trump hints that Iran was behind the attempts to kill him: ‘They got me once’",
+          "url": "https://www.thepinknews.com/2027/01/02/trump-iran-assassination-attempts-got-me-once/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 14:34:46 +0000",
+          "ts": "Sat, 02 Jan 2027 14:51:51 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Trump touts scale of Iran strikes during Mar-a-Lago press conference",
+          "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 14:43:40 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 14:35:18 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -547,24 +565,6 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 02 Jan 2027 14:29:26 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 14:25:09 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
-          "url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 14:25:03 +0000",
           "section": "",
           "direct": false,
           "pinned": false
