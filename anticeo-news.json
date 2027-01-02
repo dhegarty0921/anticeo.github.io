@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:17:30.430555Z",
+  "generated_at": "2027-01-02T09:32:39.521748Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -110,28 +110,28 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "Reporter interviews Reno 911!’s Lieutenant Dangle about the floods, and has no idea who he is",
-          "url": "https://www.thepinknews.com/2027/01/02/thomas-lennon-reno-911-dangle-fox-11-reporter/",
+          "title": "Is Hudson Williams the new face of Rihanna’s underwear brand? The clues so far",
+          "url": "https://www.thepinknews.com/2027/01/02/hudson-williams-savage-x-fenty-rihanna-clues/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 09:03:21 +0000",
+          "ts": "Sat, 02 Jan 2027 09:17:37 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "What time is the darts on tonight? World Championship semi-finals",
-          "url": "https://www.thepinknews.com/2027/01/02/what-time-is-the-darts-on-tonight-semi-finals-2027/",
+          "title": "Queer bar adds automatic 20 per cent tip: ‘Every liquor store bottle is a slap in our faces’",
+          "url": "https://www.thepinknews.com/2027/01/02/queer-bar-there-there-oakland-automatic-tip/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 09:00:17 +0000",
+          "ts": "Sat, 02 Jan 2027 09:17:32 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "The Weakest Link Traitors special: who are the eight players, and where are they now?",
-          "url": "https://www.thepinknews.com/2027/01/02/weakest-link-traitors-special-players-where-are-they-now/",
+          "title": "Strictly Come Dancing tour 2027: who’s on it, the dates and how to get tickets",
+          "url": "https://www.thepinknews.com/2027/01/02/strictly-come-dancing-tour-2027-line-up-dates-tickets/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 08:30:20 +0000",
+          "ts": "Sat, 02 Jan 2027 09:17:32 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -394,15 +394,6 @@
           "pinned": false
         },
         {
-          "title": "‘Making a Murderer’ subject Brendan Dassey’s life sentence commuted by Wisconsin governor",
-          "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 01 Jan 2027 21:54:17 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Pope Leo XIV opens 2027 with appeals for peace and religious freedom",
           "url": "https://religionnews.com/2027/01/01/pope-leo-xiv-opens-2027-with-appeals-for-peace-and-religious-freedom/",
           "source": "RNS",
@@ -524,6 +515,15 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "Germany news: Industry expects surge in electric vehicle sales",
+          "url": "https://www.dw.com/en/germany-news-industry-expects-surge-in-electric-vehicle-sales/live-80334754?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2027-01-02T09:20:00Z",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
         {
           "title": "Surge Marine Reveals Whiplash Loitering UUV Concept",
           "url": "https://www.navalnews.com/naval-news/2027/01/surge-marine-whiplash-unmanned-underwater-vehicle/",
@@ -714,6 +714,15 @@
           "pinned": false
         },
         {
+          "title": "Some civilians, contractors to lose commissary privileges after Jan. 1",
+          "url": "https://www.armytimes.com/news/your-army/2026/12/31/some-civilians-contractors-to-lose-commissary-privileges-after-jan-1/",
+          "source": "News - Army Times",
+          "ts": "Thu, 31 Dec 2026 15:23:16 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "2026 in review: Space Force",
           "url": "https://www.defenseone.com/policy/2026/12/2026-review-space-force/417995/",
           "source": "Defense One - All Content",
@@ -741,10 +750,28 @@
           "pinned": false
         },
         {
+          "title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
+          "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
+          "source": "Naval News",
+          "ts": "Wed, 30 Dec 2026 15:59:38 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Putting the Fox in Charge of the Nursery: Israel’s Seat on UNICEF Board Must Be Overturned - Palestine Chronicle",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVVoaDN0MEU3REVqanZobFdrVU9aV21HZ3VaRnJxUzRNaHNkN1JZb2pqWTdQZG9CN0dRSEVHTlFIRUFLVXJHX2RrOENrRy0yYzNFSnVpVHQ0V2tLOXFrTFBxMnZuQ2Q0VDNMTDJoSmprd3NGeVZ2M3J4OFF1a1BxYW9JSjNyZlk3RGFHaGtWbkU2RllYUmE5bUxSWTl4VUQyLVdjd1N5QXkyTWlySU11WTVHUmY3c1V1LWhqVlNrVHZGUQ?oc=5",
           "source": "via Google News",
           "ts": "Wed, 30 Dec 2026 08:09:03 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+          "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+          "source": "War on the Rocks",
+          "ts": "Tue, 29 Dec 2026 18:30:15 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -837,11 +864,11 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
-          "title": "Who Owns Reality? From American Prohibition to the Bombing of Havana",
-          "url": "https://www.globalresearch.ca/american-prohibition-bombing-havana/5949456",
-          "source": "Global Research",
-          "ts": "Sat, 02 Jan 2027 08:31:00 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "title": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+          "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 02 Jan 2027 09:01:35 GMT",
+          "section": "",
           "direct": false,
           "pinned": false
         },
@@ -923,15 +950,6 @@
           "source": "Truthdig",
           "ts": "Thu, 31 Dec 2026 16:23:51 +0000",
           "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "The Empire of Lies, Cuba Edition",
-          "url": "https://www.globalresearch.ca/empire-lies-cuba-edition/5949492",
-          "source": "Global Research",
-          "ts": "Thu, 31 Dec 2026 13:01:00 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false,
           "pinned": false
         },
@@ -1117,20 +1135,11 @@
           "pinned": false
         },
         {
-          "title": "US, Israel launch new strikes on Iran",
-          "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2027-01-01T23:52:00Z",
+          "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
+          "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
+          "source": "TWZ",
+          "ts": "Fri, 01 Jan 2027 18:29:26 -0500",
           "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVVoWGZLQ1hBSHREQnQxbDhNRWcxZ3M5NlNFTmRwUGJXd1l2Wjk3c0h4b0xxUFFHV2ItTG9VRVI5N0NJN3BGdExNbUJhdzR4TnJreURiWDhNSUh1Sk1tNDVveVlNYW9WNERILVUzR3Y0OS1WNVJNQ2pnemV3LTJjYklGZC1fT0xoa3lwUXdETVd2OHM4QkJDaEdOVndFRFkwemhXUlk5U1dKaDhmYWtHcC1RR1Y5QXFPeEd1dExnWFFXWjIteHc?oc=5",
-          "source": "via Google News",
-          "ts": "Thu, 31 Dec 2026 22:32:17 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
         },
