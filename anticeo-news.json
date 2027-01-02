@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:19:04.438824Z",
+  "generated_at": "2027-01-02T08:32:59.684099Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -110,6 +110,24 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "The Weakest Link Traitors special: who are the eight players, and where are they now?",
+          "url": "https://www.thepinknews.com/2027/01/02/weakest-link-traitors-special-players-where-are-they-now/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 08:30:20 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Meet The Cast Of Netflix’s Pride And Prejudice",
+          "url": "https://www.thepinknews.com/2027/01/02/netflix-pride-prejudice-cast/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 08:25:04 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
           "url": "https://www.thepinknews.com/2027/01/02/whats-on-tv-tonight-saturday-2-january-2027/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -123,24 +141,6 @@
           "url": "https://www.motherjones.com/politics/2027/01/medical-properties-trust-steward-health-hospitals-private-equity-louisiana-2027/",
           "source": "Mother Jones",
           "ts": "Sat, 02 Jan 2027 08:00:00 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Pass the Salt, by Larry C. Johnson",
-          "url": "https://www.unz.com/article/pass-the-salt/",
-          "source": "The Unz Review:",
-          "ts": "Sat, 02 Jan 2027 05:02:40 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Buck-Dancing for Zion: Ritchie Torres, by Jose Alberto Nino",
-          "url": "https://www.unz.com/jnino/buck-dancing-for-zion-ritchie-torres/",
-          "source": "The Unz Review:",
-          "ts": "Sat, 02 Jan 2027 05:00:45 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -195,6 +195,24 @@
           "url": "https://www.currentaffairs.org/news/why-trump-accounts-are-bullshit",
           "source": "blog",
           "ts": "Fri, 01 Jan 2027 22:37:53 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Female Democratic governors sworn in on New Year's Day",
+          "url": "https://www.washingtontimes.com/news/2027/jan/1/female-democratic-governors-sworn-new-years-day/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 01 Jan 2027 16:29:38 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Marylanders spend hundreds on cannabis each month",
+          "url": "https://www.washingtontimes.com/news/2027/jan/1/marylanders-spend-hundreds-cannabis-month/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 01 Jan 2027 14:23:44 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -507,10 +525,28 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
-          "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+          "title": "US-Israeli strikes hit cities across Iran as casualties mount",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 08:01:11 +0000",
+          "ts": "Sat, 02 Jan 2027 08:13:06 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "January transfer window 2027: Targets, clubs, dates and more",
+          "url": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 08:10:13 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+          "url": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 08:09:05 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -520,42 +556,6 @@
           "url": "https://www.dw.com/en/india-news-modi-calls-for-de-escalation-amid-renewed-iran-war/live-80334337?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2027-01-02T08:00:00Z",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Children among the dead as US-Israeli strikes hit Iranian homes",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 07:57:35 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "What is the ‘mother of all bombs’? The US has just dropped one on Iran",
-          "url": "https://www.thepinknews.com/2027/01/02/what-is-the-mother-of-all-bombs-moab-iran/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 07:45:25 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Is Iran’s supreme leader dead, and where does the claim that he’s gay come from?",
-          "url": "https://www.thepinknews.com/2027/01/02/iran-supreme-leader-mojtaba-khamenei-dead-gay-claim/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 07:44:22 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
-          "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 07:40:24 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -660,6 +660,15 @@
           "pinned": false
         },
         {
+          "title": "Iran's state-run broadcaster says missiles have been fired at 'enemy targets'",
+          "url": "https://www.washingtontimes.com/news/2027/jan/1/iran-missiles-fired-enemy-targets-reports-explosions/",
+          "source": "The Washington Times stories: Politics",
+          "ts": "Fri, 01 Jan 2027 18:18:04 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "2026 in review: Defense Systems",
           "url": "https://www.defenseone.com/technology/2027/01/2026-review-defense-systems/417996/",
           "source": "Defense One - All Content",
@@ -705,6 +714,15 @@
           "pinned": false
         },
         {
+          "title": "Some civilians, contractors to lose commissary privileges after Jan. 1",
+          "url": "https://www.armytimes.com/news/your-army/2026/12/31/some-civilians-contractors-to-lose-commissary-privileges-after-jan-1/",
+          "source": "News - Army Times",
+          "ts": "Thu, 31 Dec 2026 15:23:16 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "2026 in review: Space Force",
           "url": "https://www.defenseone.com/policy/2026/12/2026-review-space-force/417995/",
           "source": "Defense One - All Content",
@@ -719,15 +737,6 @@
           "source": "Naval News",
           "ts": "Thu, 31 Dec 2026 09:32:58 +0000",
           "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Most Popular Articles on Global Research in 2026",
-          "url": "https://www.globalresearch.ca/most-popular-articles-global-research-2026/5949530",
-          "source": "Global Research",
-          "ts": "Thu, 31 Dec 2026 08:25:54 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
           "direct": false,
           "pinned": false
         },
@@ -754,6 +763,24 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVVoaDN0MEU3REVqanZobFdrVU9aV21HZ3VaRnJxUzRNaHNkN1JZb2pqWTdQZG9CN0dRSEVHTlFIRUFLVXJHX2RrOENrRy0yYzNFSnVpVHQ0V2tLOXFrTFBxMnZuQ2Q0VDNMTDJoSmprd3NGeVZ2M3J4OFF1a1BxYW9JSjNyZlk3RGFHaGtWbkU2RllYUmE5bUxSWTl4VUQyLVdjd1N5QXkyTWlySU11WTVHUmY3c1V1LWhqVlNrVHZGUQ?oc=5",
           "source": "via Google News",
           "ts": "Wed, 30 Dec 2026 08:09:03 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+          "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+          "source": "War on the Rocks",
+          "ts": "Tue, 29 Dec 2026 18:30:15 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Denmark Orders Two ReconCraft Combatant Craft Medium Boats",
+          "url": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
+          "source": "Naval News",
+          "ts": "Tue, 29 Dec 2026 09:00:00 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -927,15 +954,6 @@
           "pinned": false
         },
         {
-          "title": "The Empire of Lies, Cuba Edition",
-          "url": "https://www.globalresearch.ca/empire-lies-cuba-edition/5949492",
-          "source": "Global Research",
-          "ts": "Thu, 31 Dec 2026 13:01:00 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Iran-Cuba Unite Fronts As Israel Assassinates Top Hezbollah Commander",
           "url": "https://www.mintpressnews.com/iran-cuba-unite-fronts-as-israel-assassinates-top-hezbollah-commander/291396/",
           "source": "MintPress News",
@@ -1022,29 +1040,11 @@
           "pinned": false
         },
         {
-          "title": "NSA Warns That Traditional Encryption is Vulnerable to AI Hacking",
-          "url": "https://headlineusa.com/nsa-warns-that-traditional-encryption-is-vulnerable-to-ai-hacking/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Thu, 31 Dec 2026 20:45:20 +0000",
-          "section": "PARA POLITICAL INTRIGUE",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "New Year’s Message: Stop Waiting For Big Tech To Fix The Internet. We’re Already Building Something Better",
           "url": "https://www.techdirt.com/2026/12/31/new-years-message-stop-waiting-for-big-tech-to-fix-the-internet-were-already-building-something-better/",
           "source": "Techdirt",
           "ts": "Thu, 31 Dec 2026 17:00:00 +0000",
           "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "SCOOP: FBI Determined in 2022 that Brian Cole Jr. Probably Wasn’t the Jan. 6 Pipe Bomber",
-          "url": "https://headlineusa.com/fbi-determined-in-2022-that-brian-cole-jr-probably-wasnt-the-jan-6-pipe-bomber/",
-          "source": "Ken Silva, Author at Headline USA",
-          "ts": "Thu, 31 Dec 2026 15:47:45 +0000",
-          "section": "PARA POLITICAL INTRIGUE",
           "direct": false,
           "pinned": false
         },
@@ -1072,6 +1072,15 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sat, 02 Jan 2027 08:23:17 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Iran targets at least 7 countries in retaliation for renewed US-Israeli strikes",
           "url": "https://www.middleeastmonitor.com/20270102-iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes/",
           "source": "Middle East Monitor",
@@ -1086,15 +1095,6 @@
           "source": "Middle East Monitor",
           "ts": "Sat, 02 Jan 2027 07:52:40 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "What we know about US and Israel's latest strikes on Iran",
-          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Sat, 02 Jan 2027 07:48:16 GMT",
-          "section": "",
           "direct": false,
           "pinned": false
         },
@@ -1126,6 +1126,15 @@
           "pinned": false
         },
         {
+          "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
+          "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
+          "source": "TWZ",
+          "ts": "Fri, 01 Jan 2027 18:29:26 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
           "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -1135,10 +1144,19 @@
           "pinned": false
         },
         {
-          "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee - The Electronic Intifada",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVVoWGZLQ1hBSHREQnQxbDhNRWcxZ3M5NlNFTmRwUGJXd1l2Wjk3c0h4b0xxUFFHV2ItTG9VRVI5N0NJN3BGdExNbUJhdzR4TnJreURiWDhNSUh1Sk1tNDVveVlNYW9WNERILVUzR3Y0OS1WNVJNQ2pnemV3LTJjYklGZC1fT0xoa3lwUXdETVd2OHM4QkJDaEdOVndFRFkwemhXUlk5U1dKaDhmYWtHcC1RR1Y5QXFPeEd1dExnWFFXWjIteHc?oc=5",
-          "source": "via Google News",
-          "ts": "Thu, 31 Dec 2026 22:32:17 GMT",
+          "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee",
+          "url": "https://electronicintifada.net/blogs/michael-f-brown/schumer-lifts-genocide-denier-fetterman-over-el-sayed-key-senate-committee",
+          "source": "The Electronic Intifada",
+          "ts": "Thu, 31 Dec 2026 22:08:31 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Livestream: Soldiers aim for Gaza children's heads",
+          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/livestream-soldiers-aim-gaza-childrens-heads",
+          "source": "The Electronic Intifada",
+          "ts": "Thu, 31 Dec 2026 20:47:09 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
