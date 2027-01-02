@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:47:29.993106Z",
+  "generated_at": "2027-01-02T02:04:43.512958Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -191,28 +191,10 @@
           "pinned": false
         },
         {
-          "title": "Female Democratic governors sworn in on New Year's Day",
-          "url": "https://www.washingtontimes.com/news/2027/jan/1/female-democratic-governors-sworn-new-years-day/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 01 Jan 2027 16:29:38 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Truck explosion in New York City injures eight people",
           "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Fri, 01 Jan 2027 20:38:39 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Marylanders spend hundreds on cannabis each month",
-          "url": "https://www.washingtontimes.com/news/2027/jan/1/marylanders-spend-hundreds-cannabis-month/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 01 Jan 2027 14:23:44 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -276,15 +258,6 @@
           "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
           "source": "NPR Topics: Politics",
           "ts": "Fri, 01 Jan 2027 04:16:06 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump Acknowledges Failure of His Somalia Bombing Campaign in Order Banning Remittances",
-          "url": "https://news.antiwar.com/2026/12/31/trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances/?utm_source=rss&utm_medium=rss&utm_campaign=trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances",
-          "source": "News From Antiwar.com",
-          "ts": "Thu, 31 Dec 2026 22:46:25 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -597,6 +570,33 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+          "url": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-221",
+          "source": "TWZ",
+          "ts": "Fri, 01 Jan 2027 20:49:52 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 01:30:16 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 01:29:08 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
           "url": "https://www.armytimes.com/news/your-army/2027/01/01/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/",
           "source": "News - Army Times",
@@ -624,28 +624,10 @@
           "pinned": false
         },
         {
-          "title": "Uganda’s Mount Elgon families fight to keep their land",
-          "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 00:55:24 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”",
           "url": "https://theintercept.com/2027/01/01/us-israel-reignite-iran-war/",
           "source": "The Intercept",
           "ts": "Sat, 02 Jan 2027 00:43:35 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Explosions reported in Tel Aviv and Jerusalem",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 00:24:43 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -664,15 +646,6 @@
           "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Fri, 01 Jan 2027 23:42:46 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Iran's state-run broadcaster says missiles have been fired at 'enemy targets'",
-          "url": "https://www.washingtontimes.com/news/2027/jan/1/iran-missiles-fired-enemy-targets-reports-explosions/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 01 Jan 2027 18:18:04 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -700,6 +673,15 @@
           "url": "https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/",
           "source": "War on the Rocks",
           "ts": "Fri, 01 Jan 2027 09:00:09 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Genocide Is ‘the Greater Israel’ Project., by Ilana Mercer",
+          "url": "https://www.unz.com/imercer/genocide-is-the-greater-israel-project/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 01 Jan 2027 05:00:58 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -891,19 +873,19 @@
           "pinned": false
         },
         {
-          "title": "US Intel Assessments Find No Evidence Cuba Was Developing Drones or Missiles To Strike US",
-          "url": "https://news.antiwar.com/2026/12/31/us-intel-assessments-find-no-evidence-cuba-was-developing-drones-or-missiles-to-strike-us/?utm_source=rss&utm_medium=rss&utm_campaign=us-intel-assessments-find-no-evidence-cuba-was-developing-drones-or-missiles-to-strike-us",
-          "source": "News From Antiwar.com",
-          "ts": "Thu, 31 Dec 2026 23:44:12 +0000",
+          "title": "Will Trump’s Attacks on Cuba and Iran Bring Reality to Putin and Xi?, by Paul Craig Roberts",
+          "url": "https://www.unz.com/proberts/will-trumps-attacks-on-cuba-and-iran-bring-reality-to-putin-and-xi/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 01 Jan 2027 05:20:05 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated)",
-          "url": "https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
-          "source": "TWZ",
-          "ts": "Thu, 31 Dec 2026 15:38:29 -0500",
+          "title": "US Intel Assessments Find No Evidence Cuba Was Developing Drones or Missiles To Strike US",
+          "url": "https://news.antiwar.com/2026/12/31/us-intel-assessments-find-no-evidence-cuba-was-developing-drones-or-missiles-to-strike-us/?utm_source=rss&utm_medium=rss&utm_campaign=us-intel-assessments-find-no-evidence-cuba-was-developing-drones-or-missiles-to-strike-us",
+          "source": "News From Antiwar.com",
+          "ts": "Thu, 31 Dec 2026 23:44:12 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1144,19 +1126,10 @@
           "pinned": false
         },
         {
-          "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee",
-          "url": "https://electronicintifada.net/blogs/michael-f-brown/schumer-lifts-genocide-denier-fetterman-over-el-sayed-key-senate-committee",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 31 Dec 2026 22:08:31 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Livestream: Soldiers aim for Gaza children's heads",
-          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/livestream-soldiers-aim-gaza-childrens-heads",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 31 Dec 2026 20:47:09 +0000",
+          "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVVoWGZLQ1hBSHREQnQxbDhNRWcxZ3M5NlNFTmRwUGJXd1l2Wjk3c0h4b0xxUFFHV2ItTG9VRVI5N0NJN3BGdExNbUJhdzR4TnJreURiWDhNSUh1Sk1tNDVveVlNYW9WNERILVUzR3Y0OS1WNVJNQ2pnemV3LTJjYklGZC1fT0xoa3lwUXdETVd2OHM4QkJDaEdOVndFRFkwemhXUlk5U1dKaDhmYWtHcC1RR1Y5QXFPeEd1dExnWFFXWjIteHc?oc=5",
+          "source": "via Google News",
+          "ts": "Thu, 31 Dec 2026 22:32:17 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
