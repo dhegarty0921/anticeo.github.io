@@ -5,7 +5,7 @@
     <link>https://anticeo.com/</link>
     <description>A continuously updated index of accountability journalism, politics, culture, and power, linking directly to original reporting.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 01:03:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:17:08 GMT</lastBuildDate>
     <generator>ANTICEO</generator>
     <atom:link href="https://anticeo.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -228,12 +228,28 @@
       <description>Via JShred. Read the original story from the publisher.</description>
     </item>
     <item>
-      <title>Flooding, rescue, mud as Southern California bears brunt of storm</title>
+      <title>US, Israel launch new airstrikes against Iran after months-long lull in fighting</title>
+      <link>https://www.armytimes.com/news/your-army/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/</link>
+      <guid isPermaLink="true">https://www.armytimes.com/news/your-army/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/</guid>
+      <pubDate>Sat, 02 Jan 2027 01:05:47 GMT</pubDate>
+      <category>MILITARY INDUSTRIAL COMPLEX</category>
+      <description>Via News - Army Times. Read the original story from the publisher.</description>
+    </item>
+    <item>
+      <title>Flooding, rescues, mud as Southern California bears brunt of storm</title>
       <link>https://www.latimes.com/california/story/2027-01-01/la-me-storm-hits-socal</link>
       <guid isPermaLink="true">https://www.latimes.com/california/story/2027-01-01/la-me-storm-hits-socal</guid>
       <pubDate>Sat, 02 Jan 2027 00:56:53 GMT</pubDate>
       <category>YOU LIVE IN A SHITHOLE COUNTRY</category>
       <description>Via California. Read the original story from the publisher.</description>
+    </item>
+    <item>
+      <title>Uganda’s Mount Elgon families fight to keep their land</title>
+      <link>https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss</link>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss</guid>
+      <pubDate>Sat, 02 Jan 2027 00:55:24 GMT</pubDate>
+      <category>MILITARY INDUSTRIAL COMPLEX</category>
+      <description>Via Al Jazeera – Breaking News, World News and Video from Al Jazeera. Read the original story from the publisher.</description>
     </item>
     <item>
       <title>U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”</title>
@@ -322,14 +338,6 @@
       <pubDate>Fri, 01 Jan 2027 23:42:46 GMT</pubDate>
       <category>MILITARY INDUSTRIAL COMPLEX</category>
       <description>Via BBC News. Read the original story from the publisher.</description>
-    </item>
-    <item>
-      <title>Trump says US and Israel have resumed strikes on Iran</title>
-      <link>https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss</link>
-      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss</guid>
-      <pubDate>Fri, 01 Jan 2027 23:42:40 GMT</pubDate>
-      <category>SETTLER COLONIAL STATE GENOCIDE</category>
-      <description>Via Al Jazeera – Breaking News, World News and Video from Al Jazeera. Read the original story from the publisher.</description>
     </item>
     <item>
       <title>Who’s leaving The Young and the Restless? All the exits and returns so far</title>
@@ -618,14 +626,6 @@
       <pubDate>Fri, 01 Jan 2027 09:16:06 GMT</pubDate>
       <category>YOU LIVE IN A SHITHOLE COUNTRY</category>
       <description>Via NPR Topics: Politics. Read the original story from the publisher.</description>
-    </item>
-    <item>
-      <title>Old Advice on Technology for a New Year</title>
-      <link>https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/</link>
-      <guid isPermaLink="true">https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/</guid>
-      <pubDate>Fri, 01 Jan 2027 09:00:09 GMT</pubDate>
-      <category>MILITARY INDUSTRIAL COMPLEX</category>
-      <description>Via War on the Rocks. Read the original story from the publisher.</description>
     </item>
   </channel>
 </rss>

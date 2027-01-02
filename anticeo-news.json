@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:03:50.740253Z",
+  "generated_at": "2027-01-02T01:17:08.181040Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -110,7 +110,7 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "Flooding, rescue, mud as Southern California bears brunt of storm",
+          "title": "Flooding, rescues, mud as Southern California bears brunt of storm",
           "url": "https://www.latimes.com/california/story/2027-01-01/la-me-storm-hits-socal",
           "source": "California",
           "ts": "Sat, 02 Jan 2027 00:56:53 GMT",
@@ -579,6 +579,24 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+          "url": "https://www.armytimes.com/news/your-army/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/",
+          "source": "News - Army Times",
+          "ts": "Sat, 02 Jan 2027 01:05:47 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Uganda’s Mount Elgon families fight to keep their land",
+          "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 00:55:24 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”",
           "url": "https://theintercept.com/2027/01/01/us-israel-reignite-iran-war/",
           "source": "The Intercept",
@@ -719,15 +737,6 @@
           "source": "Global Research",
           "ts": "Thu, 31 Dec 2026 08:25:54 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Army wants to break ground on first base data center in 2027, top installations official says",
-          "url": "https://www.armytimes.com/industry/techwatch/2026/12/30/army-wants-to-break-ground-on-first-base-data-center-in-2027-top-installations-official-says/",
-          "source": "News - Army Times",
-          "ts": "Wed, 30 Dec 2026 20:46:26 +0000",
-          "section": "",
           "direct": false,
           "pinned": false
         },
@@ -1076,15 +1085,6 @@
           "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2027-01-01T23:52:00Z",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump says US and Israel have resumed strikes on Iran",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 23:42:40 +0000",
           "section": "",
           "direct": false,
           "pinned": false
