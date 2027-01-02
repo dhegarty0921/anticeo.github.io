@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:03:30.490096Z",
+  "generated_at": "2027-01-02T09:17:30.430555Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -110,6 +110,15 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Reporter interviews Reno 911!’s Lieutenant Dangle about the floods, and has no idea who he is",
+          "url": "https://www.thepinknews.com/2027/01/02/thomas-lennon-reno-911-dangle-fox-11-reporter/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 09:03:21 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "What time is the darts on tonight? World Championship semi-finals",
           "url": "https://www.thepinknews.com/2027/01/02/what-time-is-the-darts-on-tonight-semi-finals-2027/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -123,15 +132,6 @@
           "url": "https://www.thepinknews.com/2027/01/02/weakest-link-traitors-special-players-where-are-they-now/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Sat, 02 Jan 2027 08:30:20 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Meet The Cast Of Netflix’s Pride And Prejudice",
-          "url": "https://www.thepinknews.com/2027/01/02/netflix-pride-prejudice-cast/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 08:25:04 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -525,28 +525,37 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
-          "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 08:42:48 +0000",
+          "title": "Surge Marine Reveals Whiplash Loitering UUV Concept",
+          "url": "https://www.navalnews.com/naval-news/2027/01/surge-marine-whiplash-unmanned-underwater-vehicle/",
+          "source": "Naval News",
+          "ts": "Sat, 02 Jan 2027 09:12:45 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Iranians take to streets in show of defiance following US-Israel strikes",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+          "title": "Iran pledges military response after new US-Israel attacks on key officials",
+          "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 08:37:02 +0000",
+          "ts": "Sat, 02 Jan 2027 09:03:12 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+          "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+          "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 08:32:40 +0000",
+          "ts": "Sat, 02 Jan 2027 08:57:50 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 08:48:47 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -723,28 +732,10 @@
           "pinned": false
         },
         {
-          "title": "Most Popular Articles on Global Research in 2026",
-          "url": "https://www.globalresearch.ca/most-popular-articles-global-research-2026/5949530",
-          "source": "Global Research",
-          "ts": "Thu, 31 Dec 2026 08:25:54 +0000",
-          "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Defense Business Brief: Pentagon investments + 2026 recap",
           "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/",
           "source": "Defense One - All Content",
           "ts": "Wed, 30 Dec 2026 17:30:00 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
-          "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
-          "source": "Naval News",
-          "ts": "Wed, 30 Dec 2026 15:59:38 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -845,6 +836,15 @@
     {
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
+        {
+          "title": "Who Owns Reality? From American Prohibition to the Bombing of Havana",
+          "url": "https://www.globalresearch.ca/american-prohibition-bombing-havana/5949456",
+          "source": "Global Research",
+          "ts": "Sat, 02 Jan 2027 08:31:00 +0000",
+          "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false,
+          "pinned": false
+        },
         {
           "title": "Condemn loudly, act never: Why the US gets away with striking Cuba - Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOekw3bXEyUHI1enRTdEU2dGdCb2xGX3BWSkJjaDE0d1VNQ0xYekY1OTJsY0Nma25mOWpEU21VUVZ0cTdJSXlVOGZqNWFGc1dDSGNpZklKNlBraTllZDhhNVlBOWJ6Y3duRFU1TU5sZ182aG9VSTRnanJ6WExMVHpaVjZLOV85TmpiWmNkdTh4UVFQNThQQmVrdDJ6bUhCRVpTSGszeEw5SjZ5NzBU0gGyAUFVX3lxTFBIZXJaMm45ZndzYWZXVFZONHZEcTZRVTRZTVhKX2hZelhVaWtieV9YQU1QWjhDVUxMLWxKU2lyeUo2c0RTVGhkZEVtTGVqQ3d2WjZ5NVBKRktINDFMYXBzcXJCckFoVE9STDBoNmlLN3dIbXNieW9CRTk5RThTLWcxOHdhUy1Da0xVaW1RSHVmaFJGc0lTSVdRWjFxT2NYbDNkeUZfT1ViSkFfWGlya195NUE?oc=5",
