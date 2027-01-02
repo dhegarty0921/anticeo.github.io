@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T07:47:11.166321Z",
-  "lead_date": "2027-01-01",
+  "generated_at": "2027-01-02T08:04:02.585430Z",
+  "lead_date": "2027-01-02",
   "headline": {
-    "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
-    "url": "https://www.middleeastmonitor.com/20270101-iran-tightens-control-over-strait-of-hormuz-warns-ships-against-using-unauthorised-routes/"
+    "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
+    "url": "https://www.thepinknews.com/2027/01/02/whats-on-tv-tonight-saturday-2-january-2027/"
   },
   "sections": [
     {
@@ -110,10 +110,19 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "17 Harry Potter Characters: The Films Vs HBO’s New Cast",
-          "url": "https://www.thepinknews.com/2027/01/02/harry-potter-cast-compared/",
+          "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
+          "url": "https://www.thepinknews.com/2027/01/02/whats-on-tv-tonight-saturday-2-january-2027/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 07:25:06 +0000",
+          "ts": "Sat, 02 Jan 2027 08:00:18 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "The Landlord Gutting America’s Hospitals",
+          "url": "https://www.motherjones.com/politics/2027/01/medical-properties-trust-steward-health-hospitals-private-equity-louisiana-2027/",
+          "source": "Mother Jones",
+          "ts": "Sat, 02 Jan 2027 08:00:00 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -123,6 +132,15 @@
           "url": "https://www.unz.com/article/pass-the-salt/",
           "source": "The Unz Review:",
           "ts": "Sat, 02 Jan 2027 05:02:40 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Buck-Dancing for Zion: Ritchie Torres, by Jose Alberto Nino",
+          "url": "https://www.unz.com/jnino/buck-dancing-for-zion-ritchie-torres/",
+          "source": "The Unz Review:",
+          "ts": "Sat, 02 Jan 2027 05:00:45 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -254,15 +272,6 @@
           "pinned": false
         },
         {
-          "title": "Law Enforcement Officers Racked Up Over 400 Sex Crime Charges This Year",
-          "url": "https://www.motherjones.com/politics/2026/12/police-officer-sexual-assault-2026-consent-loophole/",
-          "source": "Mother Jones",
-          "ts": "Thu, 31 Dec 2026 16:37:25 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Nevada or Nowhere",
           "url": "https://www.realclearpolitics.com/presidential/links/nevada-or-nowhere-2026-12-31",
           "source": "RealClearPolitics - Homepage",
@@ -286,6 +295,15 @@
           "source": "RealClearPolitics - Homepage",
           "ts": "Thu, 31 Dec 2026 08:05:59 -0600",
           "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Injuries and Deaths Related to Pedal Bicycles, Electric Bicycles, and Electric Scooters — Washington, 2020–2025 - Centers for Disease Control and Prevention | CDC (.gov)",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWSkRBMlpNSUpZNnFCMmhPTTNxNVdHMUJzcjFuVXRQdGI0cGEyZkJyWmZKNHJLU1h2bFREUW1nampvX0lqY3JIRm9CdmF0c016OHhINTU3S1FHTkJhbGJNbw?oc=5",
+          "source": "CDC Overdose Data",
+          "ts": "Thu, 31 Dec 2026 08:00:00 GMT",
+          "section": "YOU LIVE IN A SHITHOLE COUNTRY",
           "direct": false,
           "pinned": false
         },
@@ -489,6 +507,15 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "India news: Modi calls for de-escalation amid renewed Iran war",
+          "url": "https://www.dw.com/en/india-news-modi-calls-for-de-escalation-amid-renewed-iran-war/live-80334337?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2027-01-02T08:00:00Z",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "What is the ‘mother of all bombs’? The US has just dropped one on Iran",
           "url": "https://www.thepinknews.com/2027/01/02/what-is-the-mother-of-all-bombs-moab-iran/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -507,10 +534,28 @@
           "pinned": false
         },
         {
+          "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+          "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 07:40:24 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
           "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 02 Jan 2027 07:13:47 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+          "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 07:00:26 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -712,15 +757,6 @@
           "section": "",
           "direct": false,
           "pinned": false
-        },
-        {
-          "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
-          "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
-          "source": "War on the Rocks",
-          "ts": "Tue, 29 Dec 2026 18:30:15 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
         }
       ]
     },
@@ -810,20 +846,11 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
-          "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
-          "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 07:00:06 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump wants all of Latin America to do as he says",
-          "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 06:55:13 +0000",
-          "section": "",
+          "title": "Condemn loudly, act never: Why the US gets away with striking Cuba - Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOekw3bXEyUHI1enRTdEU2dGdCb2xGX3BWSkJjaDE0d1VNQ0xYekY1OTJsY0Nma25mOWpEU21VUVZ0cTdJSXlVOGZqNWFGc1dDSGNpZklKNlBraTllZDhhNVlBOWJ6Y3duRFU1TU5sZ182aG9VSTRnanJ6WExMVHpaVjZLOV85TmpiWmNkdTh4UVFQNThQQmVrdDJ6bUhCRVpTSGszeEw5SjZ5NzBU0gGyAUFVX3lxTFBIZXJaMm45ZndzYWZXVFZONHZEcTZRVTRZTVhKX2hZelhVaWtieV9YQU1QWjhDVUxMLWxKU2lyeUo2c0RTVGhkZEVtTGVqQ3d2WjZ5NVBKRktINDFMYXBzcXJCckFoVE9STDBoNmlLN3dIbXNieW9CRTk5RThTLWcxOHdhUy1Da0xVaW1RSHVmaFJGc0lTSVdRWjFxT2NYbDNkeUZfT1ViSkFfWGlya195NUE?oc=5",
+          "source": "Latin America News",
+          "ts": "Sat, 02 Jan 2027 07:04:50 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false,
           "pinned": false
         },
@@ -855,15 +882,6 @@
           "pinned": false
         },
         {
-          "title": "Read what intelligence agencies told Congress about Cuba after U.S. strikes - PBS",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1NWWFFPTXgyWlNJRFZ0SV9rakRwQ3FXQVFCeHpYNWdrdmUyNTdYVUlCQ3N1WV8tOS00Q1VuQ1N1ZUJHc2tlWHkxN3JSNmlySGQ4T1lJbVVCMkN3MURnQk9rM0ZGR3U4NGkwMGZCeVM1VEpQR0Y3Z21yRlNQNDRjV0Vnd1dJdFlpeGwtMWk3T1NhWVZsenpfbkJNOVZVYWpaNno4eHRvdFJpODRsMnZIZHV3?oc=5",
-          "source": "Latin America News",
-          "ts": "Fri, 01 Jan 2027 18:18:36 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Tell Congress: Stop the War on Cuba! - CODEPINK - Women for Peace",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tV3lIQ1UyU3RQLW5oN3ByY01aa0RJVWtvN3JlN1JFclZvLU9Fd1JSeWNTMDYxVmM3QW5UNHJVWERqRnM5cFZfUXI3NV80UQ?oc=5",
           "source": "CODEPINK",
@@ -877,15 +895,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Fri, 01 Jan 2027 10:41:37 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Will Trump’s Attacks on Cuba and Iran Bring Reality to Putin and Xi?, by Paul Craig Roberts",
-          "url": "https://www.unz.com/proberts/will-trumps-attacks-on-cuba-and-iran-bring-reality-to-putin-and-xi/",
-          "source": "The Unz Review:",
-          "ts": "Fri, 01 Jan 2027 05:20:05 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1063,10 +1072,28 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
+          "title": "Iran targets at least 7 countries in retaliation for renewed US-Israeli strikes",
+          "url": "https://www.middleeastmonitor.com/20270102-iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes/",
+          "source": "Middle East Monitor",
+          "ts": "Sat, 02 Jan 2027 07:59:05 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "US, Israel resume large-scale strikes on Iran as Tehran retaliates with waves of missile attacks",
+          "url": "https://www.middleeastmonitor.com/20270102-us-israel-resume-large-scale-strikes-on-iran-as-tehran-retaliates-with-waves-of-missile-attacks/",
+          "source": "Middle East Monitor",
+          "ts": "Sat, 02 Jan 2027 07:52:40 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "What we know about US and Israel's latest strikes on Iran",
           "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "ts": "Sat, 02 Jan 2027 07:20:17 GMT",
+          "ts": "Sat, 02 Jan 2027 07:48:16 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1076,15 +1103,6 @@
           "url": "https://www.moonofalabama.org/2027/01/war-on-iran-chapter.html",
           "source": "Moon of Alabama",
           "ts": "Sat, 02 Jan 2027 06:40:09 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "India news: US-Israel strikes on Iran raise concerns for India",
-          "url": "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2027-01-02T05:35:00Z",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1108,38 +1126,11 @@
           "pinned": false
         },
         {
-          "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
-          "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
-          "source": "TWZ",
-          "ts": "Fri, 01 Jan 2027 18:29:26 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "US, Israel launch strikes on Iran, Trump and Israeli military say",
           "url": "https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2027-01-01T22:46:00Z",
           "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Israel’s Arab Joint List condemns Gaza ‘massacre,’ demands immediate halt to attacks",
-          "url": "https://www.middleeastmonitor.com/20270101-israels-arab-joint-list-condemns-gaza-massacre-demands-immediate-halt-to-attacks/",
-          "source": "Middle East Monitor",
-          "ts": "Fri, 01 Jan 2027 18:50:22 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Ethiopia’s premier accuses Egypt of using Arab League to undermine his country",
-          "url": "https://www.middleeastmonitor.com/20270101-ethiopias-premier-accuses-egypt-of-using-arab-league-to-undermine-his-country/",
-          "source": "Middle East Monitor",
-          "ts": "Fri, 01 Jan 2027 18:16:35 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
         },
