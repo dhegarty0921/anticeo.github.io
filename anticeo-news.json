@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:32:29.898410Z",
+  "generated_at": "2027-01-02T10:47:20.198061Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -110,6 +110,15 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Park Bo-young and Gong Myung are dating, and live 300 metres apart",
+          "url": "https://www.thepinknews.com/2027/01/02/park-bo-young-gong-myung-dating-dispatch-2027/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 10:30:24 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Who plays Filch in HBO’s Harry Potter? Paul Whitehouse was in the films too",
           "url": "https://www.thepinknews.com/2027/01/02/who-plays-filch-hbo-harry-potter-paul-whitehouse/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -159,15 +168,6 @@
           "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
           "source": "NPR Topics: News",
           "ts": "Sat, 02 Jan 2027 05:00:00 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "16 Harry Potter Cast Members: Where Are They Now?",
-          "url": "https://www.thepinknews.com/2027/01/02/harry-potter-cast-now-names/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 09:45:06 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -561,15 +561,6 @@
           "pinned": false
         },
         {
-          "title": "India news: Modi calls for de-escalation amid renewed Iran war",
-          "url": "https://www.dw.com/en/india-news-modi-calls-for-de-escalation-amid-renewed-iran-war/live-80334337?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2027-01-02T08:00:00Z",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Massive Strikes in Iran and Trump’s Unclear End Game",
           "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
           "source": "NYT > U.S. > Politics",
@@ -739,6 +730,15 @@
           "section": "",
           "direct": false,
           "pinned": false
+        },
+        {
+          "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+          "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+          "source": "War on the Rocks",
+          "ts": "Tue, 29 Dec 2026 18:30:15 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
         }
       ]
     },
@@ -858,7 +858,7 @@
           "title": "Condemn loudly, act never: Why the US gets away with striking Cuba - Al Jazeera",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOekw3bXEyUHI1enRTdEU2dGdCb2xGX3BWSkJjaDE0d1VNQ0xYekY1OTJsY0Nma25mOWpEU21VUVZ0cTdJSXlVOGZqNWFGc1dDSGNpZklKNlBraTllZDhhNVlBOWJ6Y3duRFU1TU5sZ182aG9VSTRnanJ6WExMVHpaVjZLOV85TmpiWmNkdTh4UVFQNThQQmVrdDJ6bUhCRVpTSGszeEw5SjZ5NzBU0gGyAUFVX3lxTFBIZXJaMm45ZndzYWZXVFZONHZEcTZRVTRZTVhKX2hZelhVaWtieV9YQU1QWjhDVUxMLWxKU2lyeUo2c0RTVGhkZEVtTGVqQ3d2WjZ5NVBKRktINDFMYXBzcXJCckFoVE9STDBoNmlLN3dIbXNieW9CRTk5RThTLWcxOHdhUy1Da0xVaW1RSHVmaFJGc0lTSVdRWjFxT2NYbDNkeUZfT1ViSkFfWGlya195NUE?oc=5",
           "source": "Latin America News",
-          "ts": "Sat, 02 Jan 2027 07:04:50 GMT",
+          "ts": "Sat, 02 Jan 2027 07:23:17 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false,
           "pinned": false
@@ -1072,6 +1072,24 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
+          "title": "EU warns Middle East escalation threatens global stability, urges ‘maximum restraint’",
+          "url": "https://www.middleeastmonitor.com/20270102-eu-warns-middle-east-escalation-threatens-global-stability-urges-maximum-restraint/",
+          "source": "Middle East Monitor",
+          "ts": "Sat, 02 Jan 2027 10:40:46 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "US, Israel launch new strikes on Iran as Tehran retaliates",
+          "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran-as-tehran-retaliates/live-80333504?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2027-01-02T10:40:00Z",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "As US, Israel resume strikes on Iran, what happens next?",
           "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -1099,15 +1117,6 @@
           "pinned": false
         },
         {
-          "title": "US, Israel resume large-scale strikes on Iran as Tehran retaliates with waves of missile attacks",
-          "url": "https://www.middleeastmonitor.com/20270102-us-israel-resume-large-scale-strikes-on-iran-as-tehran-retaliates-with-waves-of-missile-attacks/",
-          "source": "Middle East Monitor",
-          "ts": "Sat, 02 Jan 2027 07:52:40 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "War On Iran – Chapter ??",
           "url": "https://www.moonofalabama.org/2027/01/war-on-iran-chapter.html",
           "source": "Moon of Alabama",
@@ -1121,6 +1130,15 @@
           "url": "https://www.nationalreview.com/article/war-with-iran-resumes",
           "source": "National Review",
           "ts": "Sat, 02 Jan 2027 03:08:26 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
+          "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
+          "source": "TWZ",
+          "ts": "Fri, 01 Jan 2027 18:29:26 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1157,15 +1175,6 @@
           "url": "https://mondoweiss.net/2026/12/2026-the-year-the-cost-of-backing-israel-came-home/",
           "source": "Mondoweiss",
           "ts": "Wed, 30 Dec 2026 16:22:07 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "The sheikh putting a price on the murder of Palestinians in Israel - +972 Magazine",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1saGhFNGtVc095bHV5V3VycjJYYmNCSDdzb3NJTXpmNTFFZWNuaWpGU09GNGlJX25uWmduVzBVUDdGcnRhdm11TTRmbHIzcm44TVI4aUUzR0JYS0dXZUlKQXoxOUF3VjFkclhxQ2tZUFM?oc=5",
-          "source": "+972 Magazine (via Google News)",
-          "ts": "Wed, 30 Dec 2026 15:45:15 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
