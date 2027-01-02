@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:33:26.071364Z",
+  "generated_at": "2027-01-02T00:51:02.342002Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -110,6 +110,15 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Storm Eric brings snow and ice for parts of the UK",
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sat, 02 Jan 2027 00:36:58 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Is SNL new tonight? What’s on instead, and when it’s back",
           "url": "https://www.thepinknews.com/2027/01/02/is-snl-new-tonight-january-2-2027/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -186,15 +195,6 @@
           "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Fri, 01 Jan 2027 20:38:39 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Storm Eric brings snow and ice for parts of the UK",
-          "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Fri, 01 Jan 2027 19:31:21 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -597,6 +597,15 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "U.S. and Israel Reignite Iran War With Air Attacks and “Decapitation Strikes”",
+          "url": "https://theintercept.com/2027/01/01/us-israel-reignite-iran-war/",
+          "source": "The Intercept",
+          "ts": "Sat, 02 Jan 2027 00:43:35 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
           "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -669,15 +678,6 @@
           "pinned": false
         },
         {
-          "title": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
-          "url": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why",
-          "source": "TWZ",
-          "ts": "Thu, 31 Dec 2026 13:00:53 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "U.S. weighs new attacks on Iran; Israel to join UN Children’s Fund after killing 21,000+ Palestinian children; Al Jazeera journalist killed in Sudan",
           "url": "https://www.dropsitenews.com/p/united-states-iran-israel-unicef-al-jazeera-journalist-sudan",
           "source": "Drop Site News",
@@ -691,6 +691,15 @@
           "url": "https://www.armytimes.com/news/your-army/2026/12/31/some-civilians-contractors-to-lose-commissary-privileges-after-jan-1/",
           "source": "News - Army Times",
           "ts": "Thu, 31 Dec 2026 15:23:16 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "2026 in review: Space Force",
+          "url": "https://www.defenseone.com/policy/2026/12/2026-review-space-force/417995/",
+          "source": "Defense One - All Content",
+          "ts": "Thu, 31 Dec 2026 06:00:00 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -732,15 +741,6 @@
           "pinned": false
         },
         {
-          "title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
-          "url": "https://www.armytimes.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/",
-          "source": "News - Army Times",
-          "ts": "Wed, 30 Dec 2026 19:36:07 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
           "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
           "source": "Naval News",
@@ -750,46 +750,10 @@
           "pinned": false
         },
         {
-          "title": "2026 in review: Marine Corps",
-          "url": "https://www.defenseone.com/policy/2026/12/2026-review-marine-corps/417994/",
-          "source": "Defense One - All Content",
-          "ts": "Wed, 30 Dec 2026 06:00:00 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Launch and funding uncertainty loom over new White House space security strategy",
-          "url": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
-          "source": "Defense One - All Content",
-          "ts": "Wed, 30 Dec 2026 04:19:23 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Putting the Fox in Charge of the Nursery: Israel’s Seat on UNICEF Board Must Be Overturned - Palestine Chronicle",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVVoaDN0MEU3REVqanZobFdrVU9aV21HZ3VaRnJxUzRNaHNkN1JZb2pqWTdQZG9CN0dRSEVHTlFIRUFLVXJHX2RrOENrRy0yYzNFSnVpVHQ0V2tLOXFrTFBxMnZuQ2Q0VDNMTDJoSmprd3NGeVZ2M3J4OFF1a1BxYW9JSjNyZlk3RGFHaGtWbkU2RllYUmE5bUxSWTl4VUQyLVdjd1N5QXkyTWlySU11WTVHUmY3c1V1LWhqVlNrVHZGUQ?oc=5",
           "source": "via Google News",
           "ts": "Wed, 30 Dec 2026 08:09:03 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
-          "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
-          "source": "War on the Rocks",
-          "ts": "Tue, 29 Dec 2026 18:30:15 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Denmark Orders Two ReconCraft Combatant Craft Medium Boats",
-          "url": "https://www.navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium/",
-          "source": "Naval News",
-          "ts": "Tue, 29 Dec 2026 09:00:00 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -891,6 +855,15 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026 - NBC News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlA5cTFMNlkwcXdxZ1BIRnB5aEI1N3RYWWtBcmFxaGhWekczaTAzTjk1UTZLQjNXRWlhaVhMQml0dXFzUGY1VzlvN1RIY0tYWERkclloYlltaG1XUE05aHc2Y21HaXRLcFNiYzRnRWtoYUlqeW0tSnlwYkt0MmpVajBZZTVvQlJGZHBXMUxUZ09oWWY3STQ3OE9XWDQxTnRYS2xjbU5B?oc=5",
+          "source": "Latin America News",
+          "ts": "Sat, 02 Jan 2027 00:28:00 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Cuba Has Been Increasing Drone Development, U.S. Spy Agencies Assert",
           "url": "https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html",
           "source": "NYT > U.S. > Politics",
@@ -905,6 +878,15 @@
           "source": "Latin America News",
           "ts": "Fri, 01 Jan 2027 18:18:36 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Tell Congress: Stop the War on Cuba! - CODEPINK - Women for Peace",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tV3lIQ1UyU3RQLW5oN3ByY01aa0RJVWtvN3JlN1JFclZvLU9Fd1JSeWNTMDYxVmM3QW5UNHJVWERqRnM5cFZfUXI3NV80UQ?oc=5",
+          "source": "CODEPINK",
+          "ts": "Fri, 01 Jan 2027 14:48:45 GMT",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
         },
@@ -932,15 +914,6 @@
           "source": "BreakThrough News",
           "ts": "Thu, 31 Dec 2026 19:44:15 +0000",
           "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago - NBC News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXRKTTRpVFFYdzlRb25ha29Jd1ZTRGQ5ZVdJUUxFQ0ZrNndoWUJqNVpFblpYblVLeDRwVXh3Z0pkVkJzWHZYakU3ZzJ0ejFvU3ZWWGpyVEZYM2NYQVRMRVlQRjZiRGZDM2hFZ2JRNDl5cEcyTlA2YzFGTnVUbVZtMEVSR3ZZbzhhYU5mSnNid21hNVQ3NFBTcDJJMzNSWEE?oc=5",
-          "source": "Latin America News",
-          "ts": "Thu, 31 Dec 2026 19:11:00 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false,
           "pinned": false
         },
@@ -1053,15 +1026,6 @@
           "url": "https://www.techdirt.com/2027/01/01/the-public-domain-game-jam-starts-today/",
           "source": "Techdirt",
           "ts": "Fri, 01 Jan 2027 17:00:00 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Ranking All the Democrats Definitely, Probably, Maybe Not Running for President",
-          "url": "https://theintercept.com/2027/01/01/ranking-democrats-running-president-2028/",
-          "source": "The Intercept",
-          "ts": "Fri, 01 Jan 2027 11:00:00 +0000",
           "section": "",
           "direct": false,
           "pinned": false
