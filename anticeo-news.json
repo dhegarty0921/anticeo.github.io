@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:20:29.743495Z",
+  "generated_at": "2027-01-02T02:32:27.750759Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -263,6 +263,15 @@
           "pinned": false
         },
         {
+          "title": "Trump Acknowledges Failure of His Somalia Bombing Campaign in Order Banning Remittances",
+          "url": "https://news.antiwar.com/2026/12/31/trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances/?utm_source=rss&utm_medium=rss&utm_campaign=trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances",
+          "source": "News From Antiwar.com",
+          "ts": "Thu, 31 Dec 2026 22:46:25 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Rose Parade is on for Saturday after massive storm postpones it for first time in history",
           "url": "https://thelalocal.org/art-and-culture/food/community/rose-parade-rescheduled-january-2/",
           "source": "LA Local",
@@ -407,15 +416,6 @@
           "url": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
           "source": "US news | The Guardian",
           "ts": "Fri, 01 Jan 2027 21:54:17 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "California supreme court blocks Newsom’s mass commutations for death row inmates",
-          "url": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
-          "source": "US news | The Guardian",
-          "ts": "Fri, 01 Jan 2027 21:32:45 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -570,10 +570,10 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-          "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 02:06:00 +0000",
+          "title": "Trump lashes out with fire and madness in Iran as his power grows weaker at home",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 02 Jan 2027 02:24:40 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -610,6 +610,15 @@
           "url": "https://www.armytimes.com/news/your-army/2027/01/01/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/",
           "source": "News - Army Times",
           "ts": "Sat, 02 Jan 2027 01:17:28 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "California hit by flash floods on New Year’s Day",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 01:07:09 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -737,6 +746,15 @@
           "source": "Global Research",
           "ts": "Thu, 31 Dec 2026 08:25:54 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Defense Business Brief: Pentagon investments + 2026 recap",
+          "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/",
+          "source": "Defense One - All Content",
+          "ts": "Wed, 30 Dec 2026 17:30:00 -0500",
+          "section": "",
           "direct": false,
           "pinned": false
         },
