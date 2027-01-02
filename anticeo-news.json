@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:03:59.092844Z",
+  "generated_at": "2027-01-02T03:18:13.354325Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -263,6 +263,15 @@
           "pinned": false
         },
         {
+          "title": "Trump Acknowledges Failure of His Somalia Bombing Campaign in Order Banning Remittances",
+          "url": "https://news.antiwar.com/2026/12/31/trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances/?utm_source=rss&utm_medium=rss&utm_campaign=trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances",
+          "source": "News From Antiwar.com",
+          "ts": "Thu, 31 Dec 2026 22:46:25 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Rose Parade is on for Saturday after massive storm postpones it for first time in history",
           "url": "https://thelalocal.org/art-and-culture/food/community/rose-parade-rescheduled-january-2/",
           "source": "LA Local",
@@ -457,15 +466,6 @@
           "pinned": false
         },
         {
-          "title": "Forrest McDonald and the Sixth Street Redemption",
-          "url": "https://www.nationalreview.com/article/forrest-mcdonald-and-the-sixth-street-redemption",
-          "source": "National Review",
-          "ts": "Fri, 01 Jan 2027 11:00:00 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "How to live a more analog life in 2027",
           "url": "https://www.vox.com/advice/515464/screen-time-digital-detox-tips",
           "source": "Vox",
@@ -475,8 +475,8 @@
           "pinned": false
         },
         {
-          "title": "<i>Club Kid</i>: A Broken-Family Movie",
-          "url": "https://www.nationalreview.com/article/club-kid-a-broken-family-movie",
+          "title": "Forrest McDonald and the Sixth Street Redemption",
+          "url": "https://www.nationalreview.com/article/forrest-mcdonald-and-the-sixth-street-redemption",
           "source": "National Review",
           "ts": "Fri, 01 Jan 2027 11:00:00 +0000",
           "section": "",
@@ -552,10 +552,28 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 02:47:19 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Trump Declassifies Sensitive Intelligence on Iran",
           "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sat, 02 Jan 2027 02:44:00 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+          "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 02:43:38 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -583,24 +601,6 @@
           "url": "https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-221",
           "source": "TWZ",
           "ts": "Fri, 01 Jan 2027 20:49:52 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 01:30:16 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 01:29:08 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -737,6 +737,15 @@
           "source": "Global Research",
           "ts": "Thu, 31 Dec 2026 08:25:54 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Defense Business Brief: Pentagon investments + 2026 recap",
+          "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/",
+          "source": "Defense One - All Content",
+          "ts": "Wed, 30 Dec 2026 17:30:00 -0500",
+          "section": "",
           "direct": false,
           "pinned": false
         },
@@ -1071,6 +1080,15 @@
     {
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
+        {
+          "title": "War with Iran Resumes",
+          "url": "https://www.nationalreview.com/article/war-with-iran-resumes",
+          "source": "National Review",
+          "ts": "Sat, 02 Jan 2027 03:08:26 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
         {
           "title": "New Strikes on Iran, but No Signs of a New Strategy",
           "url": "https://www.theatlantic.com/national-security/2027/01/iran-strikes-trump-israel/689999/?utm_source=feed",
