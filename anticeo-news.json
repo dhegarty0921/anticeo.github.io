@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:05:09.866095Z",
+  "generated_at": "2027-01-02T06:22:37.427379Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -186,15 +186,6 @@
           "url": "https://www.currentaffairs.org/news/why-trump-accounts-are-bullshit",
           "source": "blog",
           "ts": "Fri, 01 Jan 2027 22:37:53 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Truck explosion in New York City injures eight people",
-          "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Fri, 01 Jan 2027 20:38:39 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -525,10 +516,19 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Lamine Yamal available for Barcelona derby after month out with injury",
-          "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+          "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+          "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 05:37:43 +0000",
+          "ts": "Sat, 02 Jan 2027 06:01:19 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+          "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 05:59:33 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -547,15 +547,6 @@
           "url": "https://www.twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf",
           "source": "TWZ",
           "ts": "Fri, 01 Jan 2027 23:26:23 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Eyewitness captures moment US-Israel strike hits Iran",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 04:03:12 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -723,6 +714,15 @@
           "pinned": false
         },
         {
+          "title": "Defense Business Brief: Pentagon investments + 2026 recap",
+          "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/",
+          "source": "Defense One - All Content",
+          "ts": "Wed, 30 Dec 2026 17:30:00 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
           "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
           "source": "Naval News",
@@ -736,6 +736,15 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVVoaDN0MEU3REVqanZobFdrVU9aV21HZ3VaRnJxUzRNaHNkN1JZb2pqWTdQZG9CN0dRSEVHTlFIRUFLVXJHX2RrOENrRy0yYzNFSnVpVHQ0V2tLOXFrTFBxMnZuQ2Q0VDNMTDJoSmprd3NGeVZ2M3J4OFF1a1BxYW9JSjNyZlk3RGFHaGtWbkU2RllYUmE5bUxSWTl4VUQyLVdjd1N5QXkyTWlySU11WTVHUmY3c1V1LWhqVlNrVHZGUQ?oc=5",
           "source": "via Google News",
           "ts": "Wed, 30 Dec 2026 08:09:03 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+          "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+          "source": "War on the Rocks",
+          "ts": "Tue, 29 Dec 2026 18:30:15 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -791,6 +800,15 @@
           "url": "https://www.moonofalabama.org/2027/01/washington-the-destroyer-insights-by-strana.html",
           "source": "Moon of Alabama",
           "ts": "Fri, 01 Jan 2027 17:02:27 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Ukraine Training Al-Qaeda-Linked Separatist Militants Fighting Russians In Mali",
+          "url": "https://news.antiwar.com/2026/12/31/ukraine-training-al-qaeda-linked-separatist-militants-fighting-russians-in-mali/?utm_source=rss&utm_medium=rss&utm_campaign=ukraine-training-al-qaeda-linked-separatist-militants-fighting-russians-in-mali",
+          "source": "News From Antiwar.com",
+          "ts": "Fri, 01 Jan 2027 00:54:15 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1054,19 +1072,28 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "India news: US-Israel strikes on Iran raise concerns for India",
-          "url": "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2027-01-02T05:35:00Z",
+          "title": "What we know about US and Israel's latest strikes on Iran",
+          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sat, 02 Jan 2027 06:21:36 GMT",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "US and Israel attack Iran again: What we know so far",
-          "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+          "title": "Why did Trump attack Iran now?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 04:35:53 +0000",
+          "ts": "Sat, 02 Jan 2027 05:47:36 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "India news: US-Israel strikes on Iran raise concerns for India",
+          "url": "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2027-01-02T05:35:00Z",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1085,6 +1112,15 @@
           "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2027-01-01T23:52:00Z",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
+          "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
+          "source": "TWZ",
+          "ts": "Fri, 01 Jan 2027 18:29:26 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1148,15 +1184,6 @@
           "url": "https://mondoweiss.net/2026/12/2026-the-year-the-cost-of-backing-israel-came-home/",
           "source": "Mondoweiss",
           "ts": "Wed, 30 Dec 2026 16:22:07 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "The sheikh putting a price on the murder of Palestinians in Israel - +972 Magazine",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1saGhFNGtVc095bHV5V3VycjJYYmNCSDdzb3NJTXpmNTFFZWNuaWpGU09GNGlJX25uWmduVzBVUDdGcnRhdm11TTRmbHIzcm44TVI4aUUzR0JYS0dXZUlKQXoxOUF3VjFkclhxQ2tZUFM?oc=5",
-          "source": "+972 Magazine (via Google News)",
-          "ts": "Wed, 30 Dec 2026 15:45:15 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
