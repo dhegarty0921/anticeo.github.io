@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:32:39.264865Z",
+  "generated_at": "2027-01-02T11:47:09.219071Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -543,10 +543,19 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "World reacts to renewed US-Israeli attacks on Iran",
-          "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 11:19:59 +0000",
+          "title": "Iran retaliates after US, Israel launch new strikes",
+          "url": "https://www.dw.com/en/iran-retaliates-after-us-israel-launch-new-strikes/live-80333504?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2027-01-02T11:31:00Z",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "How fresh attacks on Iran by US and Israel have unfolded",
+          "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "ts": "Sat, 02 Jan 2027 11:15:04 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1081,15 +1090,6 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Watch: Why have the US and Israel launched fresh strikes on Iran?",
-          "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "ts": "Sat, 02 Jan 2027 11:15:04 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Trump shares map showing strikes on 159 targets across 27 locations in Iran",
           "url": "https://www.middleeastmonitor.com/20270102-trump-shares-map-showing-strikes-on-159-targets-across-27-locations-in-iran/",
           "source": "Middle East Monitor",
@@ -1108,10 +1108,10 @@
           "pinned": false
         },
         {
-          "title": "US, Israel launch new strikes on Iran as Tehran retaliates",
-          "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran-as-tehran-retaliates/live-80333504?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2027-01-02T10:40:00Z",
+          "title": "As US, Israel resume strikes on Iran, what happens next?",
+          "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 10:00:45 +0000",
           "section": "",
           "direct": false,
           "pinned": false
