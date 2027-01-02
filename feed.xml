@@ -5,7 +5,7 @@
     <link>https://anticeo.com/</link>
     <description>A continuously updated index of accountability journalism, politics, culture, and power, linking directly to original reporting.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:22:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:37:32 GMT</lastBuildDate>
     <generator>ANTICEO</generator>
     <atom:link href="https://anticeo.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
@@ -476,14 +476,6 @@
       <description>Via PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news. Read the original story from the publisher.</description>
     </item>
     <item>
-      <title>U.S., Israel Launch New Strikes On Iran (Updated)</title>
-      <link>https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran</link>
-      <guid isPermaLink="true">https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran</guid>
-      <pubDate>Fri, 01 Jan 2027 23:29:26 GMT</pubDate>
-      <category>SETTLER COLONIAL STATE GENOCIDE</category>
-      <description>Via TWZ. Read the original story from the publisher.</description>
-    </item>
-    <item>
       <title>US, Israel launch strikes on Iran, Trump and Israeli military say</title>
       <link>https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf</link>
       <guid isPermaLink="true">https://www.dw.com/en/us-israel-launch-strikes-on-iran-trump-and-israeli-military-say/a-80333203?maca=en-rss-en-all-1573-rdf</guid>
@@ -626,6 +618,14 @@
       <pubDate>Fri, 01 Jan 2027 11:00:00 GMT</pubDate>
       <category>CULTURE WAR</category>
       <description>Via Vox. Read the original story from the publisher.</description>
+    </item>
+    <item>
+      <title>California Promotes a Failing School District</title>
+      <link>https://www.nationalreview.com/article/california-promotes-a-failing-school-district</link>
+      <guid isPermaLink="true">https://www.nationalreview.com/article/california-promotes-a-failing-school-district</guid>
+      <pubDate>Fri, 01 Jan 2027 11:00:00 GMT</pubDate>
+      <category>CULTURE WAR</category>
+      <description>Via National Review. Read the original story from the publisher.</description>
     </item>
   </channel>
 </rss>
