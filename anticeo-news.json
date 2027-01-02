@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:51:02.342002Z",
+  "generated_at": "2027-01-02T01:03:50.740253Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -110,10 +110,19 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "Storm Eric brings snow and ice for parts of the UK",
-          "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+          "title": "Flooding, rescue, mud as Southern California bears brunt of storm",
+          "url": "https://www.latimes.com/california/story/2027-01-01/la-me-storm-hits-socal",
+          "source": "California",
+          "ts": "Sat, 02 Jan 2027 00:56:53 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
+          "url": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "ts": "Sat, 02 Jan 2027 00:36:58 GMT",
+          "ts": "Sat, 02 Jan 2027 00:42:46 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -173,37 +182,10 @@
           "pinned": false
         },
         {
-          "title": "The hidden history of tornadoes in L.A.",
-          "url": "https://www.latimes.com/california/story/2027-01-01/hidden-history-of-tornadoes-in-la",
-          "source": "California",
-          "ts": "Fri, 01 Jan 2027 21:58:57 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Female Democratic governors sworn in on New Year's Day",
-          "url": "https://www.washingtontimes.com/news/2027/jan/1/female-democratic-governors-sworn-new-years-day/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 01 Jan 2027 16:29:38 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Truck explosion in New York City injures eight people",
           "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Fri, 01 Jan 2027 20:38:39 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Marylanders spend hundreds on cannabis each month",
-          "url": "https://www.washingtontimes.com/news/2027/jan/1/marylanders-spend-hundreds-cannabis-month/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 01 Jan 2027 14:23:44 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -281,10 +263,10 @@
           "pinned": false
         },
         {
-          "title": "Trump Acknowledges Failure of His Somalia Bombing Campaign in Order Banning Remittances",
-          "url": "https://news.antiwar.com/2026/12/31/trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances/?utm_source=rss&utm_medium=rss&utm_campaign=trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances",
-          "source": "News From Antiwar.com",
-          "ts": "Thu, 31 Dec 2026 22:46:25 +0000",
+          "title": "The Dagger Men of Judea and Their Long Shadow, by Jose Alberto Nino",
+          "url": "https://www.unz.com/jnino/the-dagger-men-of-judea-and-their-long-shadow/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 01 Jan 2027 05:00:51 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -606,6 +588,15 @@
           "pinned": false
         },
         {
+          "title": "Explosions reported in Tel Aviv and Jerusalem",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 00:24:43 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
           "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -633,15 +624,6 @@
           "pinned": false
         },
         {
-          "title": "Iran's state-run broadcaster says missiles have been fired at 'enemy targets'",
-          "url": "https://www.washingtontimes.com/news/2027/jan/1/iran-missiles-fired-enemy-targets-reports-explosions/",
-          "source": "The Washington Times stories: Politics",
-          "ts": "Fri, 01 Jan 2027 18:18:04 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Severe storm washes out New Year celebrations across California",
           "url": "https://www.dw.com/en/severe-storm-washes-out-new-year-celebrations-across-california/a-80333176?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
@@ -651,10 +633,28 @@
           "pinned": false
         },
         {
+          "title": "2026 in review: Defense Systems",
+          "url": "https://www.defenseone.com/technology/2027/01/2026-review-defense-systems/417996/",
+          "source": "Defense One - All Content",
+          "ts": "Fri, 01 Jan 2027 06:00:00 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Old Advice on Technology for a New Year",
           "url": "https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/",
           "source": "War on the Rocks",
           "ts": "Fri, 01 Jan 2027 09:00:09 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Genocide Is ‘the Greater Israel’ Project., by Ilana Mercer",
+          "url": "https://www.unz.com/imercer/genocide-is-the-greater-israel-project/",
+          "source": "The Unz Review:",
+          "ts": "Fri, 01 Jan 2027 05:00:58 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -719,15 +719,6 @@
           "source": "Global Research",
           "ts": "Thu, 31 Dec 2026 08:25:54 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Defense Business Brief: Pentagon investments + 2026 recap",
-          "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/",
-          "source": "Defense One - All Content",
-          "ts": "Wed, 30 Dec 2026 17:30:00 -0500",
-          "section": "",
           "direct": false,
           "pinned": false
         },
@@ -804,15 +795,6 @@
     {
       "title": "URKANAZI NIGHTMARES",
       "items": [
-        {
-          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-          "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Fri, 01 Jan 2027 23:37:25 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
         {
           "title": "Washington The Destroyer – Insights By Strana",
           "url": "https://www.moonofalabama.org/2027/01/washington-the-destroyer-insights-by-strana.html",
@@ -1144,19 +1126,10 @@
           "pinned": false
         },
         {
-          "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee",
-          "url": "https://electronicintifada.net/blogs/michael-f-brown/schumer-lifts-genocide-denier-fetterman-over-el-sayed-key-senate-committee",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 31 Dec 2026 22:08:31 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Livestream: Soldiers aim for Gaza children's heads",
-          "url": "https://electronicintifada.net/blogs/nora-barrows-friedman/livestream-soldiers-aim-gaza-childrens-heads",
-          "source": "The Electronic Intifada",
-          "ts": "Thu, 31 Dec 2026 20:47:09 +0000",
+          "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVVoWGZLQ1hBSHREQnQxbDhNRWcxZ3M5NlNFTmRwUGJXd1l2Wjk3c0h4b0xxUFFHV2ItTG9VRVI5N0NJN3BGdExNbUJhdzR4TnJreURiWDhNSUh1Sk1tNDVveVlNYW9WNERILVUzR3Y0OS1WNVJNQ2pnemV3LTJjYklGZC1fT0xoa3lwUXdETVd2OHM4QkJDaEdOVndFRFkwemhXUlk5U1dKaDhmYWtHcC1RR1Y5QXFPeEd1dExnWFFXWjIteHc?oc=5",
+          "source": "via Google News",
+          "ts": "Thu, 31 Dec 2026 22:32:17 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
