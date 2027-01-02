@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:32:25.814750Z",
+  "generated_at": "2027-01-02T14:47:02.806185Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -128,19 +128,19 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "Love & Hip Hop’s Brooke Valentine had a heart attack after giving birth to twins",
-          "url": "https://www.thepinknews.com/2027/01/02/brooke-valentine-heart-attack-twins-marcus-black/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 14:03:16 +0000",
+          "title": "Rose Parade, after historic rain delay, to march Saturday in rain-soaked Pasadena",
+          "url": "https://www.latimes.com/california/story/2027-01-02/la-me-rose-parade-delayed-rain-pasadena",
+          "source": "California",
+          "ts": "Sat, 02 Jan 2027 14:41:22 GMT",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "What time is Baywatch on? Fox’s early premiere and what to do if you miss it",
-          "url": "https://www.thepinknews.com/2027/01/02/what-time-is-baywatch-on-fox-sunday-2027/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 14:00:19 +0000",
+          "title": "Beyond the Rio Grande",
+          "url": "https://www.realclearpolitics.com/history/links/beyond-the-rio-grande-2027-01-02",
+          "source": "RealClearPolitics - Homepage",
+          "ts": "Sat, 02 Jan 2027 08:31:20 -0600",
           "section": "",
           "direct": false,
           "pinned": false
@@ -159,24 +159,6 @@
           "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
           "ts": "Sat, 02 Jan 2027 13:33:15 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Beyond the Rio Grande",
-          "url": "https://www.realclearpolitics.com/foreign-policy-national-security/links/beyond-the-rio-grande-2027-01-02",
-          "source": "RealClearPolitics - Homepage",
-          "ts": "Sat, 02 Jan 2027 07:31:08 -0600",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Who’s leaving High Potential, and is Captain Wagner dead?",
-          "url": "https://www.thepinknews.com/2027/01/02/whos-leaving-high-potential-season-3-wagner-dead/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 13:30:17 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -204,15 +186,6 @@
           "url": "https://www.motherjones.com/politics/2027/01/before-gavin-newsom-runs-on-climate-check-the-math/",
           "source": "Mother Jones",
           "ts": "Sat, 02 Jan 2027 12:00:00 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "In opting into Trump school tax-credit program, Newsom recasts his legacy and bucks teachers unions",
-          "url": "https://www.latimes.com/california/story/2027-01-02/newsom-opts-california-into-trump-school-tax-credit-unions",
-          "source": "California",
-          "ts": "Sat, 02 Jan 2027 11:00:00 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -543,19 +516,64 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Iranians brace for wider war as US, Israel strike",
-          "url": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2027-01-02T14:03:00Z",
+          "title": "Trump says the Iran war would be ‘over in a week’ if Democrats got behind him",
+          "url": "https://www.thepinknews.com/2027/01/02/trump-iran-war-over-in-a-week-democrats/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 14:42:35 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
-          "url": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+          "title": "What did Trump say about Iran? The key points from his news conference",
+          "url": "https://www.thepinknews.com/2027/01/02/trump-iran-news-conference-key-points-mar-a-lago/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 14:38:02 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Trump opens Iran war news conference by boasting ‘we have Greenland’. He doesn’t",
+          "url": "https://www.thepinknews.com/2027/01/02/trump-we-have-greenland-iran-news-conference/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 14:34:46 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 14:01:19 +0000",
+          "ts": "Sat, 02 Jan 2027 14:29:26 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 14:25:09 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+          "url": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 14:25:03 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Iranians brace for wider war as US, Israel strike",
+          "url": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2027-01-02T14:03:00Z",
           "section": "",
           "direct": false,
           "pinned": false
@@ -579,28 +597,10 @@
           "pinned": false
         },
         {
-          "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 13:24:32 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "White House intelligence release offers little to back Trump justification for Iran attack",
           "url": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
           "source": "US news | The Guardian",
           "ts": "Sat, 02 Jan 2027 13:15:23 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "How Trump calculated it was time to launch strikes against Iran again",
-          "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 13:10:36 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -882,20 +882,20 @@
       "title": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
       "items": [
         {
+          "title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZkZ1VTBVQzBUcnJ1bUE5OVZkR3IzSmpPbXozWmZFdlg1STFJaWozMFRMR1NTOXNJNXk2LTliT0hDSWdXR0hUTk5VeVpTWEliQXZROWIyLVZjdVctSEJHN1M4S0tac09kbnE4cWtsM0dJRGE2T1Q1TFJxaXRGMC1fMUJ5VE13MmRZbEV3azRFMjRBOVNDM1k5VGQ1XzQtVWtKRHZPRWNRN3BfZXFKcVBJ?oc=5",
+          "source": "Latin America News",
+          "ts": "Sat, 02 Jan 2027 14:29:51 GMT",
+          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Cuba and the UN Charter: The Rising Cost of America’s Military Adventurism",
           "url": "https://www.globalresearch.ca/cuba-un-charter-rising-cost-america-military-adventurism/5949450",
           "source": "Global Research",
           "ts": "Sat, 02 Jan 2027 13:41:28 +0000",
           "section": "MILITARY INDUSTRIAL COMPLEX",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Condemn loudly, act never: Why the US gets away with striking Cuba - Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOekw3bXEyUHI1enRTdEU2dGdCb2xGX3BWSkJjaDE0d1VNQ0xYekY1OTJsY0Nma25mOWpEU21VUVZ0cTdJSXlVOGZqNWFGc1dDSGNpZklKNlBraTllZDhhNVlBOWJ6Y3duRFU1TU5sZ182aG9VSTRnanJ6WExMVHpaVjZLOV85TmpiWmNkdTh4UVFQNThQQmVrdDJ6bUhCRVpTSGszeEw5SjZ5NzBU0gGyAUFVX3lxTFBIZXJaMm45ZndzYWZXVFZONHZEcTZRVTRZTVhKX2hZelhVaWtieV9YQU1QWjhDVUxMLWxKU2lyeUo2c0RTVGhkZEVtTGVqQ3d2WjZ5NVBKRktINDFMYXBzcXJCckFoVE9STDBoNmlLN3dIbXNieW9CRTk5RThTLWcxOHdhUy1Da0xVaW1RSHVmaFJGc0lTSVdRWjFxT2NYbDNkeUZfT1ViSkFfWGlya195NUE?oc=5",
-          "source": "Latin America News",
-          "ts": "Sat, 02 Jan 2027 07:23:17 GMT",
-          "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
           "direct": false,
           "pinned": false
         },
