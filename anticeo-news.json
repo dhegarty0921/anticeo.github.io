@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:17:31.678613Z",
+  "generated_at": "2027-01-02T13:32:25.364441Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -421,15 +421,6 @@
           "pinned": false
         },
         {
-          "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
-          "url": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
-          "source": "US news | The Guardian",
-          "ts": "Sat, 02 Jan 2027 11:00:47 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "The U.S. Must Be Ready to Deploy a Modern Nuclear ICBM Force",
           "url": "https://www.nationalreview.com/article/the-u-s-must-be-ready-to-deploy-a-modern-nuclear-icbm-force",
           "source": "National Review",
@@ -534,6 +525,33 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "Trump lets chip export bill become law without his signature",
+          "url": "https://www.dw.com/en/trump-lets-chip-export-bill-become-law-without-his-signature/a-80335341?maca=en-rss-en-all-1573-rdf",
+          "source": "Deutsche Welle",
+          "ts": "2027-01-02T13:26:00Z",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "White House intelligence release offers little to back Trump justification for Iran attack",
+          "url": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 02 Jan 2027 13:15:23 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "How Trump calculated it was time to launch strikes against Iran again",
+          "url": "https://www.aljazeera.com/features/2027/1/2/how-trump-calculated-it-was-time-to-launch-strikes-against-iran-again?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 13:10:36 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Trump to hold news conference on renewed attacks on Iran",
           "url": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
           "source": "NPR Topics: Politics",
@@ -619,15 +637,6 @@
           "url": "https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913?maca=en-rss-en-all-1573-rdf",
           "source": "Deutsche Welle",
           "ts": "2027-01-02T10:51:00Z",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Germany news: Industry expects surge in electric vehicle sales",
-          "url": "https://www.dw.com/en/germany-news-industry-expects-surge-in-electric-vehicle-sales/live-80334754?maca=en-rss-en-all-1573-rdf",
-          "source": "Deutsche Welle",
-          "ts": "2027-01-02T09:20:00Z",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1104,15 +1113,6 @@
           "source": "Middle East Monitor",
           "ts": "Sat, 02 Jan 2027 13:05:37 +0000",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Photos: Aftermath of US-Israeli strikes on Iran",
-          "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 12:08:01 +0000",
-          "section": "",
           "direct": false,
           "pinned": false
         },
