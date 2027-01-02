@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:47:07.553717Z",
+  "generated_at": "2027-01-02T03:03:59.092844Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -448,15 +448,6 @@
           "pinned": false
         },
         {
-          "title": "The ‘TMZ Question’ Is Taking Over Capitol Hill",
-          "url": "https://www.theatlantic.com/politics/2027/01/tmz-dc-washington-pop-politics/689939/?utm_source=feed",
-          "source": "The Atlantic",
-          "ts": "2027-01-01T07:00:00-05:00",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "California Promotes a Failing School District",
           "url": "https://www.nationalreview.com/article/california-promotes-a-failing-school-district",
           "source": "National Review",
@@ -564,7 +555,7 @@
           "title": "Trump Declassifies Sensitive Intelligence on Iran",
           "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
           "source": "NYT > U.S. > Politics",
-          "ts": "Sat, 02 Jan 2027 02:34:29 +0000",
+          "ts": "Sat, 02 Jan 2027 02:44:00 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1080,6 +1071,15 @@
     {
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
+        {
+          "title": "New Strikes on Iran, but No Signs of a New Strategy",
+          "url": "https://www.theatlantic.com/national-security/2027/01/iran-strikes-trump-israel/689999/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2027-01-01T21:47:28-05:00",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
         {
           "title": "US, Israel launch new strikes on Iran",
           "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-rdf",
