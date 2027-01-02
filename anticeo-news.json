@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:03:09.950831Z",
+  "generated_at": "2027-01-02T11:17:03.779512Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -110,19 +110,37 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "Park Bo-young and Gong Myung are dating, and live 300 metres apart",
-          "url": "https://www.thepinknews.com/2027/01/02/park-bo-young-gong-myung-dating-dispatch-2027/",
+          "title": "Where The O.C. Cast Went After Newport Beach",
+          "url": "https://www.thepinknews.com/2027/01/02/the-oc-cast-now/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 10:30:24 +0000",
+          "ts": "Sat, 02 Jan 2027 11:15:04 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Who plays Filch in HBO’s Harry Potter? Paul Whitehouse was in the films too",
-          "url": "https://www.thepinknews.com/2027/01/02/who-plays-filch-hbo-harry-potter-paul-whitehouse/",
+          "title": "Zendaya was 2026’s highest-grossing film star, and some people are furious",
+          "url": "https://www.thepinknews.com/2027/01/02/zendaya-highest-grossing-film-star-2026/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 10:03:18 +0000",
+          "ts": "Sat, 02 Jan 2027 11:00:18 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "In opting into Trump school tax-credit program, Newsom recasts his legacy and bucks teachers unions",
+          "url": "https://www.latimes.com/california/story/2027-01-02/newsom-opts-california-into-trump-school-tax-credit-unions",
+          "source": "California",
+          "ts": "Sat, 02 Jan 2027 11:00:00 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Park Bo-young and Gong Myung are dating, and live 300 metres apart",
+          "url": "https://www.thepinknews.com/2027/01/02/park-bo-young-gong-myung-dating-dispatch-2027/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 10:30:24 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -141,15 +159,6 @@
           "url": "https://www.nytimes.com/2027/01/02/us/politics/congress-key-democrats.html",
           "source": "NYT > U.S. > Politics",
           "ts": "Sat, 02 Jan 2027 10:01:01 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "When is Gladiators back on TV in 2027, and who’s leaving?",
-          "url": "https://www.thepinknews.com/2027/01/02/when-is-gladiators-back-2027-who-is-leaving/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 10:00:20 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -213,15 +222,6 @@
           "url": "https://news.antiwar.com/2027/01/01/us-drops-mother-of-all-bombs-on-tiny-iranian-island/?utm_source=rss&utm_medium=rss&utm_campaign=us-drops-mother-of-all-bombs-on-tiny-iranian-island",
           "source": "News From Antiwar.com",
           "ts": "Sat, 02 Jan 2027 03:21:06 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Flooding, rescues, mud as Southern California bears brunt of storm",
-          "url": "https://www.latimes.com/california/story/2027-01-01/la-me-storm-hits-socal",
-          "source": "California",
-          "ts": "Sat, 02 Jan 2027 00:56:53 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -403,6 +403,24 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+          "url": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 02 Jan 2027 11:00:47 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "The Search for Four Republican Votes",
+          "url": "https://www.theatlantic.com/politics/2027/01/democrats-senate-bipartisan-filibuster/689958/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2027-01-02T06:00:00-05:00",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "The U.S. Must Be Ready to Deploy a Modern Nuclear ICBM Force",
           "url": "https://www.nationalreview.com/article/the-u-s-must-be-ready-to-deploy-a-modern-nuclear-icbm-force",
           "source": "National Review",
@@ -430,15 +448,6 @@
           "pinned": false
         },
         {
-          "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
-          "url": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
-          "source": "US news | The Guardian",
-          "ts": "Sat, 02 Jan 2027 00:17:54 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Pope Leo XIV opens 2027 with appeals for peace and religious freedom",
           "url": "https://religionnews.com/2027/01/01/pope-leo-xiv-opens-2027-with-appeals-for-peace-and-religious-freedom/",
           "source": "RNS",
@@ -460,15 +469,6 @@
           "title": "Hate Pap smears? Your insurance now has to pay for an alternative.",
           "url": "https://www.vox.com/future-perfect/515462/cervical-cancer-screening-insurance-updates",
           "source": "Vox",
-          "ts": "2027-01-01T07:00:00-05:00",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Resolve to Read These Seven Books",
-          "url": "https://www.theatlantic.com/books/2027/01/anti-resolution-reading-list-2027-new-year/689971/?utm_source=feed",
-          "source": "The Atlantic",
           "ts": "2027-01-01T07:00:00-05:00",
           "section": "",
           "direct": false,
@@ -542,6 +542,15 @@
     {
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
+        {
+          "title": "2026 in review: Ideas",
+          "url": "https://www.defenseone.com/ideas/2027/01/2026-review-ideas/417997/",
+          "source": "Defense One - All Content",
+          "ts": "Sat, 02 Jan 2027 06:00:00 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
         {
           "title": "Taiwan's vice president visits Austria amid China tensions",
           "url": "https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913?maca=en-rss-en-all-1573-rdf",
@@ -732,19 +741,19 @@
           "pinned": false
         },
         {
-          "title": "Defense Business Brief: Pentagon investments + 2026 recap",
-          "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/",
-          "source": "Defense One - All Content",
-          "ts": "Wed, 30 Dec 2026 17:30:00 -0500",
+          "title": "Putting the Fox in Charge of the Nursery: Israel’s Seat on UNICEF Board Must Be Overturned - Palestine Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVVoaDN0MEU3REVqanZobFdrVU9aV21HZ3VaRnJxUzRNaHNkN1JZb2pqWTdQZG9CN0dRSEVHTlFIRUFLVXJHX2RrOENrRy0yYzNFSnVpVHQ0V2tLOXFrTFBxMnZuQ2Q0VDNMTDJoSmprd3NGeVZ2M3J4OFF1a1BxYW9JSjNyZlk3RGFHaGtWbkU2RllYUmE5bUxSWTl4VUQyLVdjd1N5QXkyTWlySU11WTVHUmY3c1V1LWhqVlNrVHZGUQ?oc=5",
+          "source": "via Google News",
+          "ts": "Wed, 30 Dec 2026 08:09:03 GMT",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Putting the Fox in Charge of the Nursery: Israel’s Seat on UNICEF Board Must Be Overturned - Palestine Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTVVoaDN0MEU3REVqanZobFdrVU9aV21HZ3VaRnJxUzRNaHNkN1JZb2pqWTdQZG9CN0dRSEVHTlFIRUFLVXJHX2RrOENrRy0yYzNFSnVpVHQ0V2tLOXFrTFBxMnZuQ2Q0VDNMTDJoSmprd3NGeVZ2M3J4OFF1a1BxYW9JSjNyZlk3RGFHaGtWbkU2RllYUmE5bUxSWTl4VUQyLVdjd1N5QXkyTWlySU11WTVHUmY3c1V1LWhqVlNrVHZGUQ?oc=5",
-          "source": "via Google News",
-          "ts": "Wed, 30 Dec 2026 08:09:03 GMT",
+          "title": "From Taboo to Talking Point: The Nordic Nuclear Debate",
+          "url": "https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/",
+          "source": "War on the Rocks",
+          "ts": "Tue, 29 Dec 2026 18:30:15 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1084,7 +1093,7 @@
           "title": "What we know about US and Israel's latest strikes on Iran",
           "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "ts": "Sat, 02 Jan 2027 10:58:36 GMT",
+          "ts": "Sat, 02 Jan 2027 11:13:58 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1130,6 +1139,15 @@
           "url": "https://www.moonofalabama.org/2027/01/war-on-iran-chapter.html",
           "source": "Moon of Alabama",
           "ts": "Sat, 02 Jan 2027 06:40:09 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
+          "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
+          "source": "TWZ",
+          "ts": "Fri, 01 Jan 2027 18:29:26 -0500",
           "section": "",
           "direct": false,
           "pinned": false
