@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:17:09.942800Z",
+  "generated_at": "2027-01-02T16:32:19.657206Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -9,15 +9,6 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
-        {
-          "title": "What Democrats can do to fix US education under Trump in 2027",
-          "url": "https://www.theguardian.com/us-news/2027/jan/02/democrats-congress-department-of-education-trump",
-          "source": "US news | The Guardian",
-          "ts": "Sat, 02 Jan 2027 14:00:49 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
         {
           "title": "Democrats Are Searching for Four GOP Votes",
           "url": "https://www.theatlantic.com/politics/2027/01/democrats-senate-bipartisan-filibuster/689958/?utm_source=feed",
@@ -128,28 +119,28 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "What happened at MBR Acres? 52 beagles taken on New Year’s Day, and 39 still missing",
+          "url": "https://www.thepinknews.com/2027/01/02/mbr-acres-beagles-taken-new-years-day-2027/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 16:26:01 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "What does gaybian mean? The word for people who are gay and lesbian",
+          "url": "https://www.thepinknews.com/2027/01/02/what-does-gaybian-mean-gay-and-lesbian/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 16:25:57 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Epic cleanup begins as historic storm floods communities, destroys roads and homes",
           "url": "https://www.latimes.com/california/story/2027-01-02/epic-cleanup-begins-as-historic-storm-floods-communities-destroys-roads-homes",
           "source": "California",
           "ts": "Sat, 02 Jan 2027 16:04:23 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Is David Boreanaz married? The Rockford Files star’s wife and children",
-          "url": "https://www.thepinknews.com/2027/01/02/is-david-boreanaz-married-wife-children-rockford-files/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 16:03:20 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Why did Cassie leave Unforgotten? What happened to Nicola Walker’s character",
-          "url": "https://www.thepinknews.com/2027/01/02/why-did-cassie-leave-unforgotten-nicola-walker/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 16:00:26 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -534,6 +525,15 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "White House intelligence release offers little to back Trump justification for Iran attack",
+          "url": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
+          "source": "US news | The Guardian",
+          "ts": "Sat, 02 Jan 2027 16:23:43 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
           "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
@@ -556,15 +556,6 @@
           "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/deadly-strikes-hit-iraq-amid-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 02 Jan 2027 15:40:39 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump walks out of his Iran war news conference without taking a single question",
-          "url": "https://www.thepinknews.com/2027/01/02/trump-walks-out-iran-news-conference-no-questions-mike-waltz/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 15:34:55 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -763,6 +754,15 @@
           "url": "https://www.dropsitenews.com/p/united-states-iran-israel-unicef-al-jazeera-journalist-sudan",
           "source": "Drop Site News",
           "ts": "Thu, 31 Dec 2026 15:30:43 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Some civilians, contractors to lose commissary privileges after Jan. 1",
+          "url": "https://www.armytimes.com/news/your-army/2026/12/31/some-civilians-contractors-to-lose-commissary-privileges-after-jan-1/",
+          "source": "News - Army Times",
+          "ts": "Thu, 31 Dec 2026 15:23:16 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1090,6 +1090,33 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
+          "title": "Why did Trump bomb Iran again? His reasons, and how much evidence there is",
+          "url": "https://www.thepinknews.com/2027/01/02/why-did-trump-bomb-iran-again-january-2027/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 16:26:06 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "The mother of all criminality: Imperial desperation and Iranian defiance",
+          "url": "https://www.middleeastmonitor.com/20270102-the-mother-of-all-criminality-imperial-desperation-and-iranian-defiance/",
+          "source": "Middle East Monitor",
+          "ts": "Sat, 02 Jan 2027 16:16:28 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Why has Trump reignited the war on Iran now?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-has-trump-reignited-the-war-on-iran-now?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 16:06:00 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Trump says US will continue strikes until Iran’s military capabilities are destroyed",
           "url": "https://www.middleeastmonitor.com/20270102-trump-says-us-will-continue-strikes-until-irans-military-capabilities-are-destroyed/",
           "source": "Middle East Monitor",
@@ -1099,28 +1126,19 @@
           "pinned": false
         },
         {
-          "title": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 15:32:11 +0000",
+          "title": "War On Iran – Chapter ??",
+          "url": "https://www.moonofalabama.org/2027/01/war-on-iran-chapter.html",
+          "source": "Moon of Alabama",
+          "ts": "Sat, 02 Jan 2027 06:40:09 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Security or survival? Eisenkot’s Iran gamble",
-          "url": "https://www.middleeastmonitor.com/20270102-security-or-survival-eisenkots-iran-gamble/",
-          "source": "Middle East Monitor",
-          "ts": "Sat, 02 Jan 2027 14:30:00 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "War On Iran – Chapter ??",
-          "url": "https://www.moonofalabama.org/2027/01/war-on-iran-chapter.html",
-          "source": "Moon of Alabama",
-          "ts": "Sat, 02 Jan 2027 06:40:09 +0000",
+          "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
+          "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
+          "source": "TWZ",
+          "ts": "Fri, 01 Jan 2027 18:29:26 -0500",
           "section": "",
           "direct": false,
           "pinned": false
