@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:32:25.185020Z",
+  "generated_at": "2027-01-02T12:47:24.109045Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -110,6 +110,15 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Is the Chiefs game on regular TV tonight? How to watch Chiefs v Chargers",
+          "url": "https://www.thepinknews.com/2027/01/02/is-the-chiefs-game-on-regular-tv-tonight-chargers/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 12:30:19 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Is Secrets of a Preacher’s Wife based on a true story? Meet the cast",
           "url": "https://www.thepinknews.com/2027/01/02/secrets-of-a-preachers-wife-true-story-cast-lifetime/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -123,15 +132,6 @@
           "url": "https://www.thepinknews.com/2027/01/02/harry-potter-cast-crew-privately-deplore-jk-rowling/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Sat, 02 Jan 2027 12:04:18 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Where was Venice Kiss filmed? Meet the cast of the new Hallmark film",
-          "url": "https://www.thepinknews.com/2027/01/02/venice-kiss-cast-where-filmed-hallmark/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 12:00:20 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -173,8 +173,8 @@
           "pinned": false
         },
         {
-          "title": "What to do if you're having trouble getting your estrogen patch",
-          "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+          "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
           "source": "NPR Topics: News",
           "ts": "Sat, 02 Jan 2027 05:00:00 -0500",
           "section": "",
@@ -182,8 +182,8 @@
           "pinned": false
         },
         {
-          "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
-          "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+          "title": "What to do if you're having trouble getting your estrogen patch",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
           "source": "NPR Topics: News",
           "ts": "Sat, 02 Jan 2027 05:00:00 -0500",
           "section": "",
@@ -276,15 +276,6 @@
           "url": "https://www.propublica.org/article/death-penalty-future-florida-california",
           "source": "ProPublica",
           "ts": "Fri, 01 Jan 2027 10:00:00 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
-          "source": "NPR Topics: Politics",
-          "ts": "Fri, 01 Jan 2027 04:16:06 -0500",
           "section": "",
           "direct": false,
           "pinned": false
@@ -552,6 +543,15 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
+          "title": "NPR special coverage: Trump holds press conference on renewed Iran strikes",
+          "url": "https://www.npr.org/2027/01/02/nx-s1-6099705/npr-special-coverage-trump-holds-press-conference-on-renewed-iran-strikes",
+          "source": "NPR Topics: Politics",
+          "ts": "Sat, 02 Jan 2027 07:40:42 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Iran Is President Trump’s War",
           "url": "https://www.nationalreview.com/article/iran-is-president-trump-s-war",
           "source": "National Review",
@@ -754,15 +754,6 @@
           "url": "https://www.dropsitenews.com/p/united-states-iran-israel-unicef-al-jazeera-journalist-sudan",
           "source": "Drop Site News",
           "ts": "Thu, 31 Dec 2026 15:30:43 GMT",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Some civilians, contractors to lose commissary privileges after Jan. 1",
-          "url": "https://www.armytimes.com/news/your-army/2026/12/31/some-civilians-contractors-to-lose-commissary-privileges-after-jan-1/",
-          "source": "News - Army Times",
-          "ts": "Thu, 31 Dec 2026 15:23:16 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1108,6 +1099,15 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
+          "title": "Iran says 97 killed, 389 injured in renewed US-Israeli attacks",
+          "url": "https://www.middleeastmonitor.com/20270102-iran-says-97-killed-389-injured-in-renewed-us-israeli-attacks/",
+          "source": "Middle East Monitor",
+          "ts": "Sat, 02 Jan 2027 12:33:17 +0000",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Photos: Aftermath of US-Israeli strikes on Iran",
           "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
@@ -1126,15 +1126,6 @@
           "pinned": false
         },
         {
-          "title": "Turkish airspace not used in US-Israeli attacks on Iran: Defence Ministry sources",
-          "url": "https://www.middleeastmonitor.com/20270102-turkish-airspace-not-used-in-us-israeli-attacks-on-iran-defence-ministry-sources/",
-          "source": "Middle East Monitor",
-          "ts": "Sat, 02 Jan 2027 10:49:50 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "War On Iran – Chapter ??",
           "url": "https://www.moonofalabama.org/2027/01/war-on-iran-chapter.html",
           "source": "Moon of Alabama",
@@ -1144,28 +1135,10 @@
           "pinned": false
         },
         {
-          "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
-          "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
-          "source": "TWZ",
-          "ts": "Fri, 01 Jan 2027 18:29:26 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee - The Electronic Intifada",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVVoWGZLQ1hBSHREQnQxbDhNRWcxZ3M5NlNFTmRwUGJXd1l2Wjk3c0h4b0xxUFFHV2ItTG9VRVI5N0NJN3BGdExNbUJhdzR4TnJreURiWDhNSUh1Sk1tNDVveVlNYW9WNERILVUzR3Y0OS1WNVJNQ2pnemV3LTJjYklGZC1fT0xoa3lwUXdETVd2OHM4QkJDaEdOVndFRFkwemhXUlk5U1dKaDhmYWtHcC1RR1Y5QXFPeEd1dExnWFFXWjIteHc?oc=5",
           "source": "via Google News",
           "ts": "Thu, 31 Dec 2026 22:32:17 GMT",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Opinion | Even for Israel's most liberal voices, war in Gaza is the only solution - Haaretz",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnMwNWlyeWFaaURtd3VrRDlMeG1FRFVlY2JfSndWdDNCNnNvRU5OSGliX2JqTlBHM1ozakotdUZUVEF2dEdBOXAtYzZsV21KYmVtLU1VVEZDbE5MZHNoQ0xZdDI4UEtOeG1wS0stZXFCZGdJeDNzNGRVaFJzeVI2TG9DcjlSc3FuMHdGcHpWU2pHa01PSVMyRm1WZlhOMVJoMmg2WnVFa18yNU5sQXVFVF9sckx5bjF4TVdpRTFDam10VGdqa25QdkpmaUxNcENvaEJVZTM5ajdfZHhCM1k2WmdqUjRhWTdvVjhFR0xfRmVDdko3OUtWOGx6Y1dNWGtpUUtWY0I4MDM?oc=5",
-          "source": "Gideon Levy (Haaretz)",
-          "ts": "Wed, 30 Dec 2026 23:12:00 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
