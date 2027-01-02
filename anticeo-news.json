@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:32:27.750759Z",
+  "generated_at": "2027-01-02T02:47:07.553717Z",
   "lead_date": "2027-01-01",
   "headline": {
     "title": "Iran tightens control over Strait of Hormuz, warns ships against using unauthorised routes",
@@ -110,6 +110,15 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+          "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sat, 02 Jan 2027 02:39:09 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
           "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
           "source": "NPR Topics: News",
@@ -200,15 +209,6 @@
           "pinned": false
         },
         {
-          "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
-          "url": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Fri, 01 Jan 2027 18:18:52 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "No One Should Have to Choose Between Work or Care. We Need Paid Leave.",
           "url": "https://truthout.org/articles/no-one-should-have-to-choose-between-work-or-care-we-need-paid-leave/",
           "source": "Truthout",
@@ -258,15 +258,6 @@
           "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
           "source": "NPR Topics: Politics",
           "ts": "Fri, 01 Jan 2027 04:16:06 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump Acknowledges Failure of His Somalia Bombing Campaign in Order Banning Remittances",
-          "url": "https://news.antiwar.com/2026/12/31/trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances/?utm_source=rss&utm_medium=rss&utm_campaign=trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances",
-          "source": "News From Antiwar.com",
-          "ts": "Thu, 31 Dec 2026 22:46:25 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -570,10 +561,28 @@
       "title": "MILITARY INDUSTRIAL COMPLEX",
       "items": [
         {
-          "title": "Trump lashes out with fire and madness in Iran as his power grows weaker at home",
+          "title": "Trump Declassifies Sensitive Intelligence on Iran",
+          "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+          "source": "NYT > U.S. > Politics",
+          "ts": "Sat, 02 Jan 2027 02:34:29 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
           "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
           "source": "US news | The Guardian",
           "ts": "Sat, 02 Jan 2027 02:24:40 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+          "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
+          "ts": "Sat, 02 Jan 2027 02:06:00 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -610,15 +619,6 @@
           "url": "https://www.armytimes.com/news/your-army/2027/01/01/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader/",
           "source": "News - Army Times",
           "ts": "Sat, 02 Jan 2027 01:17:28 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "California hit by flash floods on New Year’s Day",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-          "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-          "ts": "Sat, 02 Jan 2027 01:07:09 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -750,15 +750,6 @@
           "pinned": false
         },
         {
-          "title": "Defense Business Brief: Pentagon investments + 2026 recap",
-          "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/",
-          "source": "Defense One - All Content",
-          "ts": "Wed, 30 Dec 2026 17:30:00 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
           "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
           "source": "Naval News",
@@ -869,15 +860,6 @@
           "source": "Latin America News",
           "ts": "Sat, 02 Jan 2027 01:00:01 GMT",
           "section": "WAR ON CUBA - BECAUSE DJT IS IN THE EPSTEIN FILES",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Cuba Has Been Increasing Drone Development, U.S. Spy Agencies Assert",
-          "url": "https://www.nytimes.com/2027/01/01/us/politics/cuba-drones.html",
-          "source": "NYT > U.S. > Politics",
-          "ts": "Fri, 01 Jan 2027 19:56:52 +0000",
-          "section": "",
           "direct": false,
           "pinned": false
         },
