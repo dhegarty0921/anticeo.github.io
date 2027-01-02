@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:32:39.521748Z",
+  "generated_at": "2027-01-02T09:47:09.506179Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -110,6 +110,15 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
+          "title": "What time is Junior Bake Off on, and where’s Ravneet Gill?",
+          "url": "https://www.thepinknews.com/2027/01/02/junior-bake-off-2027-time-where-is-ravneet-gill/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 09:30:18 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Is Hudson Williams the new face of Rihanna’s underwear brand? The clues so far",
           "url": "https://www.thepinknews.com/2027/01/02/hudson-williams-savage-x-fenty-rihanna-clues/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
@@ -121,15 +130,6 @@
         {
           "title": "Queer bar adds automatic 20 per cent tip: ‘Every liquor store bottle is a slap in our faces’",
           "url": "https://www.thepinknews.com/2027/01/02/queer-bar-there-there-oakland-automatic-tip/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 09:17:32 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Strictly Come Dancing tour 2027: who’s on it, the dates and how to get tickets",
-          "url": "https://www.thepinknews.com/2027/01/02/strictly-come-dancing-tour-2027-line-up-dates-tickets/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
           "ts": "Sat, 02 Jan 2027 09:17:32 +0000",
           "section": "",
@@ -714,15 +714,6 @@
           "pinned": false
         },
         {
-          "title": "Some civilians, contractors to lose commissary privileges after Jan. 1",
-          "url": "https://www.armytimes.com/news/your-army/2026/12/31/some-civilians-contractors-to-lose-commissary-privileges-after-jan-1/",
-          "source": "News - Army Times",
-          "ts": "Thu, 31 Dec 2026 15:23:16 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "2026 in review: Space Force",
           "url": "https://www.defenseone.com/policy/2026/12/2026-review-space-force/417995/",
           "source": "Defense One - All Content",
@@ -745,15 +736,6 @@
           "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/",
           "source": "Defense One - All Content",
           "ts": "Wed, 30 Dec 2026 17:30:00 -0500",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
-          "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
-          "source": "Naval News",
-          "ts": "Wed, 30 Dec 2026 15:59:38 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1093,7 +1075,7 @@
           "title": "What we know about US and Israel's latest strikes on Iran",
           "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
           "source": "BBC News",
-          "ts": "Sat, 02 Jan 2027 08:23:17 GMT",
+          "ts": "Sat, 02 Jan 2027 09:33:32 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1140,6 +1122,15 @@
           "source": "TWZ",
           "ts": "Fri, 01 Jan 2027 18:29:26 -0500",
           "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee - The Electronic Intifada",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVVoWGZLQ1hBSHREQnQxbDhNRWcxZ3M5NlNFTmRwUGJXd1l2Wjk3c0h4b0xxUFFHV2ItTG9VRVI5N0NJN3BGdExNbUJhdzR4TnJreURiWDhNSUh1Sk1tNDVveVlNYW9WNERILVUzR3Y0OS1WNVJNQ2pnemV3LTJjYklGZC1fT0xoa3lwUXdETVd2OHM4QkJDaEdOVndFRFkwemhXUlk5U1dKaDhmYWtHcC1RR1Y5QXFPeEd1dExnWFFXWjIteHc?oc=5",
+          "source": "via Google News",
+          "ts": "Thu, 31 Dec 2026 22:32:17 GMT",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
         },
