@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:47:24.109045Z",
+  "generated_at": "2027-01-02T13:04:02.275142Z",
   "lead_date": "2027-01-02",
   "headline": {
     "title": "What’s on TV tonight? Saturday 2 January’s best shows and films",
@@ -9,6 +9,15 @@
     {
       "title": "CHUDS VS SHITLIBS",
       "items": [
+        {
+          "title": "Democrats Are Searching for Four GOP Votes",
+          "url": "https://www.theatlantic.com/politics/2027/01/democrats-senate-bipartisan-filibuster/689958/?utm_source=feed",
+          "source": "The Atlantic",
+          "ts": "2027-01-02T06:00:00-05:00",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
         {
           "title": "A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.",
           "url": "https://www.wsj.com/politics/elections/a-29-year-old-democratic-socialist-shook-colorado-politics-now-she-has-to-govern-aec88e19",
@@ -110,28 +119,28 @@
       "title": "YOU LIVE IN A SHITHOLE COUNTRY",
       "items": [
         {
-          "title": "Is the Chiefs game on regular TV tonight? How to watch Chiefs v Chargers",
-          "url": "https://www.thepinknews.com/2027/01/02/is-the-chiefs-game-on-regular-tv-tonight-chargers/",
+          "title": "Which Harry Potter Actors Have Died?",
+          "url": "https://www.thepinknews.com/2027/01/02/harry-potter-actors-who-have-died/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 12:30:19 +0000",
+          "ts": "Sat, 02 Jan 2027 13:00:06 +0000",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Is Secrets of a Preacher’s Wife based on a true story? Meet the cast",
-          "url": "https://www.thepinknews.com/2027/01/02/secrets-of-a-preachers-wife-true-story-cast-lifetime/",
-          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 12:15:18 +0000",
+          "title": "Dinner is on me. All you have to do is ace this quiz, and dessert is included",
+          "url": "https://www.latimes.com/california/story/2027-01-02/dinner-is-on-me-all-you-have-to-do-is-ace-this-quiz-dessert-is-included",
+          "source": "California",
+          "ts": "Sat, 02 Jan 2027 13:00:00 GMT",
           "section": "",
           "direct": false,
           "pinned": false
         },
         {
-          "title": "Harry Potter cast and crew ‘privately deplore’ JK Rowling, report claims",
-          "url": "https://www.thepinknews.com/2027/01/02/harry-potter-cast-crew-privately-deplore-jk-rowling/",
+          "title": "Minnesota is getting its first lesbian bar in nearly 20 years, and the customers will own it",
+          "url": "https://www.thepinknews.com/2027/01/02/byke-lane-lesbian-bar-minneapolis-brass-strap/",
           "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
-          "ts": "Sat, 02 Jan 2027 12:04:18 +0000",
+          "ts": "Sat, 02 Jan 2027 12:59:02 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -213,15 +222,6 @@
           "url": "https://www.unz.com/jnino/buck-dancing-for-zion-ritchie-torres/",
           "source": "The Unz Review:",
           "ts": "Sat, 02 Jan 2027 05:00:45 +0000",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Stewart Brand, visionary futurist whose 'Whole Earth Catalog' inspired a generation, dies",
-          "url": "https://www.latimes.com/california/story/2027-01-01/stewart-brand-noted-futurist-who-published-whole-earth-catalog-dies",
-          "source": "California",
-          "ts": "Sat, 02 Jan 2027 03:31:17 GMT",
           "section": "",
           "direct": false,
           "pinned": false
@@ -394,6 +394,15 @@
       "title": "CULTURE WAR",
       "items": [
         {
+          "title": "Canada’s Drag Race season 7: who’s left, and when is the final?",
+          "url": "https://www.thepinknews.com/2027/01/02/canadas-drag-race-season-7-whos-left-final-date/",
+          "source": "PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news",
+          "ts": "Sat, 02 Jan 2027 13:00:17 +0000",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "The Best Way to Solve Today’s Higher-Ed Crisis Comes From a 175-Year-Old Book",
           "url": "https://www.theatlantic.com/ideas/2027/01/john-henry-newman-university/689974/?utm_source=feed",
           "source": "The Atlantic",
@@ -442,15 +451,6 @@
           "title": "Bogs are squishy, smelly, and full of bugs. They’re more important than ever.",
           "url": "https://www.vox.com/down-to-earth/515605/boglands-carbon-peat-merritt-turetsky",
           "source": "Vox",
-          "ts": "2027-01-02T06:00:00-05:00",
-          "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "The Search for Four Republican Votes",
-          "url": "https://www.theatlantic.com/politics/2027/01/democrats-senate-bipartisan-filibuster/689958/?utm_source=feed",
-          "source": "The Atlantic",
           "ts": "2027-01-02T06:00:00-05:00",
           "section": "",
           "direct": false,
@@ -754,6 +754,15 @@
           "url": "https://www.dropsitenews.com/p/united-states-iran-israel-unicef-al-jazeera-journalist-sudan",
           "source": "Drop Site News",
           "ts": "Thu, 31 Dec 2026 15:30:43 GMT",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Some civilians, contractors to lose commissary privileges after Jan. 1",
+          "url": "https://www.armytimes.com/news/your-army/2026/12/31/some-civilians-contractors-to-lose-commissary-privileges-after-jan-1/",
+          "source": "News - Army Times",
+          "ts": "Thu, 31 Dec 2026 15:23:16 +0000",
           "section": "",
           "direct": false,
           "pinned": false
@@ -1099,29 +1108,11 @@
       "title": "SETTLER COLONIAL STATE GENOCIDE",
       "items": [
         {
-          "title": "Iran says 97 killed, 389 injured in renewed US-Israeli attacks",
-          "url": "https://www.middleeastmonitor.com/20270102-iran-says-97-killed-389-injured-in-renewed-us-israeli-attacks/",
-          "source": "Middle East Monitor",
-          "ts": "Sat, 02 Jan 2027 12:33:17 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
-          "direct": false,
-          "pinned": false
-        },
-        {
           "title": "Photos: Aftermath of US-Israeli strikes on Iran",
           "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
           "source": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
           "ts": "Sat, 02 Jan 2027 12:08:01 +0000",
           "section": "",
-          "direct": false,
-          "pinned": false
-        },
-        {
-          "title": "Trump shares map showing strikes on 159 targets across 27 locations in Iran",
-          "url": "https://www.middleeastmonitor.com/20270102-trump-shares-map-showing-strikes-on-159-targets-across-27-locations-in-iran/",
-          "source": "Middle East Monitor",
-          "ts": "Sat, 02 Jan 2027 10:57:32 +0000",
-          "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
         },
@@ -1135,10 +1126,28 @@
           "pinned": false
         },
         {
+          "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
+          "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
+          "source": "TWZ",
+          "ts": "Fri, 01 Jan 2027 18:29:26 -0500",
+          "section": "",
+          "direct": false,
+          "pinned": false
+        },
+        {
           "title": "Schumer lifts genocide denier Fetterman over El-Sayed for key Senate committee - The Electronic Intifada",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWVVoWGZLQ1hBSHREQnQxbDhNRWcxZ3M5NlNFTmRwUGJXd1l2Wjk3c0h4b0xxUFFHV2ItTG9VRVI5N0NJN3BGdExNbUJhdzR4TnJreURiWDhNSUh1Sk1tNDVveVlNYW9WNERILVUzR3Y0OS1WNVJNQ2pnemV3LTJjYklGZC1fT0xoa3lwUXdETVd2OHM4QkJDaEdOVndFRFkwemhXUlk5U1dKaDhmYWtHcC1RR1Y5QXFPeEd1dExnWFFXWjIteHc?oc=5",
           "source": "via Google News",
           "ts": "Thu, 31 Dec 2026 22:32:17 GMT",
+          "section": "SETTLER COLONIAL STATE GENOCIDE",
+          "direct": false,
+          "pinned": false
+        },
+        {
+          "title": "Opinion | Even for Israel's most liberal voices, war in Gaza is the only solution - Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYnMwNWlyeWFaaURtd3VrRDlMeG1FRFVlY2JfSndWdDNCNnNvRU5OSGliX2JqTlBHM1ozakotdUZUVEF2dEdBOXAtYzZsV21KYmVtLU1VVEZDbE5MZHNoQ0xZdDI4UEtOeG1wS0stZXFCZGdJeDNzNGRVaFJzeVI2TG9DcjlSc3FuMHdGcHpWU2pHa01PSVMyRm1WZlhOMVJoMmg2WnVFa18yNU5sQXVFVF9sckx5bjF4TVdpRTFDam10VGdqa25QdkpmaUxNcENvaEJVZTM5ajdfZHhCM1k2WmdqUjRhWTdvVjhFR0xfRmVDdko3OUtWOGx6Y1dNWGtpUUtWY0I4MDM?oc=5",
+          "source": "Gideon Levy (Haaretz)",
+          "ts": "Wed, 30 Dec 2026 23:12:00 GMT",
           "section": "SETTLER COLONIAL STATE GENOCIDE",
           "direct": false,
           "pinned": false
